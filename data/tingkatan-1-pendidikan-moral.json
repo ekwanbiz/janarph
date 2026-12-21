@@ -1,0 +1,466 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Pendidikan Moral - SMK KP2027.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tingkatan 1",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "DIRI, KELUARGA DAN SAHABAT",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Keperibadian diri",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti sikap diri.",
+       "bbm": "senarai semak sikap diri"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengekspresikan perasaan tentang sikap diri.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengamalkan sikap diri yang positif dalam kehidupan.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengekspresikan perasaan apabila mengenal pasti ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Menunjukkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengamalkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Potensi diri",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mengenal pasti kekuatan dan kelemahan diri.",
+       "bbm": "borang analisis SWOT diri"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengekspresikan perasaan terhadap kekuatan dan kelemahan diri.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menunjukkan usaha ke arah mengukuhkan potensi diri.",
+       "bbm": "kad matlamat diri"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengekspresikan perasaan apabila mengenal pasti ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Menunjukkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengamalkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Tanggungjawab sebagai ahli keluarga",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menyenaraikan tanggungjawab sebagai ahli keluarga.",
+       "bbm": "carta tugasan keluarga"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Mengekspresikan perasaan apabila melaksanakan tanggungjawab sebagai ahli keluarga.",
+       "bbm": "kad emosi"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menunjukkan tanggungjawab sebagai ahli keluarga.",
+       "bbm": "jadual tugasan rumah"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengekspresikan perasaan apabila mengenal pasti ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Menunjukkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengamalkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Persahabatan yang ikhlas",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Menyatakan makna persahabatan.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Mengekspresikan perasaan apabila ikhlas dalam persahabatan.",
+       "bbm": "kad emosi"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Menunjukkan keikhlasan dalam persahabatan.",
+       "bbm": "skrip main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengekspresikan perasaan apabila mengenal pasti ciri-ciri keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Menunjukkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan.",
+      "Mengamalkan keperibadian diri, potensi diri, tanggungjawab sebagai ahli keluarga dan ikhlas dalam persahabatan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KEWAJIPAN SAYA TERHADAP SEKOLAH DAN MASYARAKAT",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Cintai sekolah",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan kepentingan hadir ke sekolah.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengekspresikan perasaan apabila hadir ke sekolah.",
+       "bbm": "kad emosi"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menunjukkan semangat dan keseronokan hadir ke sekolah.",
+       "bbm": "gambar aktiviti sekolah"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengekspresikan perasaan apabila melaksanakan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Menunjukkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengamalkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Tanggungjawab sebagai murid di sekolah",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyenaraikan tanggungjawab murid di sekolah.",
+       "bbm": "carta tanggungjawab murid"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Mengekspresikan perasaan apabila melaksanakan tanggungjawab sebagai murid di sekolah.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menunjukkan tanggungjawab sebagai murid di sekolah.",
+       "bbm": "jadual tugas kelas"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengekspresikan perasaan apabila melaksanakan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Menunjukkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengamalkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Peranan diri dalam masyarakat",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menerangkan peranan diri sebagai anggota masyarakat.",
+       "bbm": "video gotong-royong"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mengekspresikan perasaan apabila melibatkan diri dalam aktiviti kemasyarakatan.",
+       "bbm": "kad emosi"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Melibatkan diri dalam aktiviti kemasyarakatan.",
+       "bbm": "borang laporan aktiviti"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengekspresikan perasaan apabila melaksanakan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Menunjukkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengamalkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Komunikasi dalam masyarakat",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menerangkan kepentingan komunikasi yang berkesan dalam masyarakat.",
+       "bbm": "kad situasi komunikasi"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Mengekspresikan perasaan apabila berkomunikasi yang berkesan dalam masyarakat.",
+       "bbm": "kad emosi"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Mempamerkan komunikasi yang berkesan dalam masyarakat.",
+       "bbm": "skrip main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengekspresikan perasaan apabila melaksanakan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Menunjukkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab.",
+      "Mengamalkan tanggungjawab sebagai murid dan anggota masyarakat serta berkomunikasi secara beradab."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KEMORALAN SOSIAL",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Kepedulian sosial terhadap pergaulan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pasti cara pergaulan yang bermoral.",
+       "bbm": "kad situasi pergaulan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengekspresikan perasaan terhadap pergaulan yang bermoral.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengamalkan pergaulan yang bermoral.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepedulian sosial dalam kehidupan.",
+      "Mengekspresikan perasaan apabila melaksanakan kepedulian sosial dalam kehidupan.",
+      "Menunjukkan kepedulian sosial dalam kehidupan.",
+      "Mengamalkan kepedulian sosial dalam kehidupan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kepedulian sosial terhadap keperluan kanak-kanak",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menerangkan kepentingan kepedulian sosial terhadap keperluan kanak-kanak.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mengekspresikan perasaan kepedulian sosial terhadap keperluan kanak-kanak.",
+       "bbm": "video kanak-kanak"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menunjukkan kepedulian sosial terhadap keperluan kanak-kanak.",
+       "bbm": "poster kempen"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepedulian sosial dalam kehidupan.",
+      "Mengekspresikan perasaan apabila melaksanakan kepedulian sosial dalam kehidupan.",
+      "Menunjukkan kepedulian sosial dalam kehidupan.",
+      "Mengamalkan kepedulian sosial dalam kehidupan."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Keprihatinan sosial terhadap alam sekitar",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menerangkan kepentingan keprihatinan sosial terhadap alam sekitar.",
+       "bbm": "video alam sekitar"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengekspresikan perasaan keprihatinan sosial terhadap alam sekitar.",
+       "bbm": "gambar pencemaran"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menunjukkan keprihatinan sosial terhadap alam sekitar.",
+       "bbm": "tong kitar semula"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepedulian sosial dalam kehidupan.",
+      "Mengekspresikan perasaan apabila melaksanakan kepedulian sosial dalam kehidupan.",
+      "Menunjukkan kepedulian sosial dalam kehidupan.",
+      "Mengamalkan kepedulian sosial dalam kehidupan."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Etika penggunaan media sosial",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menyenaraikan etika penggunaan media sosial.",
+       "bbm": "carta etika media sosial"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Mengekspresikan perasaan apabila menggunakan media sosial secara beretika.",
+       "bbm": "kad situasi siber"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Mengamalkan penggunaan media sosial secara beretika.",
+       "bbm": "contoh hantaran media sosial"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepedulian sosial dalam kehidupan.",
+      "Mengekspresikan perasaan apabila melaksanakan kepedulian sosial dalam kehidupan.",
+      "Menunjukkan kepedulian sosial dalam kehidupan.",
+      "Mengamalkan kepedulian sosial dalam kehidupan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "NEGARAKU MALAYSIA DAN HUBUNGAN ANTARABANGSA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Tanggungjawab diri sebagai rakyat Malaysia",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengenal pasti tanggungjawab diri sebagai rakyat Malaysia.",
+       "bbm": "Jalur Gemilang, Rukun Negara"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Mengekspresikan perasaan apabila melaksanakan tanggungjawab diri sebagai rakyat Malaysia.",
+       "bbm": "kad emosi"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mempamerkan tanggungjawab diri sebagai rakyat Malaysia.",
+       "bbm": "kad ikrar"
+      }
+     ],
+     "tp": [
+      "Menyatakan tanggungjawab sebagai rakyat Malaysia dan mengenal pasti isu global.",
+      "Mengekspresikan perasaan apabila menunjukkan tanggungjawab sebagai rakyat Malaysia dan mengetahui isu global.",
+      "Menunjukkan tanggungjawab sebagai rakyat Malaysia dan kepekaan terhadap isu global.",
+      "Mengamalkan tanggungjawab sebagai rakyat Malaysia dan responsif terhadap isu global."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Menghormati keunikan rakyat Malaysia",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menerangkan keunikan rakyat Malaysia.",
+       "bbm": "gambar perayaan pelbagai kaum"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Mengekspresikan perasaan apabila menghormati keunikan rakyat Malaysia.",
+       "bbm": "video perpaduan"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menghargai keunikan rakyat Malaysia.",
+       "bbm": "pakaian tradisional"
+      }
+     ],
+     "tp": [
+      "Menyatakan tanggungjawab sebagai rakyat Malaysia dan mengenal pasti isu global.",
+      "Mengekspresikan perasaan apabila menunjukkan tanggungjawab sebagai rakyat Malaysia dan mengetahui isu global.",
+      "Menunjukkan tanggungjawab sebagai rakyat Malaysia dan kepekaan terhadap isu global.",
+      "Mengamalkan tanggungjawab sebagai rakyat Malaysia dan responsif terhadap isu global."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Kepatuhan peraturan jalan raya di Malaysia",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menerangkan kepentingan mematuhi peraturan jalan raya di Malaysia.",
+       "bbm": "papan tanda jalan raya"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Mengekspresikan perasaan apabila mematuhi peraturan jalan raya di Malaysia.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Mengamalkan peraturan jalan raya di Malaysia.",
+       "bbm": "model lintasan pejalan kaki"
+      }
+     ],
+     "tp": [
+      "Menyatakan tanggungjawab sebagai rakyat Malaysia dan mengenal pasti isu global.",
+      "Mengekspresikan perasaan apabila menunjukkan tanggungjawab sebagai rakyat Malaysia dan mengetahui isu global.",
+      "Menunjukkan tanggungjawab sebagai rakyat Malaysia dan kepekaan terhadap isu global.",
+      "Mengamalkan tanggungjawab sebagai rakyat Malaysia dan responsif terhadap isu global."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Kepekaan terhadap isu global",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Mengenal pasti isu global.",
+       "bbm": "keratan akhbar antarabangsa"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Mengekspresikan perasaan apabila mengetahui isu global.",
+       "bbm": "video isu global"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Menunjukkan kepekaan terhadap isu global.",
+       "bbm": "poster kesedaran"
+      }
+     ],
+     "tp": [
+      "Menyatakan tanggungjawab sebagai rakyat Malaysia dan mengenal pasti isu global.",
+      "Mengekspresikan perasaan apabila menunjukkan tanggungjawab sebagai rakyat Malaysia dan mengetahui isu global.",
+      "Menunjukkan tanggungjawab sebagai rakyat Malaysia dan kepekaan terhadap isu global.",
+      "Mengamalkan tanggungjawab sebagai rakyat Malaysia dan responsif terhadap isu global."
+     ]
+    }
+   ]
+  }
+ ]
+}

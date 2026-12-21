@@ -1,0 +1,220 @@
+{
+ "subjek": "PENDIDIKAN SENI VISUAL",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Pendidikan Seni Visual - SMK KP2027.pdf",
+ "rujukan": "Buku teks Pendidikan Seni Visual Tingkatan 1",
+ "nilai": "Kerajinan",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SENI HALUS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Lukisan",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti perkembangan berkaitan lukisan; (i) definisi; (ii) pelukis dan karya.",
+       "bbm": "contoh karya pelukis"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Membuat penerokaan awal kemahiran asas melukis menggunakan: (i) media kering; (ii) teknik lukisan; (iii) alat dan bahan.",
+       "bbm": "pensil, arang, pastel"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menghasilkan karya lukisan secara kritis dan kreatif dengan menggunakan kemahiran asas melukis.",
+       "bbm": "kertas lukisan dan pensil"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membuat apresiasi karya lukisan dengan pengetahuan Bahasa Seni Visual secara beretika.",
+       "bbm": "borang apresiasi karya"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan dan kemahiran asas pengkaryaan dalam bidang seni halus.",
+      "Menerangkan pengetahuan dalam proses penghasilan menggunakan teknik asas pengkaryaan dalam bidang seni halus.",
+      "Mengaplikasikan pengetahuan dan penggunaan teknik dalam proses penghasilan karya bidang seni halus.",
+      "Mengadaptasi pengetahuan dan kemahiran menggunakan pelbagai media serta teknik dalam proses penghasilan karya secara kreatif dan inovatif dalam bidang seni halus."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Catan cat air",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mengenal pasti perkembangan berkaitan catan cat air; (i) definisi; (ii) tokoh dan karya tempatan.",
+       "bbm": "karya tokoh tempatan"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Membuat penerokaan awal kemahiran asas catan cat air menggunakan; (i) media basah; (ii) teknik catan cat air; (iii) alat dan bahan.",
+       "bbm": "cat air dan berus"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menghasilkan karya catan cat air secara kritis dan kreatif dengan menggunakan teknik catan cat air.",
+       "bbm": "kertas cat air"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Membuat apresiasi karya catan cat air dengan pengetahuan Bahasa Seni Visual secara beretika.",
+       "bbm": "borang apresiasi karya"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan dan kemahiran asas pengkaryaan dalam bidang seni halus.",
+      "Menerangkan pengetahuan dalam proses penghasilan menggunakan teknik asas pengkaryaan dalam bidang seni halus.",
+      "Mengaplikasikan pengetahuan dan penggunaan teknik dalam proses penghasilan karya bidang seni halus.",
+      "Mengadaptasi pengetahuan dan kemahiran menggunakan pelbagai media serta teknik dalam proses penghasilan karya secara kreatif dan inovatif dalam bidang seni halus."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Cetakan timbulan",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengenal pasti perkembangan berkaitan cetakan timbulan; (i) definisi; (ii) tokoh dan karya tempatan.",
+       "bbm": "contoh cetakan lino"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Membuat penerokaan awal kemahiran asas cetakan timbulan menggunakan; (i) media dan teknik; (ii) alat dan bahan; (iii) proses penghasilan.",
+       "bbm": "lino dan pisau ukir"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menghasilkan karya cetakan timbulan secara kritis dan kreatif mengikut proses penghasilan cetakan timbulan.",
+       "bbm": "dakwat lino, penggelek"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Membuat apresiasi karya cetakan timbulan dengan pengetahuan Bahasa Seni Visual secara beretika.",
+       "bbm": "borang apresiasi karya"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan dan kemahiran asas pengkaryaan dalam bidang seni halus.",
+      "Menerangkan pengetahuan dalam proses penghasilan menggunakan teknik asas pengkaryaan dalam bidang seni halus.",
+      "Mengaplikasikan pengetahuan dan penggunaan teknik dalam proses penghasilan karya bidang seni halus.",
+      "Mengadaptasi pengetahuan dan kemahiran menggunakan pelbagai media serta teknik dalam proses penghasilan karya secara kreatif dan inovatif dalam bidang seni halus."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SENI KRAF",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Perhiasan diri tradisional",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti perhiasan diri tradisional mengikut kaum dan etnik di Malaysia.",
+       "bbm": "gambar perhiasan tradisional"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Membuat penerokaan berkaitan kraf perhiasan diri tradisional menggunakan pelbagai mod dan media tentang teknik dan proses penghasilan produk seni kraf.",
+       "bbm": "manik dan aluminium"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menghasilkan produk seni kraf perhiasan diri tradisional secara kreatif dan inovatif.",
+       "bbm": "manik dan bahan gantian"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Membuat apresiasi produk seni kraf perhiasan diri tradisional dengan pengetahuan Bahasa Seni Visual secara beretika.",
+       "bbm": "borang apresiasi produk"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan dan kemahiran asas penghasilan produk dalam bidang seni kraf.",
+      "Menerangkan pengetahuan dalam proses penghasilan produk dalam bidang seni kraf.",
+      "Mengaplikasikan pengetahuan menggunakan teknik pengkaryaan dalam proses penghasilan produk bidang seni kraf.",
+      "Mengadaptasi pengetahuan dan kemahiran menggunakan pelbagai media serta teknik dalam proses penghasilan produk kreatif dan inovatif dalam bidang seni kraf."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Anyaman",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti kraf anyaman tempatan: (i) definisi; (ii) tokoh; (iii) motif kelarai.",
+       "bbm": "carta motif kelarai"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Membuat penerokaan proses penghasilan kraf anyaman melalui pelbagai sumber: (i) alat dan bahan; (ii) proses penghasilan; (iii) produk dan fungsi.",
+       "bbm": "mengkuang dan penyisip"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menghasilkan produk seni kraf anyaman secara kreatif dan inovatif.",
+       "bbm": "jalur kertas dan mengkuang"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Membuat apresiasi produk seni kraf anyaman dengan pengetahuan Bahasa Seni Visual secara beretika.",
+       "bbm": "borang apresiasi produk"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan dan kemahiran asas penghasilan produk dalam bidang seni kraf.",
+      "Menerangkan pengetahuan dalam proses penghasilan produk dalam bidang seni kraf.",
+      "Mengaplikasikan pengetahuan menggunakan teknik pengkaryaan dalam proses penghasilan produk bidang seni kraf.",
+      "Mengadaptasi pengetahuan dan kemahiran menggunakan pelbagai media serta teknik dalam proses penghasilan produk kreatif dan inovatif dalam bidang seni kraf."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "SENI REKA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Identiti jenama",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pasti perkara asas berkaitan identiti jenama: (i) simbol; (ii) logo; (iii) tipografi; (iv) reka bentuk pembungkusan.",
+       "bbm": "contoh logo dan pembungkusan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Membuat penerokaan proses penghasilan rekaan identiti jenama dengan menggunakan pelbagai mod, media dan teknik.",
+       "bbm": "perisian grafik digital"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menghasilkan reka bentuk pembungkusan menggunakan prinsip asas identiti jenama secara kreatif dan inovatif.",
+       "bbm": "kad manila, templat kotak"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Membuat dokumentasi dan apresiasi reka bentuk pembungkusan secara beretika.",
+       "bbm": "portfolio dokumentasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan dan kemahiran asas rekaan identiti jenama dalam bidang seni reka.",
+      "Menerangkan pengetahuan dalam proses penghasilan menggunakan teknik asas rekaan identiti jenama dalam bidang seni reka.",
+      "Mengaplikasikan pengetahuan dalam proses penghasilan menggunakan pelbagai teknik rekaan identiti jenama dalam bidang seni reka.",
+      "Mengadaptasi pengetahuan dan kemahiran melalui eksperimentasi kreatif dan inovatif menggunakan pelbagai media serta teknik dalam proses rekaan identiti jenama dalam bidang seni reka."
+     ]
+    }
+   ]
+  }
+ ]
+}

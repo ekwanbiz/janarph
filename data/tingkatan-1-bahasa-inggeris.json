@@ -1,0 +1,303 @@
+{
+ "subjek": "BAHASA INGGERIS",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Bahasa Inggeris - SMK KP2027.pdf",
+ "rujukan": "Buku teks Bahasa Inggeris Tingkatan 1",
+ "nilai": "Hormat-menghormati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "LISTENING",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Understand meaning in a variety of contexts",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Extract important information from short broadcasts, provided people talk clearly.",
+       "bbm": "weather forecast audio"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Understand straightforward announcements, provided the delivery is slow and clear.",
+       "bbm": "school announcement recordings"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Recognise when people agree and disagree in a conversation conducted slowly and clearly.",
+       "bbm": "recorded dialogue clips"
+      }
+     ],
+     "tp": [
+      "Recognise and recall information in broadcasts, announcements and conversations.",
+      "Understand information in broadcasts, announcements and conversations.",
+      "Respond to information in broadcasts, announcements and conversations.",
+      "Respond to information in broadcasts, announcements and conversations in a variety of settings."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Use appropriate listening strategies",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Deduce the meaning of unknown words they hear using clues provided by other known words and context.",
+       "bbm": "audio clips, word cards"
+      }
+     ],
+     "tp": [
+      "Recognise and recall information in broadcasts, announcements and conversations.",
+      "Understand information in broadcasts, announcements and conversations.",
+      "Respond to information in broadcasts, announcements and conversations.",
+      "Respond to information in broadcasts, announcements and conversations in a variety of settings."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SPEAKING",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Describe experiences in monologue",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Describe people, places and possessions in simple terms.",
+       "bbm": "picture cards"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Explain what they like or dislike about something.",
+       "bbm": "likes/dislikes prompt cards"
+      }
+     ],
+     "tp": [
+      "Recognise and produce words and phrases.",
+      "Understand words and phrases used in spoken texts.",
+      "Engage in spoken texts and deliver presentations.",
+      "Engage in spoken texts and deliver presentations politely in a variety of settings."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Engage in conversation and informal discussion",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Express how they feel in simple terms, and express thanks.",
+       "bbm": "emotion flashcards"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Agree and disagree with others using everyday polite forms.",
+       "bbm": "polite phrases chart"
+      }
+     ],
+     "tp": [
+      "Recognise and produce words and phrases.",
+      "Understand words and phrases used in spoken texts.",
+      "Engage in spoken texts and deliver presentations.",
+      "Engage in spoken texts and deliver presentations politely in a variety of settings."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Address audiences",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Give a short, rehearsed presentation on a familiar topic, and answer straightforward follow-up questions with some help.",
+       "bbm": "presentation slides, cue cards"
+      }
+     ],
+     "tp": [
+      "Recognise and produce words and phrases.",
+      "Understand words and phrases used in spoken texts.",
+      "Engage in spoken texts and deliver presentations.",
+      "Engage in spoken texts and deliver presentations politely in a variety of settings."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Use appropriate speaking strategies",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Ask for clarification about key words or phrases, using stock phrases.",
+       "bbm": "stock phrases cards"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Initiate, maintain and close simple, face-to-face conversation.",
+       "bbm": "role-play cards"
+      }
+     ],
+     "tp": [
+      "Recognise and produce words and phrases.",
+      "Understand words and phrases used in spoken texts.",
+      "Engage in spoken texts and deliver presentations.",
+      "Engage in spoken texts and deliver presentations politely in a variety of settings."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "READING",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Reading for orientation and for information, and reading correspondence",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Find specific, predictable information in simple everyday material.",
+       "bbm": "menus, timetables, advertisements"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Understand the main points in short news items on subjects of personal interest.",
+       "bbm": "short news articles"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Understand basic types of standard routine letters and emails on familiar topics.",
+       "bbm": "sample letters and emails"
+      }
+     ],
+     "tp": [
+      "Find and list information.",
+      "Understand and classify information.",
+      "Understand and interpret information.",
+      "Understand and interpret information in a variety of settings."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Use appropriate reading strategies",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Deduce the meaning of unknown words from clues provided by other known words and context.",
+       "bbm": "short texts, highlighters"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Use print and digital resources to check meaning.",
+       "bbm": "dictionary, online dictionary"
+      }
+     ],
+     "tp": [
+      "Find and list information.",
+      "Understand and classify information.",
+      "Understand and interpret information.",
+      "Understand and interpret information in a variety of settings."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Read independently for enjoyment",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Understand short narratives and descriptions of someone’s life composed in simple language.",
+       "bbm": "short biographies, graded readers"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Read and enjoy simple fiction/non-fiction print and digital texts of interest.",
+       "bbm": "graded readers, e-books"
+      }
+     ],
+     "tp": [
+      "Find and list information.",
+      "Understand and classify information.",
+      "Understand and interpret information.",
+      "Understand and interpret information in a variety of settings."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "WRITING",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Use capital letters, full stops, question marks, commas in lists and speech marks in sentences, with reasonable accuracy.",
+       "bbm": "punctuation worksheet"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Use relevant words to produce simple texts on familiar topics.",
+       "bbm": "CEFR A2 word list"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Produce a series of simple phrases and sentences using simple connectors like 'and', 'because' or 'but'.",
+       "bbm": "connector cards"
+      }
+     ],
+     "tp": [
+      "Know words and phrases used to write simple texts, stories and letters.",
+      "Understand how to use words and phrases to write simple texts, stories and letters.",
+      "Write simple texts, stories and letters.",
+      "Write texts, stories and letters cohesively in a variety of settings."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Produce creative texts, essays and correspondence",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Write a simple story.",
+       "bbm": "picture series, story map"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Produce simple texts on familiar subjects of interest, linking sentences with connectors like 'and', 'because' or 'then'.",
+       "bbm": "writing frame, connector cards"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Compose very simple personal letters expressing thanks and apology.",
+       "bbm": "sample personal letters"
+      }
+     ],
+     "tp": [
+      "Know words and phrases used to write simple texts, stories and letters.",
+      "Understand how to use words and phrases to write simple texts, stories and letters.",
+      "Write simple texts, stories and letters.",
+      "Write texts, stories and letters cohesively in a variety of settings."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Use written production strategies",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Recall an appropriate set of phrases from their repertoire to write sentences.",
+       "bbm": "phrase bank chart"
+      }
+     ],
+     "tp": [
+      "Know words and phrases used to write simple texts, stories and letters.",
+      "Understand how to use words and phrases to write simple texts, stories and letters.",
+      "Write simple texts, stories and letters.",
+      "Write texts, stories and letters cohesively in a variety of settings."
+     ]
+    }
+   ]
+  }
+ ]
+}

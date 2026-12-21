@@ -1,0 +1,427 @@
+{
+ "subjek": "GEOGRAFI",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Geografi - SMK KP2027.pdf",
+ "rujukan": "Buku teks Geografi Tingkatan 1",
+ "nilai": "Cinta akan negara",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN GEOGRAFI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Arah",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti lapan arah mata angin.",
+       "bbm": "rajah mata angin"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menentukan arah mata angin berpandukan arah matahari terbit.",
+       "bbm": "gambar matahari terbit"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengorientasikan kompas untuk menentukan arah mata angin.",
+       "bbm": "kompas magnetik"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri peta lakar.",
+      "Menjelaskan cara menentukan kedudukan relatif dengan tepat dengan berpandukan peta lakar dan lakaran peta Malaysia.",
+      "Menghasilkan peta lakar dan lakaran peta Malaysia yang lengkap.",
+      "Menghubung kait pengetahuan berkaitan peta lakar dan lakaran peta Malaysia dengan lokasi setempat."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Kedudukan",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menyatakan konsep kedudukan relatif sesuatu tempat.",
+       "bbm": "peta kawasan sekolah"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menentukan kedudukan relatif sesuatu tempat berdasarkan titik rujukan.",
+       "bbm": "aplikasi peta digital"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengenal pasti kedudukan sesuatu tempat berdasarkan latitud dan longitud.",
+       "bbm": "glob dan atlas"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri peta lakar.",
+      "Menjelaskan cara menentukan kedudukan relatif dengan tepat dengan berpandukan peta lakar dan lakaran peta Malaysia.",
+      "Menghasilkan peta lakar dan lakaran peta Malaysia yang lengkap.",
+      "Menghubung kait pengetahuan berkaitan peta lakar dan lakaran peta Malaysia dengan lokasi setempat."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Peta lakar",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengenal pasti ciri-ciri peta lakar.",
+       "bbm": "contoh peta lakar"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menerangkan jenis simbol peta lakar.",
+       "bbm": "carta simbol peta"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Melakar peta menggunakan jenis simbol yang sesuai.",
+       "bbm": "kertas lukisan dan pensel warna"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri peta lakar.",
+      "Menjelaskan cara menentukan kedudukan relatif dengan tepat dengan berpandukan peta lakar dan lakaran peta Malaysia.",
+      "Menghasilkan peta lakar dan lakaran peta Malaysia yang lengkap.",
+      "Menghubung kait pengetahuan berkaitan peta lakar dan lakaran peta Malaysia dengan lokasi setempat."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Lakaran peta Malaysia",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Mengenal pasti negeri dan Wilayah Persekutuan di Malaysia.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Menentukan kedudukan negeri, ibu negeri, ibu negara Malaysia dan Pusat Pentadbiran Kerajaan Persekutuan berdasarkan peta Malaysia.",
+       "bbm": "peta politik Malaysia"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Melakar peta Malaysia berpandukan peta sebenar.",
+       "bbm": "atlas dan kertas surih"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri peta lakar.",
+      "Menjelaskan cara menentukan kedudukan relatif dengan tepat dengan berpandukan peta lakar dan lakaran peta Malaysia.",
+      "Menghasilkan peta lakar dan lakaran peta Malaysia yang lengkap.",
+      "Menghubung kait pengetahuan berkaitan peta lakar dan lakaran peta Malaysia dengan lokasi setempat."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Jadual dan graf",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Menyatakan ciri-ciri jadual dan graf.",
+       "bbm": "contoh jadual dan graf"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Menyatakan kegunaan jadual dan graf.",
+       "bbm": "keratan akhbar bergraf"
+      },
+      {
+       "kod": "1.5.3",
+       "teks": "Mengumpul data dengan kaedah yang sesuai.",
+       "bbm": "borang soal selidik"
+      },
+      {
+       "kod": "1.5.4",
+       "teks": "Membina jadual berdasarkan data yang dikumpul.",
+       "bbm": "lembaran kerja data"
+      },
+      {
+       "kod": "1.5.5",
+       "teks": "Membina graf bar mudah dan graf garisan mudah berdasarkan jadual.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "1.5.6",
+       "teks": "Mentafsir graf bar mudah dan graf garisan mudah dengan tepat.",
+       "bbm": "graf statistik penduduk"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri jadual dan graf.",
+      "Menerangkan kegunaan jadual dan graf.",
+      "Membina graf bar mudah dan graf garisan mudah berdasarkan jadual yang lengkap.",
+      "Mentafsir graf dengan tepat berdasarkan data yang dikumpul di kawasan setempat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "GEOGRAFI FIZIKAL",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Bumi",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti empat sfera dalam sistem fizikal bumi.",
+       "bbm": "gambar elemen persekitaran"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menjelaskan empat sfera dalam sistem fizikal bumi.",
+       "bbm": "carta sistem fizikal bumi"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mengenal pasti lapisan struktur bumi.",
+       "bbm": "model struktur bumi"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menerangkan lapisan struktur bumi dan cirinya.",
+       "bbm": "video struktur bumi"
+      }
+     ],
+     "tp": [
+      "Menamakan kepelbagaian bentuk muka bumi.",
+      "Menerangkan kepelbagaian bentuk muka bumi.",
+      "Menghuraikan contoh kepelbagaian bentuk muka bumi Malaysia dengan negara lain.",
+      "Mengemukakan langkah-langkah yang sesuai bagi mengatasi kesan perubahan kepelbagaian bentuk muka bumi."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Pergerakan plat bumi",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyatakan maksud plat bumi.",
+       "bbm": "peta plat tektonik"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menerangkan tiga jenis proses pergerakan plat bumi.",
+       "bbm": "video animasi plat"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menjelaskan kesan-kesan pergerakan plat bumi.",
+       "bbm": "gambar bencana alam"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menghuraikan langkah-langkah persediaan bagi menghadapi bencana alam kesan daripada pergerakan plat bumi.",
+       "bbm": "keratan berita gempa bumi"
+      }
+     ],
+     "tp": [
+      "Menamakan kepelbagaian bentuk muka bumi.",
+      "Menerangkan kepelbagaian bentuk muka bumi.",
+      "Menghuraikan contoh kepelbagaian bentuk muka bumi Malaysia dengan negara lain.",
+      "Mengemukakan langkah-langkah yang sesuai bagi mengatasi kesan perubahan kepelbagaian bentuk muka bumi."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Benua, lautan, laut dan selat",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menyatakan tujuh benua dan lima lautan.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mengenal pasti kedudukan benua, lautan, laut dan selat.",
+       "bbm": "glob dan atlas"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menjelaskan ciri-ciri benua, lautan, laut dan selat.",
+       "bbm": "peta fizikal dunia"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menerangkan kepentingan benua, lautan, laut dan selat.",
+       "bbm": "carta grafik kepentingan"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Menghubungkaitkan kedudukan lautan dan isu pencemaran merentas sempadan.",
+       "bbm": "keratan berita tumpahan minyak"
+      }
+     ],
+     "tp": [
+      "Menamakan kepelbagaian bentuk muka bumi.",
+      "Menerangkan kepelbagaian bentuk muka bumi.",
+      "Menghuraikan contoh kepelbagaian bentuk muka bumi Malaysia dengan negara lain.",
+      "Mengemukakan langkah-langkah yang sesuai bagi mengatasi kesan perubahan kepelbagaian bentuk muka bumi."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Kepelbagaian bentuk muka bumi",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menyatakan kepelbagaian bentuk muka bumi.",
+       "bbm": "gambar bentuk muka bumi"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menerangkan kepelbagaian bentuk muka bumi.",
+       "bbm": "peta fizikal Malaysia"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Membandingkan kepentingan kepelbagaian bentuk muka bumi Malaysia dengan negara lain.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Menghuraikan faktor-faktor perubahan kepelbagaian bentuk muka bumi.",
+       "bbm": "foto hakisan pantai"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Menghuraikan kesan-kesan perubahan kepelbagaian bentuk muka bumi.",
+       "bbm": "video penambakan laut"
+      }
+     ],
+     "tp": [
+      "Menamakan kepelbagaian bentuk muka bumi.",
+      "Menerangkan kepelbagaian bentuk muka bumi.",
+      "Menghuraikan contoh kepelbagaian bentuk muka bumi Malaysia dengan negara lain.",
+      "Mengemukakan langkah-langkah yang sesuai bagi mengatasi kesan perubahan kepelbagaian bentuk muka bumi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "GEOGRAFI MANUSIA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Penduduk",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan komposisi penduduk di Malaysia.",
+       "bbm": "data banci penduduk"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengenal pasti taburan penduduk di Malaysia dan dunia.",
+       "bbm": "peta taburan penduduk"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menjelaskan faktor-faktor yang mempengaruhi taburan penduduk di Malaysia.",
+       "bbm": "peta bentuk muka bumi"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menerangkan kesan taburan penduduk padat dan jarang di Malaysia.",
+       "bbm": "gambar bandar dan desa"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Mencadangkan langkah-langkah bagi mengurangkan kesan taburan penduduk padat dan jarang.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis taburan penduduk di Malaysia.",
+      "Menjelaskan kesan pertumbuhan penduduk di Malaysia.",
+      "Menghubungkaitkan kesan taburan penduduk dan pertumbuhan penduduk dengan fungsi petempatan bandar dan luar bandar.",
+      "Mencadangkan langkah-langkah menangani kesan taburan penduduk dan pertumbuhan penduduk terhadap fungsi petempatan setempat."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Pertumbuhan penduduk",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan konsep pertumbuhan penduduk.",
+       "bbm": "graf pertumbuhan penduduk"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mengenal pasti faktor-faktor yang mempengaruhi pertumbuhan penduduk di Malaysia.",
+       "bbm": "carta faktor"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menerangkan kesan pertumbuhan penduduk di Malaysia.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menghuraikan isu penuaan penduduk di Malaysia.",
+       "bbm": "piramid penduduk"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Mencadangkan langkah-langkah bagi menghadapi isu penuaan penduduk di Malaysia.",
+       "bbm": "peta pemikiran i-Think"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis taburan penduduk di Malaysia.",
+      "Menjelaskan kesan pertumbuhan penduduk di Malaysia.",
+      "Menghubungkaitkan kesan taburan penduduk dan pertumbuhan penduduk dengan fungsi petempatan bandar dan luar bandar.",
+      "Mencadangkan langkah-langkah menangani kesan taburan penduduk dan pertumbuhan penduduk terhadap fungsi petempatan setempat."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Petempatan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Mengenal pasti jenis petempatan.",
+       "bbm": "gambar bandar dan luar bandar"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menjelaskan pola petempatan di Malaysia.",
+       "bbm": "rajah pola petempatan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menerangkan fungsi petempatan di Malaysia.",
+       "bbm": "peta guna tanah"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menghuraikan isu petempatan bandar dan luar bandar berkaitan pertambahan sisa domestik.",
+       "bbm": "foto tapak pelupusan sampah"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Mencadangkan langkah-langkah penyelesaian isu pertambahan sisa domestik.",
+       "bbm": "tong kitar semula"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis taburan penduduk di Malaysia.",
+      "Menjelaskan kesan pertumbuhan penduduk di Malaysia.",
+      "Menghubungkaitkan kesan taburan penduduk dan pertumbuhan penduduk dengan fungsi petempatan bandar dan luar bandar.",
+      "Mencadangkan langkah-langkah menangani kesan taburan penduduk dan pertumbuhan penduduk terhadap fungsi petempatan setempat."
+     ]
+    }
+   ]
+  }
+ ]
+}

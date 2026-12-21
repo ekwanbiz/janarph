@@ -1,0 +1,430 @@
+{
+ "subjek": "SEJARAH",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Sejarah - SMK KP2027.pdf",
+ "rujukan": "Buku teks Sejarah Tingkatan 1",
+ "nilai": "Patriotisme",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SEJARAH DAN KITA",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Disiplin ilmu sejarah",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan maksud sejarah menurut bahasa Yunani, bahasa Inggeris dan bahasa Melayu.",
+       "bbm": "kad istilah sejarah"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menjelaskan pengertian ilmu sejarah mengikut pandangan Herodotus, E. H. Carr, Ibnu Khaldun, Mohd Yusof Ibrahim dan Khoo Kay Kim.",
+       "bbm": "kad tokoh sejarawan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menerangkan konsep ruang dan masa dalam sejarah.",
+       "bbm": "garis masa, peta"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menerangkan sumber sejarah.",
+       "bbm": "contoh sumber primer"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menjelaskan kaedah penyelidikan sejarah.",
+       "bbm": "carta alir penyelidikan"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Menjelaskan sebab dan akibat dalam sejarah.",
+       "bbm": "peta pemikiran pelbagai alir"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Menjelaskan pentafsiran dalam sejarah.",
+       "bbm": "petikan sumber sejarah"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Menghubungkaitkan kepentingan mempelajari sejarah dengan masa ini.",
+       "bbm": "keratan akhbar semasa"
+      },
+      {
+       "kod": "P1.1.1",
+       "teks": "Menunjukkan kepentingan menghargai ilmu.",
+       "bbm": "kad nilai"
+      },
+      {
+       "kod": "P1.1.2",
+       "teks": "Menunjukkan cara menghargai jasa tokoh sejarah.",
+       "bbm": "gambar tokoh sejarah"
+      },
+      {
+       "kod": "P1.1.3",
+       "teks": "Mempamerkan kepekaan dalam pengurusan masa.",
+       "bbm": "jadual waktu peribadi"
+      },
+      {
+       "kod": "P1.1.4",
+       "teks": "Menunjukkan sikap adil dalam penggunaan sumber sejarah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P1.1.5",
+       "teks": "Menunjukkan sikap bertanggungjawab terhadap usaha penyelidikan.",
+       "bbm": "borang kajian ringkas"
+      },
+      {
+       "kod": "P1.1.6",
+       "teks": "Menunjukkan tindakan yang wajar berdasarkan iktibar peristiwa sejarah.",
+       "bbm": "kad situasi iktibar"
+      },
+      {
+       "kod": "P1.1.7",
+       "teks": "Mengamalkan sikap jujur dalam mentafsir peristiwa sejarah.",
+       "bbm": "petikan sumber sejarah"
+      },
+      {
+       "kod": "P1.1.8",
+       "teks": "Mempamerkan rasa bangga terhadap sejarah negara.",
+       "bbm": "video sejarah negara"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud tafsiran dalam disiplin ilmu sejarah.",
+      "Memahami perbezaan tafsiran dalam disiplin ilmu sejarah.",
+      "Mentafsir peristiwa sejarah yang dipelajari.",
+      "Menunjukkan keupayaan mentafsir peristiwa sejarah dalam kehidupan seharian."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "EVOLUSI DUNIA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Zaman Air Batu",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan perubahan dunia.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menerangkan Zaman Air Batu.",
+       "bbm": "garis masa geologi"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menjelaskan perubahan bumi Zaman Air Batu Akhir.",
+       "bbm": "peta Pentas Sunda"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menjelaskan ciri-ciri Zaman Air Batu Akhir.",
+       "bbm": "video Zaman Air Batu"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menilai kesan perubahan Zaman Air Batu Akhir terhadap negara kita.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "P2.1.1",
+       "teks": "Menunjukkan rasa bersyukur dengan melindungi alam sekitar.",
+       "bbm": "poster alam sekitar"
+      },
+      {
+       "kod": "P2.1.2",
+       "teks": "Mempraktikkan ilmu pengetahuan sedia ada bagi menerangkan Zaman Air Batu.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "P2.1.3",
+       "teks": "Menzahirkan tindakan yang wajar menghadapi perubahan persekitaran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P2.1.4",
+       "teks": "Mempamerkan sikap tabah menghadapi cabaran perubahan persekitaran.",
+       "bbm": "keratan akhbar bencana"
+      },
+      {
+       "kod": "P2.1.5",
+       "teks": "Menunjukkan rasa bangga dengan sejarah dunia yang berkaitan dengan negara kita.",
+       "bbm": "peta Pentas Sunda"
+      }
+     ],
+     "tp": [
+      "Menyatakan perubahan Zaman Air Batu Akhir.",
+      "Menerangkan perubahan Zaman Air Batu Akhir.",
+      "Menilai kesan perubahan Zaman Air Batu Akhir terhadap kehidupan manusia.",
+      "Mempraktikkan pengetahuan tentang perubahan Zaman Air Batu Akhir dalam konteks semasa."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Zaman Prasejarah",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Memerihalkan Zaman Prasejarah.",
+       "bbm": "garis masa prasejarah"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Meneroka bukti tinggalan Zaman Prasejarah di negara kita.",
+       "bbm": "gambar artifak prasejarah"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Membandingkan ciri-ciri kehidupan Zaman Prasejarah di negara kita.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menilai sumbangan Zaman Prasejarah kepada kemajuan daya cipta manusia di negara kita.",
+       "bbm": "gambar alatan batu"
+      },
+      {
+       "kod": "P2.2.1",
+       "teks": "Menunjukkan rasa bangga dengan tinggalan Zaman Prasejarah.",
+       "bbm": "gambar tapak arkeologi"
+      },
+      {
+       "kod": "P2.2.2",
+       "teks": "Menunjukkan sokongan terhadap usaha pemeliharaan warisan negara.",
+       "bbm": "risalah muzium"
+      },
+      {
+       "kod": "P2.2.3",
+       "teks": "Mencontohi kegigihan manusia Zaman Prasejarah di negara kita.",
+       "bbm": "video kehidupan prasejarah"
+      },
+      {
+       "kod": "P2.2.4",
+       "teks": "Mengamalkan sikap berganding bahu untuk membangunkan negara.",
+       "bbm": "kad tugasan kumpulan"
+      }
+     ],
+     "tp": [
+      "Menyatakan hasil daya cipta manusia Zaman Prasejarah di negara kita.",
+      "Menerangkan fungsi hasil daya cipta manusia Zaman Prasejarah di negara kita.",
+      "Membandingkan hasil daya cipta manusia Zaman Prasejarah di negara kita dengan masa ini.",
+      "Mempraktikkan kemahiran hasil daya cipta manusia secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "TAMADUN DUNIA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Tamadun awal dunia dan sumbangannya",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan maksud tamadun menurut bahasa Yunani, bahasa Inggeris, bahasa Arab dan bahasa Melayu.",
+       "bbm": "kad istilah tamadun"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Memerihalkan konsep tamadun mengikut pandangan Islam, Barat dan Timur.",
+       "bbm": "peta pemikiran i-Think"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menjelaskan lokasi pembentukan tamadun awal dunia.",
+       "bbm": "peta dunia, sungai"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menerangkan ciri-ciri tamadun awal dunia.",
+       "bbm": "gambar tamadun awal"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menghuraikan sumbangan tamadun awal dunia.",
+       "bbm": "gambar warisan tamadun"
+      },
+      {
+       "kod": "P3.1.1",
+       "teks": "Menunjukkan sikap rajin dalam meningkatkan potensi diri.",
+       "bbm": "kad matlamat diri"
+      },
+      {
+       "kod": "P3.1.2",
+       "teks": "Mempamerkan akhlak yang boleh dicontohi dalam kehidupan seharian.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P3.1.3",
+       "teks": "Berganding bahu dalam pemeliharaan sumber air.",
+       "bbm": "poster sungai bersih"
+      },
+      {
+       "kod": "P3.1.4",
+       "teks": "Menghargai permuafakatan dalam masyarakat.",
+       "bbm": "video gotong-royong"
+      },
+      {
+       "kod": "P3.1.5",
+       "teks": "Menunjukkan penghargaan terhadap usaha melindungi warisan tradisi bangsa.",
+       "bbm": "gambar warisan tradisi"
+      }
+     ],
+     "tp": [
+      "Menyatakan lokasi tamadun awal dunia sebagai salah satu ciri tamadun awal dunia.",
+      "Menjelaskan ciri-ciri tamadun awal dunia.",
+      "Menghubungkait ciri-ciri tamadun awal dunia dalam kehidupan masa kini.",
+      "Merumus ciri-ciri tamadun awal sebagai pencapaian hebat manusia."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Peningkatan tamadun dan sumbangannya",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan latar belakang tamadun Yunani, Rom, India dan China.",
+       "bbm": "peta tamadun dunia"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menjelaskan peningkatan Tamadun Yunani dalam pemerintahan dan pentadbiran.",
+       "bbm": "carta sistem pemerintahan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menjelaskan peningkatan Tamadun Rom dalam seni bina.",
+       "bbm": "gambar seni bina Rom"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menjelaskan peningkatan Tamadun India dalam peluasan kuasa.",
+       "bbm": "peta empayar India"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Menjelaskan peningkatan Tamadun China dalam pendidikan.",
+       "bbm": "carta sistem peperiksaan"
+      },
+      {
+       "kod": "P3.2.1",
+       "teks": "Menunjukkan sifat rajin yang dapat diteladani.",
+       "bbm": "kad nilai"
+      },
+      {
+       "kod": "P3.2.2",
+       "teks": "Mempamerkan sikap taat kepada pemimpin.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P3.2.3",
+       "teks": "Menunjukkan kepekaan terhadap perkembangan teknologi.",
+       "bbm": "video teknologi semasa"
+      },
+      {
+       "kod": "P3.2.4",
+       "teks": "Memupuk sifat berani sebagai pemimpin.",
+       "bbm": "kad main peranan"
+      },
+      {
+       "kod": "P3.2.5",
+       "teks": "Memanfaatkan ilmu dalam membentuk keterampilan diri.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Menyatakan ilmu pengetahuan sebagai asas kemajuan sesebuah tamadun.",
+      "Menjelaskan ilmu pengetahuan sebagai asas kemajuan sesebuah tamadun.",
+      "Menghubungkait ilmu pengetahuan dengan pencapaian setiap tamadun.",
+      "Merumuskan ilmu pengetahuan sebagai agen pembentukan sahsiah diri."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Tamadun Islam dan sumbangannya",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menyatakan latar belakang masyarakat pra dan awal kedatangan Islam.",
+       "bbm": "peta Semenanjung Tanah Arab"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menjelaskan perkembangan tamadun pada zaman kerajaan Islam.",
+       "bbm": "garis masa kerajaan Islam"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menerangkan kedatangan Islam di negara kita.",
+       "bbm": "peta laluan perdagangan"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menjelaskan sumbangan Tamadun Islam dalam aspek pemerintahan dan pentadbiran di negara kita.",
+       "bbm": "carta sistem pentadbiran"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Menjelaskan sumbangan Tamadun Islam dalam aspek ekonomi di negara kita.",
+       "bbm": "gambar mata wang lama"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Menjelaskan sumbangan Tamadun Islam dalam aspek kemasyarakatan negara kita.",
+       "bbm": "peta pemikiran i-Think"
+      },
+      {
+       "kod": "P3.3.1",
+       "teks": "Menunjukkan sikap taat kepada pemimpin.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P3.3.2",
+       "teks": "Meneladani sikap tabah menghadapi cabaran.",
+       "bbm": "kisah tokoh Islam"
+      },
+      {
+       "kod": "P3.3.3",
+       "teks": "Mempraktikkan semangat muhibah dalam membentuk kesejahteraan.",
+       "bbm": "video perpaduan"
+      },
+      {
+       "kod": "P3.3.4",
+       "teks": "Mempamerkan sikap adil dalam kehidupan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P3.3.5",
+       "teks": "Meneladani sikap jujur demi keharmonian.",
+       "bbm": "kad nilai"
+      },
+      {
+       "kod": "P3.3.6",
+       "teks": "Menunjukkan sikap persefahaman demi perpaduan.",
+       "bbm": "video perpaduan kaum"
+      }
+     ],
+     "tp": [
+      "Menyatakan sumbangan Tamadun Islam di negara kita.",
+      "Menerangkan sumbangan Tamadun Islam di negara kita.",
+      "Menghubungkait sumbangan Tamadun Islam dengan kehidupan masa kini di negara kita.",
+      "Mempraktikkan nilai murni sumbangan Tamadun Islam dalam kehidupan seharian."
+     ]
+    }
+   ]
+  }
+ ]
+}

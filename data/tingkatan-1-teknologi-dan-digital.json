@@ -1,0 +1,458 @@
+{
+ "subjek": "TEKNOLOGI DAN DIGITAL",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Teknologi dan Digital - SMK KP2027.pdf",
+ "rujukan": "Buku teks Teknologi dan Digital Tingkatan 1",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENYIASAT MUDA",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Pengenalan teknologi dan kelestarian",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menerangkan maksud teknologi dan kelestarian.",
+       "bbm": "sumber digital sahih"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menyatakan amalan kelestarian di sekolah.",
+       "bbm": "gambar amalan kelestarian"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menghasilkan borang digital data kerosakan peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "aplikasi borang digital"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Merekod data kerosakan peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "borang digital dan kamera"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menganalisis data kerosakan peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "aplikasi hamparan elektronik"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Merancang kerja baik pulih",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menyatakan aspek keselamatan semasa melaksanakan kerja baik pulih peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "peralatan perlindungan diri"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menyatakan kerosakan yang perlu dibaik pulih pada peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "set simulasi rosak"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengenal pasti kemahiran yang diperlukan untuk melaksanakan kerja baik pulih peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "video tutorial baik pulih"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menyenaraikan bahan dan alatan yang diperlukan untuk melaksanakan kerja baik pulih peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "peralatan tangan"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Merancang proses kerja baik pulih peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "carta alir proses kerja"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Membuat anggaran kos bahan kerja baik pulih peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "aplikasi hamparan elektronik"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Membaik pulih dan menilai",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Membaik pulih kerosakan peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "set simulasi bengkel"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menguji peralatan elektrik, perpaipan dan perabot yang telah dibaik pulih mengikut prosedur keselamatan.",
+       "bbm": "alat ukuran dan ujian"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Membuat penilaian dan rumusan baik pulih peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "borang senarai semak"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Inovasi dan kecerdasan buatan",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Mencadangkan inovasi untuk meningkatkan fungsi produk, sama ada dalam bidang elektrik, perpaipan atau perabot.",
+       "bbm": "aplikasi kecerdasan buatan"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Pelaporan",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Menghasilkan laporan kerja baik pulih peralatan: (i) elektrik; (ii) perpaipan; (iii) perabot.",
+       "bbm": "aplikasi pemprosesan kata"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PROMO SAJI",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pengenalan makanan sihat",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan maksud makanan sihat.",
+       "bbm": "piramid makanan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menyatakan maksud keselamatan dan sanitasi makanan.",
+       "bbm": "poster kebersihan makanan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mengenal pasti ciri-ciri makanan sihat.",
+       "bbm": "gambar hidangan sihat"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Mengenal pasti ciri-ciri keselamatan dan sanitasi makanan.",
+       "bbm": "video sanitasi dapur"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Merancang menu makanan sihat dan bahan promosi menggunakan media kreatif digital",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Memilih dan merancang resipi menu makanan sihat.",
+       "bbm": "buku resipi"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Mengenal pasti bahan yang diperlukan berdasarkan perancangan resipi menu makanan sihat yang dipilih.",
+       "bbm": "senarai bahan resipi"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Mengenal pasti peralatan dan fungsinya berdasarkan perancangan resipi menu makanan sihat yang dipilih.",
+       "bbm": "alatan memasak"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Mengira kos bahan menu makanan sihat yang dipilih.",
+       "bbm": "aplikasi hamparan elektronik"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Mengenal pasti etika digital yang perlu diamalkan.",
+       "bbm": "contoh notis hak cipta"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Mengenal pasti media kreatif digital yang digunakan untuk bahan promosi.",
+       "bbm": "contoh video promosi"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Menyediakan makanan sihat dan bahan promosi menggunakan media kreatif digital",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menyediakan peralatan dan bahan yang diperlukan berdasarkan resipi yang dipilih.",
+       "bbm": "alatan dan bahan masakan"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Melaksanakan langkah kerja penyediaan makanan sihat mengikut resipi yang dipilih.",
+       "bbm": "kad resipi"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menghidang makanan sihat yang telah disediakan dengan kreatif.",
+       "bbm": "pinggan dan hiasan hidangan"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menghasilkan bahan promosi menggunakan media kreatif digital dengan beretika.",
+       "bbm": "telefon pintar dan aplikasi suntingan"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Mempersembahkan bahan promosi menggunakan media kreatif digital.",
+       "bbm": "projektor dan skrin"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Inovasi dan kecerdasan buatan",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Mencadangkan inovasi berkaitan bidang pemakanan sihat menggunakan aplikasi kecerdasan buatan.",
+       "bbm": "aplikasi kecerdasan buatan"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Menilai persembahan",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Mengumpul maklum balas pengguna mengenai bahan promosi yang dipersembahkan dan cadangan inovasi bidang pemakanan sihat.",
+       "bbm": "borang maklum balas digital"
+      },
+      {
+       "kod": "2.5.2",
+       "teks": "Menganalisis maklum balas persembahan makanan sihat, bahan promosi dan cadangan inovasi bidang pemakanan sihat yang dikumpulkan.",
+       "bbm": "aplikasi hamparan elektronik"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "ADIWIRA DIGITAL",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pengenalan permainan digital interaktif",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pasti konsep permainan digital interaktif.",
+       "bbm": "contoh permainan digital"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menyenaraikan contoh permainan digital interaktif, perkakasan dan perisian yang berkaitan.",
+       "bbm": "gambar perkakasan permainan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menghuraikan etika dan amalan sihat dalam bermain permainan digital interaktif.",
+       "bbm": "poster etika digital"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mengenal pasti jenis permainan, perkakasan dan perisian serta sasaran pengguna dalam pembangunan permainan digital interaktif.",
+       "bbm": "jadual jenis permainan"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Mengenal pasti input, proses dan output bagi permainan digital interaktif yang dibina.",
+       "bbm": "rajah IPO"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Mereka bentuk permainan digital interaktif",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyediakan konsep permainan digital interaktif.",
+       "bbm": "templat dokumen konsep"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mereka bentuk mekanik permainan digital interaktif.",
+       "bbm": "enjin permainan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mereka bentuk algoritma permainan digital interaktif.",
+       "bbm": "pseudokod dan carta alir"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Mereka bentuk antara muka pengguna (UI) dan pengalaman pengguna (UX) permainan digital interaktif.",
+       "bbm": "lakaran papan cerita"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Membangunkan permainan digital interaktif",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Membangunkan kod arahan berpandukan dokumen dan algoritma permainan digital interaktif yang disediakan.",
+       "bbm": "Scratch atau Python"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengesan dan membaiki ralat pada kod arahan.",
+       "bbm": "contoh kod beralat"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Menyediakan langkah-langkah dan melancarkan permainan digital interaktif",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menyediakan langkah-langkah permainan digital interaktif.",
+       "bbm": "manual pengguna ringkas"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Melancarkan permainan digital interaktif.",
+       "bbm": "platform perkongsian dalam talian"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Menilai permainan digital interaktif",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Mengumpul maklum balas pengguna mengenai permainan digital interaktif.",
+       "bbm": "borang maklum balas digital"
+      },
+      {
+       "kod": "3.5.2",
+       "teks": "Menganalisis maklum balas yang dikumpul.",
+       "bbm": "aplikasi hamparan elektronik"
+      },
+      {
+       "kod": "3.5.3",
+       "teks": "Mencadangkan penambahbaikan permainan digital interaktif yang dihasilkan.",
+       "bbm": "senarai semak penambahbaikan"
+      }
+     ],
+     "tp": [
+      "Melaksanakan projek secara asas dalam situasi terkawal dengan bimbingan penuh berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara sederhana dalam situasi terkawal dengan bimbingan separa berdasarkan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara baik dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika.",
+      "Melaksanakan projek secara cekap dan berinovasi dalam pelbagai situasi dengan bimbingan minimum bagi mengaplikasikan konsep, pengetahuan, kemahiran dan kompetensi yang dipelajari secara beretika."
+     ]
+    }
+   ]
+  }
+ ]
+}

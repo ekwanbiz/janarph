@@ -1,0 +1,281 @@
+{
+ "subjek": "BAHASA MELAYU",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Bahasa Melayu - SMK KP2027.pdf",
+ "rujukan": "Buku teks Bahasa Melayu Tingkatan 1",
+ "nilai": "Hormat-menghormati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN MENDENGAR",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Mendengar dan memahami maklumat daripada pelbagai bahan yang mengandungi pelbagai laras bahasa",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mendengar sesuatu bahan untuk mengenal pasti maklumat.",
+       "bbm": "rakaman audio berita"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mendengar sesuatu bahan untuk mengelaskan maklumat yang dikenal pasti.",
+       "bbm": "rakaman audio dan jadual"
+      }
+     ],
+     "tp": [
+      "Mendengar untuk menyatakan maklumat daripada bahan.",
+      "Mendengar untuk menerangkan maklumat daripada bahan.",
+      "Mendengar untuk menyimpulkan maklumat daripada pelbagai bahan.",
+      "Mendengar untuk menyimpulkan maklumat daripada pelbagai bahan dan situasi."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Mendengar dan menilai idea daripada pelbagai bahan yang mengandungi pelbagai laras bahasa",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mendengar bahan perbincangan yang mengandungi pelbagai ayat untuk membanding beza maklumat.",
+       "bbm": "rakaman forum"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mendengar bahan perbincangan yang mengandungi pelbagai ayat untuk menghubungkaitkan maklumat.",
+       "bbm": "video perbincangan"
+      }
+     ],
+     "tp": [
+      "Mendengar untuk menyatakan maklumat daripada bahan.",
+      "Mendengar untuk menerangkan maklumat daripada bahan.",
+      "Mendengar untuk menyimpulkan maklumat daripada pelbagai bahan.",
+      "Mendengar untuk menyimpulkan maklumat daripada pelbagai bahan dan situasi."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Mendengar dan mengembangkan idea daripada pelbagai bahan yang mengandungi pelbagai laras bahasa",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mendengar pelbagai bahan perbincangan untuk memilih maklumat yang sesuai.",
+       "bbm": "rakaman ucapan"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Mendengar maklumat daripada pelbagai bahan perbincangan untuk menyusun dan merumuskan sesuatu perkara.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Mendengar untuk menyatakan maklumat daripada bahan.",
+      "Mendengar untuk menerangkan maklumat daripada bahan.",
+      "Mendengar untuk menyimpulkan maklumat daripada pelbagai bahan.",
+      "Mendengar untuk menyimpulkan maklumat daripada pelbagai bahan dan situasi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KEMAHIRAN BERTUTUR",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Bertutur dan menyampaikan maklumat tentang pelbagai bidang menggunakan pelbagai laras bahasa dan wacana",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Bertutur untuk mengenal pasti maklumat dengan menggunakan sebutan, kosa kata dan pelbagai ayat.",
+       "bbm": "kad gambar"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Bertutur untuk mengenal pasti maklumat dengan menggunakan sebutan, kosa kata dan pelbagai ayat dalam perbincangan.",
+       "bbm": "kad situasi perbincangan"
+      }
+     ],
+     "tp": [
+      "Bertutur untuk menyatakan maklumat daripada bahan.",
+      "Bertutur untuk menyampaikan maklumat daripada bahan dengan menggunakan sebutan yang betul.",
+      "Bertutur untuk menghuraikan maklumat daripada pelbagai bahan secara bertatasusila dengan menggunakan sebutan yang betul dan intonasi yang sesuai.",
+      "Bertutur untuk menghuraikan maklumat daripada pelbagai bahan dan situasi secara spontan serta bertatasusila dengan menggunakan sebutan yang betul dan intonasi yang sesuai."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Bertutur dan menghuraikan isu tentang pelbagai bidang dengan menggunakan pelbagai laras bahasa dan wacana",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Bertutur untuk menyusun maklumat yang dikenal pasti dengan menggunakan sebutan, kosa kata dan pelbagai ayat secara bertatasusila dalam perbincangan.",
+       "bbm": "keratan akhbar isu"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Bertutur untuk mengelaskan maklumat dengan menggunakan sebutan, kosa kata dan pelbagai ayat secara spontan dan bertatasusila.",
+       "bbm": "kad topik spontan"
+      }
+     ],
+     "tp": [
+      "Bertutur untuk menyatakan maklumat daripada bahan.",
+      "Bertutur untuk menyampaikan maklumat daripada bahan dengan menggunakan sebutan yang betul.",
+      "Bertutur untuk menghuraikan maklumat daripada pelbagai bahan secara bertatasusila dengan menggunakan sebutan yang betul dan intonasi yang sesuai.",
+      "Bertutur untuk menghuraikan maklumat daripada pelbagai bahan dan situasi secara spontan serta bertatasusila dengan menggunakan sebutan yang betul dan intonasi yang sesuai."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Bertutur dan berinteraksi tentang pelbagai bidang dengan menggunakan pelbagai laras bahasa dan wacana",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Bertutur untuk membanding beza maklumat yang dikenal pasti berdasarkan bahan dengan menggunakan sebutan, kosa kata dan pelbagai ayat.",
+       "bbm": "infografik"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Bertutur untuk menghubungkaitkan maklumat dengan menggunakan sebutan, kosa kata dan pelbagai ayat dalam perbincangan.",
+       "bbm": "kad peranan forum"
+      }
+     ],
+     "tp": [
+      "Bertutur untuk menyatakan maklumat daripada bahan.",
+      "Bertutur untuk menyampaikan maklumat daripada bahan dengan menggunakan sebutan yang betul.",
+      "Bertutur untuk menghuraikan maklumat daripada pelbagai bahan secara bertatasusila dengan menggunakan sebutan yang betul dan intonasi yang sesuai.",
+      "Bertutur untuk menghuraikan maklumat daripada pelbagai bahan dan situasi secara spontan serta bertatasusila dengan menggunakan sebutan yang betul dan intonasi yang sesuai."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KEMAHIRAN MEMBACA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Membaca dan menaakul maklumat dalam pelbagai bahan yang mengandungi pelbagai laras bahasa",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Membaca pelbagai bahan yang mengandungi pelbagai ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami maklumat.",
+       "bbm": "petikan teks"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Membaca pelbagai bahan yang mengandungi pelbagai ayat untuk mengenal pasti dan menyenaraikan maklumat.",
+       "bbm": "artikel majalah"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Membaca pelbagai bahan yang mengandungi pelbagai ayat untuk menyusun dan menghubungkaitkan maklumat bagi mengolah idea.",
+       "bbm": "petikan dan peta i-Think"
+      }
+     ],
+     "tp": [
+      "Membaca untuk mengenal pasti maklumat daripada bahan bacaan.",
+      "Membaca untuk menjelaskan maklumat daripada bahan bacaan dengan menggunakan sebutan yang betul.",
+      "Membaca untuk menggabungkan maklumat serta memberikan respons berdasarkan pelbagai bahan dengan menggunakan sebutan yang betul dan intonasi yang sesuai.",
+      "Membaca untuk menggabungkan maklumat serta memberikan respons secara kritis berdasarkan pelbagai bahan dan situasi dengan menggunakan sebutan yang betul."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Membaca dan merumus pelbagai bahan yang mengandungi pelbagai laras bahasa",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Membaca dan memahami bahan bukan sastera dan bahan sastera untuk menyatakan dan mengklasifikasikan maklumat.",
+       "bbm": "cerpen dan rencana"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Membaca dan memahami bahan sastera dan bahan bukan sastera untuk membuat inferens.",
+       "bbm": "novel komsas"
+      }
+     ],
+     "tp": [
+      "Membaca untuk mengenal pasti maklumat daripada bahan bacaan.",
+      "Membaca untuk menjelaskan maklumat daripada bahan bacaan dengan menggunakan sebutan yang betul.",
+      "Membaca untuk menggabungkan maklumat serta memberikan respons berdasarkan pelbagai bahan dengan menggunakan sebutan yang betul dan intonasi yang sesuai.",
+      "Membaca untuk menggabungkan maklumat serta memberikan respons secara kritis berdasarkan pelbagai bahan dan situasi dengan menggunakan sebutan yang betul."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KEMAHIRAN MENULIS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Menulis dan menghasilkan rumusan daripada pelbagai bahan dengan menggunakan pelbagai laras bahasa",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menulis perkataan, istilah, rangkai kata, dan ungkapan berkaitan dengan maklumat untuk membina ayat yang gramatis.",
+       "bbm": "kad perkataan dan ungkapan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menulis untuk menghubungkaitkan maklumat berdasarkan pelbagai bahan bagi menghasilkan ringkasan.",
+       "bbm": "petikan teks"
+      }
+     ],
+     "tp": [
+      "Menulis ayat berdasarkan sesuatu bahan.",
+      "Menulis untuk menjelaskan maklumat berdasarkan sesuatu bahan dengan menggunakan ayat yang gramatis.",
+      "Menulis untuk menghasilkan penulisan yang lengkap secara kreatif dan kritis berdasarkan pelbagai bahan dengan menggunakan ayat yang gramatis.",
+      "Menulis untuk menghasilkan penulisan yang lengkap secara kreatif dan kritis berdasarkan pelbagai bahan dan situasi dengan menggunakan ayat yang gramatis."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Menulis dan menyampaikan idea baharu daripada pelbagai bahan dengan menggunakan pelbagai laras bahasa",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menghuraikan idea terhadap sesuatu perkara berdasarkan bahan yang dibaca.",
+       "bbm": "rencana akhbar"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Membina dan menulis perenggan pendahuluan, isi, dan penutup untuk menghasilkan penulisan.",
+       "bbm": "kerangka karangan"
+      }
+     ],
+     "tp": [
+      "Menulis ayat berdasarkan sesuatu bahan.",
+      "Menulis untuk menjelaskan maklumat berdasarkan sesuatu bahan dengan menggunakan ayat yang gramatis.",
+      "Menulis untuk menghasilkan penulisan yang lengkap secara kreatif dan kritis berdasarkan pelbagai bahan dengan menggunakan ayat yang gramatis.",
+      "Menulis untuk menghasilkan penulisan yang lengkap secara kreatif dan kritis berdasarkan pelbagai bahan dan situasi dengan menggunakan ayat yang gramatis."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Menulis dan menghasilkan pelbagai jenis karangan dengan menggunakan pelbagai teknik dan gaya bahasa yang sesuai",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menulis ayat gramatis untuk menyatakan pendapat dengan hujah yang logik.",
+       "bbm": "kad isu semasa"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menulis ayat yang gramatis untuk menghasilkan penulisan bentuk deskriptif dan berformat secara bertatasusila.",
+       "bbm": "contoh surat kiriman tidak rasmi"
+      }
+     ],
+     "tp": [
+      "Menulis ayat berdasarkan sesuatu bahan.",
+      "Menulis untuk menjelaskan maklumat berdasarkan sesuatu bahan dengan menggunakan ayat yang gramatis.",
+      "Menulis untuk menghasilkan penulisan yang lengkap secara kreatif dan kritis berdasarkan pelbagai bahan dengan menggunakan ayat yang gramatis.",
+      "Menulis untuk menghasilkan penulisan yang lengkap secara kreatif dan kritis berdasarkan pelbagai bahan dan situasi dengan menggunakan ayat yang gramatis."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1123 @@
+{
+ "subjek": "SAINS",
+ "label": "TINGKATAN",
+ "tahun": 1,
+ "sumber": "Tingkatan 1 - Sains - SMK KP2027.pdf",
+ "rujukan": "Buku teks Sains Tingkatan 1",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN SAINS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Sains dan kehidupan",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menjelaskan maksud sains.",
+       "bbm": "carta peta minda sains"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menghubung kait aktiviti harian dengan sains.",
+       "bbm": "gambar aktiviti harian"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Meneroka kerjaya bidang sains.",
+       "bbm": "video kerjaya sains"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menyatakan kepentingan bidang sains dan teknologi dalam kehidupan harian.",
+       "bbm": "keratan akhbar teknologi"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menjelas dengan contoh penyalahgunaan sains dan teknologi.",
+       "bbm": "video kajian kes"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud sains, nama radas, unit SI, langkah saintifik, simbol amaran bahaya di dalam makmal, serta mengenal pasti kelas api dan pemadam api yang sesuai.",
+      "Menerangkan konsep sains, fungsi setiap radas, langkah keselamatan makmal sains, penukaran unit SI, ralat paralaks, dan aplikasi sains dalam kehidupan harian.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai secara sistematik melalui pelaksanaan eksperimen, pengukuran yang tepat, lukisan rajah saintifik, penulisan laporan yang lengkap, serta penukaran unit dengan betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni secara menyeluruh melalui pengamalan langkah keselamatan di dalam makmal, serta menggunakan pengetahuan sains secara kreatif dan inovatif untuk menyelesaikan masalah dalam kehidupan sebenar."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Makmal sains dan langkah keselamatan",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menjelaskan peraturan dan langkah keselamatan di dalam makmal sains.",
+       "bbm": "carta peraturan makmal"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menyenaraikan peralatan keselamatan di dalam makmal sains.",
+       "bbm": "peralatan keselamatan makmal"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengenal pasti dan menyatakan fungsi radas.",
+       "bbm": "radas makmal sebenar"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Melukis, melabel serta menamakan radas dan rajah saintifiknya.",
+       "bbm": "lembaran lukisan radas"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Mengenal pasti simbol amaran bahaya di dalam makmal sains dan contohnya.",
+       "bbm": "kad simbol amaran bahaya"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Menjalankan simulasi langkah mengurus kemalangan di dalam makmal sains.",
+       "bbm": "kit pertolongan cemas"
+      },
+      {
+       "kod": "1.2.7",
+       "teks": "Menjelas dengan contoh bahan yang boleh dibuang ke dalam singki.",
+       "bbm": "sampel bahan buangan"
+      },
+      {
+       "kod": "1.2.8",
+       "teks": "Menjelas dengan contoh bahan yang tidak boleh dibuang ke dalam singki.",
+       "bbm": "sampel bahan kimia berlabel"
+      },
+      {
+       "kod": "1.2.9",
+       "teks": "Mengenal pasti kelas api serta contohnya.",
+       "bbm": "carta kelas api"
+      },
+      {
+       "kod": "1.2.10",
+       "teks": "Membanding beza jenis pemadam api.",
+       "bbm": "pemadam api contoh"
+      },
+      {
+       "kod": "1.2.11",
+       "teks": "Membina alat pemadam api yang ringkas dan berfungsi.",
+       "bbm": "botol plastik dan soda"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud sains, nama radas, unit SI, langkah saintifik, simbol amaran bahaya di dalam makmal, serta mengenal pasti kelas api dan pemadam api yang sesuai.",
+      "Menerangkan konsep sains, fungsi setiap radas, langkah keselamatan makmal sains, penukaran unit SI, ralat paralaks, dan aplikasi sains dalam kehidupan harian.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai secara sistematik melalui pelaksanaan eksperimen, pengukuran yang tepat, lukisan rajah saintifik, penulisan laporan yang lengkap, serta penukaran unit dengan betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni secara menyeluruh melalui pengamalan langkah keselamatan di dalam makmal, serta menggunakan pengetahuan sains secara kreatif dan inovatif untuk menyelesaikan masalah dalam kehidupan sebenar."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Kuantiti fizik dan unitnya",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengenal pasti dan menggunakan unit SI yang betul bagi kuantiti fizik asas.",
+       "bbm": "jadual unit SI"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Mengenal pasti simbol dan nilai imbuhan yang digunakan dalam pengukuran kuantiti fizik.",
+       "bbm": "kad imbuhan unit"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menukar unit kuantiti asas.",
+       "bbm": "lembaran kerja penukaran unit"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Menyatakan kepentingan unit piawai dalam kehidupan harian.",
+       "bbm": "alat pengukur piawai"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud sains, nama radas, unit SI, langkah saintifik, simbol amaran bahaya di dalam makmal, serta mengenal pasti kelas api dan pemadam api yang sesuai.",
+      "Menerangkan konsep sains, fungsi setiap radas, langkah keselamatan makmal sains, penukaran unit SI, ralat paralaks, dan aplikasi sains dalam kehidupan harian.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai secara sistematik melalui pelaksanaan eksperimen, pengukuran yang tepat, lukisan rajah saintifik, penulisan laporan yang lengkap, serta penukaran unit dengan betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni secara menyeluruh melalui pengamalan langkah keselamatan di dalam makmal, serta menggunakan pengetahuan sains secara kreatif dan inovatif untuk menyelesaikan masalah dalam kehidupan sebenar."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Penggunaan alat pengukur dan ralat",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Menganggar sebelum membuat pengukuran sebenar.",
+       "bbm": "objek harian untuk anggaran"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Mengukur kuantiti panjang, jisim, masa, suhu, arus elektrik dan isi padu cecair menggunakan alat pengukur yang betul.",
+       "bbm": "pembaris, neraca, termometer"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Memilih alat pengukuran yang lebih jitu dalam mengukur kuantiti panjang, jisim, masa, suhu, arus elektrik dan isi padu cecair.",
+       "bbm": "angkup vernier dan mikrometer"
+      },
+      {
+       "kod": "1.4.4",
+       "teks": "Menentukan ralat paralaks dan cara mengurangkannya.",
+       "bbm": "silinder penyukat"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud sains, nama radas, unit SI, langkah saintifik, simbol amaran bahaya di dalam makmal, serta mengenal pasti kelas api dan pemadam api yang sesuai.",
+      "Menerangkan konsep sains, fungsi setiap radas, langkah keselamatan makmal sains, penukaran unit SI, ralat paralaks, dan aplikasi sains dalam kehidupan harian.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai secara sistematik melalui pelaksanaan eksperimen, pengukuran yang tepat, lukisan rajah saintifik, penulisan laporan yang lengkap, serta penukaran unit dengan betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni secara menyeluruh melalui pengamalan langkah keselamatan di dalam makmal, serta menggunakan pengetahuan sains secara kreatif dan inovatif untuk menyelesaikan masalah dalam kehidupan sebenar."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Langkah dalam penyiasatan saintifik",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Menyatakan langkah kaedah saintifik dengan urutan yang betul.",
+       "bbm": "carta alir kaedah saintifik"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Mengeksperimen untuk menentukan hubungan panjang bandul dan tempoh ayunan bandul.",
+       "bbm": "bandul ringkas dan jam randik"
+      },
+      {
+       "kod": "1.5.3",
+       "teks": "Menulis laporan penyiasatan saintifik yang lengkap mengikut format yang betul.",
+       "bbm": "templat laporan eksperimen"
+      },
+      {
+       "kod": "1.5.4",
+       "teks": "Menerangkan kepentingan mengamalkan sikap saintifik dan nilai murni dalam menjalankan penyiasatan saintifik.",
+       "bbm": "kad situasi sikap saintifik"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud sains, nama radas, unit SI, langkah saintifik, simbol amaran bahaya di dalam makmal, serta mengenal pasti kelas api dan pemadam api yang sesuai.",
+      "Menerangkan konsep sains, fungsi setiap radas, langkah keselamatan makmal sains, penukaran unit SI, ralat paralaks, dan aplikasi sains dalam kehidupan harian.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai secara sistematik melalui pelaksanaan eksperimen, pengukuran yang tepat, lukisan rajah saintifik, penulisan laporan yang lengkap, serta penukaran unit dengan betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni secara menyeluruh melalui pengamalan langkah keselamatan di dalam makmal, serta menggunakan pengetahuan sains secara kreatif dan inovatif untuk menyelesaikan masalah dalam kehidupan sebenar."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SEL DAN ORGANISASI ORGANISMA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Sel dan pembahagian sel",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mendefinisi sel dan menyatakan kepentingan sel dalam benda hidup.",
+       "bbm": "carta sel hidup"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menyediakan slaid sel haiwan dan sel tumbuhan.",
+       "bbm": "mikroskop dan slaid"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Melabel struktur sel haiwan dan sel tumbuhan serta menerangkan fungsinya.",
+       "bbm": "model sel tiga dimensi"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Mendefinisi pembahagian sel.",
+       "bbm": "video pembahagian sel"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menyatakan kepentingan pembahagian sel.",
+       "bbm": "gambar rajah pembahagian sel"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Memahami proses pembahagian sel boleh berlaku secara tidak terkawal.",
+       "bbm": "video kanser sel"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi sel, proses pembahagian sel, konsep organisma unisel dan multisel, serta menyenaraikan jenis sel dan organ dalam sistem badan manusia.",
+      "Menerangkan kepentingan sel dan proses pembahagian sel, ciri organisma unisel dan multisel beserta contoh yang sesuai, serta fungsi struktur sel dan sistem badan manusia.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui penyediaan slaid sel haiwan dan tumbuhan, pelabelan struktur sel serta penjelasan fungsinya, dan menerangkan pembentukan manusia/ haiwan dan tumbuhan mengikut urutan tahap organisasi yang betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman tentang sel bagi menjelaskan pembentukan organisma dan implikasi pembahagian sel yang tidak terkawal."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Organisma unisel dan multisel",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mendefinisi organisma unisel dan multisel.",
+       "bbm": "slaid mikroskop organisma"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelas dengan contoh ciri organisma unisel dan multisel.",
+       "bbm": "sampel paramesium dan hidra"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi sel, proses pembahagian sel, konsep organisma unisel dan multisel, serta menyenaraikan jenis sel dan organ dalam sistem badan manusia.",
+      "Menerangkan kepentingan sel dan proses pembahagian sel, ciri organisma unisel dan multisel beserta contoh yang sesuai, serta fungsi struktur sel dan sistem badan manusia.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui penyediaan slaid sel haiwan dan tumbuhan, pelabelan struktur sel serta penjelasan fungsinya, dan menerangkan pembentukan manusia/ haiwan dan tumbuhan mengikut urutan tahap organisasi yang betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman tentang sel bagi menjelaskan pembentukan organisma dan implikasi pembahagian sel yang tidak terkawal."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Pembentukan organisma dan sistem dalam badan manusia",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menjelas dengan contoh jenis sel.",
+       "bbm": "carta jenis sel"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menjelas dengan contoh pembentukan manusia, haiwan dan tumbuhan mengikut urutan tahap organisasi.",
+       "bbm": "carta tahap organisasi"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Mengenal pasti organ dalam sistem badan manusia dan fungsinya.",
+       "bbm": "model torso manusia"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi sel, proses pembahagian sel, konsep organisma unisel dan multisel, serta menyenaraikan jenis sel dan organ dalam sistem badan manusia.",
+      "Menerangkan kepentingan sel dan proses pembahagian sel, ciri organisma unisel dan multisel beserta contoh yang sesuai, serta fungsi struktur sel dan sistem badan manusia.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui penyediaan slaid sel haiwan dan tumbuhan, pelabelan struktur sel serta penjelasan fungsinya, dan menerangkan pembentukan manusia/ haiwan dan tumbuhan mengikut urutan tahap organisasi yang betul.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman tentang sel bagi menjelaskan pembentukan organisma dan implikasi pembahagian sel yang tidak terkawal."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "SISTEM PEMBIAKAN MANUSIA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pembiakan seks",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mendefinisi pembiakan seks.",
+       "bbm": "carta pembiakan seks"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelas dengan contoh perbandingan persenyawaan dalam dan persenyawaan luar.",
+       "bbm": "video persenyawaan haiwan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menyatakan kepentingan pembiakan bagi organisma hidup.",
+       "bbm": "gambar kitar hidup organisma"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi pembiakan seks, kepentingan pembiakan, struktur dan fungsi sistem pembiakan lelaki dan perempuan, serta perubahan ciri seks primer.",
+      "Menerangkan perbandingan persenyawaan dalam dan persenyawaan luar, proses persenyawaan gamet, dan menghubung kait fasa subur dengan persenyawaan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan gamet jantan dan gamet betina, penerangan fasa kitar haid, serta punca dan komplikasi kitar haid yang tidak teratur.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman tentang sistem pembiakan manusia dan mengenal pasti perubahan akil baligh serta kepentingan kesihatan sistem pembiakan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Sistem pembiakan manusia",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mengenal pasti struktur dan fungsi sistem pembiakan lelaki.",
+       "bbm": "model sistem pembiakan lelaki"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mengenal pasti struktur dan fungsi sistem pembiakan perempuan.",
+       "bbm": "model sistem pembiakan perempuan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membanding beza gamet jantan dan gamet betina bagi manusia.",
+       "bbm": "gambar mikrograf gamet"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menerangkan proses persenyawaan dan penempelan embrio.",
+       "bbm": "video persenyawaan manusia"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Membincangkan kepentingan kesihatan sistem pembiakan.",
+       "bbm": "poster kesihatan pembiakan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi pembiakan seks, kepentingan pembiakan, struktur dan fungsi sistem pembiakan lelaki dan perempuan, serta perubahan ciri seks primer.",
+      "Menerangkan perbandingan persenyawaan dalam dan persenyawaan luar, proses persenyawaan gamet, dan menghubung kait fasa subur dengan persenyawaan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan gamet jantan dan gamet betina, penerangan fasa kitar haid, serta punca dan komplikasi kitar haid yang tidak teratur.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman tentang sistem pembiakan manusia dan mengenal pasti perubahan akil baligh serta kepentingan kesihatan sistem pembiakan."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Kitar haid",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Mendefinisi haid dan kitar haid.",
+       "bbm": "carta kitar haid"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menerangkan fasa kitar haid.",
+       "bbm": "kalendar kitar haid"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menghubung kait fasa ovulasi dengan proses persenyawaan.",
+       "bbm": "gambar rajah fasa ovulasi"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menerangkan punca dan komplikasi kitar haid yang tidak teratur.",
+       "bbm": "risalah kesihatan wanita"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Mengenal pasti perubahan ciri seks primer yang berlaku apabila mencapai akil baligh.",
+       "bbm": "carta perubahan akil baligh"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi pembiakan seks, kepentingan pembiakan, struktur dan fungsi sistem pembiakan lelaki dan perempuan, serta perubahan ciri seks primer.",
+      "Menerangkan perbandingan persenyawaan dalam dan persenyawaan luar, proses persenyawaan gamet, dan menghubung kait fasa subur dengan persenyawaan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan gamet jantan dan gamet betina, penerangan fasa kitar haid, serta punca dan komplikasi kitar haid yang tidak teratur.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman tentang sistem pembiakan manusia dan mengenal pasti perubahan akil baligh serta kepentingan kesihatan sistem pembiakan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "BIODIVERSITI DAN EKOSISTEM",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Biodiversiti dan kepelbagaian organisma",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mendefinisi biodiversiti dan menyatakan kepentingan biodiversiti.",
+       "bbm": "gambar kepelbagaian hidupan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menyatakan aktiviti manusia yang memberi kesan negatif terhadap biodiversiti.",
+       "bbm": "keratan akhbar pembalakan"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menyatakan kaedah untuk memelihara dan memulihara biodiversiti.",
+       "bbm": "video pemuliharaan hidupan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi, kepentingan biodiversiti dan mengenal pasti faktor keseimbangan ekosistem.",
+      "Menerangkan hubungan faktor keseimbangan ekosistem, contoh dan kesan aktiviti manusia terhadap biodiversiti.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui faktor keseimbangan ekosistem dan kaedah pemeliharaan dan pemuliharaan biodiversiti.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep keseimbangan ekosistem, kawalan biologi dan pemeliharaan biodiversiti dalam usaha menyelesaikan masalah alam sekitar."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Keseimbangan ekosistem",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Mendefinisi habitat, spesies, populasi, komuniti dan ekosistem.",
+       "bbm": "gambar rajah ekosistem"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Mengenal pasti faktor yang mempengaruhi keseimbangan ekosistem.",
+       "bbm": "video perubahan iklim"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menerangkan kepentingan keseimbangan ekosistem.",
+       "bbm": "carta siratan makanan"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menjelas dengan contoh kaedah kawalan biologi dan kesannya.",
+       "bbm": "video kawalan biologi"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi, kepentingan biodiversiti dan mengenal pasti faktor keseimbangan ekosistem.",
+      "Menerangkan hubungan faktor keseimbangan ekosistem, contoh dan kesan aktiviti manusia terhadap biodiversiti.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui faktor keseimbangan ekosistem dan kaedah pemeliharaan dan pemuliharaan biodiversiti.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep keseimbangan ekosistem, kawalan biologi dan pemeliharaan biodiversiti dalam usaha menyelesaikan masalah alam sekitar."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "JIRIM",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Jirim dalam alam",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Membezakan jirim dan bukan jirim.",
+       "bbm": "sampel jirim dan bukan jirim"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Mendefinisi atom, molekul, unsur, sebatian dan campuran.",
+       "bbm": "model atom dan molekul"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud jirim, bukan jirim, atom, molekul, unsur, sebatian, campuran, teori kinetik jirim dan proses perubahan jirim melalui contoh.",
+      "Menerangkan perbezaan atom, molekul, unsur, sebatian, campuran, tiga keadaan jirim, serta proses perubahan jirim berdasarkan teori kinetik jirim.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui eksperimen berkaitan teori kinetik jirim dan perubahan jirim.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik melalui konsep jirim, teori kinetik, dan perubahan jirim dalam penyelesaian masalah."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Keadaan jirim",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Membanding beza tiga keadaan jirim.",
+       "bbm": "sampel pepejal, cecair, gas"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menjelaskan teori kinetik jirim.",
+       "bbm": "model zarah jirim"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menerangkan proses perubahan keadaan jirim berdasarkan teori kinetik jirim.",
+       "bbm": "video perubahan keadaan jirim"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Menerangkan aplikasi proses perubahan keadaan jirim dalam kehidupan harian.",
+       "bbm": "gambar aplikasi harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud jirim, bukan jirim, atom, molekul, unsur, sebatian, campuran, teori kinetik jirim dan proses perubahan jirim melalui contoh.",
+      "Menerangkan perbezaan atom, molekul, unsur, sebatian, campuran, tiga keadaan jirim, serta proses perubahan jirim berdasarkan teori kinetik jirim.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui eksperimen berkaitan teori kinetik jirim dan perubahan jirim.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik melalui konsep jirim, teori kinetik, dan perubahan jirim dalam penyelesaian masalah."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "AIR DAN LARUTAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sifat fizik air",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Mengenal pasti komposisi air melalui eksperimen elektrolisis.",
+       "bbm": "radas elektrolisis air"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menjalankan aktiviti untuk menentukan sifat fizik air tulen.",
+       "bbm": "termometer dan air suling"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Mengeksperimen untuk mengkaji kesan bendasing terhadap sifat fizik air tulen.",
+       "bbm": "garam dan air tulen"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menerangkan proses yang berlaku dalam kitar air.",
+       "bbm": "gambar rajah kitar air"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Menjelas dengan contoh proses penyejatan air dalam kehidupan harian.",
+       "bbm": "gambar penjemuran pakaian"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Mengeksperimen untuk menentukan faktor yang mempengaruhi kadar penyejatan air.",
+       "bbm": "bekas cetek dan kipas"
+      }
+     ],
+     "tp": [
+      "Menyatakan komposisi air, sifat fizik air tulen, konsep penyejatan, keterlarutan dan larutan, serta punca pencemaran air beserta contohnya.",
+      "Menerangkan komposisi air melalui elektrolisis, proses kitar air, kesan pencemaran air, kepentingan air sebagai pelarut universal, serta sistem pembekalan air di Malaysia.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai bagi menentukan sifat fizik air tulen, kesan kehadiran bendasing, faktor yang mempengaruhi penyejatan dan keterlarutan air, serta penjelasan kaedah pembersihan air.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik melalui pemahaman terhadap konsep air dan kepentingan air dalam kehidupan bagi menyelesaikan masalah berkaitan pencemaran air dan kekurangan air, serta mencadangkan langkah mengatasinya."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Larutan dan kadar keterlarutan",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menjelas dengan contoh maksud zat terlarut, pelarut, ampaian dan koloid.",
+       "bbm": "sampel larutan dan koloid"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Mengeksperimen untuk menentukan faktor yang mempengaruhi kadar keterlarutan.",
+       "bbm": "gula, air dan bikar"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menerangkan kegunaan air sebagai pelarut universal.",
+       "bbm": "pelbagai zat terlarut"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menjelas dengan contoh kegunaan pelarut organik dalam kehidupan.",
+       "bbm": "sampel pelarut organik"
+      }
+     ],
+     "tp": [
+      "Menyatakan komposisi air, sifat fizik air tulen, konsep penyejatan, keterlarutan dan larutan, serta punca pencemaran air beserta contohnya.",
+      "Menerangkan komposisi air melalui elektrolisis, proses kitar air, kesan pencemaran air, kepentingan air sebagai pelarut universal, serta sistem pembekalan air di Malaysia.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai bagi menentukan sifat fizik air tulen, kesan kehadiran bendasing, faktor yang mempengaruhi penyejatan dan keterlarutan air, serta penjelasan kaedah pembersihan air.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik melalui pemahaman terhadap konsep air dan kepentingan air dalam kehidupan bagi menyelesaikan masalah berkaitan pencemaran air dan kekurangan air, serta mencadangkan langkah mengatasinya."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Pencemaran air",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Mendefinisi pencemaran air.",
+       "bbm": "gambar sungai tercemar"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Mengenal pasti punca pencemaran air.",
+       "bbm": "video punca pencemaran"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menerangkan kesan pencemaran air.",
+       "bbm": "keratan akhbar pencemaran"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Mencadangkan langkah mengatasi pencemaran air.",
+       "bbm": "kertas mahjong cadangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan komposisi air, sifat fizik air tulen, konsep penyejatan, keterlarutan dan larutan, serta punca pencemaran air beserta contohnya.",
+      "Menerangkan komposisi air melalui elektrolisis, proses kitar air, kesan pencemaran air, kepentingan air sebagai pelarut universal, serta sistem pembekalan air di Malaysia.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai bagi menentukan sifat fizik air tulen, kesan kehadiran bendasing, faktor yang mempengaruhi penyejatan dan keterlarutan air, serta penjelasan kaedah pembersihan air.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik melalui pemahaman terhadap konsep air dan kepentingan air dalam kehidupan bagi menyelesaikan masalah berkaitan pencemaran air dan kekurangan air, serta mencadangkan langkah mengatasinya."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Pembersihan dan pembekalan air",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menjelaskan kaedah pembersihan air.",
+       "bbm": "model penapis air ringkas"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Menyatakan sistem bekalan air di Malaysia.",
+       "bbm": "carta sistem bekalan air"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Menyatakan kaedah menyelesaikan masalah kekurangan bekalan air.",
+       "bbm": "video penuaian air hujan"
+      }
+     ],
+     "tp": [
+      "Menyatakan komposisi air, sifat fizik air tulen, konsep penyejatan, keterlarutan dan larutan, serta punca pencemaran air beserta contohnya.",
+      "Menerangkan komposisi air melalui elektrolisis, proses kitar air, kesan pencemaran air, kepentingan air sebagai pelarut universal, serta sistem pembekalan air di Malaysia.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai bagi menentukan sifat fizik air tulen, kesan kehadiran bendasing, faktor yang mempengaruhi penyejatan dan keterlarutan air, serta penjelasan kaedah pembersihan air.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik melalui pemahaman terhadap konsep air dan kepentingan air dalam kehidupan bagi menyelesaikan masalah berkaitan pencemaran air dan kekurangan air, serta mencadangkan langkah mengatasinya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "UDARA",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Komposisi udara",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Mengumpul dan merekod maklumat mengenai komposisi udara.",
+       "bbm": "radas komposisi udara"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menjelas dengan contoh kepentingan gas oksigen, karbon dioksida, nitrogen dan gas nadir dalam kehidupan harian.",
+       "bbm": "kad kegunaan gas"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menerangkan kitar karbon dan kitar oksigen.",
+       "bbm": "gambar rajah kitar karbon"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menerangkan cara mengurangkan gangguan pada kitar karbon dan kitar oksigen.",
+       "bbm": "poster penanaman pokok"
+      }
+     ],
+     "tp": [
+      "Menyatakan komposisi udara, kepentingan gas dalam kehidupan, bahan pencemar, serta contoh pencemaran udara.",
+      "Menerangkan kepentingan gas dalam kehidupan, kitar karbon dan kitar oksigen, serta punca dan kesan pencemaran udara.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai berdasarkan pemahaman tentang kesan pencemaran udara, serta cara mengurangkan gangguan kitar karbon dan kitar oksigen.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik bagi melalui penyelesaian masalah pencemaran udara serta meningkatkan kesedaran tentang kepentingan udara bersih."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Pencemaran udara",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Mendefinisi pencemaran udara dan bahan pencemar udara.",
+       "bbm": "gambar jerebu"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menyatakan contoh dan punca bahan pencemar udara.",
+       "bbm": "sampel bahan pencemar"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menerangkan kesan pencemaran udara.",
+       "bbm": "video kesan pencemaran udara"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Menjelas dengan contoh langkah mengatasi pencemaran udara.",
+       "bbm": "poster kempen udara bersih"
+      }
+     ],
+     "tp": [
+      "Menyatakan komposisi udara, kepentingan gas dalam kehidupan, bahan pencemar, serta contoh pencemaran udara.",
+      "Menerangkan kepentingan gas dalam kehidupan, kitar karbon dan kitar oksigen, serta punca dan kesan pencemaran udara.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai berdasarkan pemahaman tentang kesan pencemaran udara, serta cara mengurangkan gangguan kitar karbon dan kitar oksigen.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap dan nilai saintifik bagi melalui penyelesaian masalah pencemaran udara serta meningkatkan kesedaran tentang kepentingan udara bersih."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "CAHAYA",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Ciri cahaya",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Mengenal pasti sifat asas cahaya melalui aktiviti harian.",
+       "bbm": "lampu suluh dan kadbod"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas cahaya, konsep pantulan, pembiasan, penyebaran, penyerakan cahaya, warna primer cahaya, dan prinsip penolakan cahaya putih.",
+      "Menerangkan konsep pantulan, pembiasan, imej dalam cermin, penyebaran cahaya, serta menghubung kait sudut tuju dan sudut biasan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan ciri imej dalam cermin serta aktiviti penambahan dan penolakan warna cahaya.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep cahaya dalam kehidupan, membina periskop untuk mengatasi masalah deria penglihatan."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Pantulan cahaya",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Menghubung kait antara sudut tuju, i, dan sudut pantulan, r, melalui eksperimen.",
+       "bbm": "kotak sinar dan cermin satah"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Melukis gambar rajah sinar pantulan cahaya.",
+       "bbm": "protraktor dan pembaris"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Menjelas dengan contoh aplikasi konsep pantulan cahaya dalam kehidupan harian.",
+       "bbm": "gambar cermin keselamatan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas cahaya, konsep pantulan, pembiasan, penyebaran, penyerakan cahaya, warna primer cahaya, dan prinsip penolakan cahaya putih.",
+      "Menerangkan konsep pantulan, pembiasan, imej dalam cermin, penyebaran cahaya, serta menghubung kait sudut tuju dan sudut biasan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan ciri imej dalam cermin serta aktiviti penambahan dan penolakan warna cahaya.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep cahaya dalam kehidupan, membina periskop untuk mengatasi masalah deria penglihatan."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Penggunaan cermin",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Mendefinisi imej nyata dan imej maya.",
+       "bbm": "skrin dan cermin cekung"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Membanding beza ciri imej dalam cermin satah, cermin cekung dan cermin cembung.",
+       "bbm": "cermin satah, cekung, cembung"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Menjelas dengan contoh aplikasi cermin satah, cermin cekung dan cermin cembung dalam kehidupan harian.",
+       "bbm": "gambar cermin sisi kenderaan"
+      },
+      {
+       "kod": "8.3.4",
+       "teks": "Membina periskop untuk meningkatkan keupayaan deria penglihatan.",
+       "bbm": "kotak susu dan cermin"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas cahaya, konsep pantulan, pembiasan, penyebaran, penyerakan cahaya, warna primer cahaya, dan prinsip penolakan cahaya putih.",
+      "Menerangkan konsep pantulan, pembiasan, imej dalam cermin, penyebaran cahaya, serta menghubung kait sudut tuju dan sudut biasan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan ciri imej dalam cermin serta aktiviti penambahan dan penolakan warna cahaya.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep cahaya dalam kehidupan, membina periskop untuk mengatasi masalah deria penglihatan."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Pembiasan cahaya",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Menjelas dengan contoh pembiasan cahaya.",
+       "bbm": "gelas air dan pensel"
+      },
+      {
+       "kod": "8.4.2",
+       "teks": "Menghubung kait antara sudut tuju, i, dan sudut biasan, r, melalui eksperimen.",
+       "bbm": "blok kaca dan kotak sinar"
+      },
+      {
+       "kod": "8.4.3",
+       "teks": "Melukis gambar rajah sinar pembiasan cahaya.",
+       "bbm": "lembaran gambar rajah sinar"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas cahaya, konsep pantulan, pembiasan, penyebaran, penyerakan cahaya, warna primer cahaya, dan prinsip penolakan cahaya putih.",
+      "Menerangkan konsep pantulan, pembiasan, imej dalam cermin, penyebaran cahaya, serta menghubung kait sudut tuju dan sudut biasan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan ciri imej dalam cermin serta aktiviti penambahan dan penolakan warna cahaya.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep cahaya dalam kehidupan, membina periskop untuk mengatasi masalah deria penglihatan."
+     ]
+    },
+    {
+     "kod": "8.5",
+     "teks": "Penyebaran cahaya",
+     "sp": [
+      {
+       "kod": "8.5.1",
+       "teks": "Menjelas dengan contoh penyebaran cahaya.",
+       "bbm": "prisma kaca"
+      },
+      {
+       "kod": "8.5.2",
+       "teks": "Menghubung kait antara warna cahaya dan kelajuan cahaya.",
+       "bbm": "carta spektrum cahaya"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas cahaya, konsep pantulan, pembiasan, penyebaran, penyerakan cahaya, warna primer cahaya, dan prinsip penolakan cahaya putih.",
+      "Menerangkan konsep pantulan, pembiasan, imej dalam cermin, penyebaran cahaya, serta menghubung kait sudut tuju dan sudut biasan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan ciri imej dalam cermin serta aktiviti penambahan dan penolakan warna cahaya.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep cahaya dalam kehidupan, membina periskop untuk mengatasi masalah deria penglihatan."
+     ]
+    },
+    {
+     "kod": "8.6",
+     "teks": "Penyerakan cahaya",
+     "sp": [
+      {
+       "kod": "8.6.1",
+       "teks": "Menjelas dengan contoh penyerakan cahaya.",
+       "bbm": "gambar langit biru"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas cahaya, konsep pantulan, pembiasan, penyebaran, penyerakan cahaya, warna primer cahaya, dan prinsip penolakan cahaya putih.",
+      "Menerangkan konsep pantulan, pembiasan, imej dalam cermin, penyebaran cahaya, serta menghubung kait sudut tuju dan sudut biasan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan ciri imej dalam cermin serta aktiviti penambahan dan penolakan warna cahaya.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep cahaya dalam kehidupan, membina periskop untuk mengatasi masalah deria penglihatan."
+     ]
+    },
+    {
+     "kod": "8.7",
+     "teks": "Penambahan dan penolakan cahaya",
+     "sp": [
+      {
+       "kod": "8.7.1",
+       "teks": "Menyatakan warna primer cahaya.",
+       "bbm": "lampu warna primer"
+      },
+      {
+       "kod": "8.7.2",
+       "teks": "Menjalankan aktiviti penambahan warna primer cahaya bagi membentuk warna sekunder cahaya.",
+       "bbm": "lampu suluh RGB"
+      },
+      {
+       "kod": "8.7.3",
+       "teks": "Menjelas dengan contoh penambahan warna primer cahaya dalam kehidupan harian.",
+       "bbm": "gambar skrin televisyen"
+      },
+      {
+       "kod": "8.7.4",
+       "teks": "Menerangkan prinsip penolakan cahaya putih.",
+       "bbm": "penapis warna"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas cahaya, konsep pantulan, pembiasan, penyebaran, penyerakan cahaya, warna primer cahaya, dan prinsip penolakan cahaya putih.",
+      "Menerangkan konsep pantulan, pembiasan, imej dalam cermin, penyebaran cahaya, serta menghubung kait sudut tuju dan sudut biasan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui perbandingan ciri imej dalam cermin serta aktiviti penambahan dan penolakan warna cahaya.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui pemahaman konsep cahaya dalam kehidupan, membina periskop untuk mengatasi masalah deria penglihatan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "GELOMBANG BUNYI",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Sifat asas gelombang bunyi",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Mengenal pasti sifat asas gelombang bunyi melalui aktiviti.",
+       "bbm": "tala bunyi dan slinki"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas gelombang bunyi, frekuensi, amplitud, kelangsingan, kenyaringan, had pendengaran, fenomena gema, dan pantulan bunyi.",
+      "Menerangkan hubungan antara frekuensi dan kelangsingan, hubungan antara amplitud dan kenyaringan, had pendengaran manusia dan haiwan serta aplikasi pantulan bunyi dalam kehidupan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui aktiviti untuk mengkaji sifat gelombang bunyi, serta membincangkan cara mengatasi masalah had pendengaran.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni tentang konsep gelombang bunyi dan teknologi berkaitan gelombang bunyi dalam penyelesaian masalah melibatkan had pendengaran manusia."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Kenyaringan dan kelangsingan bunyi",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menerangkan frekuensi dan amplitud gelombang bunyi.",
+       "bbm": "osiloskop sinar katod"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menghubung kait frekuensi dengan kelangsingan bunyi.",
+       "bbm": "garpu tala pelbagai frekuensi"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menghubung kait amplitud dengan kenyaringan bunyi.",
+       "bbm": "gendang dan beras"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Menjelas dengan contoh kelangsingan dan kenyaringan bunyi.",
+       "bbm": "alat muzik ringkas"
+      },
+      {
+       "kod": "9.2.5",
+       "teks": "Menerangkan had pendengaran bagi manusia dan haiwan.",
+       "bbm": "carta julat pendengaran"
+      },
+      {
+       "kod": "9.2.6",
+       "teks": "Menerangkan cara mengatasi masalah had pendengaran manusia.",
+       "bbm": "gambar alat bantu dengar"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas gelombang bunyi, frekuensi, amplitud, kelangsingan, kenyaringan, had pendengaran, fenomena gema, dan pantulan bunyi.",
+      "Menerangkan hubungan antara frekuensi dan kelangsingan, hubungan antara amplitud dan kenyaringan, had pendengaran manusia dan haiwan serta aplikasi pantulan bunyi dalam kehidupan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui aktiviti untuk mengkaji sifat gelombang bunyi, serta membincangkan cara mengatasi masalah had pendengaran.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni tentang konsep gelombang bunyi dan teknologi berkaitan gelombang bunyi dalam penyelesaian masalah melibatkan had pendengaran manusia."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Pantulan gelombang bunyi",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Menjelas dengan contoh mengenai fenomena gema.",
+       "bbm": "video fenomena gema"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Menjelas dengan contoh aplikasi pantulan gelombang bunyi.",
+       "bbm": "gambar sonar kapal"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Menerangkan cara mengurangkan kesan gema.",
+       "bbm": "gambar dewan akustik"
+      }
+     ],
+     "tp": [
+      "Menyatakan sifat asas gelombang bunyi, frekuensi, amplitud, kelangsingan, kenyaringan, had pendengaran, fenomena gema, dan pantulan bunyi.",
+      "Menerangkan hubungan antara frekuensi dan kelangsingan, hubungan antara amplitud dan kenyaringan, had pendengaran manusia dan haiwan serta aplikasi pantulan bunyi dalam kehidupan.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui aktiviti untuk mengkaji sifat gelombang bunyi, serta membincangkan cara mengatasi masalah had pendengaran.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni tentang konsep gelombang bunyi dan teknologi berkaitan gelombang bunyi dalam penyelesaian masalah melibatkan had pendengaran manusia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "PROSES DAN SUMBER BUMI",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Batuan, fosil, dan usia bumi",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menyatakan proses pembentukan batuan.",
+       "bbm": "sampel batuan"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Membanding beza batuan igneus, sedimen dan metamorfik.",
+       "bbm": "sampel batuan igneus, sedimen, metamorfik"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menerangkan pembentukan bahan api fosil.",
+       "bbm": "carta pembentukan petroleum"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Menyatakan kegunaan rekod fosil.",
+       "bbm": "gambar fosil"
+      }
+     ],
+     "tp": [
+      "Menyatakan proses pembentukan batuan, kegunaan rekod fosil, kepelbagaian sumber tenaga, kaedah pemeliharaan dan pemuliharaan sumber bumi, serta contoh dan kesan geobencana.",
+      "Menerangkan ciri batuan, pembentukan bahan api fosil, serta kelebihan dan kekurangan tenaga boleh baharu dan tidak boleh baharu.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui sumber tenaga, membanding beza jenis batuan, dan kaedah pemeliharaan dan pemuliharaan sumber bumi.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui penggunaan sains dan teknologi dalam menghadapi geobencana."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Sumber bumi, kegunaan, dan pemeliharaan",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Mengenal pasti sumber tenaga daripada senarai sumber bumi.",
+       "bbm": "carta sumber tenaga"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Mengelaskan sumber bumi kepada tenaga boleh baharu dan tenaga tidak boleh baharu.",
+       "bbm": "kad sumber tenaga"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Membincangkan kelebihan dan kekurangan tenaga boleh baharu dan tenaga tidak boleh baharu.",
+       "bbm": "jadual banding tenaga"
+      },
+      {
+       "kod": "10.2.4",
+       "teks": "Menyatakan kaedah pemeliharaan dan pemuliharaan sumber bumi.",
+       "bbm": "poster kitar semula"
+      }
+     ],
+     "tp": [
+      "Menyatakan proses pembentukan batuan, kegunaan rekod fosil, kepelbagaian sumber tenaga, kaedah pemeliharaan dan pemuliharaan sumber bumi, serta contoh dan kesan geobencana.",
+      "Menerangkan ciri batuan, pembentukan bahan api fosil, serta kelebihan dan kekurangan tenaga boleh baharu dan tidak boleh baharu.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui sumber tenaga, membanding beza jenis batuan, dan kaedah pemeliharaan dan pemuliharaan sumber bumi.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui penggunaan sains dan teknologi dalam menghadapi geobencana."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Fenomena geobencana",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Menyenaraikan contoh geobencana.",
+       "bbm": "keratan akhbar geobencana"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Menyatakan kesan geobencana terhadap kehidupan manusia dan alam sekitar.",
+       "bbm": "video tanah runtuh"
+      },
+      {
+       "kod": "10.3.3",
+       "teks": "Menjana idea aplikasi sains dan teknologi dalam menghadapi geobencana.",
+       "bbm": "model sistem amaran awal"
+      }
+     ],
+     "tp": [
+      "Menyatakan proses pembentukan batuan, kegunaan rekod fosil, kepelbagaian sumber tenaga, kaedah pemeliharaan dan pemuliharaan sumber bumi, serta contoh dan kesan geobencana.",
+      "Menerangkan ciri batuan, pembentukan bahan api fosil, serta kelebihan dan kekurangan tenaga boleh baharu dan tidak boleh baharu.",
+      "Mengaplikasi pengetahuan dan kemahiran yang sesuai melalui sumber tenaga, membanding beza jenis batuan, dan kaedah pemeliharaan dan pemuliharaan sumber bumi.",
+      "Mengaplikasi pengetahuan, kemahiran, sikap saintifik dan nilai murni melalui penggunaan sains dan teknologi dalam menghadapi geobencana."
+     ]
+    }
+   ]
+  }
+ ]
+}
