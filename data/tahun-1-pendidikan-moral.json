@@ -1,0 +1,534 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TAHUN",
+ "tahun": 1,
+ "sumber": "Tahun 1 - Pendidikan Moral - SK KP2027.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tahun 1",
+ "nilai": "Kasih sayang",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PEMBENTUKAN DIRI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Kenali diri",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti maklumat diri.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengekspresikan perasaan apabila menyatakan maklumat diri.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mempamerkan keyakinan semasa berkongsi maklumat diri.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Sayangi diri",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menyatakan cara menyayangi diri daripada aspek kebersihan.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengekspresikan perasaan apabila menyayangi diri.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menjaga kebersihan diri.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Disiplin diri",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menyatakan cara mengurus masa dengan baik.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Mengekspresikan perasaan apabila mengurus masa dengan baik.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Mengurus masa dengan baik.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Hemat berbelanja",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Menyatakan cara berbelanja secara berhemat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Mengekspresikan perasaan apabila berbelanja secara berhemat.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Berbelanja secara berhemat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KELUARGA SAYA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Kenali peranan ahli keluarga",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan peranan ahli keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengekspresikan perasaan tentang peranan ahli keluarga.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menunjukkan peranan sebagai ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Sayangi ahli keluarga",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyatakan cara menyayangi ahli keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Mengekspresikan perasaan apabila menyayangi ahli keluarga.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Mempamerkan cara menyayangi ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Hormati ahli keluarga",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menjelaskan cara menghormati ahli keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mengekspresikan perasaan apabila menghormati ahli keluarga.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menunjukkan cara menghormati ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Amalan agama atau kepercayaan keluarga",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menyatakan amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Mengekspresikan perasaan terhadap amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menunjukkan amalan agama atau kepercayaan keluarga dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "HUBUNGAN SAYA DENGAN SEKOLAH",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Kenali sekolah",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan cara menjaga kemudahan sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengekspresikan perasaan apabila menjaga kemudahan sekolah.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menjaga kemudahan sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Sayangi sekolah",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan cara menjaga kebersihan sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mengekspresikan perasaan apabila menjaga kebersihan sekolah.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menjaga kebersihan sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Hormati warga sekolah",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menyatakan cara menghormati warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengekspresikan perasaan apabila menghormati warga sekolah.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menghormati warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Patuhi peraturan sekolah",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menyatakan cara mematuhi peraturan sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Mengekspresikan perasaan apabila mematuhi peraturan sekolah.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Mematuhi peraturan sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KEMORALAN SOSIAL",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Interaksi dalam pergaulan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menyatakan cara berinteraksi dengan sopan.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Mengekspresikan perasaan apabila berinteraksi dengan sopan.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menunjukkan cara berinteraksi dengan sopan.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Keprihatinan terhadap haiwan",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menyatakan cara menyayangi haiwan.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Mengekspresikan perasaan apabila menyayangi haiwan.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menunjukkan cara menyayangi haiwan.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Adab penggunaan peranti digital",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menyatakan cara menggunakan peranti digital secara beradab.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Mengekspresikan perasaan apabila menggunakan peranti digital secara beradab.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menggunakan peranti digital secara beradab.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Menerangkan sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran.",
+      "Membuat sesuatu perkara dengan beradab berasaskan pengetahuan dan kemahiran."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "NEGARAKU MALAYSIA",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Mengenali kepelbagaian bangsa",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan kepelbagaian bangsa di Malaysia.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Mengekspresikan perasaan apabila berinteraksi dengan pelbagai bangsa di Malaysia.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menunjukkan sikap hormat terhadap kepelbagaian bangsa di Malaysia.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Mengekspresikan perasaan apabila mengenali kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Menunjukkan sikap hormat terhadap kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Mengenali kepelbagaian bahasa",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menyatakan kepelbagaian bahasa di Malaysia.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Mengekspresikan perasaan apabila mengetahui kepelbagaian bahasa di Malaysia.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menunjukkan sikap hormat terhadap kepelbagaian bahasa di Malaysia.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Mengekspresikan perasaan apabila mengenali kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Menunjukkan sikap hormat terhadap kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Mengenali kepelbagaian budaya",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menyenaraikan kepelbagaian budaya di Malaysia.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Mengekspresikan perasaan apabila menghormati kepelbagaian budaya di Malaysia.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Menunjukkan sikap hormat terhadap kepelbagaian budaya di Malaysia.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Mengekspresikan perasaan apabila mengenali kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Menunjukkan sikap hormat terhadap kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Mengenali kepelbagaian agama atau kepercayaan",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Menyatakan kepelbagaian agama atau kepercayaan di Malaysia.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Mengekspresikan perasaan apabila mengetahui kepelbagaian agama atau kepercayaan di Malaysia.",
+       "bbm": "emoji perasaan"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Menunjukkan sikap hormat terhadap kepelbagaian agama atau kepercayaan di Malaysia.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Mengekspresikan perasaan apabila mengenali kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia.",
+      "Menunjukkan sikap hormat terhadap kepelbagaian bangsa, bahasa, budaya dan agama atau kepercayaan di Malaysia."
+     ]
+    }
+   ]
+  }
+ ]
+}

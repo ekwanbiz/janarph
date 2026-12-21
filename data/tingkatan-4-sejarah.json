@@ -1,0 +1,706 @@
+{
+ "subjek": "SEJARAH",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Sejarah - SMK.pdf",
+ "rujukan": "Buku teks Sejarah Tingkatan 4",
+ "nilai": "Patriotisme",
+ "bidang": [
+  {
+   "kod": "9.0",
+   "tajuk": "NASIONALISME DI MALAYSIA SEBELUM PERANG DUNIA KEDUA",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Warisan Negara Bangsa",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Memerihalkan latar belakang negara bangsa sebelum kedatangan Barat.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menerangkan ciri negara bangsa sebelum kedatangan Barat.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menjelaskan keunggulan sistem pentadbiran dan undang-undang sebelum kedatangan Barat.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menghuraikan hubung kait peranan rakyat dan pemerintah dalam pemerintahan sebelum kedatangan Barat.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K9.1.5",
+       "teks": "Menerangkan kepentingan kesetiaan kepada raja dan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K9.1.6",
+       "teks": "Menjelaskan rasa bangga terhadap warisan negara bangsa.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K9.1.7",
+       "teks": "Menghuraikan kepentingan kepemimpinan untuk kemakmuran negara.",
+       "bbm": "biodata tokoh"
+      },
+      {
+       "kod": "K9.1.8",
+       "teks": "Mentafsir kepentingan mematuhi undang-undang untuk kesejahteraan negara.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan berkaitan warisan negara bangsa.",
+      "Menjelaskan pengetahuan yang sesuai tentang warisan negara bangsa berserta contoh.",
+      "Mengklasifikasi pengetahuan tentang warisan negara bangsa.",
+      "Mencerakinkan maklumat tentang warisan negara bangsa.",
+      "Membuat penilaian tentang kewajaran memelihara warisan negara bangsa.",
+      "Menjana idea bagi mengekal dan mempertahankan warisan negara bangsa."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Nasionalisme",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menyatakan maksud nasionalisme.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menerangkan perkembangan idea nasionalisme di Barat.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menjelaskan perkembangan nasionalisme di Asia.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Menghuraikan perkembangan nasionalisme di Asia Tenggara.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "K9.2.5",
+       "teks": "Menjelaskan kepentingan meneladani perjuangan pemimpin terdahulu.",
+       "bbm": "biodata tokoh"
+      },
+      {
+       "kod": "K9.2.6",
+       "teks": "Menghuraikan kepentingan sikap berwaspada dengan kuasa asing.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K9.2.7",
+       "teks": "Membahaskan kepentingan ilmu dalam kehidupan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K9.2.8",
+       "teks": "Mentafsir kepentingan sumbangan pemimpin dalam mengekalkan kedaulatan negara.",
+       "bbm": "biodata tokoh"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan tentang nasionalisme.",
+      "Menjelaskan pengetahuan tentang nasionalisme berserta contoh.",
+      "Mengklasifikasi maklumat tentang nasionalisme di Barat, Asia dan Asia Tenggara.",
+      "Mencerakinkan maklumat tentang nasionalisme di Barat, Asia dan Asia Tenggara.",
+      "Menilai tentang nasionalisme di Barat, Asia dan Asia Tenggara.",
+      "Membuat rasionalisasi bagi nasionalisme di Barat, Asia dan Asia Tenggara."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Nasionalisme di Negara Kita",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Memerihalkan latar belakang kemunculan kesedaran nasionalisme di negara kita.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Menerangkan faktor kemunculan gerakan nasionalisme di negara kita.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Menghuraikan perkembangan nasionalisme di negara kita.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "9.3.4",
+       "teks": "Menganalisis kesan perkembangan nasionalisme di negara kita.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "K9.3.5",
+       "teks": "Menjelaskan kepentingan organisasi dalam membangunkan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K9.3.6",
+       "teks": "Menghuraikan kepentingan semangat cinta akan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K9.3.7",
+       "teks": "Mentafsir kepentingan keintelektualan dalam membina teras ilmu.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K9.3.8",
+       "teks": "Membahaskan kepentingan memanfaat media massa untuk kedaulatan negara.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan tentang nasionalisme di negara kita.",
+      "Menjelaskan nasionalisme di negara kita berserta contoh.",
+      "Membina urutan peristiwa nasionalisme di negara kita.",
+      "Mencerakinkan maklumat tentang nasionalisme di negara kita.",
+      "Menjustifikasikan perkembangan nasionalisme di negara kita dalam mempertahankan hak dan maruah bangsa.",
+      "Mencadangkan idea tentang nasionalisme di negara kita dalam memperjuangkan kedaulatan negara."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "PERJUANGAN RAKYAT KE ARAH KEMERDEKAAN TANAH AIR",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Konflik Dunia",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Memerihalkan kesedaran nasionalisme di negara kita sebelum Perang Dunia.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Menerangkan latar belakang Perang Dunia.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menghuraikan perkembangan Perang Dunia Kedua.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Menghuraikan perkembangan Perang Dunia Kedua di Asia Pasifik.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "K10.1.5",
+       "teks": "Menerangkan kepentingan keamanan dunia kepada negara kita.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "K10.1.6",
+       "teks": "Menjelaskan kepentingan kesedaran semangat cinta akan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.1.7",
+       "teks": "Menghubungkaitkan iktibar dengan kesan peperangan.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "K10.1.8",
+       "teks": "Menghuraikan peranan rakyat dalam mempertahankan kedaulatan negara.",
+       "bbm": "peta i-Think"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan secara ringkas tentang konflik dunia.",
+      "Menjelaskan pengetahuan tentang konflik dunia berserta contoh.",
+      "Membuat kronologi tentang konflik dunia.",
+      "Mencerakinkan maklumat tentang konflik dunia secara sistematik.",
+      "Menilai peristiwa yang berkaitan dengan konflik dunia terhadap negara kita.",
+      "Menjana idea untuk mengelakkan negara daripada terlibat dalam konflik dunia."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Perjuangan Rakyat Semasa Pendudukan Jepun",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Menjelaskan faktor kedatangan Jepun di negara kita.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Menerangkan dasar pendudukan Jepun di negara kita.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Menghuraikan perjuangan rakyat menentang pendudukan Jepun.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "10.2.4",
+       "teks": "Menghubungkaitkan perkembangan gerakan nasionalisme tempatan dengan pendudukan Jepun.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "10.2.5",
+       "teks": "Menganalisis keadaan negara kita selepas kekalahan Jepun.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "K10.2.6",
+       "teks": "Menerangkan kepentingan kebijaksanaan dalam merancang strategi.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.2.7",
+       "teks": "Menjelaskan kepentingan sikap kreatif dalam kehidupan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.2.8",
+       "teks": "Membahaskan kepentingan sikap sedia berkorban untuk tanah air.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.2.9",
+       "teks": "Mentafsirkan kepentingan ketahanan fizikal dan mental dalam menghadapi cabaran hidup.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan secara ringkas perjuangan rakyat semasa pendudukan Jepun.",
+      "Menjelaskan pengetahuan tentang perjuangan rakyat semasa pendudukan Jepun ke negara kita berserta contoh.",
+      "Membuat kronologi tentang perjuangan rakyat semasa pendudukan Jepun.",
+      "Mencerakinkan maklumat tentang perjuangan rakyat semasa pendudukan Jepun secara sistematik.",
+      "Menilai perjuangan rakyat semasa pendudukan Jepun ke atas negara kita.",
+      "Menjana idea tentang kesan perjuangan rakyat semasa pendudukan Jepun untuk mengekalkan kedaulatan negara daripada ancaman luar."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Era Peralihan Kuasa British di Negara Kita",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Memerihalkan Pentadbiran Tentera British di negara kita.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Menjelaskan gagasan Malayan Union.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "10.3.3",
+       "teks": "Menghuraikan reaksi penduduk tempatan terhadap Malayan Union.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "10.3.4",
+       "teks": "Memerihalkan penyerahan Sarawak oleh Brooke kepada British.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "10.3.5",
+       "teks": "Menghuraikan penentangan penduduk tempatan terhadap penyerahan Sarawak.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "10.3.6",
+       "teks": "Menerangkan penyerahan Sabah oleh Syarikat Borneo Utara British kepada British.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "10.3.7",
+       "teks": "Menganalisis reaksi penduduk tempatan terhadap penyerahan Sabah.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "K10.3.8",
+       "teks": "Menerangkan kepentingan mempertahan maruah bangsa.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.3.9",
+       "teks": "Menjelaskan kepentingan berwaspada dalam membuat sebarang tindakan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.3.10",
+       "teks": "Menjelaskan kepentingan sikap berani menyuarakan pandangan dengan beretika.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.3.11",
+       "teks": "Menghuraikan kepentingan menghargai kepimpinan tokoh terdahulu dalam membina negara.",
+       "bbm": "biodata tokoh"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan tentang era peralihan kuasa British di negara kita.",
+      "Menjelaskan pengetahuan tentang era peralihan kuasa British di negara kita berserta contoh.",
+      "Membuat kronologi tentang era peralihan kuasa British di negara kita.",
+      "Mencerakinkan maklumat tentang era peralihan kuasa British di negara kita.",
+      "Membuat justifikasi tentang era peralihan kuasa British di negara kita.",
+      "Menjana idea tentang kesan era peralihan kuasa British di negara kita bagi mewujudkan sistem pentadbiran yang cekap dan berkesan pada masa hadapan."
+     ]
+    },
+    {
+     "kod": "10.4",
+     "teks": "Persekutuan Tanah Melayu 1948",
+     "sp": [
+      {
+       "kod": "10.4.1",
+       "teks": "Memerihalkan latar belakang penubuhan Persekutuan Tanah Melayu 1948.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "10.4.2",
+       "teks": "Menerangkan faktor penubuhan Persekutuan Tanah Melayu 1948.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "10.4.3",
+       "teks": "Menjelaskan ciri-ciri Persekutuan Tanah Melayu 1948.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "10.4.4",
+       "teks": "Menilai kesan penubuhan Persekutuan Tanah Melayu 1948.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "K10.4.5",
+       "teks": "Menerangkan kepentingan mempertahankan kedaulatan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.4.6",
+       "teks": "Menjelaskan kepentingan kesedaran negara kita tanggungjawab kita.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.4.7",
+       "teks": "Menghuraikan kepentingan bersemangat waja dalam perjuangan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.4.8",
+       "teks": "Membahaskan implikasi tindakan masa kini terhadap masa depan.",
+       "bbm": "peta i-Think"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan tentang Persekutuan Tanah Melayu 1948 secara ringkas.",
+      "Menjelaskan pengetahuan tentang Persekutuan Tanah Melayu 1948 berserta contoh.",
+      "Mengklasifikasi maklumat tentang Persekutuan Tanah Melayu 1948.",
+      "Mencerakinkan maklumat tentang Persekutuan Tanah Melayu 1948.",
+      "Membuat justifikasi tentang penubuhan Persekutuan Tanah Melayu 1948 dalam menjamin kestabilan negara.",
+      "Menjana idea tentang penubuhan Persekutuan Tanah Melayu 1948 bagi mewujudkan sistem pentadbiran yang berkesan dalam memajukan negara."
+     ]
+    },
+    {
+     "kod": "10.5",
+     "teks": "Ancaman Komunis dan Pengisytiharan Darurat 1948",
+     "sp": [
+      {
+       "kod": "10.5.1",
+       "teks": "Menyatakan latar belakang pengaruh komunis di negara kita.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "10.5.2",
+       "teks": "Menerangkan ancaman dan keganasan komunis di negara kita.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "10.5.3",
+       "teks": "Menjelaskan usaha-usaha menangani ancaman komunis.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "10.5.4",
+       "teks": "Menganalisis kesan zaman darurat terhadap negara kita.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "K10.5.5",
+       "teks": "Menerangkan kepentingan sikap berhati-hati dalam menghadapi anasir yang menggugat kestabilan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.5.6",
+       "teks": "Menjelaskan kepentingan mempunyai pemikiran yang strategik.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.5.7",
+       "teks": "Menghuraikan kepentingan menjamin keamanan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K10.5.8",
+       "teks": "Membahaskan kepentingan sikap sedia berkorban untuk negara.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Memerihalkan ancaman komunis dan pengisytiharan Darurat 1948.",
+      "Menjelaskan tentang ancaman komunis dan pengisytiharan Darurat 1948 berserta contoh.",
+      "Mengklasifikasikan maklumat ancaman komunis dan pengisytiharan Darurat 1948.",
+      "Mencerakinkan maklumat tentang ancaman komunis dan pengisytiharan Darurat 1948.",
+      "Menilai ancaman komunis dan pengisytiharan Darurat 1948 yang mempengaruhi kehidupan hari ini.",
+      "Membuat rasionalisasi tentang pengisytiharan Darurat 1948 bagi menghadapi ancaman komunis untuk mengekalkan kedaulatan negara."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "KEMERDEKAAN PERSEKUTUAN TANAH MELAYU",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Usaha-usaha ke Arah Kemerdekaan",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Memerihalkan latar belakang idea negara merdeka.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Menerangkan penubuhan Jawatankuasa Hubungan Antara Kaum.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Menjelaskan pembentukan Sistem Ahli.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "11.1.4",
+       "teks": "Menjelaskan sistem pendidikan kebangsaan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "11.1.5",
+       "teks": "Menghuraikan penubuhan parti-parti politik.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K11.1.6",
+       "teks": "Menerangkan kepentingan mempertahankan kedaulatan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.1.7",
+       "teks": "Menghuraikan kepentingan permuafakatan dalam menjamin keharmonian masyarakat.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.1.8",
+       "teks": "Membahaskan kepentingan pendidikan untuk kesejahteraan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.1.9",
+       "teks": "Mentafsir kepentingan berorganisasi dalam perjuangan.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Menyatakan usaha-usaha ke arah kemerdekaan.",
+      "Menjelaskan usaha-usaha ke arah kemerdekaan berserta contoh.",
+      "Membina urutan peristiwa usaha-usaha ke arah kemerdekaan.",
+      "Mencerakinkan maklumat tentang usaha-usaha ke arah kemerdekaan.",
+      "Menjustifikasikan usaha-usaha ke arah kemerdekaan dalam mempertahankan hak dan maruah bangsa.",
+      "Menjana idea tentang usaha-usaha ke arah kemerdekaan dalam memperjuangkan kedaulatan negara."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Pilihan Raya",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Memerihalkan perkembangan pilihan raya di Persekutuan Tanah Melayu.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Menerangkan proses Pilihan Raya Umum Pertama.",
+       "bbm": "carta proses pilihan raya"
+      },
+      {
+       "kod": "11.2.3",
+       "teks": "Menjelaskan penubuhan Majlis Perundangan Persekutuan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "11.2.4",
+       "teks": "Menghuraikan peranan kabinet pertama Persekutuan Tanah Melayu.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K11.2.5",
+       "teks": "Menjelaskan kepentingan integriti dan jati diri dalam kehidupan harian.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.2.6",
+       "teks": "Menjelaskan kepentingan pilihan raya sebagai lambang demokrasi.",
+       "bbm": "carta proses pilihan raya"
+      },
+      {
+       "kod": "K11.2.7",
+       "teks": "Menghuraikan kepentingan kepemimpinan yang berwibawa.",
+       "bbm": "biodata tokoh"
+      },
+      {
+       "kod": "K11.2.8",
+       "teks": "Mentafsir kepentingan perkongsian kuasa dalam kalangan masyarakat berbilang kaum.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan tentang pilihan raya.",
+      "Menjelaskan pengetahuan yang berkaitan pilihan raya berserta contoh.",
+      "Membina kronologi peristiwa pilihan raya.",
+      "Menganalisis maklumat tentang pilihan raya.",
+      "Menilai fungsi pilihan raya dalam sistem demokrasi.",
+      "Menjana idea tentang hak dan tanggungjawab individu dalam pilihan raya."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Perlembagaan Persekutuan Tanah Melayu 1957",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Menjelaskan usaha-usaha rundingan kemerdekaan.",
+       "bbm": "petikan dokumen perjanjian"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Menghuraikan peranan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Menerangkan langkah penggubalan perlembagaan Persekutuan Tanah Melayu yang merdeka.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "11.3.4",
+       "teks": "Menghuraikan Perjanjian Persekutuan Tanah Melayu.",
+       "bbm": "petikan dokumen perjanjian"
+      },
+      {
+       "kod": "K11.3.5",
+       "teks": "Menerangkan kepentingan menghormati keputusan pemimpin negara.",
+       "bbm": "biodata tokoh"
+      },
+      {
+       "kod": "K11.3.6",
+       "teks": "Menghuraikan kepentingan permuafakatan untuk kestabilan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.3.7",
+       "teks": "Membahaskan kepentingan sikap keterbukaan untuk kemajuan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.3.8",
+       "teks": "Mentafsir kepentingan menjunjung keluhuran perlembagaan.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan tentang Perlembagaan Persekutuan Tanah Melayu 1957.",
+      "Menjelaskan pengetahuan tentang Perlembagaan Persekutuan Tanah Melayu 1957 berserta contoh.",
+      "Membuat kronologi penggubalan Perlembagaan Persekutuan Tanah Melayu 1957.",
+      "Menganalisis maklumat tentang Perlembagaan Persekutuan Tanah Melayu 1957.",
+      "Menilai Perlembagaan Persekutuan Tanah Melayu 1957 dalam mematuhi undang-undang.",
+      "Menjana idea tentang Perlembagaan Persekutuan Tanah Melayu 1957 dalam mempertahankan kedaulatan negara."
+     ]
+    },
+    {
+     "kod": "11.4",
+     "teks": "Pemasyhuran Kemerdekaan Tanah Melayu",
+     "sp": [
+      {
+       "kod": "11.4.1",
+       "teks": "Menjelaskan pengertian kemerdekaan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "11.4.2",
+       "teks": "Menerangkan persediaan menyambut pemasyhuran kemerdekaan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "11.4.3",
+       "teks": "Menghuraikan detik-detik pemasyhuran kemerdekaan negara.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "11.4.4",
+       "teks": "Menganalisis kesan kemerdekaan terhadap negara kita.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "11.4.5",
+       "teks": "Menghuraikan prinsip kedaulatan Persekutuan Tanah Melayu.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K11.4.6",
+       "teks": "Menerangkan kepentingan jati diri dalam pengisian kemerdekaan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.4.7",
+       "teks": "Menjelaskan rasa bangga tentang keunikan kemerdekaan negara kita.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K11.4.8",
+       "teks": "Menghuraikan kepentingan mengekalkan kedaulatan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K11.4.9",
+       "teks": "Mentafsir kepentingan bersyukur dengan nikmat kemerdekaan.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan tentang Pemasyhuran Kemerdekaan Tanah Melayu.",
+      "Menjelaskan pengetahuan tentang Pemasyhuran Kemerdekaan Tanah Melayu berserta contoh.",
+      "Membina urutan peristiwa Pemasyhuran Kemerdekaan Tanah Melayu.",
+      "Menganalisis maklumat tentang Pemasyhuran Kemerdekaan Tanah Melayu.",
+      "Membuat penilaian tentang peristiwa Pemasyhuran Kemerdekaan Tanah Melayu dalam membina jati diri.",
+      "Menjana idea tentang semangat patriotisme dalam peristiwa Pemasyhuran Kemerdekaan Tanah Melayu."
+     ]
+    }
+   ]
+  }
+ ]
+}

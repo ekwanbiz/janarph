@@ -1,0 +1,1269 @@
+{
+ "subjek": "KIMIA (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Kimia - DLP.pdf",
+ "rujukan": "Textbook Chemistry Form 4",
+ "nilai": "Berhati-hati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "INTRODUCTION TO CHEMISTRY",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Development in chemistry field and its importance in daily life",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "State the meaning of chemistry.",
+       "bbm": "info cards development in chemistry"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "State examples of chemicals commonly used in daily life.",
+       "bbm": "info cards development in chemistry"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Generate ideas on the development of chemistry field and the contributions of chemical technology towards mankind.",
+       "bbm": "discussion cards development in chemistry"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "State examples of careers related to chemistry field.",
+       "bbm": "info cards development in chemistry"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills in chemistry, scientific investigation, usage, management and handling of apparatus and materials.",
+      "Understand and explain the importance of chemistry, scientific investigation, usage, management and handling of apparatus and materials.",
+      "Apply knowledge on chemistry, scientific investigations, usage, management and handling of apparatus and materials to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemistry, scientific investigation, usage, management and handling of apparatus and materials in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemistry, scientific investigation, usage, management and handling of apparatus and materials in the context of problem solving and decision-making in carrying out a task.",
+      "Invent by applying the knowledge on chemistry, scientific investigation, management and handling of apparatus and materials in the context of problem solving and decision-making or while carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Scientific investigation in chemistry",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Design an experiment to test a hypothesis.",
+       "bbm": "apparatus for scientific investigation"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Investigate through experiment the effect of temperature on the solubility of salt in water using a scientific method.",
+       "bbm": "apparatus for scientific investigation"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills in chemistry, scientific investigation, usage, management and handling of apparatus and materials.",
+      "Understand and explain the importance of chemistry, scientific investigation, usage, management and handling of apparatus and materials.",
+      "Apply knowledge on chemistry, scientific investigations, usage, management and handling of apparatus and materials to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemistry, scientific investigation, usage, management and handling of apparatus and materials in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemistry, scientific investigation, usage, management and handling of apparatus and materials in the context of problem solving and decision-making in carrying out a task.",
+      "Invent by applying the knowledge on chemistry, scientific investigation, management and handling of apparatus and materials in the context of problem solving and decision-making or while carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Usage, management and handling of apparatus and materials",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Explain the types and functions of self protective equipment and safety in the laboratory.",
+       "bbm": "chart usage"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Demonstrate methods of managing and handling apparatus and materials.",
+       "bbm": "demonstration kit usage"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Communicate about emergency management procedure in laboratory.",
+       "bbm": "multimedia presentation usage"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills in chemistry, scientific investigation, usage, management and handling of apparatus and materials.",
+      "Understand and explain the importance of chemistry, scientific investigation, usage, management and handling of apparatus and materials.",
+      "Apply knowledge on chemistry, scientific investigations, usage, management and handling of apparatus and materials to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemistry, scientific investigation, usage, management and handling of apparatus and materials in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemistry, scientific investigation, usage, management and handling of apparatus and materials in the context of problem solving and decision-making in carrying out a task.",
+      "Invent by applying the knowledge on chemistry, scientific investigation, management and handling of apparatus and materials in the context of problem solving and decision-making or while carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "MATTER AND ATOMIC STRUCTURE",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Basic concepts of matter",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Describe matter briefly.",
+       "bbm": "chart basic concepts"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Explain the changes in the states of matter.",
+       "bbm": "info cards basic concepts"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Determine the melting point and freezing point of naphthalene through activity.",
+       "bbm": "worksheet basic concepts"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on matter and the atomic structure.",
+      "Understand and explain matter and the atomic structure.",
+      "Apply knowledge on matter and the atomic structure to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on matter and atomic structure in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on matter and atomic structure in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on matter and atomic structure in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "The development of the atomic model",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "State the subatomic particles in atoms of various elements.",
+       "bbm": "info cards the development"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Compare and contrast the relative mass and relative charge of proton, electron and neutron.",
+       "bbm": "comparison table the development"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Sequence the atomic structure models based on Atomic Models of Dalton, Thomson, Rutherford, Bohr and Chadwick.",
+       "bbm": "chart the development"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on matter and the atomic structure.",
+      "Understand and explain matter and the atomic structure.",
+      "Apply knowledge on matter and the atomic structure to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on matter and atomic structure in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on matter and atomic structure in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on matter and atomic structure in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Atomic structure",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Define proton number and nucleon number.",
+       "bbm": "info cards atomic structure"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Determine the nucleon number, proton number and number of electrons in an atom.",
+       "bbm": "worksheet atomic structure"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Write the standard representation of an atom.",
+       "bbm": "multimedia presentation atomic structure"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Construct an atomic structure diagram and electron arrangement.",
+       "bbm": "project materials atomic structure"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on matter and the atomic structure.",
+      "Understand and explain matter and the atomic structure.",
+      "Apply knowledge on matter and the atomic structure to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on matter and atomic structure in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on matter and atomic structure in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on matter and atomic structure in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Isotopes and its usage",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Deduce the meaning of isotopes.",
+       "bbm": "chart isotopes and its"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Calculate the relative atomic mass of isotopes.",
+       "bbm": "worksheet isotopes and its"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Justify the uses of isotopes in various fields.",
+       "bbm": "discussion cards isotopes and its"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on matter and the atomic structure.",
+      "Understand and explain matter and the atomic structure.",
+      "Apply knowledge on matter and the atomic structure to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on matter and atomic structure in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on matter and atomic structure in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on matter and atomic structure in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "THE MOLE CONCEPT, CHEMICAL FORMULA AND EQUATION",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Relative atomic mass and relative molecular mass",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Conceptualise relative atomic mass and relative molecular mass based on the carbon-12 scale.",
+       "bbm": "chart relative atomic mass"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Calculate relative molecular mass and relative formula mass.",
+       "bbm": "worksheet relative atomic mass"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on mole concept, chemical formulae and equations.",
+      "Understand and explain the mole concept, chemical formulae and equations.",
+      "Apply knowledge on mole concept, chemical formulae and equations to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on mole, chemical formulae and equations in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Mole concept",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Define mole.",
+       "bbm": "info cards mole concept"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Interrelate the Avogadro constant, NA, the number of particles and the number of moles.",
+       "bbm": "chart mole concept"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "State the meaning of molar mass.",
+       "bbm": "info cards mole concept"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Interrelate the molar mass, mass and the number of moles.",
+       "bbm": "chart mole concept"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "State the meaning of molar volume.",
+       "bbm": "info cards mole concept"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Interrelate the molar volume, volume of gas and the number of moles.",
+       "bbm": "chart mole concept"
+      },
+      {
+       "kod": "3.2.7",
+       "teks": "Solve numerical problems involving the number of particles, number of moles, mass of the substance and volume of gases.",
+       "bbm": "worksheet mole concept"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on mole concept, chemical formulae and equations.",
+      "Understand and explain the mole concept, chemical formulae and equations.",
+      "Apply knowledge on mole concept, chemical formulae and equations to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on mole, chemical formulae and equations in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Chemical formula",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "State the meaning of chemical formula, empirical formula and molecular formula.",
+       "bbm": "info cards chemical formula"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Determine the empirical formula of magnesium oxide (MgO) through an activity.",
+       "bbm": "worksheet chemical formula"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Determine the empirical formula of copper(II) oxide (CuO) through an activity.",
+       "bbm": "worksheet chemical formula"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Solve numerical problems involving empirical formula and molecular formula.",
+       "bbm": "worksheet chemical formula"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Construct chemical formulae of compounds.",
+       "bbm": "project materials chemical formula"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on mole concept, chemical formulae and equations.",
+      "Understand and explain the mole concept, chemical formulae and equations.",
+      "Apply knowledge on mole concept, chemical formulae and equations to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on mole, chemical formulae and equations in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Chemical equation",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Write balanced chemical equations.",
+       "bbm": "chart chemical equation"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Interpret chemical equations qualitatively and quantitatively.",
+       "bbm": "chart chemical equation"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Solve stoichiometry numerical problems.",
+       "bbm": "worksheet chemical equation"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on mole concept, chemical formulae and equations.",
+      "Understand and explain the mole concept, chemical formulae and equations.",
+      "Apply knowledge on mole concept, chemical formulae and equations to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on mole, chemical formulae and equations in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on mole concept, chemical formulae and equations in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "THE PERIODIC TABLE OF ELEMENTS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Development of Periodic Table of Elements",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Describe the historical development of the Periodic Table of Elements.",
+       "bbm": "chart development of periodic"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Deduce the basic principle of arrangement of elements in the Periodic Table of Elements.",
+       "bbm": "chart development of periodic"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about the Periodic Table of Elements.",
+      "Understand and explain the Periodic Table of Elements.",
+      "Apply knowledge about Periodic Table of Elements and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge about Periodic Table of Elements in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge about Periodic Table of Elements in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge about Periodic Table of Elements in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "The arrangement of elements in the modern Periodic Table of Elements",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Describe briefly the modern Periodic Table of Elements.",
+       "bbm": "chart the arrangement"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Generalise the relationship between the proton number and the position of elements in the Periodic Table of Elements.",
+       "bbm": "chart the arrangement"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about the Periodic Table of Elements.",
+      "Understand and explain the Periodic Table of Elements.",
+      "Apply knowledge about Periodic Table of Elements and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge about Periodic Table of Elements in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge about Periodic Table of Elements in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge about Periodic Table of Elements in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Elements in Group 18",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Relate the inert nature of Group 18 elements to its stability.",
+       "bbm": "chart elements in group"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Generalise the changes in physical properties of elements when going down Group 18.",
+       "bbm": "chart elements in group"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Describe briefly the uses of Group 18 elements in daily life.",
+       "bbm": "chart elements in group"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about the Periodic Table of Elements.",
+      "Understand and explain the Periodic Table of Elements.",
+      "Apply knowledge about Periodic Table of Elements and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge about Periodic Table of Elements in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge about Periodic Table of Elements in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge about Periodic Table of Elements in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Elements in Group 1",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Generalise the changes in physical properties of elements when going down Group 1.",
+       "bbm": "chart elements in group"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Investigate through experiment the chemical properties of Group 1 elements with: (i) water (ii) oxygen gas (iii) chlorine.",
+       "bbm": "apparatus for elements in group"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Generalise the changes in the reactivity of elements when going down Group 1.",
+       "bbm": "chart elements in group"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Reason out the physical and chemical properties of the other elements in Group 1.",
+       "bbm": "chart elements in group"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about the Periodic Table of Elements.",
+      "Understand and explain the Periodic Table of Elements.",
+      "Apply knowledge about Periodic Table of Elements and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge about Periodic Table of Elements in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge about Periodic Table of Elements in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge about Periodic Table of Elements in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Elements in Group 17",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Generalise the changes in the physical properties of elements when going down Group 17.",
+       "bbm": "chart elements in group"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Summarise the chemical properties of Group 17 elements.",
+       "bbm": "chart elements in group"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Generalise the changes in the reactivity of elements when going down Group 17.",
+       "bbm": "chart elements in group"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Reason out the physical and chemical properties of other elements in Group 17.",
+       "bbm": "chart elements in group"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about the Periodic Table of Elements.",
+      "Understand and explain the Periodic Table of Elements.",
+      "Apply knowledge about Periodic Table of Elements and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge about Periodic Table of Elements in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge about Periodic Table of Elements in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge about Periodic Table of Elements in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.6",
+     "teks": "Elements in Period 3",
+     "sp": [
+      {
+       "kod": "4.6.1",
+       "teks": "Describe the trends in physical properties of elements across Period 3.",
+       "bbm": "chart elements in period"
+      },
+      {
+       "kod": "4.6.2",
+       "teks": "Conduct an experiment to observe changes in the properties of the oxides of elements across Period 3.",
+       "bbm": "apparatus for elements in period"
+      },
+      {
+       "kod": "4.6.3",
+       "teks": "Describe briefly the uses of semi-metals.",
+       "bbm": "chart elements in period"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about the Periodic Table of Elements.",
+      "Understand and explain the Periodic Table of Elements.",
+      "Apply knowledge about Periodic Table of Elements and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge about Periodic Table of Elements in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge about Periodic Table of Elements in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge about Periodic Table of Elements in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.7",
+     "teks": "Transition elements",
+     "sp": [
+      {
+       "kod": "4.7.1",
+       "teks": "Determine the position of transition elements in the Periodic Table of Elements.",
+       "bbm": "worksheet transition elements"
+      },
+      {
+       "kod": "4.7.2",
+       "teks": "Explain the special characteristics of a few transition elements with examples.",
+       "bbm": "chart transition elements"
+      },
+      {
+       "kod": "4.7.3",
+       "teks": "List the uses of transition elements in industry.",
+       "bbm": "info cards transition elements"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about the Periodic Table of Elements.",
+      "Understand and explain the Periodic Table of Elements.",
+      "Apply knowledge about Periodic Table of Elements and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge about Periodic Table of Elements in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge about Periodic Table of Elements in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge about Periodic Table of Elements in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "CHEMICAL BOND",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Basics of compound formation",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Explain the basics of compound formation.",
+       "bbm": "chart basics of compound"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on chemical bonds.",
+      "Understand and explain chemical bonds.",
+      "Apply knowledge and skills about chemical bonds and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemical bonds in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemical bonds in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge and skills about chemical bonds in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Ionic bond",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Explain with examples the formation of ionic bond.",
+       "bbm": "chart ionic bond"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on chemical bonds.",
+      "Understand and explain chemical bonds.",
+      "Apply knowledge and skills about chemical bonds and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemical bonds in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemical bonds in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge and skills about chemical bonds in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Covalent bond",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Explain with examples the formation of covalent bond.",
+       "bbm": "chart covalent bond"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Compare ionic bonds and covalent bonds.",
+       "bbm": "comparison table covalent bond"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on chemical bonds.",
+      "Understand and explain chemical bonds.",
+      "Apply knowledge and skills about chemical bonds and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemical bonds in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemical bonds in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge and skills about chemical bonds in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Hydrogen bond",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Explain with examples the formation of a hydrogen bond.",
+       "bbm": "chart hydrogen bond"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Explain the effect of the hydrogen bond on the physical properties of substances.",
+       "bbm": "chart hydrogen bond"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on chemical bonds.",
+      "Understand and explain chemical bonds.",
+      "Apply knowledge and skills about chemical bonds and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemical bonds in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemical bonds in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge and skills about chemical bonds in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Dative bond",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Explain with examples the formation of dative bond.",
+       "bbm": "chart dative bond"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on chemical bonds.",
+      "Understand and explain chemical bonds.",
+      "Apply knowledge and skills about chemical bonds and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemical bonds in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemical bonds in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge and skills about chemical bonds in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.6",
+     "teks": "Metallic bond",
+     "sp": [
+      {
+       "kod": "5.6.1",
+       "teks": "Explain the formation of metallic bond.",
+       "bbm": "chart metallic bond"
+      },
+      {
+       "kod": "5.6.2",
+       "teks": "Reason out the electrical conductivity of metal.",
+       "bbm": "apparatus for metallic bond"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on chemical bonds.",
+      "Understand and explain chemical bonds.",
+      "Apply knowledge and skills about chemical bonds and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemical bonds in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemical bonds in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge and skills about chemical bonds in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.7",
+     "teks": "Ionic and covalent compounds",
+     "sp": [
+      {
+       "kod": "5.7.1",
+       "teks": "Compare the properties of ionic compounds and covalent compounds through experiment.",
+       "bbm": "apparatus for ionic and covalent"
+      },
+      {
+       "kod": "5.7.2",
+       "teks": "Explain with examples the uses of ionic compounds and covalent compounds in daily life.",
+       "bbm": "chart ionic and covalent"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on chemical bonds.",
+      "Understand and explain chemical bonds.",
+      "Apply knowledge and skills about chemical bonds and its concept to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on chemical bonds in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on chemical bonds in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge and skills about chemical bonds in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "ACIDS, BASES AND SALTS",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Role of water in showing acidic and alkaline properties",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Define acid and alkali.",
+       "bbm": "info cards role of water"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "State the meaning of basicity of an acid.",
+       "bbm": "info cards role of water"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Investigate the role of water in showing acidic and alkaline properties through experiment.",
+       "bbm": "apparatus for role of water"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "pH value",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "State the meaning of pH and its uses.",
+       "bbm": "info cards ph value"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Calculate pH values of acids and alkalis.",
+       "bbm": "worksheet ph value"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Investigate the relationship between pH value and the concentration of hydrogen ions and hydroxide ions through experiment.",
+       "bbm": "apparatus for ph value"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Strength of acids and alkalis",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Define strong acid, weak acid, strong alkali and weak alkali.",
+       "bbm": "info cards strength of acids"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Explain the strength of acid and alkali based on its degree of dissociation in water.",
+       "bbm": "chart strength of acids"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Chemical properties of acids and alkalis",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Summarise the chemical properties of acids by carrying out the reactions between: (i) Acid and base (ii) Acid and reactive metal (iii) Acid and metal carbonate.",
+       "bbm": "chart chemical properties"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Summarise the chemical properties of alkalis by carrying out the reactions between: (i) Alkali and acid (ii) Alkali and metal ion (iii) Alkali and ammonium salt.",
+       "bbm": "chart chemical properties"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.5",
+     "teks": "Concentration of aqueous solution",
+     "sp": [
+      {
+       "kod": "6.5.1",
+       "teks": "State the meaning of concentration of aqueous solution.",
+       "bbm": "info cards concentration of aqueous"
+      },
+      {
+       "kod": "6.5.2",
+       "teks": "Solve numerical problems involving concentration of solution.",
+       "bbm": "worksheet concentration of aqueous"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.6",
+     "teks": "Standard solution",
+     "sp": [
+      {
+       "kod": "6.6.1",
+       "teks": "State the meaning of standard solution.",
+       "bbm": "info cards standard solution"
+      },
+      {
+       "kod": "6.6.2",
+       "teks": "Describe the preparation of a standard solution through activity: (i) from a solid substance (ii) through dilution of an aqueous solution.",
+       "bbm": "chart standard solution"
+      },
+      {
+       "kod": "6.6.3",
+       "teks": "Solve numerical problems involving preparation of standard solution and dilution.",
+       "bbm": "worksheet standard solution"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.7",
+     "teks": "Neutralisation",
+     "sp": [
+      {
+       "kod": "6.7.1",
+       "teks": "State the meaning of neutralisation.",
+       "bbm": "info cards neutralisation"
+      },
+      {
+       "kod": "6.7.2",
+       "teks": "Determine the concentration of an unknown solution through titration method.",
+       "bbm": "worksheet neutralisation"
+      },
+      {
+       "kod": "6.7.3",
+       "teks": "Solve numerical problems involving neutralisation.",
+       "bbm": "worksheet neutralisation"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.8",
+     "teks": "Salts, crystals and their uses in daily life",
+     "sp": [
+      {
+       "kod": "6.8.1",
+       "teks": "State the meaning of salt.",
+       "bbm": "info cards salts"
+      },
+      {
+       "kod": "6.8.2",
+       "teks": "Characterise the physical properties of salt crystals.",
+       "bbm": "chart salts"
+      },
+      {
+       "kod": "6.8.3",
+       "teks": "Give examples of salts and their uses in daily life.",
+       "bbm": "chart salts"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.9",
+     "teks": "Preparation of salts",
+     "sp": [
+      {
+       "kod": "6.9.1",
+       "teks": "Test the solubility of salt in water and classify them into soluble and insoluble salts through experiment.",
+       "bbm": "apparatus for preparation of salts"
+      },
+      {
+       "kod": "6.9.2",
+       "teks": "Describe the preparation of a soluble salt through activity.",
+       "bbm": "chart preparation of salts"
+      },
+      {
+       "kod": "6.9.3",
+       "teks": "Describe the preparation of an insoluble salt through activity.",
+       "bbm": "chart preparation of salts"
+      },
+      {
+       "kod": "6.9.4",
+       "teks": "Construct an ionic equation using the continuous variation method through experiment.",
+       "bbm": "apparatus for preparation of salts"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.10",
+     "teks": "Effect of heat on salts",
+     "sp": [
+      {
+       "kod": "6.10.1",
+       "teks": "Describe briefly chemical tests to identify gases.",
+       "bbm": "info cards effect of heat"
+      },
+      {
+       "kod": "6.10.2",
+       "teks": "Investigate the effect of heat on salts through experiment.",
+       "bbm": "apparatus for effect of heat"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.11",
+     "teks": "Qualitative analysis",
+     "sp": [
+      {
+       "kod": "6.11.1",
+       "teks": "Identify the cation and anion present in a salt through experiment.",
+       "bbm": "apparatus for qualitative analysis"
+      },
+      {
+       "kod": "6.11.2",
+       "teks": "Describe the confirmatory tests to identify cations and anions.",
+       "bbm": "info cards qualitative analysis"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on acids, bases and salts.",
+      "Understand and explain acids, bases and salts.",
+      "Apply knowledge on acids, bases and salts to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on acids, bases and salts in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on acids, bases and salts in context of problem solving and decision-making to carry out a task.",
+      "Invent by applying knowledge and skills about acids, bases and salts in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "RATE OF REACTION",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Determining rate of reaction",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Classify fast and slow reactions that occur in daily life.",
+       "bbm": "chart determining rate"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Explain the meaning of the rate of reaction.",
+       "bbm": "chart determining rate"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Identify changes which can be observed and measured during chemical reactions through activity.",
+       "bbm": "info cards determining rate"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Determine the (i) average rate of reaction and (ii) instantaneous rate of reaction.",
+       "bbm": "worksheet determining rate"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Solve numerical problems based on the average and instantaneous rate of reaction.",
+       "bbm": "worksheet determining rate"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about rate of reaction.",
+      "Understand and explain rate of reaction.",
+      "Apply knowledge on the rate of reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on the rate of reaction in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on rate of reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on rate of reaction in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Factors that affect the rate of reaction",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Investigate factors affecting the rate of reactions through experiment, based on: (i) size of reactants (ii) concentration (iii) temperature (iv) presence of catalyst.",
+       "bbm": "apparatus for factors that affect"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about rate of reaction.",
+      "Understand and explain rate of reaction.",
+      "Apply knowledge on the rate of reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on the rate of reaction in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on rate of reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on rate of reaction in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Application of factors that affect the rate of reaction in daily life.",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Explain with examples the application of factors that affect the rate of reaction in daily life.",
+       "bbm": "chart application of factors"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about rate of reaction.",
+      "Understand and explain rate of reaction.",
+      "Apply knowledge on the rate of reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on the rate of reaction in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on rate of reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on rate of reaction in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Collision theory",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Describe the collision theory.",
+       "bbm": "chart collision theory"
+      },
+      {
+       "kod": "7.4.2",
+       "teks": "Explain activation energy using examples.",
+       "bbm": "chart collision theory"
+      },
+      {
+       "kod": "7.4.3",
+       "teks": "Interpret an energy profile diagram for exothermic and endothermic reactions.",
+       "bbm": "chart collision theory"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about rate of reaction.",
+      "Understand and explain rate of reaction.",
+      "Apply knowledge on the rate of reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on the rate of reaction in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on rate of reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on rate of reaction in the context of problem solving and decision-making or when carrying out an activity/ task in new situations in a creatively and innovatively; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "MANUFACTURED SUBSTANCES IN INDUSTRY",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Alloy and its importance",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Describe briefly alloy with examples.",
+       "bbm": "chart alloy and its"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Compare the properties of an alloy with its pure metal through experiment.",
+       "bbm": "apparatus for alloy and its"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Justify the usage of alloys based on their composition and properties.",
+       "bbm": "discussion cards alloy and its"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about manufactured substances in industry.",
+      "Understand and explain about manufactured substances in industry.",
+      "Apply knowledge on manufactured substances in industry to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on manufactured substances in industry in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on manufactured substances in industry in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on manufactured substances in industry in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Composition of glass and its uses",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Describe briefly with examples the type of glass, their composition, properties and uses.",
+       "bbm": "chart composition of glass"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about manufactured substances in industry.",
+      "Understand and explain about manufactured substances in industry.",
+      "Apply knowledge on manufactured substances in industry to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on manufactured substances in industry in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on manufactured substances in industry in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on manufactured substances in industry in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Composition of ceramics and its uses",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Describe briefly with examples of ceramics, their composition, properties and uses.",
+       "bbm": "chart composition of ceramics"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Explain the uses of ceramics in daily life.",
+       "bbm": "chart composition of ceramics"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about manufactured substances in industry.",
+      "Understand and explain about manufactured substances in industry.",
+      "Apply knowledge on manufactured substances in industry to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on manufactured substances in industry in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on manufactured substances in industry in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on manufactured substances in industry in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Composite materials and their importance",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "State the meaning and properties of composite materials.",
+       "bbm": "info cards composite materials"
+      },
+      {
+       "kod": "8.4.2",
+       "teks": "Describe with examples the uses of composite materials.",
+       "bbm": "chart composite materials"
+      },
+      {
+       "kod": "8.4.3",
+       "teks": "Compare and contrast the properties of a composite material with its constituent materials.",
+       "bbm": "comparison table composite materials"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about manufactured substances in industry.",
+      "Understand and explain about manufactured substances in industry.",
+      "Apply knowledge on manufactured substances in industry to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on manufactured substances in industry in the context of problem solving the natural occurrences or phenomena.",
+      "Evaluate knowledge on manufactured substances in industry in the context of problem solving and decision-making to carry out a task.",
+      "Invent by applying the knowledge on manufactured substances in industry in the context of problem solving and decision-making or when carrying out an activity/ task in new situations creatively and innovatively; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  }
+ ]
+}

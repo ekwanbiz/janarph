@@ -1,0 +1,508 @@
+{
+ "subjek": "SEJARAH",
+ "label": "TAHUN",
+ "tahun": 6,
+ "sumber": "Tahun 6 - Sejarah - SK.pdf",
+ "rujukan": "Buku teks Sejarah Tahun 6",
+ "nilai": "Cinta akan negara",
+ "bidang": [
+  {
+   "kod": "10.0",
+   "tajuk": "NEGARA MALAYSIA",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Pembentukan Malaysia",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menyatakan idea pembentukan dan sebab-sebab Pembentukan Malaysia.",
+       "bbm": "garis masa pembentukan Malaysia"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Menerangkan langkah-langkah ke arah Pembentukan Malaysia.",
+       "bbm": "garis masa pembentukan Malaysia"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menjelaskan tokoh-tokoh dan negeri-negeri yang terlibat dalam Pembentukan Malaysia.",
+       "bbm": "gambar tokoh sejarah"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Menghuraikan cabaran ke arah Pembentukan Malaysia.",
+       "bbm": "garis masa pembentukan Malaysia"
+      },
+      {
+       "kod": "K10.1.5",
+       "teks": "Menyatakan kepentingan permuafakatan dalam Pembentukan Malaysia.",
+       "bbm": "garis masa pembentukan Malaysia"
+      },
+      {
+       "kod": "K10.1.6",
+       "teks": "Menjelaskan kepentingan menghargai jasa dan kebijaksanaan pemimpin.",
+       "bbm": "gambar tokoh pemimpin"
+      },
+      {
+       "kod": "K10.1.7",
+       "teks": "Menghuraikan kepentingan mengekalkan kemakmuran dan perpaduan di Malaysia.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Memerihalkan Pembentukan Malaysia.",
+      "Menerangkan Pembentukan Malaysia.",
+      "Menjelaskan Pembentukan Malaysia dengan contoh.",
+      "Menganalisis Pembentukan Malaysia.",
+      "Menilai kepentingan Pembentukan Malaysia.",
+      "Menjana idea ke arah pengukuhan negara."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Negeri-negeri di Malaysia",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Mengenali nama negeri-negeri di Malaysia.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Menamakan ketua negeri bagi negeri-negeri di Malaysia.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Menyenaraikan ibu negeri dan bandar diraja.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "10.2.4",
+       "teks": "Menjelaskan bendera, lagu dan jata sebagai lambang negeri.",
+       "bbm": "bendera Malaysia"
+      },
+      {
+       "kod": "K10.2.5",
+       "teks": "Menyatakan kepentingan taat setia dan menghormati ketua negeri.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "K10.2.6",
+       "teks": "Menjelaskan kepentingan menghormati lambang negeri.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "K10.2.7",
+       "teks": "Menjelaskan rasa bangga terhadap warisan negeri-negeri di Malaysia.",
+       "bbm": "peta Malaysia"
+      }
+     ],
+     "tp": [
+      "Memerihalkan negeri-negeri di Malaysia.",
+      "Menerangkan negeri-negeri di Malaysia.",
+      "Menjelaskan negeri-negeri di Malaysia dengan contoh.",
+      "Menganalisis keunikan negeri-negeri di Malaysia.",
+      "Menilai kemakmuran negeri-negeri di Malaysia.",
+      "Menjana idea untuk mengukuhkan kerjasama antara negeri-negeri di Malaysia."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Rukun Negara",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Menyatakan sebab-sebab pengenalan Rukun Negara.",
+       "bbm": "poster Rukun Negara"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Menerangkan matlamat dan prinsip Rukun Negara.",
+       "bbm": "poster Rukun Negara"
+      },
+      {
+       "kod": "10.3.3",
+       "teks": "Menjelaskan peranan Rukun Negara dalam kehidupan seharian.",
+       "bbm": "poster Rukun Negara"
+      },
+      {
+       "kod": "K10.3.4",
+       "teks": "Menyatakan kepentingan menghayati matlamat dan prinsip Rukun Negara.",
+       "bbm": "poster Rukun Negara"
+      },
+      {
+       "kod": "K10.3.5",
+       "teks": "Menerangkan kepentingan mengamalkan matlamat dan prinsip Rukun Negara dalam kehidupan.",
+       "bbm": "poster Rukun Negara"
+      },
+      {
+       "kod": "K10.3.6",
+       "teks": "Menghuraikan kepentingan Rukun Negara dalam membentuk jati diri rakyat Malaysia.",
+       "bbm": "poster Rukun Negara"
+      }
+     ],
+     "tp": [
+      "Memerihalkan tentang Rukun Negara.",
+      "Menerangkan tentang Rukun Negara.",
+      "Menjelaskan Rukun Negara dengan contoh.",
+      "Menganalisis matlamat dan prinsip Rukun Negara.",
+      "Menilai kepentingan matlamat dan prinsip Rukun Negara.",
+      "Menjana idea untuk mengekalkan perpaduan melalui Rukun Negara."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "KITA RAKYAT MALAYSIA",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Kaum di Malaysia",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Menyatakan kepelbagaian kaum di Malaysia.",
+       "bbm": "gambar pakaian tradisional"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Menyatakan petempatan serta kegiatan ekonomi masyarakat Malaysia dahulu dan kini.",
+       "bbm": "carta kemajuan ekonomi"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Menyenaraikan alat muzik dan tarian tradisional masyarakat di Malaysia.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "11.1.4",
+       "teks": "Menyenaraikan jenis permainan tradisional masyarakat di Malaysia.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "11.1.5",
+       "teks": "Menghuraikan cerita rakyat berunsur tempatan dalam masyarakat di Malaysia.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "K11.1.6",
+       "teks": "Menyatakan kepentingan bertoleransi antara kaum sebagai asas perpaduan.",
+       "bbm": "gambar pakaian tradisional"
+      },
+      {
+       "kod": "K11.1.7",
+       "teks": "Menerangkan kepentingan menghargai keunikan budaya tempatan.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "K11.1.8",
+       "teks": "Menghuraikan kepentingan perkongsian maklumat tentang kepelbagaian kaum di Malaysia.",
+       "bbm": "gambar pakaian tradisional"
+      }
+     ],
+     "tp": [
+      "Memerihalkan kaum di Malaysia.",
+      "Menerangkan kaum di Malaysia.",
+      "Menjelaskan kaum di Malaysia dengan contoh.",
+      "Mencirikan kepelbagaian kaum di Malaysia.",
+      "Menilai kepentingan keunikan kepelbagaian kaum di Malaysia.",
+      "Menjana idea mengeratkan perpaduan antara kaum di Malaysia."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Agama dan kepercayaan di Malaysia",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Menyatakan pelbagai agama dan kepercayaan masyarakat di Malaysia.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Menyatakan kedudukan agama Islam sebagai agama Persekutuan.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "11.2.3",
+       "teks": "Menyatakan kedudukan agama lain dalam perlembagaan.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "11.2.4",
+       "teks": "Menyenaraikan nama rumah-rumah ibadat di Malaysia.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "K11.2.5",
+       "teks": "Menyatakan kepentingan memahami adab ketika berada di rumah ibadat.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "K11.2.6",
+       "teks": "Menghubungkait kepentingan amalan agama dan kepercayaan dalam kehidupan.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "K11.2.7",
+       "teks": "Menghuraikan kepentingan menghormati kepelbagaian agama dan kepercayaan bagi mewujudkan perpaduan.",
+       "bbm": "gambar rumah ibadat"
+      }
+     ],
+     "tp": [
+      "Memerihal agama dan kepercayaan di Malaysia.",
+      "Menerangkan agama dan kepercayaan di Malaysia.",
+      "Menjelaskan agama dan kepercayaan di Malaysia dengan contoh.",
+      "Menganalisis kepelbagaian agama dan kepercayaan di Malaysia.",
+      "Menilai kepentingan keunikan kepelbagaian agama dan kepercayaan di Malaysia.",
+      "Menjana idea kepentingan mengamalkan agama dan kepercayaan ke arah keharmonian di Malaysia."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Perayaan masyarakat di Malaysia",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Menyatakan perayaan utama masyarakat di Malaysia.",
+       "bbm": "gambar perayaan"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Menerangkan tujuan sambutan perayaan di Malaysia.",
+       "bbm": "gambar perayaan"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Menjelaskan cara sambutan perayaan dahulu dan kini.",
+       "bbm": "gambar perayaan"
+      },
+      {
+       "kod": "K11.3.4",
+       "teks": "Menyatakan kepentingan sambutan perayaan dalam keluarga.",
+       "bbm": "gambar perayaan"
+      },
+      {
+       "kod": "K11.3.5",
+       "teks": "Menjelaskan kepentingan menghormati kepelbagaian sambutan dan adab perayaan.",
+       "bbm": "gambar perayaan"
+      },
+      {
+       "kod": "K11.3.6",
+       "teks": "Menghuraikan kepentingan warisan perayaan masyarakat di Malaysia.",
+       "bbm": "gambar perayaan"
+      }
+     ],
+     "tp": [
+      "Memerihalkan perayaan masyarakat di Malaysia.",
+      "Menerangkan perayaan masyarakat di Malaysia.",
+      "Menjelaskan perayaan masyarakat di Malaysia dengan contoh.",
+      "Menganalisis perayaan masyarakat di Malaysia.",
+      "Menilai keunikan perayaan masyarakat di Malaysia.",
+      "Menjana idea mengeratkan perpaduan melalui kepelbagaian perayaan masyarakat di Malaysia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "PENCAPAIAN DAN KEBANGGAAN NEGARA",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Pemimpin negara di Malaysia",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Menyenaraikan nama-nama dan biodata ringkas Perdana Menteri Malaysia mengikut urutan.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Menerangkan bidang tugas Perdana Menteri.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Menjelaskan pencapaian negara di bawah kepimpinan Perdana Menteri.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "K12.1.4",
+       "teks": "Menyatakan kepentingan pemimpin yang memiliki ciri-ciri kepimpinan yang berwibawa.",
+       "bbm": "gambar tokoh pemimpin"
+      },
+      {
+       "kod": "K12.1.5",
+       "teks": "Menyatakan penghargaan terhadap pemimpin negara.",
+       "bbm": "gambar tokoh pemimpin"
+      },
+      {
+       "kod": "K12.1.6",
+       "teks": "Menghuraikan kepentingan memberi sokongan kepada kepemimpinan negara.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pemimpin negara di Malaysia.",
+      "Menerangkan pemimpin negara di Malaysia.",
+      "Menjelaskan pemimpin negara di Malaysia dengan contoh.",
+      "Menganalisis sumbangan pemimpin negara di Malaysia.",
+      "Menilai gaya kepemimpinan pemimpin negara di Malaysia.",
+      "Menjana idea melahirkan pemimpin negara pada masa hadapan."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Kemajuan ekonomi di Malaysia",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Menyatakan perkembangan awal ekonomi di Malaysia mengikut sektor.",
+       "bbm": "carta kemajuan ekonomi"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Menyenaraikan kegiatan ekonomi yang menyumbang kepada kemajuan negara.",
+       "bbm": "carta kemajuan ekonomi"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Menjelaskan pencapaian ekonomi negara.",
+       "bbm": "carta kemajuan ekonomi"
+      },
+      {
+       "kod": "K12.2.4",
+       "teks": "Menyatakan kepentingan kemajuan ekonomi bagi mengekalkan kemakmuran negara.",
+       "bbm": "carta kemajuan ekonomi"
+      },
+      {
+       "kod": "K12.2.5",
+       "teks": "Menerangkan kepentingan menyokong usaha meningkatkan ekonomi negara.",
+       "bbm": "carta kemajuan ekonomi"
+      },
+      {
+       "kod": "K12.2.6",
+       "teks": "Menjelaskan kepentingan rasa bangga terhadap barangan buatan Malaysia.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Memerihalkan kemajuan ekonomi di Malaysia.",
+      "Menerangkan kemajuan ekonomi di Malaysia.",
+      "Menjelaskan kemajuan ekonomi di Malaysia dengan contoh.",
+      "Menganalisis sumbangan kemajuan ekonomi di Malaysia.",
+      "Menilai kemajuan ekonomi di Malaysia.",
+      "Menjana idea meningkatkan ekonomi negara ke arah pembangunan berterusan."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Sukan kebanggaan Malaysia",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Menyatakan pencapaian Malaysia dalam bidang sukan di peringkat kebangsaan dan antarabangsa.",
+       "bbm": "keratan akhbar sukan"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Menerangkan peranan sukan sebagai alat perpaduan.",
+       "bbm": "keratan akhbar sukan"
+      },
+      {
+       "kod": "12.3.3",
+       "teks": "Menjelaskan peranan Malaysia dalam penganjuran sukan antarabangsa.",
+       "bbm": "keratan akhbar sukan"
+      },
+      {
+       "kod": "12.3.4",
+       "teks": "Menghubungkait tokoh-tokoh sukan negara terdahulu yang memberi inspirasi kepada sukan masa kini.",
+       "bbm": "gambar tokoh sejarah"
+      },
+      {
+       "kod": "K12.3.5",
+       "teks": "Menyatakan kepentingan pelibatan pelbagai kaum mengharumkan nama negara dalam bidang sukan.",
+       "bbm": "keratan akhbar sukan"
+      },
+      {
+       "kod": "K12.3.6",
+       "teks": "Menjelaskan kepentingan sukan kepada pembangunan negara.",
+       "bbm": "keratan akhbar sukan"
+      },
+      {
+       "kod": "K12.3.7",
+       "teks": "Menghuraikan kepentingan nilai sahsiah dan etika dalam mempamerkan semangat kesukanan.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pencapaian sukan yang membanggakan Malaysia.",
+      "Menerangkan pencapaian sukan yang membanggakan Malaysia.",
+      "Menjelaskan pencapaian sukan yang membanggakan dengan contoh.",
+      "Memperincikan sumbangan pencapaian sukan yang membanggakan Malaysia.",
+      "Menilai kepentingan sukan yang menjadi kebanggaan di Malaysia.",
+      "Mencadangkan idea meningkatkan kemajuan sukan yang berterusan di Malaysia."
+     ]
+    },
+    {
+     "kod": "12.4",
+     "teks": "Malaysia dan dunia",
+     "sp": [
+      {
+       "kod": "12.4.1",
+       "teks": "Menyenaraikan pertubuhan serantau dan antarabangsa yang dianggotai oleh Malaysia.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "12.4.2",
+       "teks": "Menerangkan pelibatan Malaysia dalam Persatuan Negara-negara Asia Tenggara (ASEAN).",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "12.4.3",
+       "teks": "Menerangkan pelibatan Malaysia dalam Komanwel.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "12.4.4",
+       "teks": "Menjelaskan pelibatan Malaysia dalam Persidangan Negara-Negara Islam (OIC).",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "12.4.5",
+       "teks": "Menghuraikan pelibatan Malaysia dalam Pertubuhan Bangsa-Bangsa Bersatu (PBB).",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "K12.4.6",
+       "teks": "Menyatakan kepentingan menjalinkan hubungan baik dengan negara luar.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "K12.4.7",
+       "teks": "Menjelaskan kepentingan sumbangan Malaysia untuk keamanan dunia.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "K12.4.8",
+       "teks": "Menghuraikan kepentingan mengekalkan pengiktirafan negara luar terhadap Malaysia.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Memerihalkan hubungan Malaysia dan dunia.",
+      "Menerangkan hubungan Malaysia dan dunia.",
+      "Menjelaskan hubungan Malaysia dan dunia dengan contoh.",
+      "Menganalisis sumbangan Malaysia di peringkat antarabangsa.",
+      "Menilai kepentingan hubungan Malaysia dan dunia.",
+      "Mencadangkan idea mengukuhkan hubungan Malaysia dan dunia."
+     ]
+    }
+   ]
+  }
+ ]
+}

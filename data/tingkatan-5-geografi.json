@@ -1,0 +1,358 @@
+{
+ "subjek": "GEOGRAFI",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Geografi - SMK.pdf",
+ "rujukan": "Buku teks Geografi Tingkatan 5",
+ "nilai": "Mencintai alam sekitar",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN GEOGRAFI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Graf Bar Berganda, Graf Garisan Berganda dan Carta Pai",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti graf bar berganda, graf garisan berganda dan carta pai.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menghuraikan kegunaan graf bar berganda, graf garisan berganda dan carta pai.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menghasilkan graf bar berganda, graf garisan berganda dan carta pai.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menganalisis graf bar berganda, graf garisan berganda dan carta pai.",
+       "bbm": "kertas graf"
+      }
+     ],
+     "tp": [
+      "Menyatakan graf bar berganda, graf garisan berganda dan carta pai.",
+      "Menjelaskan kegunaan graf bar berganda, graf garisan berganda dan carta pai.",
+      "Membina graf bar berganda, graf garisan berganda dan carta pai.",
+      "Mentafsir graf bar berganda, graf garisan berganda dan carta pai.",
+      "Membuat justifikasi pemilihan graf bar berganda, graf garisan berganda dan carta pai yang sesuai untuk dibina berdasarkan maklumat yang diberi.",
+      "Merumuskan graf bar berganda, graf garisan berganda dan carta pai yang dibina."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Foto",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mengenal pasti foto aras bumi, foto udara dan foto satelit.",
+       "bbm": "foto udara"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menghuraikan kepentingan foto.",
+       "bbm": "foto udara"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menganalisis maklumat pandang darat fizikal dan pandang darat budaya yang terdapat dalam foto.",
+       "bbm": "foto udara"
+      }
+     ],
+     "tp": [
+      "Menyatakan foto aras bumi, foto udara dan foto satelit.",
+      "Menjelaskan kepentingan foto.",
+      "Menggunakan foto untuk menyampaikan maklumat.",
+      "Mentafsir maklumat pandang darat fizikal dan pandang darat budaya yang terdapat dalam foto.",
+      "Membuat justifikasi maklumat pandang darat fizikal dan pandang darat budaya yang terdapat dalam foto.",
+      "Merumuskan maklumat pandang darat fizikal dan pandang darat budaya yang terdapat dalam foto."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "GEOGRAFI FIZIKAL: CUACA, IKLIM, TUMBUH-TUMBUHAN SEMULA JADI DAN HIDUPAN LIAR",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Fenomena Cuaca dan Iklim",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menerangkan konsep cuaca dan iklim.",
+       "bbm": "peta zon iklim dunia"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menjelaskan unsur cuaca dan iklim.",
+       "bbm": "peta zon iklim dunia"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menjelaskan melalui contoh fenomena cuaca dan iklim di dunia.",
+       "bbm": "peta zon iklim dunia"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menghuraikan persediaan menghadapi fenomena cuaca dan iklim.",
+       "bbm": "peta zon iklim dunia"
+      }
+     ],
+     "tp": [
+      "Menyatakan unsur cuaca dan iklim.",
+      "Menerangkan unsur cuaca dan iklim.",
+      "Menghubung kait unsur cuaca dan iklim dengan fenomena cuaca dan iklim.",
+      "Menghuraikan fenomena cuaca dan iklim di sesuatu kawasan.",
+      "Menilai fenomena cuaca dan iklim di sesuatu kawasan.",
+      "Merancang persediaan menghadapi bencana akibat fenomena cuaca dan iklim di sesuatu kawasan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Cuaca dan Iklim serta Pengaruhnya",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menjelaskan zon iklim dunia.",
+       "bbm": "peta zon iklim dunia"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Membandingkan ciri iklim Khatulistiwa dengan ciri iklim Sejuk Sederhana Pantai Barat.",
+       "bbm": "gambar pinggir pantai"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menjelaskan melalui contoh pengaruh cuaca dan iklim terhadap kegiatan manusia di kawasan iklim Khatulistiwa dan iklim Sejuk Sederhana Pantai Barat.",
+       "bbm": "gambar pinggir pantai"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menjelaskan melalui contoh pengaruh kegiatan manusia terhadap cuaca dan iklim.",
+       "bbm": "peta zon iklim dunia"
+      }
+     ],
+     "tp": [
+      "Menyatakan zon iklim dunia.",
+      "Menerangkan ciri iklim Khatulistiwa atau ciri iklim Sejuk Sederhana Pantai Barat.",
+      "Menghubung kait pengaruh cuaca dan iklim terhadap kegiatan manusia.",
+      "Membandingkan pengaruh cuaca dan iklim terhadap kegiatan manusia di kawasan iklim Khatulistiwa dan iklim Sejuk Sederhana Pantai Barat.",
+      "Membahaskan pengaruh kegiatan manusia terhadap cuaca dan iklim.",
+      "Mencadangkan kegiatan manusia yang boleh mengurangkan kesan terhadap cuaca dan iklim."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Tumbuh-Tumbuhan Semula Jadi dan Hidupan Liar",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Mengenal pasti jenis dan taburan tumbuh-tumbuhan semula jadi di dunia.",
+       "bbm": "gambar flora dan fauna"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menerangkan jenis hidupan liar di zon iklim panas dan zon iklim sejuk.",
+       "bbm": "peta zon iklim dunia"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menghuraikan ciri tumbuh-tumbuhan semula jadi di Hutan Hujan Tropika dan Hutan Monsun Tropika.",
+       "bbm": "gambar flora dan fauna"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Merumuskan kepentingan tumbuh-tumbuhan semula jadi dan hidupan liar terhadap keseimbangan ekosistem.",
+       "bbm": "gambar flora dan fauna"
+      }
+     ],
+     "tp": [
+      "Menyatakan tumbuh - tumbuhan semula jadi dan hidupan liar di dunia.",
+      "Menjelaskan jenis hidupan liar di zon iklim panas dan zon iklim sejuk.",
+      "Menghubung kait jenis dan taburan tumbuh-tumbuhan semula jadi di dunia.",
+      "Membezakan ciri tumbuh-tumbuhan semula jadi di Hutan Hujan Tropika dan Hutan Monsun Tropika.",
+      "Membahaskan kepentingan tumbuh-tumbuhan semula jadi dan hidupan liar terhadap keseimbangan ekosistem.",
+      "Menjana idea mengekalkan tumbuh-tumbuhan semula jadi dan hidupan liar untuk keseimbangan ekosistem pada masa hadapan."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Pemeliharaan dan Pemuliharaan Tumbuh-Tumbuhan Semula Jadi dan Hidupan Liar",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menerangkan konsep pemeliharaan dan pemuliharaan.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menghuraikan kegiatan manusia yang menyebabkan kepupusan tumbuh-tumbuhan semula jadi dan hidupan liar.",
+       "bbm": "gambar flora dan fauna"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menghuraikan kepentingan pemeliharaan dan pemuliharaan tumbuh-tumbuhan semula jadi dan hidupan liar.",
+       "bbm": "gambar flora dan fauna"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Menjelaskan melalui contoh usaha pemeliharaan tumbuh-tumbuhan semula jadi dan hidupan liar di dunia.",
+       "bbm": "gambar flora dan fauna"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Menjelaskan melalui contoh usaha pemuliharaan tumbuh-tumbuhan semula jadi dan hidupan liar di dunia.",
+       "bbm": "gambar flora dan fauna"
+      }
+     ],
+     "tp": [
+      "Menyatakan kegiatan manusia yang menyebabkan kepupusan tumbuh-tumbuhan semula jadi dan hidupan liar.",
+      "Menerangkan kepentingan pemeliharaan dan pemuliharaan tumbuh-tumbuhan semula jadi dan hidupan liar.",
+      "Menghubung kait kegiatan manusia dengan kepentingan pemeliharaan dan pemuliharaan tumbuh-tumbuhan semula jadi dan hidupan liar.",
+      "Membanding beza usaha pemeliharaan dan pemuliharaan tumbuh-tumbuhan semula jadi dan hidupan liar di dunia.",
+      "Membahaskan usaha pemeliharaan dan pemuliharaan tumbuhan semula jadi dan hidupan liar di dunia.",
+      "Mencadangkan usaha pemeliharaan dan pemuliharaan tumbuhan semula jadi dan hidupan liar pada masa hadapan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "GEOGRAFI MANUSIA: SUMBER TENAGA DAN KEGIATAN EKONOMI",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Sumber Tenaga",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menerangkan sumber tenaga tidak boleh baharu dan sumber tenaga boleh baharu.",
+       "bbm": "carta sumber tenaga"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelaskan melalui contoh sumber tenaga tidak boleh baharu dan sumber tenaga boleh baharu di dunia.",
+       "bbm": "carta sumber tenaga"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menghuraikan kepentingan sumber tenaga.",
+       "bbm": "carta sumber tenaga"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh sumber tenaga.",
+      "Menjelaskan sumber tenaga tidak boleh baharu dan sumber tenaga boleh baharu.",
+      "Menghubung kait sumber tenaga tidak boleh baharu dan sumber tenaga boleh baharu dengan kepentingannya.",
+      "Menghuraikan dengan contoh sumber tenaga boleh baharu dan sumber tenaga tidak boleh baharu di dunia.",
+      "Membahaskan kepentingan sumber tenaga boleh baharu atau sumber tenaga tidak boleh baharu di sesebuah negara.",
+      "Mencadangkan sumber tenaga boleh baharu pada masa hadapan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kesan Penerokaan dan Pengurusan Sumber Tenaga",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menghuraikan kesan penerokaan sumber tenaga terhadap alam sekitar.",
+       "bbm": "carta sumber tenaga"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menghuraikan kepentingan pengurusan sumber tenaga terhadap alam sekitar.",
+       "bbm": "carta sumber tenaga"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membahaskan usaha pengurusan sumber tenaga di dunia.",
+       "bbm": "carta sumber tenaga"
+      }
+     ],
+     "tp": [
+      "Menyatakan kesan penerokaan sumber tenaga terhadap alam sekitar di dunia.",
+      "Menerangkan kesan penerokaan sumber tenaga terhadap alam sekitar di dunia.",
+      "Menghubung kait kesan penerokaan dan usaha pengurusan sumber tenaga.",
+      "Menjelaskan melalui contoh kepentingan pengurusan sumber tenaga terhadap alam sekitar di dunia.",
+      "Menilai usaha pengurusan sumber tenaga di dunia.",
+      "Mencadangkan idea pengurusan sumber tenaga di dunia."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Kegiatan Ekonomi Utama",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menjelaskan jenis kegiatan ekonomi utama.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menghuraikan faktor yang mempengaruhi kegiatan ekonomi.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menjelaskan melalui contoh kegiatan ekonomi utama di dunia.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menghuraikan kepentingan kegiatan ekonomi utama di dunia.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Membahaskan kepentingan kerjasama ekonomi antarabangsa.",
+       "bbm": "peta kegiatan ekonomi"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis kegiatan ekonomi utama.",
+      "Menerangkan jenis kegiatan ekonomi utama.",
+      "Menghubung kait kegiatan ekonomi dengan faktor yang mempengaruhinya.",
+      "Membezakan kepentingan kegiatan ekonomi di dunia.",
+      "Menilai kepentingan kerjasama ekonomi antarabangsa.",
+      "Mencadangkan kegiatan ekonomi yang berpotensi di kawasan setempat."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Kesan Kegiatan Ekonomi Terhadap Alam Sekitar",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Mengenal pasti kesan kegiatan ekonomi terhadap alam sekitar.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menghuraikan kesan kegiatan ekonomi terhadap alam sekitar.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Membahaskan usaha mengurangkan kesan kegiatan ekonomi terhadap alam sekitar.",
+       "bbm": "peta kegiatan ekonomi"
+      }
+     ],
+     "tp": [
+      "Menyatakan kesan kegiatan ekonomi terhadap alam sekitar.",
+      "Menerangkan kesan kegiatan ekonomi terhadap alam sekitar.",
+      "Menghubung kait kegiatan ekonomi dengan kesannya terhadap alam sekitar.",
+      "Menghuraikan usaha mengurangkan kesan kegiatan ekonomi terhadap alam sekitar.",
+      "Menilai usaha mengurangkan kesan kegiatan ekonomi terhadap alam sekitar.",
+      "Mencadangkan idea untuk mengurangkan kesan kegiatan ekonomi terhadap alam sekitar."
+     ]
+    }
+   ]
+  }
+ ]
+}

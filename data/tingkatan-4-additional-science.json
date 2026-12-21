@@ -1,0 +1,998 @@
+{
+ "subjek": "ADDITIONAL SCIENCE",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Additional Science - SMK.pdf",
+ "rujukan": "Textbook Additional Science Form 4",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "EVOLUTION AND TAXONOMY",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Evidence of Evolution",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Explain with examples the changes that occur in organisms based on time.",
+       "bbm": "chart evidence of evolution"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Explain the evolution process and its importance.",
+       "bbm": "chart evidence of evolution"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Examine examples of evidence that shows the process of evolution.",
+       "bbm": "demonstration kit evidence of evolution"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on safety measure in evolution and taxonomy.",
+      "Understand evolution and taxonomy and explain their understanding.",
+      "Apply the knowledge on evolution and taxonomy to accomplish simple task.",
+      "Analyse the knowledge and science skills on evolution and taxonomy in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on evolution and taxonomy in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on evolution and taxonomy in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Evolution Theory",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Explain the Evolution Theory presented by Lamarck and Darwin.",
+       "bbm": "multimedia presentation evolution theory"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Determine the distribution of endemic animals or plants in habitats on the map of the world.",
+       "bbm": "worksheet evolution theory"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Explain the diversity of organism which resulted from continental drift.",
+       "bbm": "chart evolution theory"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Explain the relationship between the mechanism of natural selection and the diversity of species.",
+       "bbm": "chart evolution theory"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Do reasoning about the situations related to the process of evolution.",
+       "bbm": "chart evolution theory"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on safety measure in evolution and taxonomy.",
+      "Understand evolution and taxonomy and explain their understanding.",
+      "Apply the knowledge on evolution and taxonomy to accomplish simple task.",
+      "Analyse the knowledge and science skills on evolution and taxonomy in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on evolution and taxonomy in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on evolution and taxonomy in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Classification of Organism",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Describe the history and classification of Linneaus Binomial.",
+       "bbm": "chart classification of organism"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Justify the importance of taxonomy in science.",
+       "bbm": "discussion cards classification of organism"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Communicate about careers related to taxonomy.",
+       "bbm": "multimedia presentation classification of organism"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on safety measure in evolution and taxonomy.",
+      "Understand evolution and taxonomy and explain their understanding.",
+      "Apply the knowledge on evolution and taxonomy to accomplish simple task.",
+      "Analyse the knowledge and science skills on evolution and taxonomy in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on evolution and taxonomy in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on evolution and taxonomy in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "DYNAMIC ECOSYSTEM",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Abiotic and biotic components and interactions in an ecosystem",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Explain with examples the meaning of habitat, population, community, ecosystem and niche.",
+       "bbm": "chart abiotic and biotic"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Identify abiotic and biotic components in an ecosystem.",
+       "bbm": "info cards abiotic and biotic"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Explain the interaction between biotic components in terms of nutrition.",
+       "bbm": "chart abiotic and biotic"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Carry out an experiment to study the competition between plants.",
+       "bbm": "apparatus for abiotic and biotic"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Carry out an experiment to study the effects of pH on the growth of seedlings.",
+       "bbm": "apparatus for abiotic and biotic"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on safety measure in dynamic ecosystem.",
+      "Understand dynamic ecosystem and explain their understanding.",
+      "Apply the knowledge on dynamic ecosystem to accomplish simple task.",
+      "Analyse the knowledge and science skills on dynamic ecosystem in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on dynamic ecosystem in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on dynamic ecosystem in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Colonisation and succession processes in plants",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Explain with examples the process of colonisation and succession.",
+       "bbm": "chart colonisation and succession"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Explain the characteristics of adaptation in pioneer and successor species.",
+       "bbm": "chart colonisation and succession"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Explain the changes of habitat in every stages caused by successor species until climax community.",
+       "bbm": "chart colonisation and succession"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on safety measure in dynamic ecosystem.",
+      "Understand dynamic ecosystem and explain their understanding.",
+      "Apply the knowledge on dynamic ecosystem to accomplish simple task.",
+      "Analyse the knowledge and science skills on dynamic ecosystem in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on dynamic ecosystem in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on dynamic ecosystem in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Population Ecology",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Identify the suitable sampling technique to study the size of population of an organism.",
+       "bbm": "info cards population ecology"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Estimate the size of population of organism in a habitat.",
+       "bbm": "chart population ecology"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Determine the distribution of organism based on density, frequency and percentage coverage of species.",
+       "bbm": "worksheet population ecology"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on safety measure in dynamic ecosystem.",
+      "Understand dynamic ecosystem and explain their understanding.",
+      "Apply the knowledge on dynamic ecosystem to accomplish simple task.",
+      "Analyse the knowledge and science skills on dynamic ecosystem in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on dynamic ecosystem in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on dynamic ecosystem in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Threats to Ecosystems",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Describe how human activities threatened the ecosystem.",
+       "bbm": "chart threats to ecosystems"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Communicate about the steps to prevent and control pollution as well as the degradation of ecosystem’s quality.",
+       "bbm": "multimedia presentation threats to ecosystems"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on safety measure in dynamic ecosystem.",
+      "Understand dynamic ecosystem and explain their understanding.",
+      "Apply the knowledge on dynamic ecosystem to accomplish simple task.",
+      "Analyse the knowledge and science skills on dynamic ecosystem in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on dynamic ecosystem in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on dynamic ecosystem in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PERIODIC TABLE OF ELEMENTS",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "History of Periodic Table of Elements",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Describe the historical development of the Periodic Table of Elements.",
+       "bbm": "chart history of periodic"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on periodic table of elements.",
+      "Understand periodic table of elements and explain their understanding.",
+      "Apply the knowledge on periodic table of elements to accomplish simple task.",
+      "Analyse the knowledge and science skills on periodic table of elements in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on periodic table of elements in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on periodic table of elements in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Group 1",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "List the elements in Group 1.",
+       "bbm": "info cards group 1"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Explain the physical properties and chemical properties of elements in group 1 that is lithium, sodium and potassium.",
+       "bbm": "chart group 1"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Arrange in order the reactivity of lithium, sodium and potassium.",
+       "bbm": "chart group 1"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Predict the physical properties and chemical properties of other elements in Group 1.",
+       "bbm": "chart group 1"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Communicate about the uses of Group 1 elements in daily life.",
+       "bbm": "multimedia presentation group 1"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on periodic table of elements.",
+      "Understand periodic table of elements and explain their understanding.",
+      "Apply the knowledge on periodic table of elements to accomplish simple task.",
+      "Analyse the knowledge and science skills on periodic table of elements in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on periodic table of elements in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on periodic table of elements in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Group 17",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Identify the elements in Group 17.",
+       "bbm": "info cards group 17"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Explain the physical properties and chemical properties of elements in Group 17 that is chlorine, bromine and iodine.",
+       "bbm": "chart group 17"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Arrange in order the reactivity of chlorine, bromine and iodine.",
+       "bbm": "chart group 17"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Predict the chemical properties and physical properties of other elements in Group 17.",
+       "bbm": "chart group 17"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Communicate about the uses of Group 17 elements in daily life.",
+       "bbm": "multimedia presentation group 17"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on periodic table of elements.",
+      "Understand periodic table of elements and explain their understanding.",
+      "Apply the knowledge on periodic table of elements to accomplish simple task.",
+      "Analyse the knowledge and science skills on periodic table of elements in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on periodic table of elements in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on periodic table of elements in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Group 18",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Identify the elements of Group 18.",
+       "bbm": "info cards group 18"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Explain the physical properties of elements in Group 18.",
+       "bbm": "chart group 18"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Explain the trends of physical properties of elements in Group 18.",
+       "bbm": "chart group 18"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Explain the inert chemical properties of elements in Group 18 and relate to their electrons arrangement.",
+       "bbm": "chart group 18"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Communicate the uses of Group 18 elements in daily life.",
+       "bbm": "multimedia presentation group 18"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on periodic table of elements.",
+      "Understand periodic table of elements and explain their understanding.",
+      "Apply the knowledge on periodic table of elements to accomplish simple task.",
+      "Analyse the knowledge and science skills on periodic table of elements in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on periodic table of elements in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on periodic table of elements in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Period 3",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "List elements of Period 3 that are metals, semi-metals and non-metals.",
+       "bbm": "info cards period 3"
+      },
+      {
+       "kod": "3.5.2",
+       "teks": "Explain the physical properties in Period 3 from sodium to argon.",
+       "bbm": "chart period 3"
+      },
+      {
+       "kod": "3.5.3",
+       "teks": "Explain with examples base oxide, amphoteric oxide and acid oxide.",
+       "bbm": "chart period 3"
+      },
+      {
+       "kod": "3.5.4",
+       "teks": "Communicate about the uses of semi-metals in daily life.",
+       "bbm": "multimedia presentation period 3"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on periodic table of elements.",
+      "Understand periodic table of elements and explain their understanding.",
+      "Apply the knowledge on periodic table of elements to accomplish simple task.",
+      "Analyse the knowledge and science skills on periodic table of elements in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on periodic table of elements in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on periodic table of elements in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.6",
+     "teks": "Transition Elements",
+     "sp": [
+      {
+       "kod": "3.6.1",
+       "teks": "Identify the transition elements in the Periodic Table.",
+       "bbm": "info cards transition elements"
+      },
+      {
+       "kod": "3.6.2",
+       "teks": "Explain the special characteristics of transition elements besides its metallic characteristics.",
+       "bbm": "chart transition elements"
+      },
+      {
+       "kod": "3.6.3",
+       "teks": "Relate physical properties of transition elements with their uses in daily life.",
+       "bbm": "chart transition elements"
+      },
+      {
+       "kod": "3.6.4",
+       "teks": "Innovate existing devices by using transition elements.",
+       "bbm": "chart transition elements"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on periodic table of elements.",
+      "Understand periodic table of elements and explain their understanding.",
+      "Apply the knowledge on periodic table of elements to accomplish simple task.",
+      "Analyse the knowledge and science skills on periodic table of elements in the context of problem solving about event or natural phenomena.",
+      "Evaluate the knowledge on periodic table of elements in the context of problem solving and decision making to carry out a task.",
+      "Create by using the knowledge and science skills on periodic table of elements in the context of problem solving and decision making with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "STOICHIOMETRY",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Relative Atomic Mass, Relative Molecular Mass and Relative Formula Mass.",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Describe relative atomic mass.",
+       "bbm": "chart relative atomic mass"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Calculate relative molecular mass and relative formula mass.",
+       "bbm": "worksheet relative atomic mass"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Solve numerical problem regarding relative molecular mass and relative formula mass.",
+       "bbm": "worksheet relative atomic mass"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of stoichiometry.",
+      "Understand stoichiometry and able to explain its understanding.",
+      "Apply knowledge of stoichiometry and able to carry out a simpel task.",
+      "Analyse knowledge of stoichiometry in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of stoichiometry in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of stoichiometry in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Concept of Mole",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Explain concept of mole.",
+       "bbm": "chart concept of mole"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Relate the number of moles of atom with the mass of substance and the relative atomic mass/relative molecular mass.",
+       "bbm": "chart concept of mole"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Relate the number of moles of molecule with molecular mass and relative molecular mass.",
+       "bbm": "chart concept of mole"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Explain the meaning of Avogadro constant (NA).",
+       "bbm": "chart concept of mole"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Relate Avogadro constant (NA) with number of particles and number of moles.",
+       "bbm": "chart concept of mole"
+      },
+      {
+       "kod": "4.2.6",
+       "teks": "Solve numerical problems that involve the number of moles.",
+       "bbm": "worksheet concept of mole"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of stoichiometry.",
+      "Understand stoichiometry and able to explain its understanding.",
+      "Apply knowledge of stoichiometry and able to carry out a simpel task.",
+      "Analyse knowledge of stoichiometry in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of stoichiometry in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of stoichiometry in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Chemical Formula",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Explain by drawing how the positive ion and negative ion are formed.",
+       "bbm": "labelled diagram chemical formula"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Write the chemical formula of compounds.",
+       "bbm": "chart chemical formula"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Carry out an experiment to obtain the chemical formula of compounds and the equation of reactions.",
+       "bbm": "apparatus for chemical formula"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of stoichiometry.",
+      "Understand stoichiometry and able to explain its understanding.",
+      "Apply knowledge of stoichiometry and able to carry out a simpel task.",
+      "Analyse knowledge of stoichiometry in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of stoichiometry in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of stoichiometry in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Concept of Mole in Chemical Equations",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Write balanced chemical equations for chemical reactions.",
+       "bbm": "chart concept of mole"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Solve problems about the concept of mole based on the chemical equations for chemical reactions.",
+       "bbm": "worksheet concept of mole"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of stoichiometry.",
+      "Understand stoichiometry and able to explain its understanding.",
+      "Apply knowledge of stoichiometry and able to carry out a simpel task.",
+      "Analyse knowledge of stoichiometry in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of stoichiometry in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of stoichiometry in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Standard Solution",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Determine the concentration of solution using the number of moles concept.",
+       "bbm": "worksheet standard solution"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Calculate the concentration of solution using the dilution method.",
+       "bbm": "worksheet standard solution"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of stoichiometry.",
+      "Understand stoichiometry and able to explain its understanding.",
+      "Apply knowledge of stoichiometry and able to carry out a simpel task.",
+      "Analyse knowledge of stoichiometry in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of stoichiometry in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of stoichiometry in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "CHEMICAL BOND",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Stability of Element",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Draw and explain the duplet and octet electron arrangements of noble gases.",
+       "bbm": "labelled diagram stability of element"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Explain the properties of noble gases.",
+       "bbm": "chart stability of element"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Relate the stability of noble gases with its electron arrangements.",
+       "bbm": "chart stability of element"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Explain with examples how others elements achieve stable electron arrangements.",
+       "bbm": "chart stability of element"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills about chemical bond.",
+      "Understand chemical bond and able to explain its understanding.",
+      "Apply knowledge of chemical bond and able to carry out a simple task.",
+      "Analyse knowledge of chemical bond in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of chemical bond in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of chemical bond in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Ionic Bond",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Explain the formation of positive ion and negatif ion by drawing electron arrangements.",
+       "bbm": "labelled diagram ionic bond"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Describe the formation of ionic bonds in the ionic compounds.",
+       "bbm": "chart ionic bond"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Conclude the physical properties of ionic compounds.",
+       "bbm": "chart ionic bond"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Explain with examples ionic compounds in daily life.",
+       "bbm": "chart ionic bond"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills about chemical bond.",
+      "Understand chemical bond and able to explain its understanding.",
+      "Apply knowledge of chemical bond and able to carry out a simple task.",
+      "Analyse knowledge of chemical bond in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of chemical bond in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of chemical bond in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Covalent Bond",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Explain the formation of single covalent bonds and double covalent bonds.",
+       "bbm": "chart covalent bond"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Draw the electron arrangements of covalent bonds.",
+       "bbm": "labelled diagram covalent bond"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Conclude the physical properties of covalent compounds.",
+       "bbm": "chart covalent bond"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Explain with examples covalent compounds in daily life.",
+       "bbm": "chart covalent bond"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills about chemical bond.",
+      "Understand chemical bond and able to explain its understanding.",
+      "Apply knowledge of chemical bond and able to carry out a simple task.",
+      "Analyse knowledge of chemical bond in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of chemical bond in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of chemical bond in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "ENERGY AND CHEMICAL CHANGES",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Production of Electrical Energy from Chemical Reaction",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Describe the process of oxidation and reduction.",
+       "bbm": "chart production of electrical"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Build and describe the operation of simple voltaic cell.",
+       "bbm": "project materials production of electrical"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Identify the reaction of oxidation and reduction at electrodes.",
+       "bbm": "info cards production of electrical"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of energy and chemical changes.",
+      "Understand energy and chemical changes and able to explain its understanding.",
+      "Apply knowledge of energy and chemical changes and able to carry out a simpel task.",
+      "Analyse knowledge of energy and chemical changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of energy and chemical changes in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of energy and chemical changes in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Redox Reactions",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Explain the redox reactions in term of gaining and losing electrons.",
+       "bbm": "chart redox reactions"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Describe the uses of redox reaction in daily life.",
+       "bbm": "chart redox reactions"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Create an energy source by using redox reaction to produce energy.",
+       "bbm": "project materials redox reactions"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of energy and chemical changes.",
+      "Understand energy and chemical changes and able to explain its understanding.",
+      "Apply knowledge of energy and chemical changes and able to carry out a simpel task.",
+      "Analyse knowledge of energy and chemical changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of energy and chemical changes in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of energy and chemical changes in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "FORCE AND MOTION",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Scalar and Vector Quantities",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Explain with examples scalar and vector quantities.",
+       "bbm": "chart scalar and vector"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Describe resultant vectors and resolving vectors.",
+       "bbm": "chart scalar and vector"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Solve problems involving resultant vectors and resolving vectors.",
+       "bbm": "worksheet scalar and vector"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of force and motion.",
+      "Understand force and motion and able to explain its understanding.",
+      "Apply knowledge of force and motion and able to carry out a simpel task.",
+      "Analyse knowledge of force and motion changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of force and motion in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of force and motion in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Force",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Carry out an experiment to formulate the equation F = ma.",
+       "bbm": "apparatus for force"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Describe the equilibrium of forces.",
+       "bbm": "chart force"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Solve problems involving resultant force in daily life.",
+       "bbm": "worksheet force"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of force and motion.",
+      "Understand force and motion and able to explain its understanding.",
+      "Apply knowledge of force and motion and able to carry out a simpel task.",
+      "Analyse knowledge of force and motion changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of force and motion in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of force and motion in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Momentum",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Explain momentum (p) as the product of mass (m) and velocity (v), p = mv.",
+       "bbm": "chart momentum"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Communicate the Principle of Conservation of Momentum in one dimension for collisions and explosions.",
+       "bbm": "multimedia presentation momentum"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of force and motion.",
+      "Understand force and motion and able to explain its understanding.",
+      "Apply knowledge of force and motion and able to carry out a simpel task.",
+      "Analyse knowledge of force and motion changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of force and motion in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of force and motion in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Impulse",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Explain impulsive force and some example of situations involving impulsive force.",
+       "bbm": "chart impulse"
+      },
+      {
+       "kod": "7.4.2",
+       "teks": "Describe impulse as a change in momentum, that is: Ft = mv − mu.",
+       "bbm": "chart impulse"
+      },
+      {
+       "kod": "7.4.3",
+       "teks": "Conclude that impulsive force is the rate of change of momentum in collisions or explosions occurring in a short time, that is: F = (mv − mu)/t.",
+       "bbm": "chart impulse"
+      },
+      {
+       "kod": "7.4.4",
+       "teks": "Solve problems involving impulsive force.",
+       "bbm": "worksheet impulse"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of force and motion.",
+      "Understand force and motion and able to explain its understanding.",
+      "Apply knowledge of force and motion and able to carry out a simpel task.",
+      "Analyse knowledge of force and motion changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of force and motion in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of force and motion in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "HEAT",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Thermal Equilibrium",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Explain with examples thermal equilibrium.",
+       "bbm": "chart thermal equilibrium"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Explain the application of thermal equilibrium in daily life.",
+       "bbm": "chart thermal equilibrium"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of heat.",
+      "Understand heat and able to explain its understanding.",
+      "Apply knowledge of heat and able to carry out a simpel task.",
+      "Analyse knowledge of heat changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of heat in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of heat in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Specific Heat Capacity",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Describe specific heat capacity.",
+       "bbm": "chart specific heat capacity"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Carry out an experiment to determine the specific heat capacity of a solid and a liquid.",
+       "bbm": "apparatus for specific heat capacity"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Communicate about the application of specific heat capacity in daily life and natural phenomena.",
+       "bbm": "multimedia presentation specific heat capacity"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of heat.",
+      "Understand heat and able to explain its understanding.",
+      "Apply knowledge of heat and able to carry out a simpel task.",
+      "Analyse knowledge of heat changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of heat in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of heat in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Specific Latent Heat",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Describe specific latent heat of fusion and specific heat latent heat of vapourisation.",
+       "bbm": "chart specific latent heat"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Carry out an experiment to determine the specific latent heat of fusion of ice.",
+       "bbm": "apparatus for specific latent heat"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Carry out an experiment to determine the specific latent heat of vapourisation of water.",
+       "bbm": "apparatus for specific latent heat"
+      },
+      {
+       "kod": "8.3.4",
+       "teks": "Compare the specific latent heat of fusion and specific latent heat of vapourisation for a material in terms of molecular bonding.",
+       "bbm": "comparison table specific latent heat"
+      },
+      {
+       "kod": "8.3.5",
+       "teks": "Communicate the application of specific latent heat in daily life.",
+       "bbm": "multimedia presentation specific latent heat"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and science skills of heat.",
+      "Understand heat and able to explain its understanding.",
+      "Apply knowledge of heat and able to carry out a simpel task.",
+      "Analyse knowledge of heat changes in context of problem solving about events or natural phenomena.",
+      "Evaluate knowledge of heat in context of problem solving and decision making to carry out a task.",
+      "Create by using knowledge and science skills of heat in context of problem solving and decision making or carry out a task in new situasion creatively and innovatively with regards to the social value/economy/culture of the community,."
+     ]
+    }
+   ]
+  }
+ ]
+}

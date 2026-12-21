@@ -1,0 +1,686 @@
+{
+ "subjek": "MATEMATIK",
+ "sumber": "Tingkatan 4-5 - Matematik - SMK.pdf",
+ "rujukan": "Buku teks Matematik Tingkatan 4",
+ "nilai": "Bekerjasama",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "FUNGSI DAN PERSAMAAN KUADRATIK DALAM SATU PEMBOLEH UBAH",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Fungsi dan persamaan kuadratik",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti dan menerangkan ciri-ciri ungkapan kuadratik dalam satu pemboleh ubah.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengenal fungsi kuadratik sebagai hubungan banyak kepada satu, dan seterusnya memerihalkan ciri-ciri fungsi kuadratik.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menyiasat dan membuat generalisasi tentang kesan perubahan nilai a, b dan c ke atas graf fungsi kuadratik, f(x) = ax² + bx + c.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membentuk fungsi kuadratik berdasarkan suatu situasi dan seterusnya menghubungkaitkan dengan persamaan kuadratik.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menerangkan maksud punca suatu persamaan kuadratik.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Menentukan punca suatu persamaan kuadratik dengan kaedah pemfaktoran.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Melakar graf fungsi kuadratik.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Menyelesaikan masalah yang melibatkan persamaan kuadratik.",
+       "bbm": "perisian GeoGebra"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang ungkapan, fungsi dan persamaan kuadratik dalam satu pemboleh ubah.",
+      "Mempamerkan kefahaman tentang ungkapan, fungsi dan persamaan kuadratik dalam satu pemboleh ubah.",
+      "Mengaplikasikan kefahaman tentang fungsi dan persamaan kuadratik dalam satu pemboleh ubah untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang fungsi dan persamaan kuadratik dalam satu pemboleh ubah dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang fungsi dan persamaan kuadratik dalam satu pemboleh ubah dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang fungsi dan persamaan kuadratik dalam satu pemboleh ubah dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "ASAS NOMBOR",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Asas nombor",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mewakil dan menjelaskan nombor dalam pelbagai asas dari segi angka, nilai tempat, nilai digit dan nilai nombor berdasarkan proses pengumpulan.",
+       "bbm": "carta nilai tempat"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menukar nombor daripada satu asas kepada asas yang lain menggunakan pelbagai kaedah.",
+       "bbm": "carta nilai tempat"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Membuat pengiraan yang melibatkan operasi tambah dan tolak bagi nombor dalam pelbagai asas.",
+       "bbm": "carta nilai tempat"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menyelesaikan masalah yang melibatkan asas nombor.",
+       "bbm": "carta nilai tempat"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang asas nombor.",
+      "Mempamerkan kefahaman tentang asas nombor.",
+      "Mengaplikasikan kefahaman tentang asas nombor untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang asas nombor dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang asas nombor dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang asas nombor dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PENAAKULAN LOGIK",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pernyataan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menerangkan maksud pernyataan dan seterusnya menentukan nilai kebenaran bagi suatu pernyataan.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menafikan suatu pernyataan.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menentukan nilai kebenaran suatu pernyataan majmuk.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Membina pernyataan dalam bentuk implikasi (i) Jika p, maka q (ii) p jika dan hanya jika q.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Membina dan membandingkan nilai kebenaran akas, songsangan dan kontrapositif bagi suatu implikasi.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menentukan contoh penyangkal untuk menafikan kebenaran pernyataan tertentu.",
+       "bbm": "kad pernyataan logik"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang pernyataan dan hujah.",
+      "Mempamerkan kefahaman tentang pernyataan dan hujah.",
+      "Mengaplikasikan kefahaman tentang hujah deduktif dan hujah induktif untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang penaakulan logik dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang penaakulan logik dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang penaakulan logik dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Hujah",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menerangkan maksud hujah, dan membezakan hujah deduktif dan hujah induktif.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menentu dan menjustifikasikan keesahan suatu hujah deduktif dan seterusnya menentukan sama ada hujah yang sah itu munasabah.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membentuk hujah deduktif yang sah bagi suatu situasi.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menentu dan menjustifikasikan kekuatan suatu hujah induktif dan seterusnya menentukan sama ada hujah yang kuat itu meyakinkan.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Membentuk hujah induktif yang kuat bagi suatu situasi.",
+       "bbm": "kad pernyataan logik"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Menyelesaikan masalah yang melibatkan penaakulan logik.",
+       "bbm": "kad pernyataan logik"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang pernyataan dan hujah.",
+      "Mempamerkan kefahaman tentang pernyataan dan hujah.",
+      "Mengaplikasikan kefahaman tentang hujah deduktif dan hujah induktif untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang penaakulan logik dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang penaakulan logik dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang penaakulan logik dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "OPERASI SET",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Persilangan set",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menentu dan menghuraikan persilangan set menggunakan pelbagai perwakilan.",
+       "bbm": "gambar rajah Venn"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menentukan pelengkap bagi persilangan set.",
+       "bbm": "gambar rajah Venn"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menyelesaikan masalah yang melibatkan persilangan set.",
+       "bbm": "gambar rajah Venn"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang persilangan set, kesatuan set dan gabungan operasi set.",
+      "Mempamerkan kefahaman tentang persilangan set, kesatuan set dan gabungan operasi set.",
+      "Mengaplikasikan kefahaman tentang persilangan set, kesatuan set dan gabungan operasi set untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Kesatuan set",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menentu dan menghuraikan kesatuan set menggunakan pelbagai perwakilan.",
+       "bbm": "gambar rajah Venn"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menentukan pelengkap bagi kesatuan set.",
+       "bbm": "gambar rajah Venn"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan kesatuan set.",
+       "bbm": "gambar rajah Venn"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang persilangan set, kesatuan set dan gabungan operasi set.",
+      "Mempamerkan kefahaman tentang persilangan set, kesatuan set dan gabungan operasi set.",
+      "Mengaplikasikan kefahaman tentang persilangan set, kesatuan set dan gabungan operasi set untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Gabungan operasi set",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menentu dan menghuraikan gabungan operasi set menggunakan pelbagai perwakilan.",
+       "bbm": "gambar rajah Venn"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menentukan pelengkap bagi gabungan operasi set.",
+       "bbm": "gambar rajah Venn"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menyelesaikan masalah yang melibatkan gabungan operasi set.",
+       "bbm": "gambar rajah Venn"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang persilangan set, kesatuan set dan gabungan operasi set.",
+      "Mempamerkan kefahaman tentang persilangan set, kesatuan set dan gabungan operasi set.",
+      "Mengaplikasikan kefahaman tentang persilangan set, kesatuan set dan gabungan operasi set untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang persilangan set, kesatuan set dan gabungan operasi set dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "RANGKAIAN DALAM TEORI GRAF",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Rangkaian",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mengenal dan menerangkan rangkaian sebagai graf.",
+       "bbm": "peta rangkaian jalan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membanding beza (i) Graf terarah dengan graf tak terarah. (ii) Graf berpemberat dengan graf tak berpemberat.",
+       "bbm": "peta rangkaian jalan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Mengenal dan melukis subgraf dan pokok.",
+       "bbm": "peta rangkaian jalan"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Mewakilkan maklumat dalam bentuk rangkaian.",
+       "bbm": "peta rangkaian jalan"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menyelesaikan masalah yang melibatkan rangkaian.",
+       "bbm": "peta rangkaian jalan"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang rangkaian.",
+      "Mempamerkan kefahaman tentang rangkaian.",
+      "Mengaplikasikan kefahaman tentang rangkaian untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang rangkaian dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang rangkaian dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang rangkaian dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "KETAKSAMAAN LINEAR DALAM DUA PEMBOLEH UBAH",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Ketaksamaan linear dalam dua pemboleh ubah",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Mewakilkan situasi dalam bentuk ketaksamaan linear.",
+       "bbm": "kertas graf, GeoGebra"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Membuat dan menentusahkan konjektur tentang titik dalam rantau dan penyelesaian bagi suatu ketaksamaan linear.",
+       "bbm": "kertas graf, GeoGebra"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menentukan dan melorek rantau yang memuaskan satu ketaksamaan linear.",
+       "bbm": "kertas graf, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang ketaksamaan linear dalam dua pemboleh ubah.",
+      "Mempamerkan kefahaman tentang ketaksamaan linear dalam dua pemboleh ubah.",
+      "Mengaplikasikan kefahaman tentang ketaksamaan linear dalam dua pemboleh ubah untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem ketaksamaan linear dalam dua pemboleh ubah dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem ketaksamaan linear dalam dua pemboleh ubah dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem ketaksamaan linear dalam dua pemboleh ubah dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Sistem ketaksamaan linear dalam dua pemboleh ubah",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Mewakilkan situasi dalam bentuk sistem ketaksamaan linear.",
+       "bbm": "kertas graf, GeoGebra"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Membuat dan menentusahkan konjektur tentang titik dalam rantau dan penyelesaian bagi suatu sistem ketaksamaan linear.",
+       "bbm": "kertas graf, GeoGebra"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menentukan dan melorek rantau yang memuaskan satu sistem ketaksamaan linear.",
+       "bbm": "kertas graf, GeoGebra"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menyelesaikan masalah yang melibatkan sistem ketaksamaan linear dalam dua pemboleh ubah.",
+       "bbm": "kertas graf, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang ketaksamaan linear dalam dua pemboleh ubah.",
+      "Mempamerkan kefahaman tentang ketaksamaan linear dalam dua pemboleh ubah.",
+      "Mengaplikasikan kefahaman tentang ketaksamaan linear dalam dua pemboleh ubah untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem ketaksamaan linear dalam dua pemboleh ubah dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem ketaksamaan linear dalam dua pemboleh ubah dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem ketaksamaan linear dalam dua pemboleh ubah dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "GRAF GERAKAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Graf jarak-masa",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Melukis graf jarak-masa.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Mentafsir graf jarak-masa dan menghuraikan gerakan berdasarkan graf tersebut.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menyelesaikan masalah yang melibatkan graf jarak-masa.",
+       "bbm": "kertas graf"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang graf gerakan.",
+      "Mempamerkan kefahaman tentang graf gerakan.",
+      "Mengaplikasikan kefahaman tentang graf gerakan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf gerakan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf gerakan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf gerakan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Graf laju-masa",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Melukis graf laju-masa.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Membuat perkaitan antara luas di bawah graf laju-masa dengan jarak yang dilalui dan seterusnya menentukan jarak.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Mentafsir graf laju-masa dan menghuraikan gerakan berdasarkan graf tersebut.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Menyelesaikan masalah yang melibatkan graf laju-masa.",
+       "bbm": "kertas graf"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang graf gerakan.",
+      "Mempamerkan kefahaman tentang graf gerakan.",
+      "Mengaplikasikan kefahaman tentang graf gerakan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf gerakan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf gerakan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf gerakan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "SUKATAN SERAKAN DATA TAK TERKUMPUL",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Serakan",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menerangkan maksud serakan.",
+       "bbm": "set data, kalkulator saintifik"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Membanding dan mentafsir serakan dua atau lebih set data berdasarkan plot batang-dan-daun dan plot titik dan seterusnya membuat kesimpulan.",
+       "bbm": "set data, kalkulator saintifik"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang serakan.",
+      "Mempamerkan kefahaman tentang sukatan serakan data tak terkumpul.",
+      "Mengaplikasikan kefahaman tentang sukatan serakan data tak terkumpul untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sukatan serakan data tak terkumpul dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sukatan serakan data tak terkumpul dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sukatan serakan data tak terkumpul dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Sukatan serakan",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Menentukan julat, julat antara kuartil, varians dan sisihan piawai sebagai sukatan untuk menghuraikan serakan bagi data tak terkumpul.",
+       "bbm": "set data, kalkulator saintifik"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Menerangkan kelebihan dan kekurangan pelbagai sukatan serakan untuk menghuraikan data tak terkumpul.",
+       "bbm": "set data, kalkulator saintifik"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Membina dan mentafsir plot kotak bagi suatu set data tak terkumpul.",
+       "bbm": "set data, kalkulator saintifik"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Menentukan kesan perubahan data terhadap serakan berdasarkan: (i) Nilai sukatan serakan (ii) Perwakilan grafik.",
+       "bbm": "set data, kalkulator saintifik"
+      },
+      {
+       "kod": "8.2.5",
+       "teks": "Membanding dan mentafsir dua atau lebih set data tak terkumpul, berdasarkan sukatan serakan yang sesuai dan seterusnya membuat kesimpulan.",
+       "bbm": "set data, kalkulator saintifik"
+      },
+      {
+       "kod": "8.2.6",
+       "teks": "Menyelesaikan masalah yang melibatkan sukatan serakan.",
+       "bbm": "set data, kalkulator saintifik"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang serakan.",
+      "Mempamerkan kefahaman tentang sukatan serakan data tak terkumpul.",
+      "Mengaplikasikan kefahaman tentang sukatan serakan data tak terkumpul untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sukatan serakan data tak terkumpul dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sukatan serakan data tak terkumpul dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sukatan serakan data tak terkumpul dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "KEBARANGKALIAN PERISTIWA BERGABUNG",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Peristiwa bergabung",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Memerihalkan peristiwa bergabung dan menyenaraikan peristiwa bergabung yang mungkin.",
+       "bbm": "dadu dan syiling"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang peristiwa bergabung.",
+      "Mempamerkan kefahaman tentang kebarangkalian peristiwa bergabung.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian peristiwa bergabung untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Peristiwa bersandar dan peristiwa tak bersandar",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Membezakan peristiwa bersandar dan peristiwa tak bersandar.",
+       "bbm": "dadu dan syiling"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Membuat dan menentusahkan konjektur tentang rumus kebarangkalian peristiwa bergabung.",
+       "bbm": "dadu dan syiling"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menentukan kebarangkalian peristiwa bergabung bagi peristiwa bersandar dan peristiwa tak bersandar.",
+       "bbm": "dadu dan syiling"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang peristiwa bergabung.",
+      "Mempamerkan kefahaman tentang kebarangkalian peristiwa bergabung.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian peristiwa bergabung untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Peristiwa saling eksklusif dan peristiwa tidak saling eksklusif",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Membezakan peristiwa saling eksklusif dan peristiwa tidak saling eksklusif.",
+       "bbm": "dadu dan syiling"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Mengesahkan rumus kebarangkalian peristiwa bergabung bagi peristiwa saling eksklusif dan peristiwa tidak saling eksklusif.",
+       "bbm": "dadu dan syiling"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Menentukan kebarangkalian peristiwa bergabung bagi peristiwa saling eksklusif dan peristiwa tidak saling eksklusif.",
+       "bbm": "dadu dan syiling"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang peristiwa bergabung.",
+      "Mempamerkan kefahaman tentang kebarangkalian peristiwa bergabung.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian peristiwa bergabung untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Aplikasi kebarangkalian peristiwa bergabung",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Menyelesaikan masalah yang melibatkan kebarangkalian peristiwa bergabung.",
+       "bbm": "dadu dan syiling"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang peristiwa bergabung.",
+      "Mempamerkan kefahaman tentang kebarangkalian peristiwa bergabung.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian peristiwa bergabung untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kebarangkalian peristiwa bergabung dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "MATEMATIK PENGGUNA: PENGURUSAN KEWANGAN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Perancangan dan pengurusan kewangan",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menghuraikan proses pengurusan kewangan yang berkesan.",
+       "bbm": "templat pelan kewangan"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Membina dan membentang pelan kewangan peribadi untuk mencapai matlamat kewangan jangka pendek dan jangka panjang, dan seterusnya menilai kebolehlaksanaan pelan kewangan tersebut.",
+       "bbm": "templat pelan kewangan"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang perancangan dan pengurusan kewangan.",
+      "Mempamerkan kefahaman tentang perancangan dan pengurusan kewangan.",
+      "Mengaplikasikan kefahaman tentang perancangan dan pengurusan kewangan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang perancangan dan pengurusan kewangan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang perancangan dan pengurusan kewangan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang perancangan dan pengurusan kewangan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

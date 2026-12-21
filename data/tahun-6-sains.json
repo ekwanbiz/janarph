@@ -1,0 +1,820 @@
+{
+ "subjek": "SAINS",
+ "label": "TAHUN",
+ "tahun": 6,
+ "sumber": "Tahun 6 - Sains - SK.pdf",
+ "rujukan": "Buku teks Sains Tahun 6",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN SAINTIFIK",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Kemahiran proses sains",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Memerhati dengan menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif bagi menerangkan fenomena atau perubahan yang berlaku.",
+       "bbm": "kanta pembesar, objek maujud"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengelas dengan membandingkan atau mengenal pasti persamaan dan perbezaan berdasarkan ciri sepunya.",
+       "bbm": "kad gambar, carta pengelasan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengukur dan menggunakan nombor dengan menggunakan alat dan unit piawai dengan teknik yang betul.",
+       "bbm": "pembaris, neraca, termometer"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membuat inferens dengan menyatakan kesimpulan awal atau penerangan yang munasabah bagi sesuatu pemerhatian dengan menggunakan maklumat yang diperoleh.",
+       "bbm": "gambar situasi, lembaran kerja"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Meramal dengan membuat jangkaan tentang sesuatu peristiwa atau fenomena berdasarkan pemerhatian, pengalaman lalu atau data.",
+       "bbm": "jadual data, lembaran kerja"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Berkomunikasi dengan merekod maklumat atau idea dalam bentuk yang sesuai dan mempersembahkan maklumat atau idea tersebut secara sistematik.",
+       "bbm": "carta, graf, kertas mahjung"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Menggunakan perhubungan ruang dan masa dengan menyusun kejadian sesuatu fenomena atau peristiwa mengikut kronologi berdasarkan masa.",
+       "bbm": "kad urutan peristiwa"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Mentafsir data dengan memilih idea yang relevan tentang objek, peristiwa atau pola yang terdapat pada data untuk membuat penerangan.",
+       "bbm": "jadual data, graf"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Mendefinisi secara operasi dengan memerihalkan satu tafsiran tentang perkara yang dilakukan dan diperhatikan bagi sesuatu situasi mengikut aspek yang ditentukan.",
+       "bbm": "lembaran kerja situasi"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Mengawal pemboleh ubah dengan menentukan pemboleh ubah bergerak balas dan dimalarkan setelah pemboleh ubah dimanipulasi ditentukan dalam sesuatu penyiasatan.",
+       "bbm": "jadual pemboleh ubah"
+      },
+      {
+       "kod": "1.1.11",
+       "teks": "Membuat hipotesis dengan membuat pernyataan umum yang boleh diuji tentang hubungan antara pemboleh ubah dalam sesuatu penyiasatan.",
+       "bbm": "kad pernyataan hipotesis"
+      },
+      {
+       "kod": "1.1.12",
+       "teks": "Mengeksperimen dengan menggunakan kemahiran proses sains asas bagi mengumpul dan mentafsir data serta membuat rumusan untuk membuktikan hipotesis dan membuat laporan.",
+       "bbm": "radas eksperimen, templat laporan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali kemahiran proses sains.",
+      "Memerihalkan kemahiran proses sains.",
+      "Mengaplikasikan kemahiran proses sains untuk melaksanakan tugasan.",
+      "Menganalisis kemahiran proses sains untuk menyelesaikan masalah atau melaksanakan sesuatu tugasan.",
+      "Menilai kemahiran proses sains untuk menyelesaikan masalah atau melaksanakan sesuatu tugasan.",
+      "Mereka bentuk eksperimen bagi menyelesaikan masalah secara sistematik, dan bertanggungjawab ke atas diri, rakan dan alam sekitar."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "MANUSIA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pembiakan manusia",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Memerihalkan fungsi organ pembiakan lelaki dan perempuan.",
+       "bbm": "carta organ pembiakan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menjelaskan proses persenyawaan manusia sehingga bayi dilahirkan.",
+       "bbm": "video persenyawaan manusia"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menaakul kepentingan pembiakan kepada manusia.",
+       "bbm": "gambar keluarga, lembaran kerja"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menjelaskan pemerhatian tentang pembiakan manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti organ pembiakan lelaki dan perempuan.",
+      "Menyatakan bahagian utama dalam sistem saraf pusat.",
+      "Memerihalkan fungsi organ pembiakan lelaki dan perempuan.",
+      "Menaakul kepentingan sistem pembiakan kepada manusia.",
+      "Merumuskan kepentingan penjagaan sistem saraf ke arah kesejahteraan hidup manusia.",
+      "Berkomunikasi secara kreatif dan inovatif tentang sistem pembiakan dan sistem saraf serta mempersembahkannya."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Sistem saraf",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti jenis sistem saraf manusia.",
+       "bbm": "carta sistem saraf"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Memerihalkan sistem saraf pusat dan fungsinya.",
+       "bbm": "model otak, carta"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menyatakan fungsi sistem saraf periferi.",
+       "bbm": "carta saraf periferi"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Meramalkan keadaan yang berlaku jika sistem saraf periferi tidak berfungsi.",
+       "bbm": "kad situasi, lembaran kerja"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Menjana idea tentang cara menjaga sistem saraf.",
+       "bbm": "poster kesihatan saraf"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Menjelaskan pemerhatian tentang sistem saraf melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti organ pembiakan lelaki dan perempuan.",
+      "Menyatakan bahagian utama dalam sistem saraf pusat.",
+      "Memerihalkan fungsi organ pembiakan lelaki dan perempuan.",
+      "Menaakul kepentingan sistem pembiakan kepada manusia.",
+      "Merumuskan kepentingan penjagaan sistem saraf ke arah kesejahteraan hidup manusia.",
+      "Berkomunikasi secara kreatif dan inovatif tentang sistem pembiakan dan sistem saraf serta mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MIKROORGANISMA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Proses hidup dan kesan tindakan mikroorganisma",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menjelas dengan contoh jenis mikroorganisma.",
+       "bbm": "mikroskop, slaid mikroorganisma"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengitlak maksud mikroorganisma.",
+       "bbm": "carta jenis mikroorganisma"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Memerihalkan proses hidup mikroorganisma dengan menjalankan penyiasatan.",
+       "bbm": "yis, gula, belon, botol"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mengeksperimen untuk menentukan faktor yang mempengaruhi pertumbuhan mikrooganisma.",
+       "bbm": "roti, bekas, air"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Memerihalkan kesan tindakan mikroorganisma dalam kehidupan harian.",
+       "bbm": "gambar tapai, yogurt, roti"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menjelaskan pemerhatian tentang mikroorganisma melalui melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis dan contoh mikroorganisma.",
+      "Memerihalkan mikroorganisma menjalani proses hidup.",
+      "Menerangkan kesan buruk mikroorganisma.",
+      "Menjelas dengan contoh kegunaan mikroorganisma.",
+      "Membuat kesimpulan faktor yang mempengaruhi pertumbuhan mikrooganisma.",
+      "Berkomunikasi secara kreatif dan inovatif tentang proses hidup dan kesan tindakan mikroorganisma serta mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "INTERAKSI ANTARA HIDUPAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Interaksi antara haiwan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Memerihalkan jenis interaksi antara hidupan.",
+       "bbm": "video interaksi haiwan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menjelas dengan contoh faktor persaingan bagi haiwan intraspesies dan interspesies.",
+       "bbm": "gambar persaingan haiwan"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menjelaskan melalui contoh jenis interaksi simbiosis antara haiwan.",
+       "bbm": "kad gambar simbiosis"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menjelaskan pemerhatian tentang interaksi antara haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud interaksi antara hidupan.",
+      "Menyenaraikan faktor persaingan haiwan.",
+      "Mengitlak faktor persaingan tumbuhan.",
+      "Menjelaskan melalui contoh jenis interaksi simbiosis bagi tumbuhan dan haiwan.",
+      "Membuat rumusan tentang interaksi antara haiwan dan interaksi antara tumbuhan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kepentingan interaksi antara hidupan kepada ekosistem."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Interaksi antara tumbuhan",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Memerihalkan faktor persaingan antara tumbuhan dengan menjalankan penyiasatan.",
+       "bbm": "anak benih, pasu, tanah"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menjelaskan melalui contoh jenis interaksi simbiosis antara tumbuhan.",
+       "bbm": "gambar paku-pakis, tali api"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menjelaskan pemerhatian tentang interaksi antara tumbuhan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud interaksi antara hidupan.",
+      "Menyenaraikan faktor persaingan haiwan.",
+      "Mengitlak faktor persaingan tumbuhan.",
+      "Menjelaskan melalui contoh jenis interaksi simbiosis bagi tumbuhan dan haiwan.",
+      "Membuat rumusan tentang interaksi antara haiwan dan interaksi antara tumbuhan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kepentingan interaksi antara hidupan kepada ekosistem."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PEMELIHARAAN DAN PEMULIHARAAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Pemeliharaan dan pemuliharaan untuk keseimbangan alam",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan maksud pemeliharaan dan pemuliharaan haiwan dan tumbuhan.",
+       "bbm": "kad definisi, gambar"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menjana idea cara pemeliharaan dan pemuliharaan haiwan dan tumbuhan.",
+       "bbm": "kertas mahjung, pen penanda"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menjelas dengan contoh haiwan yang pupus.",
+       "bbm": "gambar haiwan pupus"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menjelaskan melalui contoh haiwan dan tumbuhan yang mengalami ancaman kepupusan.",
+       "bbm": "gambar spesies terancam"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Memerihalkan faktor yang menyebabkan haiwan dan tumbuhan diancam kepupusan.",
+       "bbm": "keratan akhbar pembalakan"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Menjana idea tentang kesan pemeliharaan dan pemuliharaan terhadap haiwan dan tumbuhan yang mengalami ancaman kepupusan.",
+       "bbm": "poster pemuliharaan"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Menjelaskan pemerhatian tentang pemeliharaan dan pemuliharaan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh haiwan yang pupus.",
+      "Memerihalkan haiwan dan tumbuhan yang mengalami ancaman kepupusan.",
+      "Memerihalkan faktor yang menyebabkan haiwan dan tumbuhan diancam kepupusan.",
+      "Menjelaskan melalui contoh cara pemeliharaan dan pemuliharaan haiwan dan tumbuhan.",
+      "Menaakul kepentingan pemeliharaan dan pemuliharaan haiwan dan tumbuhan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang peranan diri sendiri dalam usaha pemeliharaan dan pemuliharaan untuk kelestarian alam sekitar."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "DAYA",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Daya dan kesannya",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan maksud daya dengan menjalankan aktiviti.",
+       "bbm": "bola, troli, neraca spring"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menjelas dengan contoh kesan daya dengan menjalankan aktiviti.",
+       "bbm": "plastisin, bola, span"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menjelaskan pemerhatian tentang daya dan kesannya melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud daya.",
+      "Memerihalkan kesan daya.",
+      "Menjelas dengan contoh daya geseran.",
+      "Membuat kesimpulan faktor yang mempengaruhi daya geseran.",
+      "Menyelesaikan masalah dengan mengaplikasikan pengetahuan tentang cara yang sesuai untuk menambah dan mengurangkan daya geseran.",
+      "Berkomunikasi secara kreatif dan inovatif tentang aplikasi daya geseran dalam teknologi."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Daya geseran",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menyatakan maksud daya geseran dengan menjalankan aktiviti.",
+       "bbm": "blok kayu, neraca spring"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Memerihalkan kesan daya geseran.",
+       "bbm": "gambar kasut, tayar"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Mengeksperimen untuk menentukan faktor yang mempengaruhi daya geseran.",
+       "bbm": "papan, kertas pasir, kain"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menjana idea untuk menyelesaikan masalah tentang daya geseran dalam kehidupan harian.",
+       "bbm": "minyak pelincir, roda"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Menjelaskan pemerhatian tentang daya geseran melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud daya.",
+      "Memerihalkan kesan daya.",
+      "Menjelas dengan contoh daya geseran.",
+      "Membuat kesimpulan faktor yang mempengaruhi daya geseran.",
+      "Menyelesaikan masalah dengan mengaplikasikan pengetahuan tentang cara yang sesuai untuk menambah dan mengurangkan daya geseran.",
+      "Berkomunikasi secara kreatif dan inovatif tentang aplikasi daya geseran dalam teknologi."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Tekanan udara",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Memerihalkan kewujudan tekanan udara di sekeliling dengan menjalankan aktiviti.",
+       "bbm": "picagari, botol plastik, gelas"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menghubungkaitkan antara tekanan udara dengan aras ketinggian.",
+       "bbm": "gambar gunung, barometer"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menjelaskan melalui contoh aplikasi tekanan udara dalam kehidupan harian.",
+       "bbm": "penyedut minuman, picagari"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Menjelaskan pemerhatian tentang tekanan udara melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan kewujudan tekanan udara.",
+      "Memerihalkan aplikasi tekanan udara dalam kehidupan harian.",
+      "Menjelas dengan contoh hubung kait ketinggian dengan tekanan udara.",
+      "Menaakul kepentingan tekanan udara dalam kehidupan harian.",
+      "Menyelesaikan masalah dalam kehidupan harian dengan mengaplikasikan pengetahuan tentang tekanan udara.",
+      "Mereka bentuk model dengan mengaplikasikan pengetahuan tentang tekanan udara dan mempersembahkan secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "KELAJUAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Kelajuan objek",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyatakan unit bagi kelajuan.",
+       "bbm": "kad unit kelajuan"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Mengeksperimen untuk menentukan hubungan antara kelajuan, jarak dan masa.",
+       "bbm": "kereta mainan, jam randik, pita"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menyelesaikan masalah berkaitan kelajuan menggunakan rumus.",
+       "bbm": "lembaran kerja rumus kelajuan"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Mendefinisi secara operasi kelajuan dengan menjalankan aktiviti.",
+       "bbm": "jam randik, pita pengukur"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Menjelaskan pemerhatian tentang kelajuan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyusun contoh jenis kenderaan mengikut kelajuan.",
+      "Menyatakan unit bagi kelajuan.",
+      "Mengira untuk menentukan kelajuan, jarak atau masa dengan menggunakan rumus.",
+      "Membuat kesimpulan tentang hubungan kelajuan dengan jarak dan masa.",
+      "Mentafsir data tentang perhubungan ruang dan masa dengan menganalisis graf pergerakan suatu objek.",
+      "Mendefinisi secara operasi kelajuan dengan menjalankan aktiviti."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "TEKNOLOGI PENGAWETAN MAKANAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Kerosakan makanan",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menjelas dengan contoh ciri makanan yang telah rosak.",
+       "bbm": "sampel makanan rosak"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menyatakan bahawa kerosakan makanan disebabkan oleh tindakan mikroorganisma.",
+       "bbm": "roti berkulat, kanta pembesar"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menjelaskan pemerhatian tentang kerosakan makanan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan ciri makanan yang telah rosak.",
+      "Menyatakan tujuan pengawetan makanan.",
+      "Menjelas dengan contoh kaedah pengawetan serta mengaitkan dengan faktor pertumbuhan mikroorganisma.",
+      "Menaakul kepentingan teknologi pengawetan makanan.",
+      "Merumuskan terdapat makanan yang boleh diawet dengan menggabungkan lebih daripada satu kaedah pengawetan supaya dapat disimpan lebih lama.",
+      "Berkomunikasi secara kreatif dan inovatif tentang peranan teknologi pengawetan makanan untuk kelestarian hidup manusia."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Pengawetan makanan",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Memerihalkan tujuan pengawetan makanan.",
+       "bbm": "sampel makanan awet"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Menghubungkait kaedah pengawetan makanan dengan faktor yang mempengaruhi pertumbuhan mikroorganisma.",
+       "bbm": "carta kaedah pengawetan"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Menjalankan projek pengawetan sejenis makanan dengan pelbagai kaedah.",
+       "bbm": "garam, gula, balang, buah"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Merumuskan terdapat makanan yang boleh diawet lebih daripada satu kaedah pengawetan.",
+       "bbm": "pelbagai makanan awet"
+      },
+      {
+       "kod": "8.2.5",
+       "teks": "Mengitlak terdapat makanan boleh diawet dengan menggabungkan lebih daripada satu kaedah pengawetan.",
+       "bbm": "label makanan dalam tin"
+      },
+      {
+       "kod": "8.2.6",
+       "teks": "Memerihalkan kepentingan teknologi pengawetan makanan bagi memenuhi keperluan bekalan makanan.",
+       "bbm": "video industri makanan"
+      },
+      {
+       "kod": "8.2.7",
+       "teks": "Menjelaskan pemerhatian tentang pengawetan makanan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan ciri makanan yang telah rosak.",
+      "Menyatakan tujuan pengawetan makanan.",
+      "Menjelas dengan contoh kaedah pengawetan serta mengaitkan dengan faktor pertumbuhan mikroorganisma.",
+      "Menaakul kepentingan teknologi pengawetan makanan.",
+      "Merumuskan terdapat makanan yang boleh diawet dengan menggabungkan lebih daripada satu kaedah pengawetan supaya dapat disimpan lebih lama.",
+      "Berkomunikasi secara kreatif dan inovatif tentang peranan teknologi pengawetan makanan untuk kelestarian hidup manusia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "BAHAN BUANGAN",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Pengurusan bahan buangan",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Mengenal pasti bahan buangan berdasarkan jenis bahan.",
+       "bbm": "sampel bahan buangan"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menyatakan maksud bahan buangan terbiodegradasi dan tidak terbiodegradasi.",
+       "bbm": "kad definisi, sampel"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Mengelaskan bahan buangan kepada bahan terbiodegradasi dan tidak terbiodegradasi.",
+       "bbm": "tong kitar semula, sampel"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menaakul penggunaan bahan terbiodegradasi dan tidak terbiodegradasi secara berhemah.",
+       "bbm": "gambar situasi, lembaran kerja"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Memerihalkan pengurusan bahan buangan secara terancang untuk kehidupan lestari.",
+       "bbm": "carta pengurusan sisa"
+      },
+      {
+       "kod": "9.1.6",
+       "teks": "Menjelaskan pemerhatian tentang pengurusan bahan buangan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh bahan buangan.",
+      "Mengelaskan bahan buangan kepada bahan terbiodegradasi dan tidak terbiodegradasi.",
+      "Menjelaskan melalui contoh pengurusan bahan buangan secara terancang.",
+      "Merumus penggunaan bahan terbiodegradasi dan tidak terbiodegradasi secara bijak.",
+      "Menjana idea kesan pembuangan bahan buangan secara tidak terancang.",
+      "Berkomunikasi secara kreatif dan inovatif tentang peranan diri sendiri dalam mengurus bahan buangan di persekitaran untuk kehidupan yang lestari."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "GERHANA",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Fenomena gerhana Bulan dan gerhana Matahari",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Memerihalkan fenomena gerhana Bulan berdasarkan kedudukan Bulan, Bumi dan Matahari dengan menjalankan simulasi.",
+       "bbm": "globe, bola, lampu suluh"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Memerihalkan fenomena gerhana Matahari berdasarkan kedudukan Bulan, Bumi dan Matahari dengan menjalankan simulasi.",
+       "bbm": "globe, bola, lampu suluh"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menghubungkaitkan fenomena gerhana Bulan dan gerhana Matahari dengan sifat cahaya.",
+       "bbm": "model gerhana, lampu suluh"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Meramalkan keadaan di Bumi semasa kejadian gerhana Bulan dan gerhana Matahari.",
+       "bbm": "video gerhana"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Menjelaskan pemerhatian tentang fenomena gerhana Bulan dan gerhana Matahari melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan kedudukan Bulan, Bumi dan Matahari bagi satu fenomena gerhana.",
+      "Memerihalkan galaksi Bima Sakti.",
+      "Menerangkan fenomena gerhana.",
+      "Melakarkan gambarajah untuk menunjukkan fenomena gerhana Matahari dan gerhana Bulan.",
+      "Membuat rumusan bahawa saiz Sistem Suria adalah sangat kecil berbanding dengan Galaksi Bima Sakti dengan menjalankan simulasi.",
+      "Berkomunikasi secara kreatif dan inovatif tentang jenis galaksi yang terdapat di alam semesta dan mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "GALAKSI",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Galaksi Bima Sakti",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Menyatakan maksud galaksi.",
+       "bbm": "gambar galaksi"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Memerihalkan galaksi Bima Sakti.",
+       "bbm": "video galaksi Bima Sakti"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Merumuskan Sistem Suria berada dalam galaksi Bima Sakti.",
+       "bbm": "carta Sistem Suria"
+      },
+      {
+       "kod": "11.1.4",
+       "teks": "Menjalankan simulasi untuk menggambarkan saiz Sistem Suria dalam galaksi Bima Sakti dan mengagumi ciptaan Tuhan.",
+       "bbm": "perisian simulasi angkasa"
+      },
+      {
+       "kod": "11.1.5",
+       "teks": "Menjelaskan pemerhatian tentang galaksi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan kedudukan Bulan, Bumi dan Matahari bagi satu fenomena gerhana.",
+      "Memerihalkan galaksi Bima Sakti.",
+      "Menerangkan fenomena gerhana.",
+      "Melakarkan gambarajah untuk menunjukkan fenomena gerhana Matahari dan gerhana Bulan.",
+      "Membuat rumusan bahawa saiz Sistem Suria adalah sangat kecil berbanding dengan Galaksi Bima Sakti dengan menjalankan simulasi.",
+      "Berkomunikasi secara kreatif dan inovatif tentang jenis galaksi yang terdapat di alam semesta dan mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "KESTABILAN DAN KEKUATAN",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Kestabilan dan kekuatan objek dan binaan",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Memerihalkan maksud kestabilan dan kekuatan dengan menjalankan aktiviti.",
+       "bbm": "blok, bongkah kayu"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Menjelaskan dengan contoh struktur yang kuat dan stabil.",
+       "bbm": "gambar bangunan, jambatan"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Mengeksperimen untuk menentukan faktor yang mempengaruhi kestabilan objek.",
+       "bbm": "bongkah, plastisin, pembaris"
+      },
+      {
+       "kod": "12.1.4",
+       "teks": "Mengeksperimen untuk menentukan faktor yang mempengaruhi kekuatan binaan.",
+       "bbm": "penyedut minuman, kertas, beban"
+      },
+      {
+       "kod": "12.1.5",
+       "teks": "Menjana idea kepentingan binaan yang kuat dan stabil bagi kehidupan lestari.",
+       "bbm": "gambar binaan lestari"
+      },
+      {
+       "kod": "12.1.6",
+       "teks": "Mencipta model binaan yang kuat dan stabil dengan menggunakan bahan kitar semula yang sesuai.",
+       "bbm": "bahan kitar semula, gam"
+      },
+      {
+       "kod": "12.1.7",
+       "teks": "Menjelaskan pemerhatian tentang kestabilan dan kekuatan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memberi contoh struktur binaan yang kuat dan stabil.",
+      "Menyatakan maksud kestabilan dan kekuatan.",
+      "Memerihalkan faktor yang mempengaruhi kestabilan dan kekuatan binaan.",
+      "Merumuskan kepentingan binaan yang kuat dan stabil bagi kehidupan lestari.",
+      "Mencipta model binaan yang kuat dan stabil.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kekuatan dan kestabilan model yang telah dibina dan memberi cadangan untuk penambahbaikan model binaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "TEKNOLOGI",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Kebaikan dan keburukan teknologi",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Menyatakan maksud teknologi dan kepentingannya.",
+       "bbm": "gambar alat teknologi"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Memerihalkan perkembangan teknologi dalam pelbagai bidang.",
+       "bbm": "garis masa teknologi"
+      },
+      {
+       "kod": "13.1.3",
+       "teks": "Menjelaskan melalui contoh kebaikan dan keburukan teknologi dalam kehidupan harian.",
+       "bbm": "keratan akhbar teknologi"
+      },
+      {
+       "kod": "13.1.4",
+       "teks": "Menjelaskan pemerhatian tentang kebaikan dan keburukan teknologi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud teknologi.",
+      "Memberi contoh peralatan yang memudahkan kehidupan manusia.",
+      "Menjelaskan dengan contoh perkembangan teknologi dalam bidang tertentu.",
+      "Menaakul keperluan teknologi kepada manusia.",
+      "Menghubungkaitkan kesan penggunaan teknologi dengan kelestarian hidup manusia.",
+      "Berkomunikasi secara kreatif dan inovatif tentang keperluan teknologi masa depan dalam bidang tertentu."
+     ]
+    }
+   ]
+  }
+ ]
+}

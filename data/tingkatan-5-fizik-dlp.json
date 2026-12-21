@@ -1,0 +1,887 @@
+{
+ "subjek": "FIZIK (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Fizik - DLP.pdf",
+ "rujukan": "Textbook Physics Form 5",
+ "nilai": "Jujur",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "FORCE AND MOTION II",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Resultant Force",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Describe resultant force.",
+       "bbm": "chart resultant force"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Determine the resultant force.",
+       "bbm": "worksheet resultant force"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Communicate about resultant force, F when an object is: (i) stationary, F = 0 N (ii) moving with constant velocity, F = 0 N (iii) moving with constant acceleration, F ≠ 0 N.",
+       "bbm": "multimedia presentation resultant force"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Solve problems involving resultant force, mass and acceleration of an object.",
+       "bbm": "worksheet resultant force"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Force and Motion II.",
+      "Understand concepts of Force and Motion II and able to comprehend them.",
+      "Apply concept of Force and Motion II to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Force and Motion II in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Force and Motion II in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Force and Motion II in the context of problem solving and decision making to complete activities / assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Resolution of Forces",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Describe resolution of forces.",
+       "bbm": "chart resolution of forces"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Solve problems involving resultant force and resolution of forces.",
+       "bbm": "worksheet resolution of forces"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Force and Motion II.",
+      "Understand concepts of Force and Motion II and able to comprehend them.",
+      "Apply concept of Force and Motion II to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Force and Motion II in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Force and Motion II in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Force and Motion II in the context of problem solving and decision making to complete activities / assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Forces in Equilibrium",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Explain forces in equilibrium.",
+       "bbm": "chart forces in equilibrium"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Sketch a triangle of forces in equilibrium.",
+       "bbm": "labelled diagram forces in equilibrium"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Solve problems involving forces in equilibrium.",
+       "bbm": "worksheet forces in equilibrium"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Force and Motion II.",
+      "Understand concepts of Force and Motion II and able to comprehend them.",
+      "Apply concept of Force and Motion II to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Force and Motion II in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Force and Motion II in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Force and Motion II in the context of problem solving and decision making to complete activities / assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Elasticity",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Describe elasticity.",
+       "bbm": "chart elasticity"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Experiment to investigate the relationship between force, F and extension of spring, x.",
+       "bbm": "apparatus for elasticity"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Communicate about the law related to force, F and extension of spring, x.",
+       "bbm": "multimedia presentation elasticity"
+      },
+      {
+       "kod": "1.4.4",
+       "teks": "Solve problems involving force and extension of spring.",
+       "bbm": "worksheet elasticity"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Force and Motion II.",
+      "Understand concepts of Force and Motion II and able to comprehend them.",
+      "Apply concept of Force and Motion II to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Force and Motion II in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Force and Motion II in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Force and Motion II in the context of problem solving and decision making to complete activities / assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PRESSURE",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pressure in Liquids",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Communicate about the concept of pressure in liquids P = h ρ g.",
+       "bbm": "multimedia presentation pressure in liquids"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Experiment to investigate factors affecting pressure in liquids.",
+       "bbm": "apparatus for pressure in liquids"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Solve problems involving pressure in liquids.",
+       "bbm": "worksheet pressure in liquids"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Communicate about applications of pressure in liquids in daily life.",
+       "bbm": "multimedia presentation pressure in liquids"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Pressure.",
+      "Understand concepts of Pressure, and able to comprehend them.",
+      "Apply concept of Pressure to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Pressure in the context of problem solving on the occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Pressure in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Pressure in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Atmospheric Pressure",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Describe atmospheric pressure.",
+       "bbm": "chart atmospheric pressure"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Communicate about the value of atmospheric pressure.",
+       "bbm": "multimedia presentation atmospheric pressure"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Solve problems in daily life involving various pressure units.",
+       "bbm": "worksheet atmospheric pressure"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Describe the effects of atmospheric pressure on objects at high altitude and underwater.",
+       "bbm": "chart atmospheric pressure"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Pressure.",
+      "Understand concepts of Pressure, and able to comprehend them.",
+      "Apply concept of Pressure to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Pressure in the context of problem solving on the occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Pressure in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Pressure in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Gas Pressure",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Determine gas pressure using a manometer.",
+       "bbm": "worksheet gas pressure"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Solve problems involving gas pressure in daily life.",
+       "bbm": "worksheet gas pressure"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Pressure.",
+      "Understand concepts of Pressure, and able to comprehend them.",
+      "Apply concept of Pressure to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Pressure in the context of problem solving on the occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Pressure in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Pressure in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Pascal’s Principle",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Describe the principle of pressure transmission in an enclosed fluid.",
+       "bbm": "chart pascal’s principle"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Communicate about hydraulic system as a force multiplier.",
+       "bbm": "multimedia presentation pascal’s principle"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Communicate about applications of Pascal’s principle.",
+       "bbm": "multimedia presentation pascal’s principle"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Solve problems involving Pascal’s principle in daily life.",
+       "bbm": "worksheet pascal’s principle"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Pressure.",
+      "Understand concepts of Pressure, and able to comprehend them.",
+      "Apply concept of Pressure to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Pressure in the context of problem solving on the occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Pressure in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Pressure in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Archimedes’ Principles",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Describe the relationship between buoyant force and the difference in liquid pressure at different depths for a submerged object.",
+       "bbm": "chart archimedes’ principles"
+      },
+      {
+       "kod": "2.5.2",
+       "teks": "Relate the balance of forces with the state of floatation of an object in a fluid.",
+       "bbm": "info cards archimedes’ principles"
+      },
+      {
+       "kod": "2.5.3",
+       "teks": "Communicate about applications of Archimedes’ principle in daily life.",
+       "bbm": "multimedia presentation archimedes’ principles"
+      },
+      {
+       "kod": "2.5.4",
+       "teks": "Solve problems involving Archimedes’ principle and buoyancy.",
+       "bbm": "worksheet archimedes’ principles"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Pressure.",
+      "Understand concepts of Pressure, and able to comprehend them.",
+      "Apply concept of Pressure to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Pressure in the context of problem solving on the occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Pressure in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Pressure in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    },
+    {
+     "kod": "2.6",
+     "teks": "Bernoulli’s Principle",
+     "sp": [
+      {
+       "kod": "2.6.1",
+       "teks": "Describe the effect of fluid velocity on pressure.",
+       "bbm": "chart bernoulli’s principle"
+      },
+      {
+       "kod": "2.6.2",
+       "teks": "Explain lift as a result of the difference in pressure due to different velocity of fluids.",
+       "bbm": "chart bernoulli’s principle"
+      },
+      {
+       "kod": "2.6.3",
+       "teks": "Communicate about applications of Bernoulli’s principle in daily life.",
+       "bbm": "multimedia presentation bernoulli’s principle"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Pressure.",
+      "Understand concepts of Pressure, and able to comprehend them.",
+      "Apply concept of Pressure to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Pressure in the context of problem solving on the occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Pressure in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Pressure in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social / economic / cultural values of society."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "ELECTRICITY",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Current and Potential Difference",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Explain electric field.",
+       "bbm": "chart current and potential"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Define strength of electric field, E.",
+       "bbm": "info cards current and potential"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Explain behaviour of charged particles in an electric field.",
+       "bbm": "chart current and potential"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Define electric current.",
+       "bbm": "info cards current and potential"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Define potential difference, V.",
+       "bbm": "info cards current and potential"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electricity.",
+      "Understand concepts of Electricity and able to comprehend them.",
+      "Apply concept of Electricity to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electricity in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electricity in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electricity in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Resistance",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Compare and contrast ohmic and non-ohmic conductor.",
+       "bbm": "apparatus for resistance"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Solve problems involving combination of series and parallel circuits.",
+       "bbm": "worksheet resistance"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Define resistivity of wire, ρ.",
+       "bbm": "info cards resistance"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Describe factors that affect resistance of a wire through experiments to conclude.",
+       "bbm": "apparatus for resistance"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Communicate about applications of resistivity of wire in daily life.",
+       "bbm": "multimedia presentation resistance"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Solve problems involving the formula of wire resistance, R = ρℓ/A.",
+       "bbm": "worksheet resistance"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electricity.",
+      "Understand concepts of Electricity and able to comprehend them.",
+      "Apply concept of Electricity to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electricity in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electricity in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electricity in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Electromotive Force (e.m.f) and Internal Resistance",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Define electromotive force, Ɛ.",
+       "bbm": "info cards electromotive force"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Explain internal resistance, r.",
+       "bbm": "chart electromotive force"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Conduct an experiment to determine e.m.f and internal resistance in a dry cell.",
+       "bbm": "apparatus for electromotive force"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Solve problems involving e.m.f and internal resistance in a dry cell.",
+       "bbm": "worksheet electromotive force"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electricity.",
+      "Understand concepts of Electricity and able to comprehend them.",
+      "Apply concept of Electricity to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electricity in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electricity in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electricity in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Electrical Energy and Power",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Formulate relationship between electrical energy (E), voltage (V), current (I) and time (t).",
+       "bbm": "chart electrical energy"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Formulate relationship between power (P), voltage (V), and current (I).",
+       "bbm": "chart electrical energy"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Solve problems involving electrical energy and power in daily life.",
+       "bbm": "worksheet electrical energy"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Compare power and rate of energy consumptions in various electrical appliances.",
+       "bbm": "comparison table electrical energy"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Suggest ways to save usage of electrical energy in household.",
+       "bbm": "chart electrical energy"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electricity.",
+      "Understand concepts of Electricity and able to comprehend them.",
+      "Apply concept of Electricity to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electricity in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electricity in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electricity in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "ELECTROMAGNETISM",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Force on a Current-carrying Conductor in a Magnetic Field",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Describe the effect of a current-carrying conductor in a magnetic field.",
+       "bbm": "apparatus for force"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Draw the pattern of the combined magnetic field (catapult field) to indicate the direction of force on a current-carrying conductor in a magnetic field.",
+       "bbm": "apparatus for force"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Explain factors that affect the magnitude of force on a current-carrying conductor in a magnetic field.",
+       "bbm": "apparatus for force"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Describe the effect of a current-carrying coil in a magnetic field.",
+       "bbm": "chart force"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Describe the working principle of a direct current motor.",
+       "bbm": "chart force"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Describe factors that affect the speed of rotation in an electric motor.",
+       "bbm": "chart force"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electromagnetism.",
+      "Understand concepts of Electromagnetism and able to comprehend them.",
+      "Apply concept of Electromagnetism to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electromagnetism in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electromagnetism in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electromagnetism in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social/economic/cultural values of society."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Electromagnetic Induction",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Describe electromagnetic induction in: (i) straight wire (ii) solenoid.",
+       "bbm": "chart electromagnetic induction"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Explain factors that affect magnitude of induced emf.",
+       "bbm": "chart electromagnetic induction"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Determine the direction of induced current in: (i) straight wire (ii) solenoid.",
+       "bbm": "worksheet electromagnetic induction"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Design a direct current and alternating current generator.",
+       "bbm": "project materials electromagnetic induction"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electromagnetism.",
+      "Understand concepts of Electromagnetism and able to comprehend them.",
+      "Apply concept of Electromagnetism to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electromagnetism in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electromagnetism in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electromagnetism in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social/economic/cultural values of society."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Transformer",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Describe the working principle of a simple transformer.",
+       "bbm": "chart transformer"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Describe an ideal transformer.",
+       "bbm": "chart transformer"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Describe energy loss and ways to increase the efficiency of a transformer.",
+       "bbm": "chart transformer"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Communicate about the use of transformers in daily life.",
+       "bbm": "multimedia presentation transformer"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electromagnetism.",
+      "Understand concepts of Electromagnetism and able to comprehend them.",
+      "Apply concept of Electromagnetism to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electromagnetism in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electromagnetism in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electromagnetism in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social/economic/cultural values of society."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ELECTRONICS",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Electron",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Describe thermionic emission and cathode rays.",
+       "bbm": "chart electron"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Describe effects of electric and magnetic fields on cathode rays.",
+       "bbm": "chart electron"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Determine velocity of an electron in cathode ray tube.",
+       "bbm": "worksheet electron"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electronic.",
+      "Understand concepts of Electronic and able to comprehend it.",
+      "Apply concept of Electronic to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electronic in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electronic in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electronic in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Semiconductor Diode",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Describe the function of semiconductor diode.",
+       "bbm": "apparatus for semiconductor diode"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Communicate about the function of semiconductor diode and capacitor as a rectifier.",
+       "bbm": "apparatus for semiconductor diode"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electronic.",
+      "Understand concepts of Electronic and able to comprehend it.",
+      "Apply concept of Electronic to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electronic in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electronic in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electronic in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Transistor",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Explain the function and use of a transistor as a current amplifier.",
+       "bbm": "chart transistor"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Describe circuits that consist of a transistor as an automatic switch.",
+       "bbm": "chart transistor"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Electronic.",
+      "Understand concepts of Electronic and able to comprehend it.",
+      "Apply concept of Electronic to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Electronic in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Electronic in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Electronic in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "NUCLEAR PHYSICS",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Radioactive Decay",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Explain with examples decay equations: (i) α decay (ii) β decay (iii) γ decay.",
+       "bbm": "chart radioactive decay"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Explain half-life through examples.",
+       "bbm": "chart radioactive decay"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Determine half-life of radioactive sources from decay curve.",
+       "bbm": "worksheet radioactive decay"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Solve problems involving half-life in daily life.",
+       "bbm": "worksheet radioactive decay"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Nuclear Physics.",
+      "Understand concepts of Nuclear Physics and able to comprehend them.",
+      "Apply concept of Nuclear Physics to explain the occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Nuclear Physics in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Nuclear Physics in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Nuclear Physics in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Nuclear Energy",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Communicate about nuclear reactions: (i) nuclear fission (ii) nuclear fusion.",
+       "bbm": "multimedia presentation nuclear energy"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Describe relationship between energy released during nuclear reaction and mass defect: E = mc2.",
+       "bbm": "chart nuclear energy"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Solve problems involving nuclear energy due to radioactive decay and nuclear reactions.",
+       "bbm": "worksheet nuclear energy"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Describe generation of electrical energy in nuclear reactor.",
+       "bbm": "chart nuclear energy"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Justify the use of nuclear energy as an alternative energy to generate electrical energy.",
+       "bbm": "discussion cards nuclear energy"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Nuclear Physics.",
+      "Understand concepts of Nuclear Physics and able to comprehend them.",
+      "Apply concept of Nuclear Physics to explain the occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse information and draw connections on Nuclear Physics in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Nuclear Physics in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Nuclear Physics in the context of problem solving and decision making to complete activities/ assignments creatively and innovatively in a new situation; taking into consideration the social/ economic/ cultural values of society."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "QUANTUM PHYSICS",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Quantum Theory of Light",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Explain the initiation of the quantum theory.",
+       "bbm": "chart quantum theory"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Describe quantum of energy.",
+       "bbm": "chart quantum theory"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Explain wave-particle duality.",
+       "bbm": "chart quantum theory"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Explain concept of photon.",
+       "bbm": "chart quantum theory"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Solve problems using: (i) photon energy, E=hf (ii) power, P=nhf; n is number of photon emitted per second.",
+       "bbm": "worksheet quantum theory"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Quantum Physics.",
+      "Understand concepts of Quantum Physics and able to comprehend them.",
+      "Apply concept of Quantum Physics to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse infromation and draw connections on Quantum Physics in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Quantum Physics in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Quantum Physics in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social/economic/cultural values of society."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Photoelectric Effect",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Explain photoelectric effect.",
+       "bbm": "chart photoelectric effect"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Identify four characteristics of photoelectric effect that cannot be explained using wave theory.",
+       "bbm": "info cards photoelectric effect"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Quantum Physics.",
+      "Understand concepts of Quantum Physics and able to comprehend them.",
+      "Apply concept of Quantum Physics to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse infromation and draw connections on Quantum Physics in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Quantum Physics in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Quantum Physics in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social/economic/cultural values of society."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Einstein’s Photoelectric Theory",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "State minimum work function needed by a metal to emit an electron using Einstein’s equation.",
+       "bbm": "info cards einstein’s photoelectric theory"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Explain threshold frequency, fo and work function, W.",
+       "bbm": "chart einstein’s photoelectric theory"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Determine work function of metal, W=hfo.",
+       "bbm": "worksheet einstein’s photoelectric theory"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Solve problems involving Einstein’s equation for photoelectric effect hf = W + ½mv².",
+       "bbm": "worksheet einstein’s photoelectric theory"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Explain production of photoelectric current in a photocell circuit.",
+       "bbm": "chart einstein’s photoelectric theory"
+      },
+      {
+       "kod": "7.3.6",
+       "teks": "Describe applications of photoelectric effect.",
+       "bbm": "chart einstein’s photoelectric theory"
+      }
+     ],
+     "tp": [
+      "Recall facts, concepts and scientific skills on Quantum Physics.",
+      "Understand concepts of Quantum Physics and able to comprehend them.",
+      "Apply concept of Quantum Physics to explain occurrences of natural phenomenon and perform simple tasks.",
+      "Analyse infromation and draw connections on Quantum Physics in the context of problem solving on occurrences of natural phenomenon.",
+      "Evaluate to make judgement on Quantum Physics in the context of problem solving and decision making to complete a task.",
+      "Create new or original work on Quantum Physics in the context of problem solving and decision making to complete activities/assignments creatively and innovatively in a new situation; taking into consideration the social/economic/cultural values of society."
+     ]
+    }
+   ]
+  }
+ ]
+}

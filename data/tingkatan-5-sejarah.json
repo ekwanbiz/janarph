@@ -1,0 +1,668 @@
+{
+ "subjek": "SEJARAH",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Sejarah - SMK.pdf",
+ "rujukan": "Buku teks Sejarah Tingkatan 5",
+ "nilai": "Patriotisme",
+ "bidang": [
+  {
+   "kod": "12.0",
+   "tajuk": "PENGUKUHAN KEDAULATAN NEGARA",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Konsep Kedaulatan Negara",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Menyatakan konsep kedaulatan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Menerangkan ciri-ciri negara berdaulat.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Menjelaskan akan pentingnya mewujudkan negara berdaulat.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "12.1.4",
+       "teks": "Menghuraikan langkah-langkah pemerintah dan rakyat dalam mempertahankan kedaulatan negara.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K12.1.5",
+       "teks": "Menerangkan kebijaksanaan dalam menghadapi cabaran mengekalkan kedaulatan negara.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K12.1.6",
+       "teks": "Menjelaskan kepentingan mengekalkan kedaulatan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K12.1.7",
+       "teks": "Mentafsir kepentingan menghormati kepelbagaian budaya dan agama dalam mengukuhkan perpaduan bangsa Malaysia.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K12.1.8",
+       "teks": "Menghuraikan kepentingan menjiwai identiti negara.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Menyatakan pengetahuan yang berkaitan dengan kedaulatan negara.",
+      "Menjelaskan pemahaman berkaitan dengan kedaulatan negara berserta contoh.",
+      "Membuat kronologi maklumat berkaitan kedaulatan negara.",
+      "Mencerakinkan maklumat yang berkaitan dengan kedaulatan negara.",
+      "Menjustifikasikan kedaulatan negara dalam mempertahankan hak dan maruah bangsa.",
+      "Menjana idea tentang cara mempertahankan kedaulatan negara dalam menghadapi cabaran globalisasi."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Perlembagaan Persekutuan",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Memerihalkan latar belakang sejarah perlembagaan negara.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Menerangkan sejarah penggubalan Perlembagaan Persekutuan.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Menjelaskan ciri-ciri utama Perlembagaan Persekutuan.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "12.2.4",
+       "teks": "Menghuraikan pindaan Perlembagaan Persekutuan 1963 dan 1965.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "K12.2.5",
+       "teks": "Menerangkan kepentingan mendaulatkan perlembagaan negara.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "K12.2.6",
+       "teks": "Menjelaskan kepentingan mematuhi undang-undang dalam kehidupan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K12.2.7",
+       "teks": "Mentafsir kepentingan tanggungjawab rakyat dalam memelihara Perlembagaan Persekutuan.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "K12.2.8",
+       "teks": "Menghuraikan kepentingan menjiwai semangat perlembagaan.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan Perlembagaan Persekutuan.",
+      "Menjelaskan pemahaman berkaitan dengan Perlembagaan Persekutuan berserta contoh.",
+      "Membuat kronologi maklumat berkaitan dengan Perlembagaan Persekutuan.",
+      "Mencerakinkan maklumat yang berkaitan dengan Perlembagaan Persekutuan.",
+      "Menjustifikasikan kepentingan Perlembagaan Persekutuan sebagai simbol kedaulatan negara.",
+      "Menjana idea untuk menghayati semangat Perlembagaan Persekutuan."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Raja Berperlembagaan dan Demokrasi Berparlimen",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Memerihalkan latar belakang sistem pemerintahan beraja dan Demokrasi Berparlimen.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Menerangkan sejarah dan kedudukan institusi Majlis Raja-Raja.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "12.3.3",
+       "teks": "Menjelaskan kedudukan serta kuasa Yang di-Pertuan Agong dan raja dalam Perlembagaan Persekutuan.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "12.3.4",
+       "teks": "Menghuraikan ciri dan amalan demokrasi serta pengasingan kuasa di peringkat persekutuan dan negeri.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "12.3.5",
+       "teks": "Merumus keunikan amalan Demokrasi Berparlimen di negara kita.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K12.3.6",
+       "teks": "Menerangkan peranan raja dalam memakmurkan negara.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K12.3.7",
+       "teks": "Menjelaskan kepentingan taat setia rakyat kepada pemerintah.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K12.3.8",
+       "teks": "Menghuraikan kepentingan elemen utama demokrasi sebagai asas pemerintahan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K12.3.9",
+       "teks": "Membahaskan kepentingan pengasingan kuasa dalam sistem demokrasi.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan sistem Raja Berperlembagaan dan Demokrasi Berparlimen.",
+      "Menjelaskan pemahaman berkaitan dengan sistem Raja Berperlembagaan dan Demokrasi Berparlimen berserta contoh.",
+      "Membuat kronologi maklumat berkaitan sistem Raja Berperlembagaan dan Demokrasi Berparlimen.",
+      "Mencerakinkan maklumat yang berkaitan dengan sistem Raja Berperlembagaan dan Demokrasi Berparlimen.",
+      "Menilai kepentingan sistem Raja Berperlembagaan dan Demokrasi Berparlimen sebagai unsur penting sistem pemerintahan negara.",
+      "Menjana idea tentang konsep kesetiaan kepada raja dan menghormati sistem demokrasi."
+     ]
+    },
+    {
+     "kod": "12.4",
+     "teks": "Sistem Persekutuan (Kerajaan Persekutuan dan Kerajaan Negeri)",
+     "sp": [
+      {
+       "kod": "12.4.1",
+       "teks": "Memerihalkan latar belakang Sistem Persekutuan di negara kita.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "12.4.2",
+       "teks": "Menjelaskan bidang kuasa Kerajaan Persekutuan dan Negeri.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "12.4.3",
+       "teks": "Menghuraikan bentuk kerjasama antara Kerajaan Persekutuan dan Negeri.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "12.4.4",
+       "teks": "Menganalisis faktor-faktor yang mengukuhkan Sistem Persekutuan.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "K12.4.5",
+       "teks": "Menerangkan kepentingan bermusyawarah dalam membuat keputusan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K12.4.6",
+       "teks": "Menjelaskan kepentingan mewujudkan pentadbiran yang sistematik.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K12.4.7",
+       "teks": "Mentafsir kepentingan sikap kerjasama antara Kerajaan Persekutuan dengan Kerajaan Negeri dalam membangunkan negara.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "K12.4.8",
+       "teks": "Menghuraikan kepentingan memahami tanggungjawab rakyat dan pemimpin dalam membangunkan negara.",
+       "bbm": "biodata tokoh"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan Sistem Persekutuan.",
+      "Menjelaskan pemahaman berkaitan dengan Sistem Persekutuan berserta contoh.",
+      "Mengkategorikan maklumat yang berkaitan dengan Sistem Persekutuan.",
+      "Menganalisis maklumat yang berkaitan dengan Sistem Persekutuan.",
+      "Menilai kepentingan Sistem Persekutuan dalam memantapkan sistem pentadbiran negara.",
+      "Menjana idea tentang Sistem Persekutuan dalam pembinaan bangsa dan negara."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "PEMBENTUKAN MALAYSIA",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Gagasan Pembentukan Malaysia",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Menyatakan konsep gagasan Malaysia.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Memerihalkan perkembangan idea dan usaha yang membawa kepada Pembentukan Malaysia.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "13.1.3",
+       "teks": "Menerangkan reaksi penduduk tempatan dan negara jiran terhadap Pembentukan Malaysia.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "13.1.4",
+       "teks": "Menjelaskan langkah-langkah Pembentukan Malaysia.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "13.1.5",
+       "teks": "Menghuraikan kandungan Perjanjian Julai 1963 dan peristiwa Pengisytiharan Malaysia.",
+       "bbm": "petikan dokumen perjanjian"
+      },
+      {
+       "kod": "13.1.6",
+       "teks": "Menerangkan usaha-usaha menangani konfrontasi.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "K13.1.7",
+       "teks": "Menerangkan kepentingan berfikiran strategik untuk berjaya dalam kehidupan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K13.1.8",
+       "teks": "Menjelaskan kepentingan kesepakatan untuk kestabilan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K13.1.9",
+       "teks": "Menjelaskan sikap menerima dan meraikan idea serta pandangan yang berbeza.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K13.1.10",
+       "teks": "Menghuraikan kepentingan sikap berwaspada terhadap anasir luar.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan gagasan Pembentukan Malaysia.",
+      "Menjelaskan gagasan Pembentukan Malaysia berserta contoh.",
+      "Membuat kronologi peristiwa yang berkaitan dengan gagasan Pembentukan Malaysia.",
+      "Mencerakinkan maklumat tentang gagasan Pembentukan Malaysia.",
+      "Menilai kepentingan Pembentukan Malaysia dalam membina jati diri.",
+      "Menjana idea tentang Pembentukan Malaysia dalam konsep pembinaan negara dan bangsa."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Cabaran Selepas Pembentukan Malaysia",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Menerangkan cabaran selepas Pembentukan Malaysia.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Memerihalkan pemisahan Singapura daripada Persekutuan Malaysia.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Menerangkan usaha-usaha menangani ancaman komunis.",
+       "bbm": "gambar foto sejarah"
+      },
+      {
+       "kod": "13.2.4",
+       "teks": "Menjelaskan langkah-langkah mengatasi isu pembangunan dan ekonomi.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "13.2.5",
+       "teks": "Menghuraikan tragedi hubungan antara kaum.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K13.2.6",
+       "teks": "Menerangkan kepentingan menyelesaikan konflik secara rundingan.",
+       "bbm": "petikan dokumen perjanjian"
+      },
+      {
+       "kod": "K13.2.7",
+       "teks": "Menjelaskan kewibawaan pemimpin dalam memperjuangkan maruah bangsa.",
+       "bbm": "biodata tokoh"
+      },
+      {
+       "kod": "K13.2.8",
+       "teks": "Menghuraikan kepentingan kestabilan politik dalam mengekalkan keamanan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K13.2.9",
+       "teks": "Membahaskan kepentingan menjaga keharmonian kaum.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan cabaran selepas Pembentukan Malaysia.",
+      "Menjelaskan cabaran selepas Pembentukan Malaysia berserta contoh.",
+      "Membuat kronologi peristiwa yang berkaitan cabaran selepas Pembentukan Malaysia.",
+      "Menganalisis maklumat tentang cabaran selepas Pembentukan Malaysia.",
+      "Menilai kepentingan cabaran selepas Pembentukan Malaysia dalam membina ketahanan diri.",
+      "Menjana idea tentang cabaran selepas Pembentukan Malaysia dalam mengekalkan kedaulatan negara."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "14.0",
+   "tajuk": "KEMAKMURAN NEGARA",
+   "sk": [
+    {
+     "kod": "14.1",
+     "teks": "Membina Kesejahteraan Negara",
+     "sp": [
+      {
+       "kod": "14.1.1",
+       "teks": "Menyatakan usaha-usaha perpaduan dan integrasi nasional.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "14.1.2",
+       "teks": "Menerangkan pembentukan Dasar Pendidikan Kebangsaan.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "14.1.3",
+       "teks": "Menjelaskan peranan Bahasa Melayu sebagai bahasa ilmu dan bahasa perpaduan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "14.1.4",
+       "teks": "Menerangkan pembentukan Dasar Kebudayaan Kebangsaan.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "14.1.5",
+       "teks": "Menerangkan peranan sukan sebagai alat perpaduan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "14.1.6",
+       "teks": "Merumuskan Rukun Negara sebagai tonggak kesejahteraan negara.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K14.1.7",
+       "teks": "Menerangkan kepentingan menjaga perpaduan dan keharmonian.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K14.1.8",
+       "teks": "Menjelaskan peranan pemimpin dan rakyat dalam memastikan kemakmuran negara.",
+       "bbm": "biodata tokoh"
+      },
+      {
+       "kod": "K14.1.9",
+       "teks": "Menghuraikan kepentingan pendidikan untuk mengukuhkan perpaduan.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K14.1.10",
+       "teks": "Membahaskan kepentingan menghayati Rukun Negara.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan strategi membina kesejahteraan negara.",
+      "Menjelaskan pemahaman berkaitan dengan strategi membina kesejahteraan negara berserta contoh.",
+      "Membuat kronologi peristiwa yang berkaitan strategi membina kesejahteraan negara.",
+      "Menganalisis maklumat tentang usaha membina kesejahteraan negara dalam mewujudkan perpaduan.",
+      "Menilai kepentingan usaha membina kesejahteraan negara dalam membina negara yang maju pada masa depan.",
+      "Menjana idea tentang usaha membina kesejahteraan negara dalam mengekalkan kedaulatan negara."
+     ]
+    },
+    {
+     "kod": "14.2",
+     "teks": "Membina Kemakmuran Negara",
+     "sp": [
+      {
+       "kod": "14.2.1",
+       "teks": "Menjelaskan pembentukan Dasar Ekonomi Baru.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "14.2.2",
+       "teks": "Menghuraikan pelaksanaan Dasar Ekonomi Baru.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "14.2.3",
+       "teks": "Menjelaskan pembentukan Dasar Pembangunan Nasional.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "14.2.4",
+       "teks": "Menghuraikan pelaksanaan Dasar Pembangunan Nasional.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "14.2.5",
+       "teks": "Merumus pencapaian Dasar Ekonomi Baru dan Dasar Pembangunan Nasional.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "K14.2.6",
+       "teks": "Menerangkan kepentingan memahami dasar kerajaan kepada pembangunan negara.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "K14.2.7",
+       "teks": "Menjelaskan kepentingan pelibatan rakyat dalam pembangunan negara.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K14.2.8",
+       "teks": "Menjelaskan kepentingan menghargai harta awam.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K14.2.9",
+       "teks": "Menghuraikan kepentingan menjaga kelestarian alam sekitar.",
+       "bbm": "kad situasi nilai"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan strategi membina kemakmuran negara.",
+      "Menjelaskan pemahaman berkaitan dengan strategi membina kemakmuran negara berserta contoh.",
+      "Membuat kronologi maklumat yang berkaitan dengan strategi membina kemakmuran negara.",
+      "Menganalisis maklumat tentang strategi membina kemakmuran negara.",
+      "Menilai kepentingan strategi membina kemakmuran negara untuk kesejahteraan rakyat.",
+      "Menjana idea tentang strategi membina kemakmuran negara dalam menjamin keamanan dan keutuhan bangsa."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "15.0",
+   "tajuk": "MALAYSIA DI PERSADA DUNIA",
+   "sk": [
+    {
+     "kod": "15.1",
+     "teks": "Asas Pembinaan Dasar Luar Malaysia",
+     "sp": [
+      {
+       "kod": "15.1.1",
+       "teks": "Memerihalkan latar belakang dasar luar Malaysia.",
+       "bbm": "garis masa peristiwa"
+      },
+      {
+       "kod": "15.1.2",
+       "teks": "Menjelaskan asas penggubalan dasar luar negara.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "15.1.3",
+       "teks": "Menghuraikan pelibatan Malaysia dalam Pertubuhan Bangsa-Bangsa Bersatu (PBB).",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "15.1.4",
+       "teks": "Menghuraikan penyertaan Malaysia dalam Komanwel.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "K15.1.5",
+       "teks": "Menerangkan kepentingan memahami dasar luar negara.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "K15.1.6",
+       "teks": "Menjelaskan kepentingan kebijaksanaan dalam menguruskan dasar luar negara.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "K15.1.7",
+       "teks": "Menghuraikan kepentingan mewujudkan hubungan harmoni dengan negara luar.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K15.1.8",
+       "teks": "Membahas kepentingan menghormati dasar luar sesebuah negara.",
+       "bbm": "carta dasar kerajaan"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan asas pembinaan dasar luar Malaysia.",
+      "Menjelaskan pemahaman berkaitan dengan asas pembinaan dasar luar Malaysia dengan contoh.",
+      "Membuat kronologi maklumat yang berkaitan dengan asas pembinaan dasar luar negara.",
+      "Menganalisis maklumat tentang asas pembinaan dasar luar Malaysia.",
+      "Menilai kepentingan dasar luar Malaysia dalam membina hubungan baik antara negara.",
+      "Menjana idea tentang dasar luar Malaysia dalam menjaga kedaulatan negara."
+     ]
+    },
+    {
+     "kod": "15.2",
+     "teks": "Pemantapan Dasar Luar Malaysia",
+     "sp": [
+      {
+       "kod": "15.2.1",
+       "teks": "Memerihalkan cabaran mengukuhkan dasar luar Malaysia.",
+       "bbm": "carta dasar kerajaan"
+      },
+      {
+       "kod": "15.2.2",
+       "teks": "Menerangkan pelibatan Malaysia dalam Persatuan Negara-negara Asia Tenggara (ASEAN).",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "15.2.3",
+       "teks": "Menjelaskan pelibatan Malaysia dalam Pergerakan Negara-Negara Tanpa Pihak (NAM).",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "15.2.4",
+       "teks": "Menghuraikan pelibatan Malaysia dalam Persidangan Negara-Negara Islam (OIC).",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "K15.2.5",
+       "teks": "Menerangkan kepentingan kebijaksanaan dalam menguruskan hubungan luar.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K15.2.6",
+       "teks": "Menjelaskan kepentingan sikap prihatin dan peka terhadap isu antarabangsa.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "K15.2.7",
+       "teks": "Menghuraikan kepentingan sikap berhati-hati dalam menghadapi cabaran.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K15.2.8",
+       "teks": "Menghuraikan sikap kerjasama dalam mengekalkan keamanan dunia.",
+       "bbm": "logo pertubuhan antarabangsa"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan pemantapan dasar luar Malaysia.",
+      "Menjelaskan pemahaman berkaitan dengan pemantapan dasar luar Malaysia berserta contoh.",
+      "Menyusun maklumat berkaitan dengan pemantapan dasar luar Malaysia.",
+      "Menganalisis maklumat tentang pemantapan dasar luar Malaysia.",
+      "Menilai kepentingan tentang pemantapan dasar luar Malaysia dalam membina hubungan baik antara negara.",
+      "Menjana idea tentang pemantapan dasar luar Malaysia dalam menjaga kedaulatan negara."
+     ]
+    },
+    {
+     "kod": "15.3",
+     "teks": "Kecemerlangan Malaysia di Persada Dunia",
+     "sp": [
+      {
+       "kod": "15.3.1",
+       "teks": "Memerihalkan pelibatan Malaysia dalam isu-isu global kontemporari.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "15.3.2",
+       "teks": "Menerangkan peranan Malaysia dalam hubungan ekonomi antarabangsa.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "15.3.3",
+       "teks": "Menjelaskan pelibatan rakyat dalam isu kemanusiaan dan keamanan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "15.3.4",
+       "teks": "Menilai komitmen Malaysia dalam mengekalkan kelestarian global.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "15.3.5",
+       "teks": "Menghuraikan wawasan Malaysia menuju masa hadapan.",
+       "bbm": "peta i-Think"
+      },
+      {
+       "kod": "K15.3.6",
+       "teks": "Menerangkan kepentingan kebijaksanaan dalam menguruskan isu-isu global.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "K15.3.7",
+       "teks": "Menjelaskan kepentingan sikap prihatin dan peka terhadap isu serantau.",
+       "bbm": "kad situasi nilai"
+      },
+      {
+       "kod": "K15.3.8",
+       "teks": "Menghuraikan kepentingan semangat kesukarelawanan dalam isu global.",
+       "bbm": "logo pertubuhan antarabangsa"
+      },
+      {
+       "kod": "K15.3.9",
+       "teks": "Menghuraikan sikap kerjasama dalam mengekalkan keamanan dunia.",
+       "bbm": "logo pertubuhan antarabangsa"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pengetahuan yang berkaitan dengan kecemerlangan Malaysia di persada dunia.",
+      "Menjelaskan pemahaman berkaitan dengan kecemerlangan Malaysia di persada dunia berserta contoh.",
+      "Menyusun maklumat berkaitan dengan kecemerlangan Malaysia di persada dunia.",
+      "Menganalisis maklumat berkaitan dengan kecemerlangan Malaysia di persada dunia.",
+      "Menilai kepentingan kecemerlangan Malaysia di persada dunia dalam membina kemakmuran negara.",
+      "Menjana idea tentang kecemerlangan Malaysia di persada dunia demi keamanan dunia."
+     ]
+    }
+   ]
+  }
+ ]
+}

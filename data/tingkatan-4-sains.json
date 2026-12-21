@@ -1,0 +1,1303 @@
+{
+ "subjek": "SAINS",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Sains - SMK.pdf",
+ "rujukan": "Buku teks Sains Tingkatan 4",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "LANGKAH KESELAMATAN DALAM MAKMAL",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Peralatan perlindungan diri",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menjelaskan dengan contoh peralatan perlindungan diri serta fungsinya.",
+       "bbm": "carta peralatan perlindungan diri"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Pembuangan bahan sisa",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menjelaskan dengan contoh bahan yang boleh dibuang ke dalam sinki.",
+       "bbm": "carta pembuangan bahan sisa"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mencirikan bahan yang tidak boleh dibuang ke dalam sinki.",
+       "bbm": "carta pembuangan bahan sisa"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengurus bahan sisa biologi.",
+       "bbm": "carta pembuangan bahan sisa"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Berkomunikasi mengenai langkah mengurus kemalangan dalam makmal.",
+       "bbm": "persembahan multimedia pembuangan bahan sisa"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Pemadam kebakaran",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Berkomunikasi mengenai jenis pemadam kebakaran.",
+       "bbm": "persembahan multimedia pemadam kebakaran"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menerangkan kaedah penggunaan pemadam kebakaran.",
+       "bbm": "carta pemadam kebakaran"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menjalankan audit alat pemadam kebakaran di sekolah.",
+       "bbm": "carta pemadam kebakaran"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Mencipta alat pemadam kebakaran ringkas.",
+       "bbm": "bahan projek pemadam kebakaran"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "BANTUAN KECEMASAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Resusitasi Kardiopulmonari (Cardiopulmonary resuscitation, CPR)",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan apakah itu CPR dan situasi yang memerlukan CPR.",
+       "bbm": "kad maklumat resusitasi kardiopulmonari"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mendemonstrasi kaedah CPR.",
+       "bbm": "alat demonstrasi resusitasi kardiopulmonari"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menerangkan kepentingan CPR.",
+       "bbm": "carta resusitasi kardiopulmonari"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Heimlich Maneuver",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menerangkan Heimlich Maneuver dan kepentingannya.",
+       "bbm": "carta heimlich maneuver"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Membuat demonstrasi Heimlich Maneuver.",
+       "bbm": "alat demonstrasi heimlich maneuver"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "TEKNIK MENGUKUR PARAMETER KESIHATAN BADAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Suhu badan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengukur suhu badan menggunakan teknik yang betul.",
+       "bbm": "carta suhu badan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menginterpretasi suhu badan.",
+       "bbm": "carta suhu badan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kadar denyutan nadi",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mengenal pasti titik nadi pada badan.",
+       "bbm": "kad maklumat kadar denyutan nadi"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menjalankan eksperimen bagi menentukan kadar denyutan nadi manusia.",
+       "bbm": "radas eksperimen kadar denyutan nadi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Tekanan darah",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Mengenal pasti alat mengukur tekanan darah.",
+       "bbm": "kad maklumat tekanan darah"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengukur dan merekod tekanan darah.",
+       "bbm": "carta tekanan darah"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menginterpretasi data daripada bacaan tekanan darah.",
+       "bbm": "carta tekanan darah"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Indeks Jisim Badan (Body Mass Index, BMI)",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Mengira dan menentukan Indeks Jisim Badan.",
+       "bbm": "lembaran kerja indeks jisim badan"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menginterpretasi Indeks Jisim Badan dan membuat keputusan mengenai tindakan yang perlu diambil.",
+       "bbm": "carta indeks jisim badan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur.",
+      "Memahami langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan teknik dan prosedur dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai langkah keselamatan dalam makmal, bantuan kecemasan, teknik dan prosedur, dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "TEKNOLOGI HIJAU DALAM MELESTARIKAN ALAM",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Kelestarian Alam Sekitar",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mendefinisikan dan mewajarkan Teknologi Hijau dalam kehidupan.",
+       "bbm": "kad isu perbincangan kelestarian alam"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menghubung kait kecekapan tenaga dengan teknologi hijau.",
+       "bbm": "carta kelestarian alam sekitar"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mengenal pasti sektor dalam Teknologi Hijau.",
+       "bbm": "kad maklumat kelestarian alam sekitar"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam.",
+      "Memahami teknologi hijau dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi hijau dalam melestarikan alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Sektor Tenaga",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Memerihalkan isu sosiosaintifik.",
+       "bbm": "carta sektor tenaga"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menerangkan isu sosiosaintifik dalam sektor tenaga.",
+       "bbm": "carta sektor tenaga"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Mewajarkan aplikasi Teknologi Hijau dalam menangani isu sosiosaintifik sektor tenaga.",
+       "bbm": "kad isu perbincangan sektor tenaga"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam.",
+      "Memahami teknologi hijau dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi hijau dalam melestarikan alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Sektor Pengurusan Sisa dan Air Sisa",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menerangkan isu sosiosaintifik dalam sektor pengurusan sisa dan air sisa.",
+       "bbm": "carta sektor pengurusan sisa"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Mewajarkan aplikasi teknologi hijau dalam menangani isu sosiosaintifk sektor pengurusan sisa dan air sisa.",
+       "bbm": "kad isu perbincangan sektor pengurusan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam.",
+      "Memahami teknologi hijau dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi hijau dalam melestarikan alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Sektor Pertanian dan Perhutanan",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menerangkan isu sosiosaintifik dalam sektor pertanian dan perhutanan.",
+       "bbm": "carta sektor pertanian"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Mewajarkan aplikasi teknologi hijau dalam menangani isu sosiosaintifk sektor pertanian dan perhutanan.",
+       "bbm": "kad isu perbincangan sektor pertanian"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam.",
+      "Memahami teknologi hijau dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi hijau dalam melestarikan alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Sektor Pengangkutan",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Menerangkan isu sosiosaintifik dalam sektor pengangkutan.",
+       "bbm": "carta sektor pengangkutan"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Mewajarkan aplikasi teknologi hijau dalam menangani isu sosiosaintifk sektor pengangkutan..",
+       "bbm": "kad isu perbincangan sektor pengangkutan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam.",
+      "Memahami teknologi hijau dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi hijau dalam melestarikan alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.6",
+     "teks": "Teknologi Hijau dan Kehidupan",
+     "sp": [
+      {
+       "kod": "4.6.1",
+       "teks": "Mewajarkan peranan setiap individu dalam menangani fenomena pemanasan global dan perubahan iklim dalam mengurangkan jejak kaki karbon.",
+       "bbm": "kad isu perbincangan teknologi hijau"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam.",
+      "Memahami teknologi hijau dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi hijau dalam melestarikan alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi hijau dalam melestarikan alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "GENETIK",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Pembahagian Sel",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menerangkan gen,asid deoksiribonukleik (Deoxyribonucleic acid, DNA) dan kromosom dalam nukleus.",
+       "bbm": "carta pembahagian sel"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membanding dan membezakan mitosis dan meiosis.",
+       "bbm": "jadual perbandingan pembahagian sel"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Mewajarkan kepentingan mitosis dan meiosis.",
+       "bbm": "kad isu perbincangan pembahagian sel"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai genetik.",
+      "Memahami genetik dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai genetik dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai genetik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Pewarisan",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menerangkan pewarisan dalam manusia.",
+       "bbm": "carta pewarisan"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Berkomunikasi tentang mekanisme perwarisan.",
+       "bbm": "persembahan multimedia pewarisan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai genetik.",
+      "Memahami genetik dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai genetik dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai genetik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Mutasi",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menjelaskan maksud mutasi dan jenis mutasi.",
+       "bbm": "carta mutasi"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menerangkan dengan contoh faktor yang menyebabkan mutasi gen dan mutasi kromosom.",
+       "bbm": "carta mutasi"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Menerangkan dengan contoh penyakit gangguan gen dengan ciri-cirinya dan kaedah mengesan penyakit tersebut.",
+       "bbm": "carta mutasi"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Membincangkan aplikasi penyelidikan genetik dalam meningkatkan kualiti kehidupan.",
+       "bbm": "carta mutasi"
+      },
+      {
+       "kod": "5.3.5",
+       "teks": "Membahaskan kesan penyelidikan genetik terhadap kehidupan manusia.",
+       "bbm": "kad isu perbincangan mutasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai genetik.",
+      "Memahami genetik dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai genetik dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai genetik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Teknologi Kejuruteraan Genetik",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Mewajarkan teknologi kejuruteraan genetik.",
+       "bbm": "kad isu perbincangan teknologi kejuruteraan"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Membahaskan kesan teknologi kejuruteraan genetik dalam kehidupan.",
+       "bbm": "kad isu perbincangan teknologi kejuruteraan"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Mewajarkan etika dalam teknologi kejuruteraan genetik.",
+       "bbm": "kad isu perbincangan teknologi kejuruteraan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai genetik.",
+      "Memahami genetik dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai genetik dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai genetik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Variasi",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Berkomunikasi mengenai variasi selanjar dan variasi tak selanjar.",
+       "bbm": "persembahan multimedia variasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai genetik.",
+      "Memahami genetik dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai genetik dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai genetik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai genetik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "SOKONGAN, PERGERAKAN DAN PERTUMBUHAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sokongan, Pergerakan Dan Pertumbuhan Haiwan",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menjelaskan dengan contoh jenis sokongan pada haiwan.",
+       "bbm": "carta sokongan"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menghubungkaitkan saiz rangka luar dengan pertumbuhan.",
+       "bbm": "carta sokongan"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menghubungkaitkan rangka hidrostatik dengan pergerakan.",
+       "bbm": "carta sokongan"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menghuraikan fungsi rangka dalam bagi haiwan.",
+       "bbm": "carta sokongan"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Mencerakinkan sistem rangka manusia.",
+       "bbm": "carta sokongan"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Menjalankan eksperimen untuk membandingkan kekuatan tulang yang padat dan tulang yang berongga.",
+       "bbm": "radas eksperimen sokongan"
+      },
+      {
+       "kod": "6.1.7",
+       "teks": "Menghubungkait sistem sokongan dengan faktor kestabilan haiwan.",
+       "bbm": "carta sokongan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan.",
+      "Memahami sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Pergerakan dan Pertumbuhan Manusia",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menerangkan fungsi sendi dan otot dalam dalam pergerakan.",
+       "bbm": "carta pergerakan dan pertumbuhan"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menjanakan idea yang masalah berkaitan sendi dan otot dalam kehidupan harian.",
+       "bbm": "carta pergerakan dan pertumbuhan"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menerangkan pola pertumbuhan manusia.",
+       "bbm": "carta pergerakan dan pertumbuhan"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Membanding dan membezakan pola pertumbuhan antara lelaki dan perempuan.",
+       "bbm": "jadual perbandingan pergerakan dan pertumbuhan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan.",
+      "Memahami sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Sokongan, Pertumbuhan Dan Kestabilan dalam Tumbuhan",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menerangkan sistem sokongan tumbuhan daratan dan akuatik.",
+       "bbm": "carta sokongan"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menentukan usia tumbuhan berkayu.",
+       "bbm": "lembaran kerja sokongan"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menghubungkait sistem sokongan dan kestabilan dalam tumbuhan.",
+       "bbm": "carta sokongan"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Menjalankan eksperimen untuk mendapatkan pola pertumbuhan tumbuhan.",
+       "bbm": "radas eksperimen sokongan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan.",
+      "Memahami sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai sokongan, pergerakan dan pertumbuhan manusia, haiwan dan tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "KOORDINASI BADAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Sistem Endokrin Manusia",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menerangkan sistem endokrin dan fungsinya.",
+       "bbm": "carta sistem endokrin manusia"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menjelaskan dengan contoh punca dan kesan ketidakseimbangan hormon ke atas kesihatan.",
+       "bbm": "carta sistem endokrin manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai koordinasi badan.",
+      "Memahami koordinasi badan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai koordinasi badan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi badan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi badan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Gangguan kepada Koordinasi Badan",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menerangkan dengan contoh jenis dadah.",
+       "bbm": "carta gangguan kepada koordinasi"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menaakul mengenai kesan penyalahgunaan dadah dan alkohol ke atas koordinasi badan dan kesihatan mental.",
+       "bbm": "carta gangguan kepada koordinasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai koordinasi badan.",
+      "Memahami koordinasi badan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai koordinasi badan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi badan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi badan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Minda yang sihat",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Mewajarkan keperluan masyarakat yang mempunyai minda yang sihat.",
+       "bbm": "kad isu perbincangan minda"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai koordinasi badan.",
+      "Memahami koordinasi badan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai koordinasi badan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi badan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi badan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "UNSUR DAN BAHAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Asas Jirim",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menerangkan dengan contoh bahan atom, bahan molekul dan bahan ion.",
+       "bbm": "carta asas jirim"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menjelaskan kewujudan unsur dalam pelbagai bentuk.",
+       "bbm": "carta asas jirim"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai unsur dan bahan.",
+      "Memahami unsur dan bahan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai unsur dan bahan serta dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai unsur dan bahan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai unsur dan bahan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai unsur dan bahan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Jadual Berkala Unsur Moden",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Mencerakinkan Jadual Berkala Unsur Moden.",
+       "bbm": "carta jadual berkala unsur"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Mendeduksikan prinsip susunan unsur dalam Jadual Berkala Unsur Moden.",
+       "bbm": "carta jadual berkala unsur"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Melakar dan menulis susunan elektron unsur dalam kumpulan.",
+       "bbm": "gambar rajah berlabel jadual berkala"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Menjelaskan pembentukan ion positif dan ion negatif.",
+       "bbm": "carta jadual berkala unsur"
+      },
+      {
+       "kod": "8.2.5",
+       "teks": "Mewajarkan pendermaan dan penerimaan elektron untuk mencapai susunan elektron stabil.",
+       "bbm": "kad isu perbincangan jadual berkala"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai unsur dan bahan.",
+      "Memahami unsur dan bahan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai unsur dan bahan serta dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai unsur dan bahan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai unsur dan bahan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai unsur dan bahan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Isotop",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Menerangkan isotop dengan contoh.",
+       "bbm": "carta isotop"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Menentukan bilangan proton, bilangan neutron dan nombor nukleon dalam isotop.",
+       "bbm": "lembaran kerja isotop"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Berkomunikasi mengenai kegunaan isotop dalam pelbagai bidang.",
+       "bbm": "persembahan multimedia isotop"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai unsur dan bahan.",
+      "Memahami unsur dan bahan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai unsur dan bahan serta dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai unsur dan bahan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai unsur dan bahan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai unsur dan bahan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "KIMIA INDUSTRI",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Aloi",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Mentakrif dan memberi contoh aloi berdasarkan komposisi unsur dalam aloi.",
+       "bbm": "kad maklumat aloi"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menjalankan eksperimen untuk membanding ciri aloi dengan logam tulennya.",
+       "bbm": "radas eksperimen aloi"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Mewajarkan kegunaan aloi dalam kehidupan harian.",
+       "bbm": "kad isu perbincangan aloi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai kimia industri.",
+      "Memahami kimia industri dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kimia industri dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kimia industri dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kimia industri dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kimia industri dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Kaca dan Seramik",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Memerihalkan komponen kaca dan seramik.",
+       "bbm": "carta kaca dan seramik"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menerangkan dengan contoh aplikasi kaca dan seramik.",
+       "bbm": "carta kaca dan seramik"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Mewajarkan kesesuaian penggunaan kaca dan seramik dalam kehidupan harian.",
+       "bbm": "kad isu perbincangan kaca"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai kimia industri.",
+      "Memahami kimia industri dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kimia industri dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kimia industri dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kimia industri dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kimia industri dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Polimer",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Menerangkan polimer semula jadi dan polimer sintetik.",
+       "bbm": "carta polimer"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Menerangkan proses pempolimeran penambahan.",
+       "bbm": "carta polimer"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Berkomunikasi mengenai ciri dan proses pemvulkanan getah.",
+       "bbm": "persembahan multimedia polimer"
+      },
+      {
+       "kod": "9.3.4",
+       "teks": "Menjana idea tentang teknologi terkini berasaskan getah.",
+       "bbm": "kad isu perbincangan polimer"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai kimia industri.",
+      "Memahami kimia industri dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kimia industri dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kimia industri dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kimia industri dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kimia industri dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "KIMIA DALAM PERUBATAN DAN KESIHATAN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Perubatan Tradisional, Perubatan Moden dan Perubatan Komplementari",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menerangkan ciri perubatan tradisional, moden dan komplementari.",
+       "bbm": "carta perubatan tradisional"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Menerangkan ubat-ubatan yang digunakan dalam perubatan tradisional, moden dan komplementari.",
+       "bbm": "carta perubatan tradisional"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Mewajarkan penggunaan perubatan tradisional, moden dan komplementari.",
+       "bbm": "kad isu perbincangan perubatan tradisional"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Menaakul mengenai penggunaan ubatan dari sumber semula jadi dan buatan manusia dalam perawatan dan penjagaan kesihatan.",
+       "bbm": "carta perubatan tradisional"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Merumuskan kesan penyalahgunaan ubat-ubatan.",
+       "bbm": "carta perubatan tradisional"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai kimia dalam perubatan dan kesihatan.",
+      "Memahami kimia dalam perubatan dan kesihatan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kimia dalam kesihatan dan perubatan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Radikal Bebas",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Mendefinisikan radikal bebas.",
+       "bbm": "kad maklumat radikal bebas"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Menaakul mengenai kesan radikel bebas terhadap kesihatan manusia.",
+       "bbm": "carta radikal bebas"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai kimia dalam perubatan dan kesihatan.",
+      "Memahami kimia dalam perubatan dan kesihatan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kimia dalam kesihatan dan perubatan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Bahan Antioksida",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Memerihalkan bahan antioksida.",
+       "bbm": "carta bahan antioksida"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Menerangkan tindakan bahan antioksida ke atas radikal bebas.",
+       "bbm": "carta bahan antioksida"
+      },
+      {
+       "kod": "10.3.3",
+       "teks": "Menjalankan eksperimen untuk mengkaji faktor-faktor yang mempengaruhi pengoksidaan makanan.",
+       "bbm": "radas eksperimen bahan antioksida"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai kimia dalam perubatan dan kesihatan.",
+      "Memahami kimia dalam perubatan dan kesihatan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kimia dalam kesihatan dan perubatan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.4",
+     "teks": "Produk Kesihatan",
+     "sp": [
+      {
+       "kod": "10.4.1",
+       "teks": "Menerangkan maksud bahan aktif dalam produk kesihatan.",
+       "bbm": "carta produk kesihatan"
+      },
+      {
+       "kod": "10.4.2",
+       "teks": "Mewajarkan penggunaan produk kesihatan yang terdapat dalam pasaran.",
+       "bbm": "kad isu perbincangan produk kesihatan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai kimia dalam perubatan dan kesihatan.",
+      "Memahami kimia dalam perubatan dan kesihatan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kimia dalam kesihatan dan perubatan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kimia dalam kesihatan dan perubatan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "DAYA DAN GERAKAN",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Gerakan Linear",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Menerangkan perbezaan antara jarak dan sesaran serta unit ukuran dalam kehidupan harian.",
+       "bbm": "carta gerakan linear"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Menjelaskan dengan contoh maksud laju, laju purata, halaju dan pecutan serta unit ukurannya dalam kehidupan harian.",
+       "bbm": "carta gerakan linear"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Menyelesaikan masalah yang melibatkan laju, laju purata, halaju dan pecutan dalam kehidupan harian.",
+       "bbm": "lembaran kerja gerakan linear"
+      },
+      {
+       "kod": "11.1.4",
+       "teks": "Membezakan jenis gerakan linear.",
+       "bbm": "jadual perbandingan gerakan linear"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai daya dan gerakan.",
+      "Memahami daya dan gerakan dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai daya dan gerakan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Graf Gerakan Linear",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Mentafsir jenis gerakan dari graf gerakan linear untuk menentukan jarak, sesaran, halaju, halaju purata dan pecutan.",
+       "bbm": "lembaran kerja graf gerakan linear"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai daya dan gerakan.",
+      "Memahami daya dan gerakan dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai daya dan gerakan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Pecutan Graviti dan Jatuh Bebas",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Menjalankan eksperimen untuk menentukan nilai pecutan graviti bumi, g.",
+       "bbm": "radas eksperimen pecutan graviti"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Mentafsir graf gerakan untuk objek yang mengalami keadaan jatuh bebas.",
+       "bbm": "carta pecutan graviti"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Menjalankan eksperimen mengkaji keadaan jatuh bebas dan bukan jatuh bebas.",
+       "bbm": "radas eksperimen pecutan graviti"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai daya dan gerakan.",
+      "Memahami daya dan gerakan dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai daya dan gerakan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "11.4",
+     "teks": "Jisim dan Inersia",
+     "sp": [
+      {
+       "kod": "11.4.1",
+       "teks": "Menerangkan jisim.",
+       "bbm": "carta jisim dan inersia"
+      },
+      {
+       "kod": "11.4.2",
+       "teks": "Menerangkan dengan contoh maksud inersia.",
+       "bbm": "carta jisim dan inersia"
+      },
+      {
+       "kod": "11.4.3",
+       "teks": "Menjalankan eksperimen untuk mengkaji hubungan antara jisim dan inersia.",
+       "bbm": "radas eksperimen jisim dan inersia"
+      },
+      {
+       "kod": "11.4.4",
+       "teks": "Berkomunikasi tentang kesan inersia dalam kehidupan harian.",
+       "bbm": "persembahan multimedia jisim dan inersia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai daya dan gerakan.",
+      "Memahami daya dan gerakan dalam melestarikan alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai daya dan gerakan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai daya dan gerakan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "TENAGA NUKLEAR",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Penggunaan Tenaga Nuklear",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Mewajarkan penggunaan tenaga nuklear bagi negara yang telah dikenal pasti.",
+       "bbm": "kad isu perbincangan penggunaan tenaga"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai tenaga nuklear.",
+      "Memahami tenaga nuklear.dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai tenaga nuklear dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Penghasilan Tenaga Nuklear",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Memerihalkan penghasilan tenaga nuklear melalui pembelahan nukleus dan pelakuran nukleus.",
+       "bbm": "carta penghasilan tenaga nuklear"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Memerihalkan penjanaan tenaga elektrik daripada tenaga nuklear.",
+       "bbm": "carta penghasilan tenaga nuklear"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Mewajarkan penggunaan tenaga nuklear bagi negara yang menggunakannya.",
+       "bbm": "kad isu perbincangan penghasilan tenaga"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai tenaga nuklear.",
+      "Memahami tenaga nuklear.dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai tenaga nuklear dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Impak Penggunaan Tenaga Nuklear",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Menceritakan impak penggunaan senjata nuklear kepada hidupan dan persekitaran.",
+       "bbm": "carta impak penggunaan tenaga"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Merumuskan impak ujian nuklear ke atas persekitaran.",
+       "bbm": "carta impak penggunaan tenaga"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai tenaga nuklear.",
+      "Memahami tenaga nuklear.dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai tenaga nuklear dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.4",
+     "teks": "Tenaga Nuklear di Malaysia",
+     "sp": [
+      {
+       "kod": "12.4.1",
+       "teks": "Mewajarkan pembinaan stesen janakuasa nuklear di Malaysia.",
+       "bbm": "kad isu perbincangan tenaga nuklear"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran sains mengenai tenaga nuklear.",
+      "Memahami tenaga nuklear.dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai tenaga nuklear dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mencipta dengan menggunakan pengetahuan dan kemahiran sains mengenai tenaga nuklear dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  }
+ ]
+}

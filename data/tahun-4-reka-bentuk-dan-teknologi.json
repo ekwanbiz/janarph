@@ -1,0 +1,443 @@
+{
+ "subjek": "REKA BENTUK DAN TEKNOLOGI",
+ "label": "TAHUN",
+ "tahun": 4,
+ "sumber": "Tahun 4 - Reka Bentuk dan Teknologi - SK.pdf",
+ "rujukan": "Buku teks Reka Bentuk dan Teknologi Tahun 4",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KESELAMATAN BENGKEL",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Amalan keselamatan",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan peraturan keselamatan diri, bengkel, peralatan dan bahan.",
+       "bbm": "carta simbol keselamatan"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menerangkan maksud simbol dan tanda keselamatan.",
+       "bbm": "carta simbol keselamatan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengaplikasikan langkah-langkah yang perlu diambil sekiranya berlaku kemalangan di bengkel.",
+       "bbm": "kit pertolongan cemas"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membincangkan amalan keselamatan di bengkel: i. Kebersihan bengkel ii. Penyelenggaraan peralatan.",
+       "bbm": "carta simbol keselamatan"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Merumuskan kesan mengabaikan amalan keselamatan di dalam bengkel.",
+       "bbm": "carta simbol keselamatan"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan peraturan keselamatan diri, bengkel, peralatan dan bahan.",
+      "Menjelaskan maksud simbol dan tanda keselamatan.",
+      "Menunjuk cara langkah-langkah yang perlu diambil semasa berlakunya kemalangan.",
+      "Menghuraikan amalan keselamatan untuk mengelakkan berlakunya kemalangan.",
+      "Membuat kesimpulan kesan mengabaikan amalan keselamatan di bengkel.",
+      "Menghasilkan dokumentasi keselamatan dan amalan kerja yang baik di dalam bengkel."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PENGENALAN KEPADA REKA BENTUK",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Reka bentuk",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menerangkan maksud reka bentuk berdasarkan contoh produk sedia ada.",
+       "bbm": "contoh produk sedia ada"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengenal pasti kepentingan reka bentuk dalam kehidupan.",
+       "bbm": "contoh produk sedia ada"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Membincangkan laluan kerjaya dan pekerjaan dalam reka bentuk.",
+       "bbm": "video kerjaya reka bentuk"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menghuraikan apresiasi reka bentuk di persekitaran.",
+       "bbm": "contoh produk sedia ada"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Memperihalkan penggunaan elemen dalam reka bentuk: i. Garisan ii. Rupa iii. Bentuk iv. Tekstur v. Saiz vi. Warna vii. Ruang viii. Nilai.",
+       "bbm": "carta elemen reka bentuk"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud reka bentuk.",
+      "Menerangkan kepentingan reka bentuk dalam kehidupan.",
+      "Menghubungkait reka bentuk dalam kerjaya dan pekerjaan yang sesuai.",
+      "Menghuraikan apresiasi reka bentuk yang ada di persekitaran.",
+      "Menjustifikasikan elemen dalam reka bentuk bagi sesuatu produk.",
+      "Merumuskan penggunaan elemen yang sesuai digunakan bagi sesuatu produk."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Reka bentuk produk bertema",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti jenis garisan dalam lakaran reka bentuk.",
+       "bbm": "kad jenis garisan"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Melakar pelbagai jenis garisan.",
+       "bbm": "kad jenis garisan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menjana idea bagi menghasilkan lakaran dengan menggunakan garisan dan gabungan bentuk asas.",
+       "bbm": "kad jenis garisan"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Melakar reka bentuk produk menggunakan garisan dan gabungan bentuk asas secara bertema.",
+       "bbm": "kad jenis garisan"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Menganalisis lakaran reka bentuk produk bertema yang dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Menilai lakaran yang dihasilkan dan membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "2.2.7",
+       "teks": "Menghasilkan reka bentuk produk bertema mengikut lakaran yang dibuat menggunakan bahan dan alatan yang sesuai.",
+       "bbm": "bahan dan alatan bengkel"
+      },
+      {
+       "kod": "2.2.8",
+       "teks": "Membuat persembahan reka bentuk produk bertema yang telah dihasilkan.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan jenis garisan dalam reka bentuk.",
+      "Menerangkan fungsi garisan dalam reka bentuk.",
+      "Menghasilkan lakaran reka bentuk produk dengan menggunakan garisan dan gabungan bentuk asas.",
+      "Menghuraikan lakaran produk bertema yang dihasilkan.",
+      "Mencadangkan penambahbaikan pada lakaran yang dibuat.",
+      "Menghasilkan reka bentuk produk bertema mengikut lakaran yang dibuat dan membuat persembahan secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PENGENALAN KEPADA TEKNOLOGI",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Aplikasi teknologi",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menerangkan teknologi dan kepentingannya kepada kehidupan manusia.",
+       "bbm": "video teknologi"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menghuraikan penggunaan teknologi peralatan secara konvensional dan moden dalam menghasilkan produk.",
+       "bbm": "video teknologi"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menjana idea bagi menghasilkan lakaran bermaklumat produk yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Membuat lakaran reka bentuk produk bermaklumat yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menilai maklumat pada lakaran dan membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Mengira kos bahan bagi reka bentuk produk yang akan dihasilkan.",
+       "bbm": "templat anggaran kos"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Menghasilkan produk dengan menggunakan teknologi yang dipilih.",
+       "bbm": "bahan dan alatan bengkel"
+      },
+      {
+       "kod": "3.1.8",
+       "teks": "Membentangkan produk yang dihasilkan dengan menggunakan pelbagai media.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan teknologi berdasarkan pengalaman dan pengetahuan sedia ada.",
+      "Membincangkan kepentingan teknologi kepada kehidupan manusia.",
+      "Menghasilkan lakaran bermaklumat produk yang akan dibuat.",
+      "Menganalisis lakaran yang dibuat dan membuat penambahbaikan.",
+      "Menilai kesesuaian maklumat pada lakaran.",
+      "Menghasilkan produk dan membuat persembahan secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "REKA BENTUK PEMBUNGKUSAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Reka bentuk pembungkusan produk",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menghubung kait pembungkusan sedia ada dengan reka bentuk pembungkusan.",
+       "bbm": "contoh bungkusan produk"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menyenaraikan ciri pembungkusan yang baik mengikut kategori produk.",
+       "bbm": "contoh bungkusan produk"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menerangkan kepentingan reka bentuk pembungkusan produk.",
+       "bbm": "contoh bungkusan produk"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menjana idea bagi menghasilkan lakaran bermaklumat reka bentuk pembungkusan yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Membuat lakaran reka bentuk bermaklumat pembungkusan yang akan dihasilkan mengikut kategori produk.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Menghuraikan lakaran reka bentuk bermaklumat pembungkusan produk yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Menilai lakaran dan membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "4.1.8",
+       "teks": "Mengira kos bahan bagi reka bentuk pembungkusan produk yang akan dihasilkan.",
+       "bbm": "templat anggaran kos"
+      },
+      {
+       "kod": "4.1.9",
+       "teks": "Menghasilkan reka bentuk pembungkusan mengikut lakaran yang dibuat menggunakan bahan dan alatan yang sesuai.",
+       "bbm": "contoh bungkusan produk"
+      },
+      {
+       "kod": "4.1.10",
+       "teks": "Membentangkan produk yang dihasilkan dengan menggunakan pelbagai media.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri reka bentuk pembungkusan yang baik.",
+      "Menjelaskan kepentingan reka bentuk pada pembungkusan produk.",
+      "Menghasilkan lakaran bermaklumat reka bentuk pembungkusan produk.",
+      "Menganalisis lakaran yang telah dibuat.",
+      "Mencadangkan penambahbaikan dan membuat pengubahsuaian pada lakaran.",
+      "Menghasilkan reka bentuk pembungkusan mengikut lakaran dan membuat persembahan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "REKA BENTUK MAKANAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Reka bentuk makanan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mengenal pasti reka bentuk yang sesuai pada jenis makanan yang dipilih.",
+       "bbm": "bahan makanan, acuan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menerangkan kepentingan reka bentuk makanan.",
+       "bbm": "bahan makanan, acuan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menjana idea bagi menghasilkan lakaran bermaklumat reka bentuk makanan yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menghasilkan lakaran bermaklumat reka bentuk makanan yang akan dibuat.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menghuraikan lakaran bermaklumat reka bentuk makanan yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Menilai maklumat pada lakaran dan membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Mengira kos bahan bagi reka bentuk makanan yang akan dihasilkan.",
+       "bbm": "templat anggaran kos"
+      },
+      {
+       "kod": "5.1.8",
+       "teks": "Menghasilkan satu reka bentuk pada bahan makanan yang dipilih berdasarkan lakaran yang disediakan menggunakan bahan dan alatan yang sesuai.",
+       "bbm": "bahan makanan, acuan"
+      },
+      {
+       "kod": "5.1.9",
+       "teks": "Membentangkan produk yang dihasilkan dengan menggunakan pelbagai media.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis makanan yang sesuai digunakan dalam reka bentuk makanan.",
+      "Menjelaskan kepentingan reka bentuk makanan.",
+      "Membuat lakaran bermaklumat reka bentuk makanan yang akan dihasilkan.",
+      "Menganalisis lakaran yang telah dibuat.",
+      "Mencadangkan penambahbaikan dan membuat pengubahsuaian pada lakaran.",
+      "Menghasilkan satu reka bentuk makanan dan membuat persembahan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "REKA BENTUK PENGATURCARAAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Asas pengaturcaraan",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan maksud pengaturcaraan dan kegunaan atur cara dalam perkakasan harian.",
+       "bbm": "mikropengawal, LED"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Mengenal pasti algoritma iaitu pseudokod dan carta alir.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menulis pseudokod dan melukis carta alir struktur kawalan jujukan dalam situasi ringkas.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menghuraikan satu masalah menggunakan pseudokod dan carta alir.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Menilai dan membuat penambahbaikan pseudokod dan carta alir yang dihasilkan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Merumuskan pseudokod dan carta alir yang telah dihasilkan.",
+       "bbm": "templat carta alir"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud pengaturcaraan dan kegunaan atur cara dalam perkakasan harian.",
+      "Menjelaskan algoritma, pseudokod dan carta alir.",
+      "Menulis pseudokod dan melukis carta alir struktur kawalan jujukan.",
+      "Menganalisis pseudokod dan carta alir yang dihasilkan.",
+      "Membuat kesimpulan serta mencadangkan penambahbaikan pseudokod dan carta alir yang dihasilkan.",
+      "Membuat penambahbaikan pseudokod dan carta alir."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Pembangunan kod arahan",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Mengenal pasti fitur-fitur pada antara muka perisian pengaturcaraan.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menggunakan fitur-fitur untuk menggerakkan objek, memasukkan dialog, bunyi dan objek baharu dalam perisian pengaturcaraan.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Membina atur cara struktur kawalan jujukan menggunakan fitur-fitur yang sesuai untuk sesuatu objek: i. Melakukan pergerakan dari kedudukan A ke kedudukan B dengan kadar kelajuan berbeza. ii. Memaparkan dialog yang sesuai. iii. Mengeluarkan bunyi yang sesuai.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menjalankan atur cara yang dibina dan membaiki ralat sekiranya ada.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Menghasilkan satu atur cara baharu menggunakan fitur-fitur yang bersesuaian dalam perisian pengaturcaraan.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.2.6",
+       "teks": "Membentangkan secara lisan penghasilan atur cara baharu dalam perisian pengaturcaraan.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sekurang-kurangnya 4 fitur pada antara muka dalam perisian pengaturcaraan.",
+      "Menyenaraikan fitur-fitur yang digunakan untuk memasukkan dialog, bunyi, objek baharu dan menggerakkan objek dalam perisian pengaturcaraan.",
+      "Memasukkan dialog, bunyi dan objek baharu serta menggerakkan objek dalam perisian pengaturcaraan.",
+      "Membuat satu kod arahan atur cara menggunakan fitur-fitur dalam perisian pengaturcaraan dan melakukan uji lari atur cara.",
+      "Membaiki ralat dan membuat penambahbaikan bagi atur cara yang dibangunkan.",
+      "Membangunkan satu atur cara baharu yang boleh dijadikan contoh."
+     ]
+    }
+   ]
+  }
+ ]
+}

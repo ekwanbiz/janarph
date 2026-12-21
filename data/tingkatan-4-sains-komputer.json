@@ -1,0 +1,470 @@
+{
+ "subjek": "SAINS KOMPUTER",
+ "sumber": "Tingkatan 4 - Sains Komputer - SMK.pdf",
+ "rujukan": "Buku teks Sains Komputer Tingkatan 4",
+ "nilai": "Bertanggungjawab",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGATURCARAAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Strategi penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menerangkan keperluan penyelesaian masalah berstrategi.",
+       "bbm": "lembaran kerja kes masalah"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menjelaskan ciri penyelesaian masalah berkesan.",
+       "bbm": "lembaran kerja kes masalah"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menggunakan proses penyelesaian masalah (i) Kumpul dan analisa data (ii) Tentukan masalah (iii) Jana idea – hapus halangan (iv) Jana penyelesaian (v) Tentukan tindakan (vi) Laksanakan penyelesaian (vii) Buat penilaian (viii) Buat penambahbaikan.",
+       "bbm": "lembaran kerja kes masalah"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan strategi penyelesaian masalah dan ciri penyelesaian masalah berkesan",
+      "Menerangkan dengan jelas proses penyelesaian masalah",
+      "Menggunakan proses penyelesaian masalah dalam menyelesaikan tugasan yang diberi",
+      "Membuat perbandingan setiap penyelesaian yang dicadangkan",
+      "Memberi justifikasi pemilihan penyelesaian dalam proses penyelesaian masalah.",
+      "Mencadangkan penambahbaikan terhadap penyelesaian yang diberi."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Algoritma",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mengunakan algoritma untuk menyatakan penyelesaian kepada masalah.",
+       "bbm": "carta alir, kad algoritma"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Membina algoritma penyelesaian masalah dengan menggunakan struktur kawalan dalam pengaturcaraan (urutan, pilihan dan ulangan).",
+       "bbm": "carta alir, kad algoritma"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menguji dan membaiki ralat dalam algoritma.",
+       "bbm": "carta alir, kad algoritma"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Mengesan nilai pemboleh ubah pada setiap tahap dalam algoritma.",
+       "bbm": "carta alir, kad algoritma"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Mengenal pasti output yang betul dari algoritma berdasarkan input yang diberi.",
+       "bbm": "carta alir, kad algoritma"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Menterjemah algoritma ke bahasa pengaturcaraan.",
+       "bbm": "carta alir, kad algoritma"
+      }
+     ],
+     "tp": [
+      "Menulis atau melukis algoritma penyelesaian masalah yang betul",
+      "Menerangkan jalan penyelesaian berdasarkan algoritma yang dibina",
+      "Melaksanakan pengujian bagi setiap algoritma yang dibangunkan",
+      "Mencari dan membaiki ralat dalam algoritma yang dibangunkan",
+      "Menilai sama ada algoritma yang dibina betul, cepat dalam penyelesaian, bersifat ekonomi dalam penggunaan sumber juga mudah dilaksanakan bagi situasi yang diberi",
+      "Menghasilkan atur cara penyelesaian masalah berdasarkan gabungan algoritma"
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Pemboleh ubah, pemalar dan jenis data",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menjelaskan hubungan antara jenis data, saiz data dan kapasiti ingatan komputer.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Memilih dan menggunakan jenis data yang bersesuaian (i) Integer (int) (ii) Nombor nyata (float, double) (iii) Aksara (char)/ rentetan (String) (iv) Boolean.",
+       "bbm": "simulator get logik"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Membezakan pemboleh ubah sejagat (global) dan setempat (local).",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Mengisytiharkan, memulakan dan menetapkan nilai pada pemboleh ubah dan pemalar.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.3.5",
+       "teks": "Menggunakan penyataan umpukan dan penyataan aritmetik.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.3.6",
+       "teks": "Menulis atur cara untuk memasukkan input dari papan kekunci dan memaparkan output.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan melakukan pengisytiharan pemboleh ubah atau pemalar dalam atur cara",
+      "Menerangkan perhubungan antara kapasiti ingatan komputer dengan setiap jenis data yang dipelajari",
+      "Membina atur cara yang mempunyai penyataan umpukan dan aritmetik serta dapat memaparkan output yang betul dari input yang diberi",
+      "Memilih jenis data yang sesuai bagi atur cara yang dihasilkan",
+      "Menentukan samada aturcara yang dihasilkan betul, cepat dalam penyelesaian, bersifat ekonomi dalam penggunaan sumber juga mudah dilaksanakan",
+      "Menghasilkan atur cara bebas ralat yang kreatif menggunakan kesemua jenis data yang dipelajari beserta set data untuk uji lari"
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Struktur kawalan",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Menerangkan aliran struktur kawalan pilihan (i) if-else (ii) switch-case.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Menulis atur cara menggunakan struktur kawalan pilihan dengan menggabungkan operator hubungan dan operator logical.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Menerangkan aliran struktur kawalan ulangan (i) for (ii) while (iii) do-while.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.4.4",
+       "teks": "Menulis atur cara menggunakan struktur kawalan ulangan yang melibatkan (i) operator increment (++) dan decrement (--) (ii) class Math (method random) (iii) Boolean.",
+       "bbm": "simulator get logik"
+      }
+     ],
+     "tp": [
+      "Mengenalpasti atur cara aliran struktur kawalan pilihan dan aliran struktur kawalan ulangan",
+      "Menerangkan jalan penyelesaian bagi atur cara yang mengandungi struktur kawalan pilihan dan ulangan yang diberi",
+      "Membina atur cara penyelesaikan masalah yang menggunakan struktur kawalan",
+      "Mengesan nilai pemboleh ubah dalam bahagian tertentu atur cara",
+      "Menilai samada aturcara yang dihasilkan betul, cepat dalam penyelesaian, bersifat ekonomi dalam penggunaan sumber juga mudah dilaksanakan",
+      "Menghasilkan atur cara bebas ralat yang kreatif menggunakan struktur kawalan pilihan dan ulangan beserta set data untuk uji lari."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Amalan terbaik pengaturcaraan",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Membezakan jenis ralat dalam atur cara (sintaks, masa larian dan logik).",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Mengesan, mengenalpasti, menterjemah mesej ralat dan membaiki ralat.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.5.3",
+       "teks": "Mengenalpasti nilai bagi pemboleh ubah pada bahagian tertentu atur cara.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.5.4",
+       "teks": "Menghasilkan atur cara yang mudah dibaca dengan menggunakan gaya yang baik (komen, nama pembolehubah yang bermakna, inden).",
+       "bbm": "IDE pengaturcaraan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis-jenis ralat dalam atur cara dan cara mengesan setiap satu.",
+      "Menerangkan faktor yang mempengaruhi kebolehbacaan kod atur cara",
+      "Mengemas kini kod atur cara bagi memudahkan pengaturcara lain membaca dan memahami",
+      "Mengesan dan membaiki ralat dalam atur cara yang dibangunkan",
+      "Menilai jenis ralat dalam atur cara dan mencadangkan penyelesaian",
+      "Menghasilkan atur cara bebas ralat yang rapi dan mudah dikemaskini beserta set data untuk uji lari atur cara."
+     ]
+    },
+    {
+     "kod": "1.6",
+     "teks": "Struktur data dan modular",
+     "sp": [
+      {
+       "kod": "1.6.1",
+       "teks": "Menerangkan struktur tatasusunan (array) satu dimensi (i) Isytihar nilai (ii) Umpukan nilai awal.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.6.2",
+       "teks": "Menggunakan subatur cara dan memahami konsep menghantar parameter ke subatur cara dan mengembalikan data.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.6.3",
+       "teks": "Membezakan antara function dan procedure pada subatur cara.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.6.4",
+       "teks": "Menulis atur cara bermodular yang mengandungi struktur tatasusunan.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      }
+     ],
+     "tp": [
+      "Mengenalpasti struktur tatasusunan dan subatur cara dalam atur cara yang diberi",
+      "Menerangkan jalan penyelesaian berdasarkan atur cara yang mengandungi tatasusunan dan bermodular",
+      "Menghasilkan atur cara yang mengandungi struktur tatasusunan dan bermodular",
+      "Mengesan nilai pemboleh ubah dalam bahagian tertentu atur cara",
+      "Mencadangkan subatur cara baharu dari atur cara yang dibincangkan dan boleh menyelesaikan masalah yang sama",
+      "Menghasilkan atur cara yang mengandungi struktur tatasusunan dan bermodular yang menyelesaikan masalah"
+     ]
+    },
+    {
+     "kod": "1.7",
+     "teks": "Pembangunan aplikasi",
+     "sp": [
+      {
+       "kod": "1.7.1",
+       "teks": "Menghuraikan setiap fasa dalam kitaran hayat pembangunan sistem (SDLC) (i) Menganalisa masalah bagi menentukan keperluan (ii) Mereka bentuk penyelesaian (iii) Melaksanakan penyelesaian (iv) Menguji dan menyah ralat (v) Mendokumentasi.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "1.7.2",
+       "teks": "Mencipta aplikasi (seperti aplikasi mudah alih) atau aplet dengan antara muka bergrafik menggunakan bahasa pengaturcaraan yang dipelajari mengikut SDLC untuk menyelesaikan masalah.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      }
+     ],
+     "tp": [
+      "Membangunkan aplikasi yang mengandungi subatur cara atau tata susunan dengan menggunakan penyataan umpukan atau aritmetik dan sturktur kawalan dalam menghasilkan output berdasarkan input yang diberi.",
+      "Menghasilkan aplikasi yang mengandungi subatur cara atau tata susunan dengan menggunakan penyataan umpukan atau aritmetik dan sturktur kawalan dalam menghasilkan output berdasarkan input yang diberi.",
+      "Menghasilkan aplikasi penyelesaian masalah yang mengandungi subaturcara dan tata susunan dengan mengabungkan beberapa struktur kawalan. Aplikasi menggunakan pelbagai jenis data input dalam menyelesaikan masalah yang melibatkan penyataan umpukan dan aritmetik bagi menghasilkan pelbagai jenis data output.",
+      "Menghasilkan aplikasi penyelesaian masalah secara sistematik yang mengandungi subaturcara dan tata susunan dengan mengabungkan beberapa struktur kawalan. Aplikasi menggunakan pelbagai jenis data input dalam menyelesaikan masalah yang melibatkan penyataan umpukan dan aritmetik bagi menghasilkan pelbagai jenis data output.",
+      "Menghasilkan aplikasi penyelesaian masalah secara sistematik yang mengandungi subaturcara dan tata susunan dengan mengabungkan beberapa struktur kawalan. Aplikasi menggunakan pelbagai jenis data input dalam menyelesaikan masalah yang melibatkan penyataan umpukan dan aritmetik bagi menghasilkan pelbagai jenis data output dengan persembahan yang jelas.",
+      "Mencipta aplikasi penyelesaian masalah secara sistematik yang mengandungi subaturcara dan tata susunan dengan mengabungkan beberapa struktur kawalan yang sesuai. Aplikasi menggunakan pelbagai jenis data input yang bersesuaian dalam menyelesaikan masalah yang melibatkan penyataan umpukan dan aritmetik bagi menghasilkan pelbagai jenis data output dengan persembahan yang jelas dan kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PANGKALAN DATA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pangkalan data hubungan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menjelaskan kepentingan integriti data, ketekalan data dan kelewahan data.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Membezakan model-model pangkalan data (i) Hiraki (ii) Rangkaian (iii) Hubungan (Relational) (iv) Berorientasi objek (Object oriented).",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mengenalpasti entiti, atribut, set hubungan dan kekardinalan (satu ke satu, satu ke banyak dan banyak ke banyak) berdasarkan keperluan pengguna.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menunjukkan entiti dan atribut dari pangkalan data yang diberi",
+      "Menjelaskan kekardinalan bagi set hubungan yang ditunjukkan",
+      "Membanding beza model-model pangkalan data yang dipelajari",
+      "Mengkategorikan permasalahan pangkalan data yang diterima kepada integriti data atau ketekalan data atau kelewahan data",
+      "Membuat justifikasi kelebihan dan kekurangan beberapa model pangkalan data yang dipilih",
+      "Membina gambar rajah terhubung yang mempamerkan entiti dan atribut juga kekardinalan bagi satu sistem"
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Reka bentuk pangkalan data hubungan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenalpasti medan (field), rekod jadual (table) dan kekunci bagi pangkalan data yang akan dibangunkan.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menentukan kunci primer dan/atau kunci asing yang sesuai bagi setiap entiti.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menghasilkan gambar rajah perhubungan entiti (ERD) untuk memodelkan data hubungan.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Mereka bentuk pangkalan data hubungan dengan menukar ERD ke skema hubungan.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Menjelaskan konsep kebergantungan fungsi sepenuh, kebergantungan fungsi separa dan kebergantungan fungsi transitif.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Melaksanakan proses penormalan data sehingga 3NF terhadap skema hubungan.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan kunci primer dalam pangkalan data",
+      "Menerangkan konsep kebergantungan fungsi sepenuh, kebergantungan fungsi separa dan kebergantungan fungsi transitif",
+      "Mereka bentuk pangkalan data hubungan dari situasi yang diberi",
+      "Mengenalpasti skema hubungan yang belum ternormal",
+      "Mencadangkan bagaimana kesilapan dalam mereka bentuk dan pembinaan pangkalan data dapat dielakkan",
+      "Menghasilkan satu sistem pangkalan data yang telah ternormal"
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Pembangunan pangkalan data hubungan",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Membina jadual berpandukan skema hubungan menggunakan perisian pangkalan data hubungan.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mencipta borang yang berkaitan dengan kandungan jadual.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Memasukkan data dalam jadual melalui borang.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menghasilkan query untuk mendapatkan semula maklumat yang diperlukan daripada: (i) satu jadual menggunakan lebih dari satu kriteria (ii) dua jadual menggunakan satu kriteria.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Menjana laporan berdasarkan hasil query.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.3.6",
+       "teks": "Menghasilkan satu sistem maklumat mudah melalui makro menggunakan menu (switchboard) yang mengandungi: (i) Borang (ii) Laporan (iii) Keluar dari sistem.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.3.7",
+       "teks": "Mendokumentasi hasil kerja.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Membina jadual yang sesuai bagi sistem pangkalan data yang akan dibangunkan",
+      "Menerangkan pemilihan jenis data bagi atribut yang dihasilkan",
+      "Membina sistem maklumat dan borang yang mempunyai fitur untuk pengesahan data",
+      "Membina query dan menghasilkan laporan yang tepat dan menarik berdasarkan permasalahan yang diberi",
+      "Menghasilkan satu sistem pangkalan data bebas ralat, mesra pengguna dan mendokumentasikan laporan berdasarkan situasi yang diberi",
+      "Mencipta satu macro baharu yang dapat memudahkan lagi pengguna menggunakan sistem pangkalan data yang dibangunkan"
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Pembangunan sistem pangkalan data",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menghasilkan sebuah pangkalan data yang ternormal.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Membangunkan sistem pangkalan data dengan antara muka bergrafik menggunakan perisian pembangunan sistem pangkalan data mengikut SDLC untuk menyelesaikan masalah.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menghasilkan satu sistem pangkalan tanpa primary key dan jadual yang belum ternormal.",
+      "Menghasilkan satu sistem pangkalan beserta jadual yang menunjukkan sekurang-kurangnya 2NF.",
+      "Menghasilkan satu sistem pangkalan data beserta dokumentasi yang menunjukkan proses pernormalan 3NF mengikut kehendak pengguna.",
+      "Menghasilkan satu sistem pangkalan data tanpa ralat beserta dokumentasi yang menunjukkan proses pernormalan 3NF mengikut kehendak pengguna dengan persembahan yang sederhana.",
+      "Menghasilkan satu sistem pangkalan data tanpa ralat beserta dokumentasi yang menunjukkan penghasilan skema hubungan 3NF dan gambar rajah perhubungan entiti ERD mengikut kehendak pengguna dengan persembahan yang meyakinkan.",
+      "Menghasilkan satu sistem pangkalan data tanpa ralat yang menarik dan kreatif beserta dokumentasi yang menunjukkan penghasilan skema hubungan 3NF merangkumi gambar rajah perhubungan entiti (ERD) yang lengkap, sesuai, teratur dan kemas mengikut kehendak pengguna dengan persembahan yang jelas dan teratur."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "INTERAKSI MANUSIA DAN KOMPUTER",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Rekabentuk interaksi",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengkaji keperluan interaksi antara manusia dan komputer.",
+       "bbm": "komputer"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menilai produk interaktif berdasarkan tujuan dan prinsip asas reka bentuk interaktif.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan prinsip asas reka bentuk interaktif yang digunakan",
+      "Menerangkan kepentingan prinsip asas reka bentuk dalam pembangunan aplikasi",
+      "Menggunakan prinsip asas reka bentuk interaktif dalam membangunkan aplikasi",
+      "Membuat penilaian samada aplikasi yang dibangunkan memenuhi tujuan dan prinsip asas reka bentuk interaktif",
+      "Membuat perbandingan beberapa prinsip asas reka bentuk interaktif dan menyatakan kesesuaian penggunaan setiap satu",
+      "Mencadangkan penambahbaikan prinsip asas reka bentuk interaktif yang digunakan"
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Paparan dan reka bentuk skrin",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mengaplikasi proses reka bentuk interaksi dalam atur cara yang dibangunkan.",
+       "bbm": "perisian prototaip skrin"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menghasilkan prototaip paparan dan reka bentuk skrin.",
+       "bbm": "perisian prototaip skrin"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membincangkan laporan dari penilaian kuantitatif terhadap paparan dan reka bentuk skrin.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menyatakan proses reka bentuk interaksi dalam atur cara yang dibangunkan",
+      "Menerangkan proses reka bentuk interaksi dan kriteria utama dalam membina instrumen penilaian paparan dan reka bentuk skrin",
+      "Membina instrumen penilaian paparan dan reka bentuk skrin",
+      "Menguji paparan dan reka bentuk skrin pada prototaip samada menepati instrumen penilaian",
+      "Menilai samada paparan dan reka bentuk skrin yang dipilih memenuhi instrumen penilaian dan mencadangkan penambahbaikan",
+      "Menghasilkan prototaip yang melalui proses reka bentuk interaksi dan memenuhi instumen penilaian"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "subjek": "REKA BENTUK DAN TEKNOLOGI",
+ "label": "TAHUN",
+ "tahun": 5,
+ "sumber": "Tahun 5 - Reka Bentuk dan Teknologi - SK.pdf",
+ "rujukan": "Buku teks Reka Bentuk dan Teknologi Tahun 5",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "4.0",
+   "tajuk": "TEKNOLOGI RUMAH TANGGA",
+   "sk": [
+    {
+     "kod": "4.3",
+     "teks": "Artikel jahitan",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Mengenal pasti jenis mata jahitan tangan pada artikel jahitan.",
+       "bbm": "kit jahitan"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menerangkan fungsi alatan jahitan.",
+       "bbm": "kit jahitan"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Melakar reka bentuk artikel jahitan yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Menilai lakaran yang dipilih dan membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Mengira dan membuat anggaran kos bahan bagi menghasilkan artikel jahitan.",
+       "bbm": "templat anggaran kos"
+      },
+      {
+       "kod": "4.3.6",
+       "teks": "Menghasilkan artikel jahitan secara sistematik dan menggunakan bahan serta alatan yang sesuai.",
+       "bbm": "kit jahitan"
+      },
+      {
+       "kod": "4.3.7",
+       "teks": "Membuat pembentangan artikel jahitan yang telah dihasilkan.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis mata jahitan pada artikel jahitan.",
+      "Menerangkan fungsi artikel jahitan dan alatan yang digunakan.",
+      "Membuat lakaran bermaklumat reka bentuk artikel jahitan.",
+      "Menganalisis lakaran dan membuat penambahbaikan.",
+      "Menghasilkan artikel jahitan berdasarkan lakaran secara kreatif.",
+      "Menghasilkan artikel jahitan yang kreatif, kemas dan boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "APLIKASI REKA BENTUK TEKNOLOGI KEJURUTERAAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Reka bentuk produk menggunakan tenaga boleh baharu",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan takrif dan sumber tenaga boleh baharu.",
+       "bbm": "panel solar mini"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menerangkan kepentingan tenaga boleh baharu dalam kehidupan.",
+       "bbm": "panel solar mini"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Melakar reka bentuk produk yang menggunakan tenaga boleh baharu.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menilai lakaran yang dipilih dan membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menerangkan peralatan dan bahan yang akan digunakan untuk menghasilkan produk yang menggunakan tenaga boleh baharu.",
+       "bbm": "panel solar mini"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Mengira dan membuat anggaran kos bahan bagi produk yang akan dihasilkan.",
+       "bbm": "templat anggaran kos"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Membina produk yang menggunakan tenaga boleh baharu berdasarkan lakaran.",
+       "bbm": "panel solar mini"
+      },
+      {
+       "kod": "5.1.8",
+       "teks": "Membentangkan produk yang menggunakan tenaga boleh baharu yang dihasilkan.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan sumber tenaga boleh baharu.",
+      "Membincangkan kepentingan tenaga boleh baharu dalam kehidupan.",
+      "Menghasilkan lakaran bermaklumat reka bentuk produk yang akan dihasilkan.",
+      "Menganalisis lakaran dan membuat penambahbaikan.",
+      "Menghasilkan produk menggunakan tenaga boleh baharu berdasarkan lakaran secara kreatif.",
+      "Membuat persembahan produk yang dihasilkan secara kreatif, kemas dan boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "REKA BENTUK PENGATURCARAAN",
+   "sk": [
+    {
+     "kod": "6.3",
+     "teks": "Asas reka bentuk pengaturcaraan",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menyatakan struktur kawalan pilihan dan ulangan dalam pengaturcaraan.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menghuraikan struktur kawalan pilihan dan ulangan dalam algoritma.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Membezakan struktur kawalan jujukan, pilihan dan ulangan melalui algoritma dengan kaedah pseudokod dan carta alir.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Menjana idea dalam bentuk pseudokod atau carta alir berdasarkan situasi yang diberikan.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "6.3.5",
+       "teks": "Menilai pseudokod atau carta alir yang dihasilkan untuk mengesan ralat.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "6.3.6",
+       "teks": "Membuat pembentangan hasil yang telah ditambahbaik.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi struktur kawalan pilihan dan ulangan yang betul dan relevan.",
+      "Menerangkan struktur kawalan pilihan dan ulangan.",
+      "Membezakan pseudokod dan carta alir struktur kawalan jujukan, pilihan dan ulangan.",
+      "Menghasilkan pseudokod atau carta alir struktur kawalan pilihan dan ulangan berdasarkan situasi.",
+      "Menganalisis pseudokod atau carta alir untuk ditambahbaik.",
+      "Menghasilkan pseudokod atau carta alir yang telah ditambahbaik dan membuat pembentangan dengan sikap yang positif dan boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Pembangunan atur cara dalam mikropengawal",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Mengenal pasti fitur-fitur pada antara muka perisian pengaturcaraan.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Menghuraikan perkakasan yang akan digunakan bersama perisian pengaturcaraan.",
+       "bbm": "mikropengawal, LED"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Menghasilkan carta alir kawalan perkakasan yang mengeluarkan cahaya, bunyi dan pergerakan.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "6.4.4",
+       "teks": "Membina atur cara yang dikehendaki berpandukan carta alir yang dibuat.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.4.5",
+       "teks": "Menghasilkan sambungan perkakasan yang mengeluarkan cahaya, bunyi dan pergerakan.",
+       "bbm": "mikropengawal, LED"
+      },
+      {
+       "kod": "6.4.6",
+       "teks": "Memindahkan atur cara yang telah dibina pada perkakasan dan menguji kefungsiannya.",
+       "bbm": "mikropengawal, LED"
+      },
+      {
+       "kod": "6.4.7",
+       "teks": "Membentangkan atur cara yang telah dihasilkan.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan fitur-fitur pada antara muka perisian pengaturcaraan.",
+      "Menerangkan fungsi semua perkakasan yang digunakan bersama perisian pengaturcaraan.",
+      "Menghasilkan atur cara berpandukan carta alir yang telah dibuat.",
+      "Menganalisis atur cara dan sambungan perkakasan yang telah dibuat.",
+      "Menilai atur cara dan sambungan perkakasan yang dihasilkan.",
+      "Menghasilkan produk yang kreatif dan boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "TEKNOLOGI PERTANIAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Reka bentuk teknologi pertanian bandar",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menerangkan maksud pertanian bandar.",
+       "bbm": "gambar pertanian bandar"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menjelaskan sistem penanaman secara takungan dalam pertanian bandar.",
+       "bbm": "bekas, medium tanaman"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Melakar reka bentuk sistem penanaman secara takungan yang dipilih.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menilai lakaran yang dipilih untuk membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Memilih peralatan, perkakasan dan medium penanaman untuk menghasilkan reka bentuk sistem penanaman secara takungan.",
+       "bbm": "bekas, medium tanaman"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Menghasilkan reka bentuk sistem penanaman secara takungan berdasarkan lakaran yang dipilih.",
+       "bbm": "bekas, medium tanaman"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud pertanian bandar.",
+      "Menerangkan sistem penanaman secara takungan.",
+      "Membuat lakaran bermaklumat reka bentuk sistem penanaman secara takungan.",
+      "Menganalisis lakaran dan membuat penambahbaikan.",
+      "Menghasilkan reka bentuk sistem penanaman secara takungan berdasarkan lakaran secara kreatif.",
+      "Menghasilkan sistem penanaman secara takungan berdasarkan lakaran dengan kreatif, kemas dan boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

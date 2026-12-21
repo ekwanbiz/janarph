@@ -1,0 +1,600 @@
+{
+ "subjek": "SAINS",
+ "label": "TAHUN",
+ "tahun": 2,
+ "sumber": "Tahun 2 - Sains - SK.pdf",
+ "rujukan": "Buku teks Sains Tahun 2",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN SAINTIFIK",
+   "sk": [
+    {
+     "kod": "1.1.1",
+     "teks": "Kemahiran proses sains: Memerhati",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Memerhati.",
+       "bbm": "kanta pembesar, objek maujud"
+      }
+     ],
+     "tp": [
+      "Menyatakan semua deria yang terlibat untuk membuat pemerhatian tentang fenomena atau perubahan yang berlaku.",
+      "Memerihalkan penggunaan semua deria yang terlibat untuk membuat pemerhatian tentang fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat untuk membuat pemerhatian tentang fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif bagi menerangkan fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif dan kuantitatif bagi menerangkan fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif dan kuantitatif bagi menerangkan fenomena atau perubahan yang berlaku secara sistematik."
+     ]
+    },
+    {
+     "kod": "1.1.2",
+     "teks": "Kemahiran proses sains: Mengelas",
+     "sp": [
+      {
+       "kod": "1.1.2",
+       "teks": "Mengelas.",
+       "bbm": "kad gambar haiwan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri yang terdapat pada objek atau fenomena.",
+      "Memerihalkan ciri objek atau fenomena dengan menyatakan persamaan dan perbezaan.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza serta menyatakan ciri sepunya yang digunakan.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza serta menyatakan ciri sepunya yang digunakan kemudian boleh menggunakan ciri lain untuk mengasing dan mengumpul.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza sehingga peringkat terakhir dengan menyatakan ciri yang digunakan."
+     ]
+    },
+    {
+     "kod": "1.1.3",
+     "teks": "Kemahiran proses sains: Mengukur dan menggunakan nombor",
+     "sp": [
+      {
+       "kod": "1.1.3",
+       "teks": "Mengukur dan menggunakan nombor.",
+       "bbm": "pembaris, pita pengukur"
+      }
+     ],
+     "tp": [
+      "Memilih peralatan yang sesuai bagi mengukur suatu kuantiti.",
+      "Memerihalkan penggunaan peralatan dan cara mengukur yang sesuai bagi suatu kuantiti.",
+      "Mengukur menggunakan alat dan unit piawai yang sesuai dengan teknik yang betul.",
+      "Mengukur menggunakan alat dan unit piawai yang sesuai dengan teknik yang betul serta merekod dalam jadual.",
+      "Membuat justifikasi kesesuaian alat dan unit piawai yang digunakan bagi aktiviti yang dijalankan.",
+      "Menunjuk cara untuk mengukur menggunakan alat, unit piawai dengan teknik yang betul serta merekod dalam jadual secara kreatif, inovatif dan sistematik."
+     ]
+    },
+    {
+     "kod": "1.1.4",
+     "teks": "Kemahiran proses sains: Berkomunikasi",
+     "sp": [
+      {
+       "kod": "1.1.4",
+       "teks": "Berkomunikasi.",
+       "bbm": "lembaran kerja, carta"
+      }
+     ],
+     "tp": [
+      "Menyatakan maklumat yang diperoleh.",
+      "Merekod maklumat atau idea dalam sebarang bentuk.",
+      "Merekod maklumat atau idea dalam bentuk yang sesuai.",
+      "Merekod maklumat atau idea dalam bentuk yang sesuai dan mempersembahkan maklumat atau idea tersebut secara sistematik.",
+      "Merekodkan maklumat atau idea dalam lebih dari satu bentuk yang sesuai dan mempersembahkan maklumat atau idea tersebut secara sistematik.",
+      "Menghasilkan persembahan yang kreatif dan inovatif berdasarkan maklumat atau idea yang direkodkan secara sistematik serta boleh memberi maklum balas."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Kemahiran manipulatif",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menggunakan dan mengendalikan peralatan dan bahan sains dengan betul.",
+       "bbm": "radas dan bahan sains"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengendalikan spesimen dengan betul dan cermat.",
+       "bbm": "spesimen, sarung tangan"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Melakar spesimen, peralatan dan bahan sains dengan betul.",
+       "bbm": "kertas lukisan, pensel"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Membersihkan peralatan sains dengan cara yang betul.",
+       "bbm": "berus, sabun, kain lap"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Menyimpan peralatan dan bahan sains dengan betul dan selamat.",
+       "bbm": "kotak simpanan radas"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan peralatan, bahan sains dan spesimen yang diperlukan bagi suatu aktiviti.",
+      "Memerihalkan penggunaan peralatan, bahan sains dan spesimen yang diperlukan bagi suatu aktiviti.",
+      "Menggunakan dan mengendalikan peralatan, bahan sains dan spesimen yang diperlukan bagi suatu aktiviti dengan kaedah yang betul.",
+      "Mengguna, mengendali, melakar, membersih dan menyimpan peralatan, bahan sains dan spesimen yang digunakan dalam suatu aktiviti dengan kaedah yang betul.",
+      "Mengguna, mengendali, melakar, membersih dan menyimpan peralatan, bahan sains dan spesimen yang digunakan dalam suatu aktiviti dengan kaedah yang betul, bersistematik dan berhemah.",
+      "Mengguna, mengendali, melakar, membersih dan menyimpan peralatan, bahan sains dan spesimen yang digunakan dalam suatu aktiviti dengan kaedah yang betul, bersistematik, berhemah dan menjadi contoh kepada rakan lain."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PERATURAN BILIK SAINS",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Peraturan bilik sains",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mematuhi peraturan bilik sains.",
+       "bbm": "carta peraturan bilik sains"
+      }
+     ],
+     "tp": [
+      "Menyatakan peraturan bilik sains.",
+      "Menerangkan peraturan bilik sains.",
+      "Mengaplikasi peraturan bilik sains.",
+      "Menaakul kepentingan peraturan bilik sains perlu dipatuhi.",
+      "Menjana idea tindakan yang perlu diambil sekiranya terdapat situasi menyalahi peraturan bilik sains.",
+      "Mengamalkan konsep pematuhan peraturan bilik sains sebagai budaya dalam kehidupan seharian."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MANUSIA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pembiakan dan tumbesaran manusia",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan cara manusia membiak.",
+       "bbm": "gambar bayi dan keluarga"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Memerihalkan perubahan yang berlaku pada diri sejak dilahirkan dari aspek saiz, tinggi dan berat.",
+       "bbm": "gambar diri, pita ukur, penimbang"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengitlak tumbesaran adalah berbeza antara individu dengan menjalankan aktiviti.",
+       "bbm": "pita ukur, penimbang"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Memerihalkan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan.",
+       "bbm": "gambar keluarga"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Memberi contoh ciri yang diwarisi oleh anak daripada ibu bapa atau keturunan seperti warna kulit, warna mata dan jenis rambut.",
+       "bbm": "gambar keluarga, cermin"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menjelaskan pemerhatian tentang tumbesaran dan pewarisan melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan manusia membiak dengan cara melahirkan anak.",
+      "Memerihalkan perubahan yang berlaku pada diri sejak dilahirkan.",
+      "Menjelas melalui contoh ciri yang terdapat pada anak diwarisi daripada ibu, bapa atau keturunan.",
+      "Mengitlak bahawa ciri yang diwarisi pada diri seseorang adalah daripada keturunan berdasarkan salasilah keluarga.",
+      "Membuat rumusan tumbesaran setiap individu adalah berbeza walaupun pada usia yang sama.",
+      "Berkomunikasi secara kreatif dan inovatif untuk meramal ciri yang diwarisi oleh anak berdasarkan ciri yang dapat dilihat pada ibu dan bapanya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "HAIWAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Pembiakan dan tumbesaran haiwan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menyatakan cara haiwan membiak.",
+       "bbm": "video pembiakan haiwan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Mengelaskan haiwan berdasarkan cara pembiakan.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menjelaskan dengan contoh haiwan bertelur banyak dan bertelur sedikit.",
+       "bbm": "gambar haiwan bertelur"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menjelaskan dengan contoh haiwan melahirkan anak yang banyak dan anak yang sedikit.",
+       "bbm": "gambar haiwan beranak"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Merekod perubahan tumbesaran haiwan dengan memerhati kitar hidup haiwan.",
+       "bbm": "carta kitar hidup haiwan"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Menjelas dengan contoh anak haiwan yang menyerupai induknya dan yang tidak menyerupai induknya.",
+       "bbm": "kad padanan anak dan induk"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Menjelaskan pemerhatian tentang pembiakan dan tumbesaran melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan haiwan yang bertelur dan haiwan yang melahirkan anak.",
+      "Mengelaskan haiwan berdasarkan cara pembiakan.",
+      "Mengitlak tentang cara pembiakan haiwan dari aspek bilangan telur dan bilangan anak.",
+      "Mentafsir data yang diperolehi tentang perubahan yang berlaku dalam kitar hidup haiwan.",
+      "Merumuskan pemerhatian terdapat haiwan yang menyerupai induknya dan yang tidak menyerupai induknya.",
+      "Berkomunikasi secara kreatif dan inovatif untuk menerangkan pelbagai cara haiwan melindungi telurnya atau menjaga anaknya dan membuat penaakulan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "TUMBUHAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Tumbesaran tumbuhan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan kepentingan tumbuhan kepada manusia dan haiwan.",
+       "bbm": "gambar kegunaan tumbuhan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menyatakan keperluan asas untuk biji benih bercambah.",
+       "bbm": "biji kacang hijau, kapas"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Merekod perubahan tumbesaran tumbuhan bermula daripada percambahan biji benih dengan memerhati biji benih sebenar.",
+       "bbm": "biji benih, jadual rekod"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menyusun mengikut urutan peringkat tumbesaran tumbuhan.",
+       "bbm": "kad gambar peringkat tumbesaran"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Membuat kesimpulan keperluan asas untuk tumbesaran tumbuhan dengan menjalankan penyiasatan.",
+       "bbm": "anak pokok, pasu, air"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Menjelaskan pemerhatian tentang proses hidup tumbuhan melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh kepentingan tumbuhan kepada manusia dan haiwan.",
+      "Memerihalkan air, udara dan suhu yang sesuai diperlukan untuk percambahan biji benih.",
+      "Merekod perubahan tumbesaran yang berlaku pada tumbuhan dengan memerhati tumbuhan sebenar seperti bilangan daun, lilitan batang, saiz daun atau ketinggian pokok.",
+      "Menyusun mengikut urutan peringkat tumbesaran bagi satu tumbuhan dan memberi penerangan.",
+      "Merumuskan air, nutrien, udara dan cahaya matahari diperlukan untuk tumbesaran tumbuhan.",
+      "Berkomunikasi untuk meramalkan apa yang akan berlaku kepada manusia atau haiwan sekiranya peringkat tumbesaran tumbuhan diganggu."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "TERANG DAN GELAP",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Terang dan gelap",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan sumber cahaya.",
+       "bbm": "lampu suluh, lilin, gambar"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Membanding beza aktiviti yang dijalankan dalam keadaan terang dan gelap.",
+       "bbm": "kotak hitam, objek"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menerangkan bagaimana bayang-bayang dihasilkan melalui aktiviti.",
+       "bbm": "lampu suluh, objek legap"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Membanding dan membezakan kejelasan bayang-bayang apabila cahaya dihalang oleh objek yang berlainan dengan menjalankan penyiasatan.",
+       "bbm": "lampu suluh, plastik, kertas surih"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Mencipta permainan bayang-bayang.",
+       "bbm": "lampu suluh, kad bentuk"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Menjelaskan pemerhatian tentang terang dan gelap melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti sumber cahaya.",
+      "Menjelaskan bagaimana bayang-bayang dihasilkan.",
+      "Membuat perbandingan aktiviti yang dijalankan dalam keadaan terang dan gelap.",
+      "Membuat kesimpulan tentang kejelasan bayang-bayang yang terhasil.",
+      "Menaakul kepentingan cahaya kepada manusia.",
+      "Mereka cipta permainan bayang-bayang dan menjelaskan cara pembentukan bayang-bayang dalam permainan tersebut."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "ELEKTRIK",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Litar elektrik",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Mengenal pasti komponen dalam litar elektrik iaitu sel kering, mentol dan suis.",
+       "bbm": "sel kering, mentol, suis"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menerangkan fungsi komponen dalam litar elektrik lengkap.",
+       "bbm": "komponen litar elektrik"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Membina litar elektrik lengkap dengan menggunakan sel kering, mentol, suis dan wayar penyambung.",
+       "bbm": "sel kering, mentol, wayar"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Meramal sebab mentol tidak menyala dalam litar yang dibina.",
+       "bbm": "litar elektrik ringkas"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Merekod nyalaan mentol dengan mengantikan suis dengan objek atau bahan dengan menjalankan penyiasatan.",
+       "bbm": "litar, paku, pemadam, syiling"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Mengitlak objek yang boleh menyalakan mentol dalam litar adalah konduktor dan yang tidak menyalakan mentol adalah penebat.",
+       "bbm": "litar, objek konduktor dan penebat"
+      },
+      {
+       "kod": "7.1.7",
+       "teks": "Menjelaskan pemerhatian tentang litar elektrik melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan komponen yang terdapat dalam litar elektrik.",
+      "Menerangkan fungsi komponen dalam litar elektrik.",
+      "Membina litar elektrik lengkap dengan menggunakan komponen yang diberikan.",
+      "Menaakul tentang mentol yang tidak menyala dalam satu litar.",
+      "Merumus objek yang boleh menyalakan mentol adalah konduktor dan yang tidak menyalakan mentol adalah penebat.",
+      "Menghasilkan satu litar berfungsi dengan menggunakan perkakasan lain selain daripada mentol dan mempersembahkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "CAMPURAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Campuran",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Memerihalkan kaedah untuk mengasingkan campuran pelbagai bahan atau objek.",
+       "bbm": "magnet, penapis, campuran bahan"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menaakul cara yang digunakan untuk mengasingkan campuran pelbagai bahan atau objek.",
+       "bbm": "penapis, magnet, ayak"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Mengenal pasti bahan yang boleh larut dan tidak boleh larut di dalam air dengan menjalankan penyiasatan.",
+       "bbm": "bikar, garam, pasir, gula"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Merumuskan cara bahan boleh dilarutkan dengan lebih cepat dengan menjalankan penyiasatan.",
+       "bbm": "gula, air panas, pengacau"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Menjelaskan pemerhatian tentang campuran melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh bahan yang boleh larut dan tidak boleh larut dalam air.",
+      "Memerihalkan kaedah mengasingkan campuran pelbagai bahan.",
+      "Mengasingkan campuran pelbagai bahan atau objek.",
+      "Menjelas melalui contoh untuk menerangkan mengapa sesuatu cara digunakan untuk mengasingkan campuran pelbagai bahan.",
+      "Merumuskan cara bahan boleh dilarutkan dengan lebih cepat.",
+      "Menyelesaikan masalah dengan melaksanakan projek untuk mengasing campuran hingga mendapatkan semula bahan asal dengan cara yang paling cepat dan berkesan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "BUMI",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Air",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menyatakan sumber air semulajadi seperti hujan, sungai, tasik, laut dan mata air.",
+       "bbm": "gambar sumber air semula jadi"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menyatakan arah aliran air dengan menjalankan aktiviti.",
+       "bbm": "dulang, air, bekas"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Mengitlak arah aliran air secara semulajadi seperti aliran air sungai, air terjun melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "video sungai dan air terjun"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Membuat urutan kitar air semulajadi.",
+       "bbm": "carta kitar air"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Menjelaskan pemerhatian tentang kitaran air melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan sumber air semulajadi.",
+      "Memerihalkan arah aliran air dari tempat tinggi ke tempat rendah.",
+      "Mengitlak arah aliran air di muka bumi secara semulajadi.",
+      "Membuat urutan dan melabelkan kitar air semulajadi.",
+      "Menjana idea tentang kesan persekitaran jika aliran air terganggu.",
+      "Berkomunikasi tentang peranan manusia untuk mengekalkan sumber air yang bersih dan aliran air."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Udara",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menyatakan udara berada di sekeliling kita.",
+       "bbm": "belon, beg plastik"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menyatakan udara terdiri daripada beberapa jenis gas seperti oksigen dan karbon dioksida.",
+       "bbm": "carta komposisi udara"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Memerihalkan udara yang bergerak adalah angin.",
+       "bbm": "kipas kertas, kincir angin"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Menjana idea kesan udara yang bergerak dalam kehidupan manusia.",
+       "bbm": "video kapal layar, kincir angin"
+      },
+      {
+       "kod": "9.2.5",
+       "teks": "Mencipta alat atau model dengan mengaplikasikan pengetahuan yang menunjukkan kegunaan udara yang bergerak.",
+       "bbm": "kertas, straw, belon"
+      },
+      {
+       "kod": "9.2.6",
+       "teks": "Menjelaskan pemerhatian tentang udara melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan benda hidup memerlukan udara untuk bernafas.",
+      "Memberi contoh jenis gas yang terdapat dalam udara.",
+      "Memerihalkan udara tidak boleh dilihat tetapi boleh dirasai apabila ia bergerak.",
+      "Menjelaskan melalui contoh bahawa udara berada di mana-mana termasuk dalam air dan tanah.",
+      "Menjana idea kebaikan dan keburukan udara yang bergerak.",
+      "Mereka cipta model yang menggunakan pengetahuan tentang udara yang bergerak."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "TEKNOLOGI",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Set binaan",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Memilih binaan yang hendak dibina daripada set binaan.",
+       "bbm": "set binaan, manual bergambar"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Mengenal pasti komponen binaan berpandukan manual bergambar.",
+       "bbm": "set binaan, manual bergambar"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Memasang komponen binaan berpandukan manual bergambar.",
+       "bbm": "komponen set binaan"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Mencipta satu binaan baru yang tidak terdapat dalam manual bergambar.",
+       "bbm": "set binaan"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Membuka hasil binaan mengikut urutan dan menyimpan komponen yang telah dibuka ke dalam bekas penyimpanan.",
+       "bbm": "set binaan, bekas simpanan"
+      },
+      {
+       "kod": "10.1.6",
+       "teks": "Menjelaskan pemerhatian tentang campuran melalui lakaran, TMK, penulisan atau lisan.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memilih komponen set binaan bagi model yang hendak dibina.",
+      "Membina binaan mengikut manual bergambar.",
+      "Membuka komponen mengikut urutan dan menyimpan dalam bekas penyimpanan dengan betul.",
+      "Berkomunikasi tentang hasil binaan yang telah dibina.",
+      "Menilai binaan yang dibina oleh rakan yang mematuhi manual bergambar.",
+      "Mereka cipta binaan baru dan menerangkan hasil ciptaan."
+     ]
+    }
+   ]
+  }
+ ]
+}

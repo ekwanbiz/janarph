@@ -1,0 +1,203 @@
+{
+ "subjek": "PERNIAGAAN",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4 - Perniagaan - SMK.pdf",
+ "rujukan": "Buku teks Perniagaan Tingkatan 4",
+ "nilai": "Amanah",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "TUJUAN PERNIAGAAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Tujuan perniagaan dan pemilikan perniagaan",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menerangkan tujuan perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menjelaskan pelbagai bentuk pemilikan perniagaan.",
+       "bbm": "carta bentuk pemilikan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengklasifikasikan perniagaan mengikut saiz kecil, sederhana dan besar.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menerang dan menganalisis saiz dan skala perniagaan berdasarkan kriteria tempatan, zon dan kebangsaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menjelas dan menghubungkaitkan sesuatu perniagaan berdasarkan penawaran barang dan perkhidmatan, pemilikan, saiz dan skala, serta klasifikasi perniagaan.",
+       "bbm": "carta bentuk pemilikan"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Menjelaskan perkembangan perniagaan pada sektor utama, kedua dan ketiga.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan tujuan perniagaan dan pemilikan perniagaan.",
+      "Menerangkan perniagaan dari aspek penawaran barang dan perkhidmatan, pemilikan perniagaan, saiz, skala, dan klasifikasinya.",
+      "Membanding dan mengaplikasikan pengetahuan tentang pelbagai bentuk pemilikan perniagaan.",
+      "Menjelaskan dengan contoh sesuatu perniagaan mengikut penawaran barang dan perkhidmatannya, pemilikan, saiz, skala, dan klasifikasinya.",
+      "Menjelas dan merumuskan perkaitan bentuk pemilikan perniagaan dengan saiz, skala dan klasifikasinya.",
+      "Menilai perkembangan sesebuah perniagaan setempat berdasarkan aktiviti, bentuk pemilikan, saiz, skala dan klasifikasinya."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Trend semasa dalam perniagaan",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mengenal pasti peranan kerajaan dalam menangani isu-isu tempatan, negara dan serantau mengenai pertumbuhan, guna tenaga penuh, inflasi dan deflasi.",
+       "bbm": "data IHP terkini"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengimbas dan menggariskan trend persekitaran perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengaplikasikan peranan kerajaan dalam perubahan persekitaran perniagaan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menganalisis faktor-faktor yang membawa perubahan kepada persekitaran perniagaan.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Menilai kesan perubahan persekitaran terhadap organisasi perniagaan.",
+       "bbm": "kajian kes ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan peranan kerajaan dalam perniagaan untuk menangani isu tempatan, negara dan serantau.",
+      "Menerangkan pengaruh persekitaran perniagaan dan kepentingan peranan kerajaan terhadap perniagaan.",
+      "Menghurai dan mengaplikasikan kesan pengaruh persekitaran perniagaan dan peranan kerajaan terhadap perniagaan.",
+      "Menganalisis faktor-faktor yang membawa perubahan kepada persekitaran perniagaan.",
+      "Menghubungkait persekitaran perniagaan dengan peranan kerajaan untuk menangani isu semasa perniagaan.",
+      "Menilai tindak balas organisasi perniagaan terhadap perubahan persekitaran."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "ORGANISASI PERNIAGAAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Penetapan visi, misi dan objektif perniagaan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan maksud visi, misi dan objektif perniagaan.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Membanding dan menghuraikan visi, misi dan objektif beberapa perniagaan yang berbeza.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menjelaskan ciri –ciri objektif perniagaan.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menghurai dan menganalisiskan tujuan penetapan visi, misi dan objektif perniagaan sebagai panduan perniagaan.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menjelaskan dan menganalisis faktor yang mempengaruhi keperluan mengubah visi, misi, dan objektif perniagaan.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Menerang dan menilai kesan kegagalan mencapai matlamat dan objektif kepada perniagaan.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "2.1.7",
+       "teks": "Mencipta visi, misi dan objektif bagi sebuah perniagaan.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "2.1.8",
+       "teks": "Menilai pencapaian visi, misi dan objektif bagi sesebuah perniagaan.",
+       "bbm": "contoh pernyataan visi misi"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud visi, misi dan objektif perniagaan.",
+      "Membandingkan visi, misi dan objektif dua perniagaan yang berbeza.",
+      "Menjelaskan ciri-ciri objektif sesuatu perniagaan dan tujuan diwujudkan objektif tersebut.",
+      "Menganalisis objektif sesebuah perniagaan sama ada mampu mencapai visi dan misi yang telah ditetapkan.",
+      "Menghubungkaitkan faktor yang mempengaruhi perubahan visi, misi dan objektif sesebuah perniagaan.",
+      "Mencipta visi, misi dan objektif sebuah perniagaan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Bahagian fungsian utama dalam organisasi perniagaan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menjelaskan bahagian-bahagian fungsian dalam organisasi perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelaskan tujuan dan tugasan setiap bahagian fungsian.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menjelas dan mengaplikasi penggunaan teknologi maklumat untuk mengintegrasi bahagian fungsian.",
+       "bbm": "komputer, laman e-dagang"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menerang dan menganalisis hubungan dan interaksi bahagian fungsian dalam organisasi dengan organisasi luar, aliran maklumat dan aliran barang.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Membezakan interaksi dan perkaitan antara bahagian fungsian dalam dua perniagaan yang berlainan.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Menjelaskan pembangunan produk dan pasaran baharu.",
+       "bbm": "gambar situasi pasar"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan bahagian fungsian dalam organisasi perniagaan.",
+      "Menerangkan tujuan setiap bahagian fungsian.",
+      "Menjelaskan penglibatan bahagian-bahagian fungsian yang bersesuaian dalam pembangunan sesuatu produk dan pasaran baharu.",
+      "Menghuraikan bahagian-bahagian fungsian dalam sesebuah organisasi perniagaan.",
+      "Membincang dan membuat rumusan terhadap penggunaan teknologi maklumat untuk mengintegrasikan bahagian-bahagian fungsian dalam dan luar organisasi.",
+      "Menilai interaksi dan perkaitan bahagian-bahagian fungsian dalam dua perniagaan yang berlainan."
+     ]
+    }
+   ]
+  }
+ ]
+}

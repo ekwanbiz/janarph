@@ -1,0 +1,805 @@
+{
+ "subjek": "SAINS",
+ "label": "TAHUN",
+ "tahun": 4,
+ "sumber": "Tahun 4 - Sains - SK.pdf",
+ "rujukan": "Buku teks Sains Tahun 4",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN SAINTIFIK",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Kemahiran proses sains",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Memerhati dengan menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif bagi menerangkan fenomena atau perubahan yang berlaku.",
+       "bbm": "kanta pembesar, objek maujud"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengelas dengan membandingkan atau mengenal pasti persamaan dan perbezaan berdasarkan ciri sepunya.",
+       "bbm": "kad gambar, carta pengelasan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengukur dan menggunakan nombor dengan menggunakan alat dan unit piawai dengan teknik yang betul.",
+       "bbm": "pembaris, neraca, termometer"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membuat inferens dengan menyatakan kesimpulan awal atau penerangan yang munasabah bagi sesuatu pemerhatian dengan menggunakan maklumat yang diperoleh.",
+       "bbm": "gambar situasi, lembaran kerja"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Meramal dengan membuat jangkaan tentang sesuatu peristiwa atau fenomena berdasarkan pemerhatian, pengalaman lalu atau data.",
+       "bbm": "jadual data, lembaran kerja"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Berkomunikasi dengan merekod maklumat atau idea dalam bentuk yang sesuai dan mempersembahkan maklumat atau idea tersebut secara sistematik.",
+       "bbm": "carta, graf, kertas mahjung"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Menggunakan perhubungan ruang dan masa dengan menyusun kejadian sesuatu fenomena atau peristiwa mengikut kronologi berdasarkan masa.",
+       "bbm": "kad urutan peristiwa"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Mentafsir data dengan memilih idea yang relevan tentang objek, peristiwa atau pola yang terdapat pada data untuk membuat penerangan.",
+       "bbm": "jadual data, graf"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Mendefinisi secara operasi dengan memerihalkan satu tafsiran tentang perkara yang dilakukan dan diperhatikan bagi sesuatu situasi mengikut aspek yang ditentukan.",
+       "bbm": "lembaran kerja situasi"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Mengawal pemboleh ubah dengan menentukan pemboleh ubah bergerak balas dan dimalarkan setelah pemboleh ubah dimanipulasi ditentukan dalam sesuatu penyiasatan.",
+       "bbm": "jadual pemboleh ubah"
+      },
+      {
+       "kod": "1.1.11",
+       "teks": "Membuat hipotesis dengan membuat pernyataan umum yang boleh diuji tentang hubungan antara pemboleh ubah dalam sesuatu penyiasatan.",
+       "bbm": "kad pernyataan hipotesis"
+      },
+      {
+       "kod": "1.1.12",
+       "teks": "Mengeksperimen dengan menggunakan kemahiran proses sains asas bagi mengumpul dan mentafsir data serta membuat rumusan untuk membuktikan hipotesis dan membuat laporan.",
+       "bbm": "radas eksperimen, templat laporan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali kemahiran proses sains.",
+      "Memerihalkan kemahiran proses sains.",
+      "Mengaplikasikan kemahiran proses sains.",
+      "Menganalisis kemahiran proses sains untuk menyelesaikan masalah atau melaksanakan sesuatu tugasan.",
+      "Menilai kemahiran proses sains untuk menyelesaikan masalah atau melaksanakan sesuatu tugasan.",
+      "Mereka bentuk eksperimen bagi menyelesaikan masalah secara sistematik serta bertanggungjawab ke atas diri, rakan dan alam sekitar."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "MANUSIA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pernafasan manusia",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti organ yang terlibat dalam proses pernafasan.",
+       "bbm": "model torso, carta peparu"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Memerihalkan proses pernafasan dari aspek laluan udara dan pertukaran gas yang berlaku di peparu melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "video proses pernafasan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Membezakan kandungan oksigen dan karbon dioksida semasa menarik dan menghembus nafas.",
+       "bbm": "air kapur, straw, bikar"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Memerihalkan pergerakan dada semasa menarik dan menghembus nafas dengan menjalankan aktiviti.",
+       "bbm": "model peparu belon"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Mengitlak bahawa kadar pernafasan bergantung kepada jenis aktiviti yang dilakukan.",
+       "bbm": "jam randik, jadual rekod"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Menjelaskan pemerhatian tentang proses pernafasan manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Melabel organ yang terlibat semasa proses pernafasan.",
+      "Menerangkan proses pernafasan dari aspek laluan udara.",
+      "Mengitlak pergerakan dada semasa proses pernafasan.",
+      "Membezakan kandungan oksigen dan karbon dioksida semasa proses pernafasan.",
+      "Merumuskan kadar pernafasan bergantung kepada jenis aktiviti.",
+      "Berkomunikasi secara kreatif dan inovatif tentang situasi yang memberi kesan baik dan kesan buruk kepada pernafasan manusia dan cadangan penjagaan kesihatan peparu."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Perkumuhan dan penyahtinjaan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyatakan maksud perkumuhan dan penyahtinjaan.",
+       "bbm": "kad definisi, carta"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Mengenal pasti organ dan hasil bagi perkumuhan.",
+       "bbm": "carta organ perkumuhan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Membuat inferens kepentingan penyingkiran hasil perkumuhan dan hasil penyahtinjaan.",
+       "bbm": "gambar situasi, lembaran kerja"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menjelaskan pemerhatian tentang perkumuhan dan penyahtinjaan manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud penyahtinjaan.",
+      "Menyenaraikan hasil perkumuhan dan penyahtinjaan.",
+      "Memerihalkan perkumuhan dan penyahtinjaan.",
+      "Memadankan organ perkumuhan dengan hasilnya melalui pengurusan grafik.",
+      "Menaakul kepentingan manusia menjalani perkumuhan dan penyahtinjaan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang amalan baik untuk memastikan perkumuhan dan penyahtinjaan tidak terganggu."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Manusia bergerak balas terhadap rangsangan",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menyatakan manusia bergerak balas apabila organ deria menerima rangsangan.",
+       "bbm": "carta organ deria"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menjelas dengan contoh gerak balas manusia terhadap rangsangan dalam kehidupan harian.",
+       "bbm": "kad situasi rangsangan"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Membuat inferens tentang kepentingan gerak balas manusia terhadap rangsangan.",
+       "bbm": "gambar situasi, lembaran kerja"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Memerihalkan tabiat yang mengganggu proses gerak balas manusia terhadap rangsangan.",
+       "bbm": "gambar tabiat harian"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Menjelaskan pemerhatian tentang manusia bergerak balas terhadap rangsangan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan organ deria manusia.",
+      "Menyatakan manusia bergerak balas apabila menerima rangsangan.",
+      "Memadankan rangsangan dengan gerak balas dalam suatu situasi.",
+      "Memberi contoh cara manusia bergerak balas terhadap rangsangan yang diterima.",
+      "Merumuskan kepentingan gerak balas manusia terhadap rangsangan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang tabiat yang perlu dihindari supaya kerosakan pada organ deria dapat dielakkan serta mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "HAIWAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Organ pernafasan haiwan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pasti organ pernafasan haiwan.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengelaskan haiwan berdasarkan organ pernafasan.",
+       "bbm": "carta pengelasan haiwan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengitlak terdapat haiwan yang mempunyai lebih daripada satu organ pernafasan.",
+       "bbm": "gambar katak dan ikan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menjelaskan pemerhatian tentang organ pernafasan haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Melabelkan organ pernafasan pada haiwan.",
+      "Menyenaraikan contoh haiwan vertebrata dan invertebrata.",
+      "Memberi contoh ciri khusus setiap kelas haiwan vertebrata.",
+      "Mengelas haiwan vertebrata mengikut ciri khusus.",
+      "Merumuskan bahawa terdapat haiwan yang mempunyai lebih daripada satu organ pernafasan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang organ pernafasan haiwan serta pengkelasan haiwan vertebrata dan ciri khusus bagi setiap kelas serta mempersembahkannya."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Haiwan vertebrata",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan maksud haiwan vertebrata dan invertebrata.",
+       "bbm": "carta vertebrata, invertebrata"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Memberi contoh haiwan vertebrata dan invertebrata.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mengelaskan haiwan vertebrata berdasarkan ciri khusus bagi mamalia, reptilia, amfibia, burung dan ikan.",
+       "bbm": "carta kelas vertebrata"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menjelaskan pemerhatian tentang haiwan vertebrata melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Melabelkan organ pernafasan pada haiwan.",
+      "Menyenaraikan contoh haiwan vertebrata dan invertebrata.",
+      "Memberi contoh ciri khusus setiap kelas haiwan vertebrata.",
+      "Mengelas haiwan vertebrata mengikut ciri khusus.",
+      "Merumuskan bahawa terdapat haiwan yang mempunyai lebih daripada satu organ pernafasan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang organ pernafasan haiwan serta pengkelasan haiwan vertebrata dan ciri khusus bagi setiap kelas serta mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "TUMBUHAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Tumbuhan bergerak balas terhadap rangsangan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menyatakan tumbuhan bergerak balas terhadap rangsangan melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "video gerak balas tumbuhan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menghubungkait bahagian tumbuhan yang bergerak balas dengan jenis rangsangan.",
+       "bbm": "pokok semalu, anak benih"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Membuat kesimpulan bahagian tumbuhan yang bergerak balas terhadap rangsangan dengan menjalankan penyiasatan.",
+       "bbm": "anak benih, kotak, kapas"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menjelaskan pemerhatian tentang tumbuhan gerak balas terhadap rangsangan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan bahagian tumbuhan yang bergerak balas terhadap rangsangan.",
+      "Memerihalkan proses fotosintesis.",
+      "Menjelaskan dengan contoh gerak balas bahagian tumbuhan terhadap rangsangan.",
+      "Menaakul kepentingan fotosintesis terhadap hidupan.",
+      "Menguji hipotesis bahawa tumbuhan bergerak balas terhadap rangsangan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kepentingan gerak balas tumbuhan dalam membantu proses fotosintesis."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Fotosintesis",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menyatakan maksud fotosintesis.",
+       "bbm": "carta fotosintesis"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menyenaraikan keperluan tumbuhan semasa proses fotosintesis.",
+       "bbm": "pokok pasu, carta"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menyatakan hasil fotosintesis melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "video hasil fotosintesis"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menaakul kepentingan fotosintesis terhadap hidupan.",
+       "bbm": "gambar rantai makanan"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Menjelaskan pemerhatian tentang fotosintesis melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan bahagian tumbuhan yang bergerak balas terhadap rangsangan.",
+      "Memerihalkan proses fotosintesis.",
+      "Menjelaskan dengan contoh gerak balas bahagian tumbuhan terhadap rangsangan.",
+      "Menaakul kepentingan fotosintesis terhadap hidupan.",
+      "Menguji hipotesis bahawa tumbuhan bergerak balas terhadap rangsangan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kepentingan gerak balas tumbuhan dalam membantu proses fotosintesis."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "SIFAT CAHAYA",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Cahaya bergerak lurus",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan cahaya bergerak lurus dengan menjalankan aktiviti.",
+       "bbm": "lampu suluh, kadbod berlubang"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membanding dan membezakan bayang-bayang yang terhasil apabila cahaya dihalang oleh objek lutsinar, lutcahaya dan legap dengan menjalankan aktiviti.",
+       "bbm": "kaca, kertas minyak, kadbod"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Mengeksperimen untuk menentukan faktor yang mempengaruhi saiz dan bentuk bayang-bayang.",
+       "bbm": "lampu suluh, objek legap, skrin"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menjelaskan pemerhatian tentang cahaya bergerak lurus melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan cahaya bergerak lurus, boleh dipantulkan dan dibiaskan.",
+      "Melakar gambar rajah sinar yang menunjukkan pantulan cahaya pada cermin.",
+      "Memberi contoh situasi dalam kehidupan harian yang menunjukkan cahaya bergerak lurus, boleh dipantulkan dan dibiaskan.",
+      "Menaakul kepentingan sifat cahaya dalam kehidupan harian.",
+      "Membuat kesimpulan tentang faktor yang mempengaruhi saiz dan bentuk bayang-bayang.",
+      "Berkomunikasi secara kreatif dan inovatif tentang inovasi alat yang mengaplikasikan sifat cahaya bagi menyelesaikan masalah dalam kehidupan harian."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Pantulan cahaya",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menyatakan cahaya boleh dipantulkan dengan menjalankan aktiviti.",
+       "bbm": "cermin satah, lampu suluh"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Memerihalkan kegunaan pantulan cahaya dalam kehidupan harian.",
+       "bbm": "periskop, cermin sisi"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Melukis gambar rajah sinar yang menunjukkan pantulan cahaya pada cermin.",
+       "bbm": "cermin, kertas, pembaris"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Menjelaskan pemerhatian tentang pantulan cahaya melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan cahaya bergerak lurus, boleh dipantulkan dan dibiaskan.",
+      "Melakar gambar rajah sinar yang menunjukkan pantulan cahaya pada cermin.",
+      "Memberi contoh situasi dalam kehidupan harian yang menunjukkan cahaya bergerak lurus, boleh dipantulkan dan dibiaskan.",
+      "Menaakul kepentingan sifat cahaya dalam kehidupan harian.",
+      "Membuat kesimpulan tentang faktor yang mempengaruhi saiz dan bentuk bayang-bayang.",
+      "Berkomunikasi secara kreatif dan inovatif tentang inovasi alat yang mengaplikasikan sifat cahaya bagi menyelesaikan masalah dalam kehidupan harian."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Pembiasan cahaya",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menyatakan cahaya boleh dibiaskan melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "video pembiasan cahaya"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menjelas melalui contoh cahaya boleh dibiaskan dengan menjalankan aktiviti.",
+       "bbm": "gelas air, pensel"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Memerihalkan pembentukan pelangi dengan menjalankan aktiviti.",
+       "bbm": "prisma, semburan air"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Menjelaskan pemerhatian tentang pembiasan cahaya melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan cahaya bergerak lurus, boleh dipantulkan dan dibiaskan.",
+      "Melakar gambar rajah sinar yang menunjukkan pantulan cahaya pada cermin.",
+      "Memberi contoh situasi dalam kehidupan harian yang menunjukkan cahaya bergerak lurus, boleh dipantulkan dan dibiaskan.",
+      "Menaakul kepentingan sifat cahaya dalam kehidupan harian.",
+      "Membuat kesimpulan tentang faktor yang mempengaruhi saiz dan bentuk bayang-bayang.",
+      "Berkomunikasi secara kreatif dan inovatif tentang inovasi alat yang mengaplikasikan sifat cahaya bagi menyelesaikan masalah dalam kehidupan harian."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "BUNYI",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Bunyi",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan bunyi dihasilkan oleh getaran dengan menjalankan aktiviti.",
+       "bbm": "tala bunyi, gendang"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Memerihalkan bunyi bergerak ke semua arah.",
+       "bbm": "loceng, ruang kelas"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Memberi contoh fenomena dalam kehidupan harian yang menunjukkan bunyi boleh dipantulkan.",
+       "bbm": "video gema"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Memerihalkan bunyi yang berfaedah dan bunyi yang memudaratkan dalam kehidupan harian.",
+       "bbm": "rakaman pelbagai bunyi"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Menjana idea untuk menyelesaikan masalah bagi mengurangkan pencemaran bunyi.",
+       "bbm": "penyumbat telinga, span"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan cara untuk menghasilkan bunyi.",
+      "Menyatakan bunyi dihasilkan oleh getaran.",
+      "Mengitlak bunyi bergerak ke semua arah.",
+      "Menjelaskan melalui contoh fenomena yang menunjukkan bunyi boleh dipantulkan.",
+      "Menyelesaikan masalah bagi mengurangkan pencemaran bunyi dalam kehidupan harian.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kesan bunyi dalam kehidupan harian serta mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "TENAGA",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Sumber dan bentuk tenaga",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyatakan maksud tenaga.",
+       "bbm": "kad definisi tenaga"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Memerihalkan pelbagai sumber tenaga melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "video sumber tenaga"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menjelaskan dengan contoh pelbagai bentuk tenaga.",
+       "bbm": "kad gambar bentuk tenaga"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menjelaskan melalui contoh perubahan bentuk tenaga dalam kehidupan seharian.",
+       "bbm": "lampu suluh, radio, kipas"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Mengitlak tenaga tidak boleh dicipta dan tidak boleh dimusnahkan tetapi boleh berubah bentuk.",
+       "bbm": "carta perubahan tenaga"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Menjelaskan pemerhatian tentang sumber tenaga dan bentuk tenaga melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan sumber tenaga dan bentuk tenaga.",
+      "Memerihalkan sumber tenaga yang boleh dibaharui dan sumber tenaga yang tidak boleh dibaharui.",
+      "Menjelas dengan contoh perubahan bentuk tenaga.",
+      "Menaakul kepentingan langkah penjimatan penggunaan tenaga untuk kelestarian sumber tenaga.",
+      "Menjalankan aktiviti untuk membuktikan perubahan bentuk tenaga yang berlaku dalam kehidupan seharian.",
+      "Berkomunikasi secara kreatif dan inovatif tentang inovasi dalam penggunaan sumber tenaga pada masa depan."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Sumber tenaga boleh dibaharui dan sumber tenaga tidak boleh dibaharui",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menjelaskan dengan contoh sumber tenaga boleh dibaharui dan tenaga tidak boleh dibaharui melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "gambar sumber tenaga"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menjana idea kepentingan penggunaan sumber tenaga secara berhemah.",
+       "bbm": "poster jimat tenaga"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menjelaskan pemerhatian tentang sumber tenaga boleh dibaharui dan sumber tenaga tidak boleh dibaharui melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan sumber tenaga dan bentuk tenaga.",
+      "Memerihalkan sumber tenaga yang boleh dibaharui dan sumber tenaga yang tidak boleh dibaharui.",
+      "Menjelas dengan contoh perubahan bentuk tenaga.",
+      "Menaakul kepentingan langkah penjimatan penggunaan tenaga untuk kelestarian sumber tenaga.",
+      "Menjalankan aktiviti untuk membuktikan perubahan bentuk tenaga yang berlaku dalam kehidupan seharian.",
+      "Berkomunikasi secara kreatif dan inovatif tentang inovasi dalam penggunaan sumber tenaga pada masa depan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "BAHAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Sumber asas bahan",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menjelaskan melalui contoh sumber asas bagi bahan yang digunakan untuk membuat objek.",
+       "bbm": "objek kayu, logam, plastik"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mengelaskan objek berdasarkan sumber asasnya.",
+       "bbm": "kotak pengelasan objek"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menjelaskan pemerhatian tentang sumber asas bahan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memadankan bahan dengan sumber asas.",
+      "Mencirikan objek berdasarkan jenis bahan dan sumber asas.",
+      "Mengelaskan objek berdasarkan bahan atau sumber asas.",
+      "Mengitlak sifat bahan dengan menjalankan penyiasatan.",
+      "Membuat inferens tentang penggunaan bahan setiap bahagian pada suatu objek.",
+      "Mereka cipta objek dengan mengaplikasikan pengetahuan tentang sifat bahan dan mempersembahkan secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Sifat bahan",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Memerihalkan sifat bahan dengan menjalankan aktiviti.",
+       "bbm": "pelbagai bahan, bekas air"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Mereka cipta objek dengan mengaplikasikan pengetahuan tentang sifat bahan.",
+       "bbm": "bahan kitar semula, gam"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Menaakul pemilihan jenis bahan yang digunakan dalam mereka cipta objek.",
+       "bbm": "objek harian, lembaran kerja"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Menjelaskan pemerhatian tentang sifat bahan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memadankan bahan dengan sumber asas.",
+      "Mencirikan objek berdasarkan jenis bahan dan sumber asas.",
+      "Mengelaskan objek berdasarkan bahan atau sumber asas.",
+      "Mengitlak sifat bahan dengan menjalankan penyiasatan.",
+      "Membuat inferens tentang penggunaan bahan setiap bahagian pada suatu objek.",
+      "Mereka cipta objek dengan mengaplikasikan pengetahuan tentang sifat bahan dan mempersembahkan secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "BUMI",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Graviti Bumi",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Memerihalkan daya tarikan graviti bumi berdasarkan pemerhatian dengan menjalankan aktiviti.",
+       "bbm": "bola, objek pelbagai"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Mengitlak bahawa semua objek di Bumi boleh berada pada kedudukannya dengan menjalankan aktiviti.",
+       "bbm": "globe, objek kecil"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menjelaskan pemerhatian tentang tarikan graviti bumi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan Bumi berputar pada paksinya dan pada masa yang sama beredar mengikut orbitnya mengelilingi Matahari.",
+      "Menjelaskan tentang daya graviti bumi.",
+      "Memerihalkan kesan putaran Bumi.",
+      "Menaakul kepentingan daya graviti bumi.",
+      "Merumus tentang putaran dan peredaran Bumi menggunakan lakaran grafik.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kesan lain yang disebabkan oleh putaran dan peredaran Bumi."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Putaran dan peredaran Bumi",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menyatakan Bumi berputar pada paksinya dan pada masa yang sama beredar mengikut orbitnya mengelilingi Matahari.",
+       "bbm": "globe, lampu suluh"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Memerihalkan putaran dan peredaran Bumi dari aspek arah dan tempoh.",
+       "bbm": "model Matahari dan Bumi"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Memerihalkan kesan putaran Bumi pada paksinya dengan menjalankan aktiviti.",
+       "bbm": "globe, lampu suluh"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Menjelaskan pemerhatian tentang putaran dan peredaran Bumi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan Bumi berputar pada paksinya dan pada masa yang sama beredar mengikut orbitnya mengelilingi Matahari.",
+      "Menjelaskan tentang daya graviti bumi.",
+      "Memerihalkan kesan putaran Bumi.",
+      "Menaakul kepentingan daya graviti bumi.",
+      "Merumus tentang putaran dan peredaran Bumi menggunakan lakaran grafik.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kesan lain yang disebabkan oleh putaran dan peredaran Bumi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "MESIN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Tuas",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Mengenal pasti beban, fulkrum dan daya pada tuas dengan menjalankan aktiviti.",
+       "bbm": "pembaris, pemberat, pensel"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Mengitlak hubung kait jarak beban dari fulkrum dengan daya yang diperlukan.",
+       "bbm": "pembaris, pemberat, neraca spring"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menjelaskan pemerhatian tentang tuas melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memberi contoh bagi setiap jenis mesin ringkas.",
+      "Memerihalkan mesin ringkas yang terdapat dalam satu mesin kompleks.",
+      "Mengitlak hubungkait jarak beban dari fulkrum dengan daya yang diperlukan.",
+      "Menjana idea untuk menyelesaikan masalah yang melibatkan penggunaan mesin.",
+      "Berkomunikasi untuk menunjukkan kepentingan penciptaan mesin yang lestari.",
+      "Mereka bentuk satu model mesin kompleks dan mempersembahkan secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Mesin ringkas dan mesin kompleks",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Menjelas dengan contoh jenis dan kegunaan mesin ringkas dengan menjalankan aktiviti.",
+       "bbm": "takal, satah condong, skru"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Menyelesaikan masalah dengan menggunakan dua atau lebih mesin ringkas.",
+       "bbm": "takal, tali, beban"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Merumuskan maksud mesin kompleks.",
+       "bbm": "gunting, basikal mainan"
+      },
+      {
+       "kod": "10.2.4",
+       "teks": "Menjelaskan pemerhatian tentang mesin ringkas dan mesin kompleks melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memberi contoh bagi setiap jenis mesin ringkas.",
+      "Memerihalkan mesin ringkas yang terdapat dalam satu mesin kompleks.",
+      "Mengitlak hubungkait jarak beban dari fulkrum dengan daya yang diperlukan.",
+      "Menjana idea untuk menyelesaikan masalah yang melibatkan penggunaan mesin.",
+      "Berkomunikasi untuk menunjukkan kepentingan penciptaan mesin yang lestari.",
+      "Mereka bentuk satu model mesin kompleks dan mempersembahkan secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

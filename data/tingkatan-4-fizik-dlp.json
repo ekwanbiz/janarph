@@ -1,0 +1,1006 @@
+{
+ "subjek": "FIZIK (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Fizik - DLP.pdf",
+ "rujukan": "Textbook Physics Form 4",
+ "nilai": "Jujur",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "MEASUREMENT",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Physical Quantities",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Explain physical quantities.",
+       "bbm": "chart physical quantities"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Explain with examples base quantities and derived quantities.",
+       "bbm": "chart physical quantities"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Describe derived quantities in terms of base quantities and their corresponding S.I. units.",
+       "bbm": "chart physical quantities"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Explain with examples, scalar quantities and vector quantities.",
+       "bbm": "chart physical quantities"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Measurement.",
+      "Understand Measurement, and able to comprehend the concept.",
+      "Apply knowledge of Measurement to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Measurement in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Measurement in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Measurement in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Scientific Investigation",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Interpret graph to determine the relationship between two physical quantities.",
+       "bbm": "worksheet scientific investigation"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Analyse graph to summarise an investigation.",
+       "bbm": "apparatus for scientific investigation"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Carry out a scientific investigation and write a complete report for the Simple Pendulum Experiment.",
+       "bbm": "apparatus for scientific investigation"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Measurement.",
+      "Understand Measurement, and able to comprehend the concept.",
+      "Apply knowledge of Measurement to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Measurement in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Measurement in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Measurement in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "FORCE AND MOTION I",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Linear Motion",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Describe the type of linear motion of an object in the following states: (i) stationary (ii) uniform velocity (iii) non-uniform velocity.",
+       "bbm": "info cards linear motion"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Determine: (i) distance and displacement (ii) speed and velocity (iii) acceleration/ deceleration.",
+       "bbm": "worksheet linear motion"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Solve problems involving linear motion using the following equations: (i) v = u + at (ii) s = ½(u + v)t (iii) s = ut + ½at² (iv) v² = u² + 2as.",
+       "bbm": "worksheet linear motion"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Linear Motion Graphs",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Interpret types of motion from the following: (i) displacement-time graph (ii) velocity-time graph (iii) acceleration-time graph.",
+       "bbm": "chart linear motion graphs"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Analyse displacement-time graph to determine distance, displacement and velocity.",
+       "bbm": "worksheet linear motion graphs"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Analyse velocity-time graph to determine distance, displacement, velocity and acceleration.",
+       "bbm": "worksheet linear motion graphs"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Convert and sketch: (i) displacement-time graph to velocity-time graph and vice-versa (ii) velocity-time graph to acceleration-time graph and vice-versa.",
+       "bbm": "labelled diagram linear motion graphs"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Solve problems involving linear motion graphs.",
+       "bbm": "worksheet linear motion graphs"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Free Fall Motion",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Explain with examples free fall motion and gravitational acceleration.",
+       "bbm": "chart free fall motion"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Experiment to determine the value of gravitational acceleration.",
+       "bbm": "apparatus for free fall motion"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Solve problems involving the Earth’s gravitational acceleration for objects in free fall.",
+       "bbm": "worksheet free fall motion"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Inertia",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Explain with examples the concept of inertia.",
+       "bbm": "chart inertia"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Experiment to find the relationship between inertia and mass.",
+       "bbm": "apparatus for inertia"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Justify the effects of inertia in daily life.",
+       "bbm": "discussion cards inertia"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Momentum",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Explain momentum, p as the product of mass, m and velocity, v. p = mv.",
+       "bbm": "chart momentum"
+      },
+      {
+       "kod": "2.5.2",
+       "teks": "Apply the Principle of Conservation of Momentum in collision and explosion.",
+       "bbm": "chart momentum"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "2.6",
+     "teks": "Force",
+     "sp": [
+      {
+       "kod": "2.6.1",
+       "teks": "Define force as the rate of change of momentum.",
+       "bbm": "info cards force"
+      },
+      {
+       "kod": "2.6.2",
+       "teks": "Solve problems involving F= ma.",
+       "bbm": "worksheet force"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "2.7",
+     "teks": "Impulse and Impulsive Force",
+     "sp": [
+      {
+       "kod": "2.7.1",
+       "teks": "Communicate to explain impulse and impulsive force.",
+       "bbm": "multimedia presentation impulse and impulsive"
+      },
+      {
+       "kod": "2.7.2",
+       "teks": "Solve problems involving impulse and impulsive force.",
+       "bbm": "worksheet impulse and impulsive"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "2.8",
+     "teks": "Weight",
+     "sp": [
+      {
+       "kod": "2.8.1",
+       "teks": "Describe weight as the gravitional force that acts on an object, W = mg.",
+       "bbm": "chart weight"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Force and Motion.",
+      "Understand Force and Motion, and able to comprehend the concept.",
+      "Apply knowledge of Force and Motion to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Force and Motion in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Force and Motion in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Force and Motion in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "GRAVITATION",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Newton’s Universal Law of Gravitation",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Explain Newton’s Universal Law of Gravitation: F = Gm₁m₂/r².",
+       "bbm": "chart newton’s universal law"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Solve problems involving Newton’s Universal Law of Gravitation for: (i) two static objects on the Earth (ii) objects on the Earth’s surface (iii) Earth and satelites (iv) Earth and Sun.",
+       "bbm": "worksheet newton’s universal law"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Relate gravitational acceleration, g on the surface of the Earth with the universal gravitational constant, G.",
+       "bbm": "chart newton’s universal law"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Justify the importance of knowing the values of gravitational acceleration of the planets in the Solar System.",
+       "bbm": "discussion cards newton’s universal law"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Describe the centripetal force in the motion of satellites and planets system. Centripetal Force, F = mv²/r.",
+       "bbm": "chart newton’s universal law"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Determine the mass of the Earth and the Sun using Newton’s universal law of gravitation and centripetal force.",
+       "bbm": "worksheet newton’s universal law"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Gravitation.",
+      "Understand Gravitation, and able to comprehend the concept.",
+      "Apply knowledge of Gravitation to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Gravitation in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Gravitation in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Gravitation in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kepler’s Laws",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Explain Kepler’s Laws.",
+       "bbm": "chart kepler’s laws"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Express Kepler’s Third Law T2 ∝ r3.",
+       "bbm": "chart kepler’s laws"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Solve problems using Kepler’s Third Law.",
+       "bbm": "worksheet kepler’s laws"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Gravitation.",
+      "Understand Gravitation, and able to comprehend the concept.",
+      "Apply knowledge of Gravitation to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Gravitation in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Gravitation in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Gravitation in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Man-made Satellites",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Describe how an orbit of a satellite is maintained at a specific height by setting the necessary satellite’s velocity.",
+       "bbm": "chart man-made satellites"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Communicate on geostationary and non-geostationary satellites.",
+       "bbm": "multimedia presentation man-made satellites"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Conceptualize escape velocity.",
+       "bbm": "chart man-made satellites"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Solve problems involving the escape velocity,v for a rocket from the Earth’s surface, the Moon’s surface, Mars’ surface and the Sun’s surface.",
+       "bbm": "worksheet man-made satellites"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Gravitation.",
+      "Understand Gravitation, and able to comprehend the concept.",
+      "Apply knowledge of Gravitation to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Gravitation in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Gravitation in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Gravitation in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "HEAT",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Thermal Equilibrium",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain with examples thermal equilibrium in daily life.",
+       "bbm": "chart thermal equilibrium"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Calibrate a liquid-in-glass thermometer using two fixed points.",
+       "bbm": "chart thermal equilibrium"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Heat.",
+      "Understand Heat, and able to comprehend the concept.",
+      "Apply knowledge of Heat to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Heat in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Heat in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Heat in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Specific Heat Capacity",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Explain heat capacity, C.",
+       "bbm": "chart specific heat capacity"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Define specific heat capacity of a material, c, c = Q/(mΔθ).",
+       "bbm": "info cards specific heat capacity"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Experiment to determine: (i) the specific heat capacity of water (ii) the specific heat capacity of aluminum.",
+       "bbm": "apparatus for specific heat capacity"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Communicate to explain the applications of specific heat capacity in daily life, material engineering and natural phenomena.",
+       "bbm": "multimedia presentation specific heat capacity"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Solve problems involving specific heat capacity using formula: Q = mcΔθ.",
+       "bbm": "worksheet specific heat capacity"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Heat.",
+      "Understand Heat, and able to comprehend the concept.",
+      "Apply knowledge of Heat to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Heat in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Heat in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Heat in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Specifc Latent Heat",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Explain latent heat.",
+       "bbm": "chart specifc latent heat"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Define: (i) specific latent heat, ℓ, ℓ = Q/m (ii) specific latent heat of fusion, ℓf (iii) specific latent heat of evaporization, ℓv.",
+       "bbm": "info cards specifc latent heat"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Experiment to determine: (i) specific latent heat, ℓf of fusion of ice. (ii) specific latent heat of evaporation, ℓv of water.",
+       "bbm": "apparatus for specifc latent heat"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Communicate to explain the applications of specific latent heat in daily life.",
+       "bbm": "multimedia presentation specifc latent heat"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Solve problems involving latent heat.",
+       "bbm": "worksheet specifc latent heat"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Heat.",
+      "Understand Heat, and able to comprehend the concept.",
+      "Apply knowledge of Heat to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Heat in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Heat in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Heat in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Gas Laws",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Explain pressure, temperature and volume of gas in terms of the behaviour of gas molecules based on the Kinetic Theory of Gas.",
+       "bbm": "chart gas laws"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Experiment to determine the relationship between the pressure and volume of a fixed mass of gas at constant temperature.",
+       "bbm": "apparatus for gas laws"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Experiment to determine the relationship between the volume and temperature of a fixed mass of gas at constant pressure.",
+       "bbm": "apparatus for gas laws"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Experiment to determine the relationship between the pressure and temperature of a fixed mass of gas at constant volume.",
+       "bbm": "apparatus for gas laws"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Solve problems involving pressure, temperature and volume for a fixed mass of gas using Gas law formulas.",
+       "bbm": "worksheet gas laws"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Heat.",
+      "Understand Heat, and able to comprehend the concept.",
+      "Apply knowledge of Heat to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Heat in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Heat in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Heat in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "WAVES",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Fundamentals of Waves",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Describe waves.",
+       "bbm": "chart fundamentals of waves"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "State the types of waves.",
+       "bbm": "info cards fundamentals of waves"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Compare transverse waves and longitudinal waves.",
+       "bbm": "comparison table fundamentals of waves"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Explain the characteristics of waves: (i) Amplitude (a) (ii) Period (T) (iii) Frequency (f) (iv) wavelength (λ) (v) wave speed (v).",
+       "bbm": "chart fundamentals of waves"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Sketch and interpret wave graphs: (i) displacement - time (ii) displacement - distance.",
+       "bbm": "labelled diagram fundamentals of waves"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Determine wavelength, λ, frequency, f and wave speed, v.",
+       "bbm": "worksheet fundamentals of waves"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Waves.",
+      "Understand Waves, and able to comprehend the concept.",
+      "Apply knowledge of Waves to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Waves in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Waves in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Waves in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Damping and Resonance",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Describe damping and resonance for an oscillating/ vibrating system.",
+       "bbm": "chart damping and resonance"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Justify the effects of resonance in our daily lives.",
+       "bbm": "discussion cards damping and resonance"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Waves.",
+      "Understand Waves, and able to comprehend the concept.",
+      "Apply knowledge of Waves to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Waves in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Waves in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Waves in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Reflection of Waves",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Describe reflection of waves from the following aspects: (i) angle of incidence (i) (ii) angle of reflection (r) (iii) wavelength (λ), (iv) frequency (f), (v) speed (v) (vi) direction of propagation of waves.",
+       "bbm": "chart reflection of waves"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Draw a diagram to show the reflection of plane water waves by through a plane reflector.",
+       "bbm": "labelled diagram reflection of waves"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Justify the application of reflection of waves in daily life.",
+       "bbm": "discussion cards reflection of waves"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Solve problems involving reflection of waves.",
+       "bbm": "worksheet reflection of waves"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Waves.",
+      "Understand Waves, and able to comprehend the concept.",
+      "Apply knowledge of Waves to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Waves in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Waves in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Waves in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Refraction of Waves",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Describe refraction of waves from the following aspects: (i) angle of incidence (i) (ii) angle of refraction (r) (iii) wavelength (λ) (iv) frequency (f) (v) speed (v) (vi) direction of propagation of waves.",
+       "bbm": "chart refraction of waves"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Draw diagrams to show the refraction of waves for two different depths.",
+       "bbm": "labelled diagram refraction of waves"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Explain natural phenomena of refraction of waves in daily life.",
+       "bbm": "chart refraction of waves"
+      },
+      {
+       "kod": "5.4.4",
+       "teks": "Solve problems involving refraction of waves.",
+       "bbm": "worksheet refraction of waves"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Waves.",
+      "Understand Waves, and able to comprehend the concept.",
+      "Apply knowledge of Waves to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Waves in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Waves in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Waves in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Diffraction of Waves",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Describe diffraction of waves from the following aspects: (i) wavelength (λ) (ii) frequency (f) (iii) speed (v) (iv) direction of propagation of waves.",
+       "bbm": "chart diffraction of waves"
+      },
+      {
+       "kod": "5.5.2",
+       "teks": "Determine factors affecting diffraction of waves.",
+       "bbm": "worksheet diffraction of waves"
+      },
+      {
+       "kod": "5.5.3",
+       "teks": "Draw diagrams to show the pattern of diffraction of water waves and the effect of diffraction of light waves.",
+       "bbm": "labelled diagram diffraction of waves"
+      },
+      {
+       "kod": "5.5.4",
+       "teks": "Explain the applications of diffraction of waves in daily life.",
+       "bbm": "chart diffraction of waves"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Waves.",
+      "Understand Waves, and able to comprehend the concept.",
+      "Apply knowledge of Waves to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Waves in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Waves in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Waves in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "5.6",
+     "teks": "Interference of Waves",
+     "sp": [
+      {
+       "kod": "5.6.1",
+       "teks": "Explain the principle of superposition of waves.",
+       "bbm": "chart interference of waves"
+      },
+      {
+       "kod": "5.6.2",
+       "teks": "Describe the pattern of interference for: (i) water waves (ii) sound waves (iii) light waves.",
+       "bbm": "chart interference of waves"
+      },
+      {
+       "kod": "5.6.3",
+       "teks": "Relate λ, a, x and D for the wave interference pattern.",
+       "bbm": "chart interference of waves"
+      },
+      {
+       "kod": "5.6.4",
+       "teks": "Solve problems involving interference of waves.",
+       "bbm": "worksheet interference of waves"
+      },
+      {
+       "kod": "5.6.5",
+       "teks": "Communicate on the applications of interference of waves in daily life.",
+       "bbm": "multimedia presentation interference of waves"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Waves.",
+      "Understand Waves, and able to comprehend the concept.",
+      "Apply knowledge of Waves to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Waves in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Waves in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Waves in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "5.7",
+     "teks": "Electromagnetic Waves",
+     "sp": [
+      {
+       "kod": "5.7.1",
+       "teks": "Characterise electromagnetic waves.",
+       "bbm": "chart electromagnetic waves"
+      },
+      {
+       "kod": "5.7.2",
+       "teks": "State the components of the electromagnetic spectrum according to wavelengths and frequencies.",
+       "bbm": "info cards electromagnetic waves"
+      },
+      {
+       "kod": "5.7.3",
+       "teks": "Communicate to explain about the applications of each component in the electromagnetic spectrum in daily life.",
+       "bbm": "multimedia presentation electromagnetic waves"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Waves.",
+      "Understand Waves, and able to comprehend the concept.",
+      "Apply knowledge of Waves to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Waves in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Waves in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Waves in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "LIGHT AND OPTICS",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Refraction of Light",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Describe refraction of light.",
+       "bbm": "chart refraction of light"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Explain refractive index, n.",
+       "bbm": "chart refraction of light"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Conceptualize Snell's Law.",
+       "bbm": "chart refraction of light"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Experiment to determine the refractive index, n for glass block or perspex.",
+       "bbm": "apparatus for refraction of light"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Explain real depth and apparent depth.",
+       "bbm": "chart refraction of light"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Experiment to determine refractive index of a medium using real depth and apparent depth.",
+       "bbm": "apparatus for refraction of light"
+      },
+      {
+       "kod": "6.1.7",
+       "teks": "Solve problems related to refraction of light.",
+       "bbm": "worksheet refraction of light"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Light and Optics.",
+      "Understand Light and Optics, and able to comprehend the concept.",
+      "Apply knowledge of Light and Optics to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Light and Optics in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Light and Optics in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Light and Optics in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Total Internal Reflection",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Describe critical angle and total internal reflection.",
+       "bbm": "chart total internal reflection"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Relate critical angle with refrative index, n, n = 1/sin c.",
+       "bbm": "chart total internal reflection"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Communicate to explain natural phenomena and applications of total internal reflection in daily life.",
+       "bbm": "multimedia presentation total internal reflection"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Solve problems involving total internal reflection.",
+       "bbm": "worksheet total internal reflection"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Light and Optics.",
+      "Understand Light and Optics, and able to comprehend the concept.",
+      "Apply knowledge of Light and Optics to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Light and Optics in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Light and Optics in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Light and Optics in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Image Formation by Lenses",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Identify convex lenses as converging lenses and concave lenses as diverging lenses.",
+       "bbm": "info cards image formation"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Estimate focal length for a convex lens using distant object.",
+       "bbm": "chart image formation"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Determine the position and features of images formed by: (i) convex lens (ii) concave lens.",
+       "bbm": "worksheet image formation"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Explain linear magnification, m as: m = v/u.",
+       "bbm": "chart image formation"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Light and Optics.",
+      "Understand Light and Optics, and able to comprehend the concept.",
+      "Apply knowledge of Light and Optics to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Light and Optics in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Light and Optics in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Light and Optics in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Thin Lens Formula",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Experiment to: (i) Investigate the relationship between object distance, u and image distance, v for a convex lens. (ii) Determine the focal length of a thin lens using lens formula: 1/f = 1/u + 1/v.",
+       "bbm": "apparatus for thin lens formula"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Solve problems using lens formula for convex and concave lens.",
+       "bbm": "worksheet thin lens formula"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Light and Optics.",
+      "Understand Light and Optics, and able to comprehend the concept.",
+      "Apply knowledge of Light and Optics to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Light and Optics in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Light and Optics in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Light and Optics in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "6.5",
+     "teks": "Optical Instruments",
+     "sp": [
+      {
+       "kod": "6.5.1",
+       "teks": "Justify the usage of lenses in optical instruments such as magnifying lens, telescope and microscope.",
+       "bbm": "discussion cards optical instruments"
+      },
+      {
+       "kod": "6.5.2",
+       "teks": "Design and build a compound microscope and astronomical telescope.",
+       "bbm": "project materials optical instruments"
+      },
+      {
+       "kod": "6.5.3",
+       "teks": "Communicate application of small lenses in optical instrument technology.",
+       "bbm": "multimedia presentation optical instruments"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Light and Optics.",
+      "Understand Light and Optics, and able to comprehend the concept.",
+      "Apply knowledge of Light and Optics to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Light and Optics in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Light and Optics in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Light and Optics in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    },
+    {
+     "kod": "6.6",
+     "teks": "Image Formation by Spherical Mirror",
+     "sp": [
+      {
+       "kod": "6.6.1",
+       "teks": "Determine position and features of image formed by: (i) concave mirror (ii) convex mirror.",
+       "bbm": "worksheet image formation"
+      },
+      {
+       "kod": "6.6.2",
+       "teks": "Explain the applications of concave and convex mirrors in life.",
+       "bbm": "chart image formation"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and scientific skills on Light and Optics.",
+      "Understand Light and Optics, and able to comprehend the concept.",
+      "Apply knowledge of Light and Optics to explain the occurrences or phenomena of nature and perform simple tasks.",
+      "Analyse information about Light and Optics in daily life problem solving about natural phenomena.",
+      "Evaluate to make judgement about Light and Optics in daily life problem solving and decision making to carry out a task.",
+      "Invent by applying the knowledge and skills about Light and Optics in daily life problem solving or decision making to carry out activities/ assignments in a new situation creatively and innovatively; giving due consideration to the social/ economic/ cultural aspects."
+     ]
+    }
+   ]
+  }
+ ]
+}

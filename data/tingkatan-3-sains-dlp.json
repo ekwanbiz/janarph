@@ -1,0 +1,972 @@
+{
+ "subjek": "SAINS (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 3,
+ "sumber": "Tingkatan 3 - Sains - DLP.pdf",
+ "rujukan": "Textbook Science Form 3",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "STIMULI AND RESPONSES",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Human nervous system",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Describe the structures and functions of human nervous system through drawings.",
+       "bbm": "labelled diagram chart human nervous"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Make a sequence to show the pathway of impulses in voluntary and involuntary actions.",
+       "bbm": "multimedia video human nervous"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Justify the importance of human nervous system in life.",
+       "bbm": "picture cards human nervous"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about stimuli and responses.",
+      "Understand and explain about stimuli and responses.",
+      "Apply knowledge about stimuli and responses and able to carry out simple tasks",
+      "Analyse knowledge about stimuli and responses in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about stimuli and responses in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about stimuli and responses in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Stimuli and responses in human",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Draw the structures of sensory organs and explain their functions and sensitivities towards stimuli.",
+       "bbm": "labelled diagram chart stimuli responses"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Explain the mechanism of hearing and sight through drawings.",
+       "bbm": "labelled diagram chart stimuli responses"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Relate the human sensory organs to the sensitivity towards various combination of stimuli.",
+       "bbm": "experiment apparatus stimuli responses"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Explain through examples how the limitation of senses, defect in sensory organs and aging affect human hearing and sight.",
+       "bbm": "multimedia video stimuli responses"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Justify how innovations and technologies can improve the ability to sense in sensory organs.",
+       "bbm": "model-making materials stimuli responses"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about stimuli and responses.",
+      "Understand and explain about stimuli and responses.",
+      "Apply knowledge about stimuli and responses and able to carry out simple tasks",
+      "Analyse knowledge about stimuli and responses in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about stimuli and responses in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about stimuli and responses in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "The stimuli and responses in plants",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Describe the parts of a plant that are sensitive towards stimuli.",
+       "bbm": "picture cards stimuli responses"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Justify how responses in plants ensure their sustainability and survival.",
+       "bbm": "picture cards stimuli responses"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Carry out experiments to study responses in plants towards various stimuli.",
+       "bbm": "experiment apparatus stimuli responses"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about stimuli and responses.",
+      "Understand and explain about stimuli and responses.",
+      "Apply knowledge about stimuli and responses and able to carry out simple tasks",
+      "Analyse knowledge about stimuli and responses in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about stimuli and responses in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about stimuli and responses in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Importance of responses to stimuli in animals",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Explain with examples the types of sight and hearing in animals.",
+       "bbm": "multimedia video responses stimuli"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Communicate how sensory organs ensure the survival of animals on Earth.",
+       "bbm": "discussion cards responses stimuli"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about stimuli and responses.",
+      "Understand and explain about stimuli and responses.",
+      "Apply knowledge about stimuli and responses and able to carry out simple tasks",
+      "Analyse knowledge about stimuli and responses in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about stimuli and responses in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about stimuli and responses in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "RESPIRATION",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Respiratory system",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Draw and label the internal structures of the human respiratory system and describe the breathing mechanism.",
+       "bbm": "labelled diagram chart respiratory system"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Carry out experiments to investigate the differences in the content of gases in inhaled and exhaled air.",
+       "bbm": "experiment apparatus respiratory system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about respiration.",
+      "Understand and explain about respiration.",
+      "Apply knowledge about respiration and able to carry out simple tasks",
+      "Analyse knowledge about respiration in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about respiration in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about respiration in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Movement and exchange of gases in the human body",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Describe the movement and exchange of oxygen and carbon dioxide in the human body.",
+       "bbm": "multimedia video movement exchange"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Justify the importance of adaptation of the alveolar structure to increase efficiency of gaseous exchange in the human body.",
+       "bbm": "picture cards movement exchange"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about respiration.",
+      "Understand and explain about respiration.",
+      "Apply knowledge about respiration and able to carry out simple tasks",
+      "Analyse knowledge about respiration in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about respiration in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about respiration in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Health of human respiratory system",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Communicate about substances that are harmful to the respiratory system as well as diseases and their symptoms.",
+       "bbm": "discussion cards human respiratory"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Carry out an experiment to show the effects of smoking on the lungs.",
+       "bbm": "experiment apparatus human respiratory"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about respiration.",
+      "Understand and explain about respiration.",
+      "Apply knowledge about respiration and able to carry out simple tasks",
+      "Analyse knowledge about respiration in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about respiration in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about respiration in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Adaptation in respiratory system",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Justify how the respiratory system adapts in different situations.",
+       "bbm": "multimedia video adaptation respiratory"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about respiration.",
+      "Understand and explain about respiration.",
+      "Apply knowledge about respiration and able to carry out simple tasks",
+      "Analyse knowledge about respiration in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about respiration in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about respiration in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Gaseous exchange in plants",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Explain the mechanism of gaseous exchange in plants.",
+       "bbm": "multimedia video gaseous exchange"
+      },
+      {
+       "kod": "2.5.2",
+       "teks": "Communicate to justify the importance of an unpolluted environment for the growth and survival of plants.",
+       "bbm": "discussion cards gaseous exchange"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about respiration.",
+      "Understand and explain about respiration.",
+      "Apply knowledge about respiration and able to carry out simple tasks",
+      "Analyse knowledge about respiration in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about respiration in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about respiration in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "TRANSPORTATION",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Transport system in organisms",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Describe the function of transport systems in complex and simple organisms.",
+       "bbm": "reading materials transport system"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Compare and contrast the functions of transport systems in complex and simple organisms.",
+       "bbm": "picture cards transport system"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Justify the importance of the function of transport system in organisms.",
+       "bbm": "picture cards transport system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about transportation.",
+      "Understand and explain about transportation.",
+      "Apply knowledge about transportation and able to carry out simple tasks",
+      "Analyse knowledge about transportation in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about transportation in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about transportation in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Blood circulatory system",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Generalise the meaning of blood circulatory system in animals.",
+       "bbm": "picture cards blood circulatory"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Communicate to explain the structure and functions of a heart and blood vessels in human blood circulatory system.",
+       "bbm": "discussion cards blood circulatory"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Carry out experiments to study factors that affect pulse rate.",
+       "bbm": "experiment apparatus blood circulatory"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Justify the importance of maintaining a heathy heart.",
+       "bbm": "picture cards blood circulatory"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about transportation.",
+      "Understand and explain about transportation.",
+      "Apply knowledge about transportation and able to carry out simple tasks",
+      "Analyse knowledge about transportation in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about transportation in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about transportation in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Human blood",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Separate the components and constituents of human blood.",
+       "bbm": "picture cards human blood"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Identify blood groups and the effects of receiving incompatible blood groups.",
+       "bbm": "reading materials human blood"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Communicate about the importance of blood donation in context of daily life.",
+       "bbm": "discussion cards human blood"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about transportation.",
+      "Understand and explain about transportation.",
+      "Apply knowledge about transportation and able to carry out simple tasks",
+      "Analyse knowledge about transportation in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about transportation in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about transportation in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Transport system in plants",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Describe transpiration in plants.",
+       "bbm": "multimedia video transport system"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Carry out experiments to investigate the factors affecting the rate of transpiration.",
+       "bbm": "experiment apparatus transport system"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Differentiate between the structure and functions of components in a vascular bundle of a plant.",
+       "bbm": "experiment apparatus transport system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about transportation.",
+      "Understand and explain about transportation.",
+      "Apply knowledge about transportation and able to carry out simple tasks",
+      "Analyse knowledge about transportation in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about transportation in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about transportation in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Blood circulatory system and transport system in plants",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Compare blood circulatory system in animals with transport sytem in plants.",
+       "bbm": "picture cards blood circulatory"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about transportation.",
+      "Understand and explain about transportation.",
+      "Apply knowledge about transportation and able to carry out simple tasks",
+      "Analyse knowledge about transportation in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about transportation in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about transportation in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "REACTIVITY OF METALS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Variiety of minerals",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain with examples minerals that are found in the Earth’s crust.",
+       "bbm": "picture cards variiety minerals"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Identify elements found in natural compounds.",
+       "bbm": "picture cards variiety minerals"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Explain with examples the characteristics of natural minerals and its uses in daily life.",
+       "bbm": "reading materials variiety minerals"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about reactivity of metals.",
+      "Understand and explain about reactivity of metals.",
+      "Apply knowledge about reactivity of metals and able to carry out simple tasks",
+      "Analyse knowledge about reactivity of metals in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about reactivity of metals in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about reactivity of metals in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Reactivity series of metals",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Construct a reactivity series of metals based on its reactivity with oxygen and write the word equation for the reactions.",
+       "bbm": "picture cards reactivity series"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Determine the position of carbon and hydrogen in the reactivity series of metals.",
+       "bbm": "picture cards reactivity series"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about reactivity of metals.",
+      "Understand and explain about reactivity of metals.",
+      "Apply knowledge about reactivity of metals and able to carry out simple tasks",
+      "Analyse knowledge about reactivity of metals in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about reactivity of metals in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about reactivity of metals in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Extraction of metals from its ore",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Communicate about the extraction of metals from its ore by illustrations.",
+       "bbm": "discussion cards extraction metals"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Generate ideas on how to solve problems from unplanned mining activities to life on Earth.",
+       "bbm": "worksheet extraction metals"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about reactivity of metals.",
+      "Understand and explain about reactivity of metals.",
+      "Apply knowledge about reactivity of metals and able to carry out simple tasks",
+      "Analyse knowledge about reactivity of metals in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about reactivity of metals in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about reactivity of metals in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "THERMOCHEMISTRY",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Endothermic and exothermic reactions",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Define endothermic and exothermic reactions.",
+       "bbm": "experiment apparatus endothermic exothermic"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Relate heat absorbed or released in a chemical reaction to endothermic and exothermic reactions.",
+       "bbm": "picture cards endothermic exothermic"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Carry out an experiment to compare and contrast endothermic and exothermic reactions.",
+       "bbm": "experiment apparatus endothermic exothermic"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Explain with examples exothermic and endothermic reactions.",
+       "bbm": "model-making materials endothermic exothermic"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Design materials using the concept of exothermic and endothermic processes to solve problems in life.",
+       "bbm": "model-making materials endothermic exothermic"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about termochemistry.",
+      "Understand and explain about termochemistry.",
+      "Apply knowledge about termochemistry and able to carry out simple tasks",
+      "Analyse knowledge about termochemistry in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about termochemistry in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about termochemistry in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "ELECTRICITY AND MAGNETISM",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Generation of electricity",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Describe energy sources in terms of renewable energy and non-renewable energy.",
+       "bbm": "picture cards generation electricity"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Explain with examples the process of generating electricity from various sources of energy.",
+       "bbm": "model-making materials generation electricity"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Differentiate between direct current and alternating current.",
+       "bbm": "picture cards generation electricity"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Solve problems related to electricity supply in life.",
+       "bbm": "worksheet generation electricity"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about electricity and magnetism.",
+      "Understand and explain about t electricity and magnetism.",
+      "Apply knowledge about electricity and magnetism and able to carry out simple tasks",
+      "Analyse knowledge about electricity and magnetism in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electricity and magnetism in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about electricity and magnetism in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Transformer",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Carry out an experiment to build a step-up and a step-down transformer.",
+       "bbm": "experiment apparatus transformer"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Communicate about transformers and the use of transformers in electrical home appliances.",
+       "bbm": "discussion cards transformer"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Solve numerical problems using formula involving transformers.",
+       "bbm": "worksheet transformer"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about electricity and magnetism.",
+      "Understand and explain about t electricity and magnetism.",
+      "Apply knowledge about electricity and magnetism and able to carry out simple tasks",
+      "Analyse knowledge about electricity and magnetism in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electricity and magnetism in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about electricity and magnetism in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Transmision and distribution of electricity",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Explain the function of components in the transmission and distribution of electricity by drawing.",
+       "bbm": "labelled diagram chart transmision distribution"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Explain with examples electricity supply and wiring systems in homes.",
+       "bbm": "discussion cards transmision distribution"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Distinguish between safety components in a home electrical wiring system.",
+       "bbm": "discussion cards transmision distribution"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Communicate about safety in transmission and distribution of electricity and the use of electrical appliances.",
+       "bbm": "discussion cards transmision distribution"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about electricity and magnetism.",
+      "Understand and explain about t electricity and magnetism.",
+      "Apply knowledge about electricity and magnetism and able to carry out simple tasks",
+      "Analyse knowledge about electricity and magnetism in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electricity and magnetism in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about electricity and magnetism in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Calculate the cost of electricity consumption",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Define energy efficiency.",
+       "bbm": "labelled diagram chart electricity consumption"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "List examples of technology that applies the concept of energy efficiency.",
+       "bbm": "picture cards electricity consumption"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Determine the amount of electricity used in electrical appliances.",
+       "bbm": "worksheet electricity consumption"
+      },
+      {
+       "kod": "6.4.4",
+       "teks": "Relate electrical energy consumption, power and time by calculating the cost of electrical energy used by electrical appliances.",
+       "bbm": "worksheet electricity consumption"
+      },
+      {
+       "kod": "6.4.5",
+       "teks": "Conduct a home energy audit of electrical appliances used as a measure to save electricity usage at home.",
+       "bbm": "reading materials electricity consumption"
+      },
+      {
+       "kod": "6.4.6",
+       "teks": "Communicate about ways of saving electrical energy usage at home.",
+       "bbm": "discussion cards electricity consumption"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about electricity and magnetism.",
+      "Understand and explain about t electricity and magnetism.",
+      "Apply knowledge about electricity and magnetism and able to carry out simple tasks",
+      "Analyse knowledge about electricity and magnetism in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electricity and magnetism in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about electricity and magnetism in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "ENERGY AND POWER",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Work, Energy and Power",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Define work and solve problems related to energy in the context of daily life.",
+       "bbm": "worksheet work energy"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Relate power with work and solve problems in the context of daily life.",
+       "bbm": "worksheet work energy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about energy and power.",
+      "Understand and explain about energy and power.",
+      "Apply knowledge about energy and power and able to carry out simple tasks",
+      "Analyse knowledge about energy and power in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about energy and power in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about energy and power in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Potential Energy and Kinetic Energy",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Explain with examples gravitational potential energy and solve problems in the context of daily life.",
+       "bbm": "worksheet potential energy"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Calculate elastic potential energy in the context of daily life.",
+       "bbm": "worksheet potential energy"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Explain with examples kinetic energy in the context of daily life.",
+       "bbm": "discussion cards potential energy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about energy and power.",
+      "Understand and explain about energy and power.",
+      "Apply knowledge about energy and power and able to carry out simple tasks",
+      "Analyse knowledge about energy and power in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about energy and power in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about energy and power in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Principle of Conservation of Energy",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Explain with examples The Principle of Conservation of Energy.",
+       "bbm": "picture cards principle conservation"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Solve qualitative and quantitative problems involving the transformation of kinetic energy and potential energy in a closed system.",
+       "bbm": "discussion cards principle conservation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about energy and power.",
+      "Understand and explain about energy and power.",
+      "Apply knowledge about energy and power and able to carry out simple tasks",
+      "Analyse knowledge about energy and power in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about energy and power in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about energy and power in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "RADIOACTIVITY",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "History of the discovery of radioactivity",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Describe the history of the discovery of radioactivity.",
+       "bbm": "picture cards discovery radioactivity"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Explain with examples radioactive materials, radioactivity and the concept of half-life.",
+       "bbm": "picture cards discovery radioactivity"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about radioactivity.",
+      "Understand and explain about radioactivity.",
+      "Apply knowledge about radioactivity and able to carry out simple tasks",
+      "Analyse knowledge about radioactivity in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about radioactivity in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about radioactivity in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Atom and nucleus",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Draw an atomic structure in a stable state.",
+       "bbm": "labelled diagram chart atom nucleus"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Explain the formation of positive ions and negative ions.",
+       "bbm": "picture cards atom nucleus"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about radioactivity.",
+      "Understand and explain about radioactivity.",
+      "Apply knowledge about radioactivity and able to carry out simple tasks",
+      "Analyse knowledge about radioactivity in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about radioactivity in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about radioactivity in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Ionising radiation and Non-ionising radiation",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Describe ionising radiation and non-ionising radiation.",
+       "bbm": "reading materials ionising radiation"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Differentiate the three types of ionising radiation in radioactive decay.",
+       "bbm": "picture cards ionising radiation"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Explain with examples sources of ionising radiation in the environment, natural resources and man-made sources.",
+       "bbm": "picture cards ionising radiation"
+      },
+      {
+       "kod": "8.3.4",
+       "teks": "Discuss ways to manage the risks from exposure to natural and man made ionising radiation.",
+       "bbm": "discussion cards ionising radiation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about radioactivity.",
+      "Understand and explain about radioactivity.",
+      "Apply knowledge about radioactivity and able to carry out simple tasks",
+      "Analyse knowledge about radioactivity in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about radioactivity in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about radioactivity in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "The use of radioactive radiation",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Communicate about the use of radioactive radiation for wellbeing.",
+       "bbm": "discussion cards use radioactive"
+      },
+      {
+       "kod": "8.4.2",
+       "teks": "Justify the importance of proper handling of radioactive substances and radioactive waste.",
+       "bbm": "picture cards use radioactive"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about radioactivity.",
+      "Understand and explain about radioactivity.",
+      "Apply knowledge about radioactivity and able to carry out simple tasks",
+      "Analyse knowledge about radioactivity in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about radioactivity in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about radioactivity in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "SPACE WEATHER",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "The Sun's activities that affect the Earth",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Explain the structure of the Sun and phenomena that occur on the Sun’s surface by drawing.",
+       "bbm": "labelled diagram chart sun s"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Justify the importance of the Earth’s magnetosphere.",
+       "bbm": "reading materials sun s"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about space weather.",
+      "Understand and explain about space weather.",
+      "Apply knowledge about space weather and able to carry out simple tasks",
+      "Analyse knowledge about space weather in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about space weather in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about space weather in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Space Weather",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Communicate about space weather and its effects on Earth.",
+       "bbm": "discussion cards space weather"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about space weather.",
+      "Understand and explain about space weather.",
+      "Apply knowledge about space weather and able to carry out simple tasks",
+      "Analyse knowledge about space weather in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about space weather in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about space weather in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "SPACE EXPLORATION",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Development in astronomy",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Explain the historical development of the Solar System model by drawing.",
+       "bbm": "model-making materials astronomy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about space exploration.",
+      "Understand and explain about space exploration.",
+      "Apply knowledge about space exploration and able to carry out simple tasks",
+      "Analyse knowledge about space exploration in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about space exploration in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about space exploration in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Development of technology and its application in space exploration",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Communicate about the importance of the development of technology and its application in space exploration. .",
+       "bbm": "discussion cards technology application"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Justify the need to continue space exploration.",
+       "bbm": "picture cards technology application"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills about space exploration.",
+      "Understand and explain about space exploration.",
+      "Apply knowledge about space exploration and able to carry out simple tasks",
+      "Analyse knowledge about space exploration in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about space exploration in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills about space exploration in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  }
+ ]
+}

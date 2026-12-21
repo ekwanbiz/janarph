@@ -1,0 +1,630 @@
+{
+ "subjek": "BAHASA MELAYU",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Bahasa Melayu - SMK.pdf",
+ "rujukan": "Buku teks Bahasa Melayu Tingkatan 5",
+ "nilai": "Hormat-menghormati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN MENDENGAR DAN BERTUTUR",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Mendengar, mengenal dan menyebut perkataan, rangkai kata, istilah dan ungkapan serta intonasi ayat dalam pelbagai ujaran.",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mendengar, mengenal, menyebut dan mengenal pasti perbezaan makna dan fungsi perkataan, rangkai kata, istilah dan ungkapan dalam pelbagai jenis komunikasi lisan dengan jelas dan betul.",
+       "bbm": "rakaman audio"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mendengar, memahami dan menuturkan ayat dalam pelbagai jenis komunikasi lisan dengan betul.",
+       "bbm": "kad ayat"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Mendengar dan memahami perkataan, rangkai kata, istilah, ungkapan dan ayat dalam pelbagai ujaran.",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mendengar dan memberikan respons dalam pelbagai jenis ayat tanpa mengubah maksud konteks ayat.",
+       "bbm": "kad ayat"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Mendengar dan memahami maklumat, fakta, idea dan hujah dalam pelbagai wacana dan memberikan respons.",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mendengar dan menghubungkaitkan maklumat daripada pengetahuan sedia ada dengan fakta baharu secara betul, tepat dan bermakna.",
+       "bbm": "rakaman audio"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Mendengar dan menjana idea baharu daripada maklumat yang diperoleh dengan betul dan bermakna.",
+       "bbm": "rakaman audio"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Berbicara tentang sesuatu perkara dalam pelbagai situasi formal dan tidak formal.",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Memberikan maklum balas yang berbentuk idea baharu dalam perbualan secara bertatasusila.",
+       "bbm": "rakaman audio"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Berbahas tentang sesuatu perkara dengan mengemukakan fakta yang logik dan relevan secara bertatasusila.",
+       "bbm": "video pembentangan"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Bersoal jawab tentang sesuatu perkara dengan menggunakan pelbagai soalan.",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Bersoal jawab menggunakan soalan terbuka untuk meneroka dan mengetahui sesuatu perkara secara bertatasusila.",
+       "bbm": "kad soalan"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Bersoal jawab dalam pelbagai situasi untuk mengemukakan idea baharu bagi meningkatkan kebolehpasaran diri secara bertatasusila.",
+       "bbm": "kad soalan"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.6",
+     "teks": "Mempersembahkan maklumat secara lisan tentang sesuatu perkara dalam pelbagai situasi.",
+     "sp": [
+      {
+       "kod": "1.6.1",
+       "teks": "Mempersembahkan idea dan maklumat dalam pelbagai situasi dengan betul, tepat dan jelas serta menggunakan intonasi yang sesuai secara kreatif dan bertatasusila.",
+       "bbm": "rakaman audio"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.7",
+     "teks": "Berbincang dan berunding tentang sesuatu perkara.",
+     "sp": [
+      {
+       "kod": "1.7.1",
+       "teks": "Berbincang tentang sesuatu perkara untuk menerima atau menolak hujah secara rasional dan bertatasusila.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.7.2",
+       "teks": "Berunding secara kritis untuk membuat keputusan dengan memberikan justifikasi tentang sesuatu perkara secara bertatasusila.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.8",
+     "teks": "Mengulas sesuatu perkara, isu atau topik.",
+     "sp": [
+      {
+       "kod": "1.8.1",
+       "teks": "Merumus dan mengulas isu semasa secara kritis dan bernas dengan menggunakan ayat yang gramatis.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "1.8.2",
+       "teks": "Merumus dan menilai kekuatan dan kelemahan karya secara kritis dengan menggunakan ayat yang gramatis.",
+       "bbm": "kad ayat"
+      }
+     ],
+     "tp": [
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap sangat terhad.",
+      "Mendengar, memahami dan memberikan respons terhadap pelbagai ujaran, soalan dan maklumat dalam pelbagai ruang perbincangan dengan ayat yang betul dan intonasi yang sesuai pada tahap terhad.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap memuaskan.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap kukuh.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal dan terperinci.",
+      "Mendengar, memahami dan memberikan respons yang betul dan sesuai dengan mengemukakan idea untuk menyelesaikan masalah secara rasional serta membentangkan pendapat dan hujah dalam pelbagai ruang perbincangan dengan yakin, betul dan jelas menggunakan intonasi yang sesuai dan ayat yang gramatis serta bertatasusila pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KEMAHIRAN MEMBACA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Membaca secara mekanis pelbagai bahan prosa dan puisi.",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Membaca pelbagai jenis teks untuk mengenal pasti dan membandingkan intonasi serta nada yang sesuai.",
+       "bbm": "petikan bacaan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Membaca petikan prosa dan puisi dengan intonasi yang betul dan nada yang sesuai berdasarkan situasi.",
+       "bbm": "antologi teks sastera"
+      }
+     ],
+     "tp": [
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap sangat terhad.",
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap terhad.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap memuaskan.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap kukuh.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal dan terperinci.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Membaca untuk memahami makna perkataan, rangkai kata, istilah, serta ungkapan dan ayat dalam pelbagai bahan.",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Membaca untuk mengenal pasti persamaan dan perbezaan maklumat daripada bahan dan sumber yang berbeza dengan betul menggunakan pelbagai teknik bacaan.",
+       "bbm": "petikan bacaan"
+      }
+     ],
+     "tp": [
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap sangat terhad.",
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap terhad.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap memuaskan.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap kukuh.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal dan terperinci.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Membaca untuk memproses maklumat daripada pelbagai bahan.",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Membaca, menilai dan membandingkan bahan teks yang berbeza dengan betul berdasarkan bukti yang terdapat dalam teks menggunakan teknik bacaan yang sesuai.",
+       "bbm": "petikan bacaan"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Membaca untuk mengenal pasti dan menyelesaikan masalah daripada pelbagai bahan menggunakan teknik bacaan yang sesuai.",
+       "bbm": "petikan bacaan"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Membaca untuk membuat inferens daripada pelbagai bahan dengan betul menggunakan teknik bacaan yang sesuai.",
+       "bbm": "petikan bacaan"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Membaca untuk membuat ulasan daripada pelbagai bahan dengan menggunakan analogi yang betul dan tepat menggunakan teknik bacaan yang sesuai.",
+       "bbm": "petikan bacaan"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Membaca untuk merumus pandangan daripada penulis yang berbeza tentang sesuatu isu berdasarkan bukti secara rasional menggunakan teknik bacaan yang sesuai.",
+       "bbm": "petikan bacaan"
+      }
+     ],
+     "tp": [
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap sangat terhad.",
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap terhad.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap memuaskan.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap kukuh.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal dan terperinci.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Membaca secara ekstensif pelbagai bahan untuk mengukuhkan penguasaan bahasa dan meluaskan pengetahuan bagi pembangunan diri.",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Membaca pelbagai bahan ilmiah untuk membuat refleksi bagi meningkatkan pengetahuan dalam pelbagai bidang ilmu.",
+       "bbm": "petikan bacaan"
+      }
+     ],
+     "tp": [
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap sangat terhad.",
+      "Membaca, memahami, mengenal pasti dan menyatakan pendapat, masalah dan pandangan daripada pelbagai bahan pada tahap terhad.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap memuaskan.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap kukuh.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal dan terperinci.",
+      "Membaca, memahami dan mengenal pasti maklumat untuk menilai bentuk dan kandungan teks, menjana idea dan mengulas pelbagai pandangan serta menghayati pelbagai bahan dengan betul dan rasional pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KEMAHIRAN MENULIS",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Menulis untuk menerangkan makna kata dan istilah, rangkai kata, ungkapan dan ayat.",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menulis untuk menjelaskan maksud ayat dalam sesuatu petikan dengan betul mengikut konteks.",
+       "bbm": "kad ayat"
+      }
+     ],
+     "tp": [
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap sangat terhad.",
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap terhad.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap memuaskan.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap kukuh.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal dan terperinci.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Menulis untuk mengemukakan maklumat tentang sesuatu perkara.",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menulis untuk membuat justifikasi berdasarkan penilaian sesuatu perkara dengan menggunakan ayat yang gramatis.",
+       "bbm": "kad ayat"
+      }
+     ],
+     "tp": [
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap sangat terhad.",
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap terhad.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap memuaskan.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap kukuh.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal dan terperinci.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Menulis untuk melengkapkan maklumat dalam pelbagai bahan.",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menulis untuk melengkapkan maklumat dengan membuat pertimbangan yang relevan dalam pelbagai bahan.",
+       "bbm": "lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap sangat terhad.",
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap terhad.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap memuaskan.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap kukuh.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal dan terperinci.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Menulis untuk menghasilkan sesuatu penulisan secara terancang.",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menulis kerangka karangan dengan menyusun dan menganalisis isi penting secara terancang.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menulis untuk menghuraikan perenggan isi secara kritis dan kreatif dengan menggunakan bahasa yang gramatis.",
+       "bbm": "contoh karangan"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menulis untuk menghasilkan pelbagai jenis karangan yang lengkap dengan menggunakan bahasa berbudaya.",
+       "bbm": "contoh karangan"
+      }
+     ],
+     "tp": [
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap sangat terhad.",
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap terhad.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap memuaskan.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap kukuh.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal dan terperinci.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Menulis untuk mengolah maklumat bagi menghasilkan pelbagai bentuk penulisan dan grafik.",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Menulis untuk mengolah maklumat dan membuat justifikasi daripada pelbagai bahan dan sumber bagi menghasilkan pelbagai bentuk penulisan dan bahan grafik dengan menggunakan ayat yang sesuai.",
+       "bbm": "carta dan graf"
+      },
+      {
+       "kod": "3.5.2",
+       "teks": "Menulis untuk mengolah dan menghubung kait maklumat daripada pelbagai sumber bagi menghasilkan penulisan dan bahan grafik dengan menggunakan ayat yang gramatis dan penanda wacana yang sesuai.",
+       "bbm": "carta dan graf"
+      }
+     ],
+     "tp": [
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap sangat terhad.",
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap terhad.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap memuaskan.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap kukuh.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal dan terperinci.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "3.6",
+     "teks": "Mengedit dan memurnikan pelbagai teks.",
+     "sp": [
+      {
+       "kod": "3.6.1",
+       "teks": "Memurnikan kesalahan bahasa dan menganalisis kejituan serta kesinambungan idea dalam pelbagai teks.",
+       "bbm": "video pembentangan"
+      }
+     ],
+     "tp": [
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap sangat terhad.",
+      "Menulis ayat untuk menyatakan maklumat daripada pelbagai bahan dan pendapat seterusnya menghasilkan penulisan serta mengenal pasti kesalahan bahasa pada tahap terhad.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap memuaskan.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap kukuh.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal dan terperinci.",
+      "Menulis ayat untuk menyatakan maklumat yang diolah daripada pelbagai bahan dan pendapat, membuat ramalan seterusnya menghasilkan penulisan yang lengkap serta menganalisis kesalahan bahasa dengan betul menggunakan ayat yang gramatis dan mengikut konteks pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "ASPEK SENI BAHASA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Memahami dan mengapresiasi karya sastera.",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Memahami dan mengapresiasi untuk menghubung kait aspek yang menarik dalam prosa moden dan prosa tradisional.",
+       "bbm": "antologi teks sastera"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Memahami dan mengapresiasi untuk menghubung kait aspek yang menarik dalam puisi moden dan puisi tradisional.",
+       "bbm": "antologi puisi"
+      }
+     ],
+     "tp": [
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Memahami dan menggunakan peribahasa dalam lisan dan penulisan.",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Memahami dan menggunakan perbandingan semacam, kata-kata hikmat, kiasan, madah pujangga dan bahasa berirama dengan betul mengikut konteks.",
+       "bbm": "kad peribahasa"
+      }
+     ],
+     "tp": [
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Menghasilkan karya kreatif dalam bentuk prosa dan puisi.",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menghasilkan skrip drama dengan menggunakan bahasa yang sesuai dan menarik.",
+       "bbm": "skrip drama"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menghasilkan gurindam secara tertib, menggunakan idea yang kreatif serta bahasa yang indah.",
+       "bbm": "teks puisi tradisional"
+      }
+     ],
+     "tp": [
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Mempersembahkan pelbagai prosa dan puisi secara kreatif.",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Mempersembahkan drama dalam bentuk multimedia secara kreatif dan menarik.",
+       "bbm": "skrip drama"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Mempersembahkan seloka dan gurindam dengan nada dan intonasi yang sesuai menggunakan pelbagai media secara kreatif.",
+       "bbm": "teks puisi tradisional"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Mempersembahkan sedutan novel secara langsung dengan kreatif dan menarik.",
+       "bbm": "antologi teks sastera"
+      }
+     ],
+     "tp": [
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ASPEK TATABAHASA",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Memahami dan menggunakan bentuk kata yang sesuai dalam pelbagai bidang",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mengaplikasi bentuk kata tunggal dan kata majmuk dalam pelbagai laras bahasa dengan betul mengikut konteks.",
+       "bbm": "video pembentangan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Mengaplikasi pelbagai kata terbitan dalam pelbagai laras bahasa dengan betul mengikut konteks.",
+       "bbm": "video pembentangan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Mengaplikasi bentuk kata ganda dan akronim dalam pelbagai laras bahasa dengan betul mengikut konteks.",
+       "bbm": "video pembentangan"
+      }
+     ],
+     "tp": [
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Memahami dan menggunakan golongan kata yang sesuai dalam pelbagai bidang",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Memahami dan menggunakan golongan kata dalam pelbagai laras bahasa dengan betul mengikut konteks.",
+       "bbm": "video pembentangan"
+      }
+     ],
+     "tp": [
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Memahami dan menggunakan ayat yang sesuai dalam pelbagai bidang",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Memahami dan menggunakan frasa dalam pelbagai laras bahasa dengan betul mengikut konteks.",
+       "bbm": "video pembentangan"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Memahami dan menggunakan ayat terbitan dengan betul mengikut konteks.",
+       "bbm": "kad ayat"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Memahami dan menggunakan ayat majmuk yang betul mengikut konteks.",
+       "bbm": "kad ayat"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Memahami dan menggunakan ragam ayat yang betul mengikut konteks.",
+       "bbm": "kad ayat"
+      }
+     ],
+     "tp": [
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    }
+   ]
+  }
+ ]
+}

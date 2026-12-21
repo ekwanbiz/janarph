@@ -1,0 +1,622 @@
+{
+ "subjek": "SAINS (DLP)",
+ "label": "TAHUN",
+ "tahun": 3,
+ "sumber": "Tahun 3 - Sains - DLP.pdf",
+ "rujukan": "Textbook Science Year 3",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SCIENTIFIC SKILLS",
+   "sk": [
+    {
+     "kod": "1.1.1",
+     "teks": "Science process skills: Observe",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Observe.",
+       "bbm": "magnifying glass, real objects"
+      }
+     ],
+     "tp": [
+      "State all the senses involved to make observations of phenomenon or changes that occur.",
+      "Describe the use of all the senses involved to make observations of phenomenon or changes that occur.",
+      "Use all the senses involved to make observations of phenomenon or changes that occur.",
+      "Use all the senses involved and tools if necesesary to make qualitative observations to explain phenomenon or changes that occur.",
+      "Use all the senses involved and tools if necesesary to make qualitative and quantitative observations to explain phenomenon or changes that occur.",
+      "Use all the senses involved and tools if necesesary to make qualitative and quantitative observations systematically to explain phenomenon or changes that occur."
+     ]
+    },
+    {
+     "kod": "1.1.2",
+     "teks": "Science process skills: Classify",
+     "sp": [
+      {
+       "kod": "1.1.2",
+       "teks": "Classify.",
+       "bbm": "animal picture cards"
+      }
+     ],
+     "tp": [
+      "State the characteristics of objects or phenomenon.",
+      "Describe the characteristics of objects or phenomenon by stating the similarities and differences.",
+      "Separate and group objects or phenomenon based on common and different characteristics.",
+      "Separate and group objects or phenomenon based on common and different characteristics as well as state the common characteristics used.",
+      "Separate and group objects or phenomenon based on common and different characteristics as well as state the common characteristics used; and use other characteristics to separate and group.",
+      "Separate and group objects or phenomenon based on common and different characteristics until the final stage by stating the characterisctics used."
+     ]
+    },
+    {
+     "kod": "1.1.3",
+     "teks": "Science process skills: Measure and use numbers",
+     "sp": [
+      {
+       "kod": "1.1.3",
+       "teks": "Measure and use numbers.",
+       "bbm": "ruler, measuring cylinder"
+      }
+     ],
+     "tp": [
+      "Choose appropriate tools to measure a quantity.",
+      "Describe the use of tools and appropriate ways to measure a quantity.",
+      "Measure by using appropriate tools and standard unit with correct techniques.",
+      "Measure by using appropriate tools and standard unit with correct technique as well as record it in a table.",
+      "Make justification on appropriate tools and standard units used in the activity.",
+      "Demonstrate the way to measure by using tools and standard units with correct techniques, as well as record it systematically, creatively and innovatively in a table."
+     ]
+    },
+    {
+     "kod": "1.1.4",
+     "teks": "Science process skills: Make inference",
+     "sp": [
+      {
+       "kod": "1.1.4",
+       "teks": "Make inference.",
+       "bbm": "situation pictures, worksheet"
+      }
+     ],
+     "tp": [
+      "State the observation for a given situation.",
+      "State an explanation for observation.",
+      "State more than one explanation for the same observation.",
+      "Select the most reasonable explanation for an observation using the information obtained.",
+      "Make an initial conclusion which is reasonable based on selected explanation using the information obtained.",
+      "Support initial conclusion made using other information or other observation."
+     ]
+    },
+    {
+     "kod": "1.1.5",
+     "teks": "Science process skills: Predict",
+     "sp": [
+      {
+       "kod": "1.1.5",
+       "teks": "Predict.",
+       "bbm": "data table, worksheet"
+      }
+     ],
+     "tp": [
+      "State one expectation for observation of an event or phenomenon.",
+      "Make one expectation of an event or phenomenon based on observation, previous experiences, data or pattern.",
+      "Make more than one expectation of an event or phenomenon based on observation, previous experiences, data or pattern.",
+      "Describe the expectation of an event or phenomenon based on observation, previous experiences, data or pattern.",
+      "Support the expectation made using additional information.",
+      "Make expectation through intrapolation or extrapolation based on observation, previous experiences, data or pattern."
+     ]
+    },
+    {
+     "kod": "1.1.6",
+     "teks": "Science process skills: Communicate",
+     "sp": [
+      {
+       "kod": "1.1.6",
+       "teks": "Communicate.",
+       "bbm": "worksheet, chart"
+      }
+     ],
+     "tp": [
+      "State the information obtained.",
+      "Record information or ideas in any form.",
+      "Record information or ideas in suitable form.",
+      "Record information or ideas in suitable form and present it systematically.",
+      "Record information or ideas in more than one suitable form and present it systematically.",
+      "Produce a creative and innovative presentation based on the information or ideas recorded systematically as well as able to give feedback."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Manipulative skills",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Use and handle apparatus and science substances correctly.",
+       "bbm": "science apparatus and materials"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Handle specimens correctly and carefully.",
+       "bbm": "specimens, gloves"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Sketch specimens, apparatus and science substances correctly.",
+       "bbm": "drawing paper, pencil"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Clean science apparatus correctly.",
+       "bbm": "brush, soap, cloth"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Store science apparatus and substances correctly and safely.",
+       "bbm": "apparatus storage box"
+      }
+     ],
+     "tp": [
+      "Identify apparatus, science substances and specimens required for an activity.",
+      "Describe the use of science apparatus, substances and specimens required for an activity.",
+      "Use and handle science apparatus, substances and specimens required for an activity with the correct method.",
+      "Use, handle, sketch, clean and store science apparatus, substances and specimens used in an activity with the correct method and carefully.",
+      "Use, handle, sketch, clean and store science apparatus, substances and specimens used in an activity with the correct method, systematically and courteusly.",
+      "Use, handle, sketch, clean and store science apparatus, substances and specimens used in an activity with the correct method, systematically, wisely. and be an example for others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SCIENCE ROOM RULES",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Science room rules",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Adhere to science room rules.",
+       "bbm": "science room rules chart"
+      }
+     ],
+     "tp": [
+      "State science room rules.",
+      "Explain science room rules.",
+      "Adhere to science room rules.",
+      "Provide reasoning on the importance of adhering to science room rules.",
+      "Generate ideas of action Generate ideas of action that need to be taken if there is any situation violating the science room rules.",
+      "Practise the concept of compliance to science room rules as a culture in daily life."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "HUMAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Teeth",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Describe the types of teeth and their functions.",
+       "bbm": "teeth model, mirror"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Label the structure of the tooth.",
+       "bbm": "tooth cross-section chart"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Compare and contrast sets of milk teeth and permanent teeth.",
+       "bbm": "milk and permanent teeth model"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Relate dental care with the structure of the tooth.",
+       "bbm": "toothbrush, toothpaste"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Explain the result of observations about teeth through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the types of teeth.",
+      "Describe the function of each type of teeth.",
+      "Label the cross section of a tooth.",
+      "Compare and contrast sets of milk teeth and permanent teeth.",
+      "Give reasons on the importance of the practice of daily dental care.",
+      "Communicate about the use of technology in dental treatment creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Classes of food",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Give examples of food for each class of food.",
+       "bbm": "food picture cards"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Make generalisation about the importance of food according to its class for the human body.",
+       "bbm": "food classes chart"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Explain with examples of a balanced diet based on the food pyramid.",
+       "bbm": "food pyramid chart"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Give reasons on the effects of imbalanced food intake.",
+       "bbm": "pictures of diet effects"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Explain the result of observations about classes of food through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State examples of food.",
+      "List examples for each class of food.",
+      "Explain with examples the importance of each class of food.",
+      "Give reasons on the effects of food intake which does not follow the food pyramid.",
+      "Suggest a meal based on the food pyramid and give reasons.",
+      "Communicate about types of food that need to be avoided for someone with health problems and present it creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Digestion",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Describe the digestion process.",
+       "bbm": "digestive system chart"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Arrange in sequence the flow of food during digestion.",
+       "bbm": "digestive system model"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Conclude the digested food that is not required by the body.",
+       "bbm": "digestive system chart"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Explain the result of observations about digestion through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that food is broken into pieces by teeth, tongue and saliva.",
+      "Label parts that involved in digestion.",
+      "Arrange in sequence the flow of food during digestion.",
+      "Make generalisation about digested food.",
+      "Conclude about digestion based on the sequence of the food flow.",
+      "Communicate about the actions that can disrupt food digestion and its effects in a creative and innovative way."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "ANIMALS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Eating habits",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Classify animals according to their eating habits.",
+       "bbm": "animal picture cards"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Explain with examples the eating habits of herbivore, carnivore and omnivore.",
+       "bbm": "herbivore, carnivore, omnivore pictures"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Make inference about the animal groupings based on their eating habits.",
+       "bbm": "animal picture cards"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Compare and constrast the dentition of herbivore, carnivore and omnivore.",
+       "bbm": "animal skull and teeth pictures"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Explain the result of observations about animals’ eating habits through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State animals’ eating habits.",
+      "Classify animals based on their eating habits.",
+      "Make generalisation about the eating habits of herbivore, carnivore and omnivore.",
+      "Give reasons on the dentition of herbivore, carnivore and omnivore based on their eating habits.",
+      "Explain the change of animals natural eating habits through examples.",
+      "Communicate and justify the change of animals’ natural habits."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PLANTS",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Plant reproduction",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Give examples of plants for each way of reproduction.",
+       "bbm": "plant specimens, stem cuttings"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Give reasons on the importance of plant reproduction to living things.",
+       "bbm": "plant and animal pictures"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Make generalisation that a plant can reproduce through various ways by carrying out projects.",
+       "bbm": "stem cuttings, pots, soil"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Explain the result of observations about plant reproduction through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the ways plants reproduce.",
+      "Give examples of plants and their ways of reproduction.",
+      "Generate ideas about the importance of plant reproduction to living things.",
+      "Make generalisation that certain plants are able to reproduce in more than one way.",
+      "Communicate creatively and innovatively about plant reproduction projects that have been carried out.",
+      "Explain through examples the use of technology in plant reproduction."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "MEASUREMENT",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Measurement of area and volume",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "State the units that are used to measure area and volume.",
+       "bbm": "grid paper, ruler"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Measure the area of regular surfaces using 1cm x 1cm square.",
+       "bbm": "1cm x 1cm grid paper"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Solve problems to estimate the area of irregular surfaces.",
+       "bbm": "grid paper, leaves"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Measure the volume of hollow boxes using 1cm x 1cm x 1cm cubes.",
+       "bbm": "1cm cubes, empty box"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Measure the volume of liquid using correct tools and techniques.",
+       "bbm": "measuring cylinder, beaker"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Solve problems to determine the volume of irregular shaped solids using water displacement method.",
+       "bbm": "measuring cylinder, stone"
+      },
+      {
+       "kod": "6.1.7",
+       "teks": "Explain the result of observations about the measurement of area and volume through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the units that are used to measure area and volume.",
+      "Describe the methods of measuring area and volume.",
+      "Measure area and volume.",
+      "Solve problems to estimate the area of irregular surfaces.",
+      "Solve problems to determine the volume of irregular shaped solids.",
+      "Give reasons on the importance of measurement in daily life."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "DENSITY",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Objects or materials which are more or less dense than water",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Make inferences about objects or materials that float or sink by carrying out activities.",
+       "bbm": "water basin, various objects"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Relate objects or materials that float and objects or materials that sink with density.",
+       "bbm": "water basin, various objects"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Solve problems to identify methods to make water more dense.",
+       "bbm": "water, salt, egg"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Explain the result of observations about object or materials which are more or less dense through written or verbal forms, sketches or ICT in a creative way. STANDARD.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the objects or materials that float and the objects or materials that sink.",
+      "Make inferences about objects or materials that float and objects or materials that sink.",
+      "Make generalisation on objects or materials that are more or less dense than water",
+      "Conclude the ways to make water more dense.",
+      "Apply the knowledge on density by carrying out projects or activities.",
+      "Communicate about the applications of density in life in a creative and innovative way."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "ACID AND ALKALI",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Acid and alkali",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Test acidic, alkaline and neutral substances through changes in colour of litmus paper by carrying out investigation.",
+       "bbm": "litmus paper, vinegar, soap"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Make generalisation on acidic, alkaline and neutral substances through taste and touch by testing a few substances.",
+       "bbm": "lime, sugar, soap"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Explore other materials to test acidic, alkaline and neutral substances.",
+       "bbm": "turmeric, purple cabbage"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Explain the result of observations about acid and alkali through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that litmus paper is used to test acidic, alkaline or neutral substances.",
+      "Give examples of acidic, alkaline and neutral substances based on the change in the colour of litmus paper.",
+      "Explain the properties of acidic, alkaline and neutral substances through the change in the colour of litmus paper, taste and touch.",
+      "Make generalisation that taste and touch are not scientific indicators of the properties of acidic, alkaline and neutral substances.",
+      "Explain through examples the use of acidic, alkaline and neutral substances in life.",
+      "Communicate about other methods to identify acidic, alkaline and neutral substances in a creative and innovative way."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "SOLAR SYSTEM",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Solar System",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "List member of the Solar System using various media.",
+       "bbm": "Solar System model"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Make generalisation of the planets’ temperature based on their sequence in the Solar System.",
+       "bbm": "planet temperature chart"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Describe the planets that revolve around the Sun on their orbits.",
+       "bbm": "planet orbit model"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Relate the positions of the planets from the Sun with the time taken for the planets to revolve around the Sun.",
+       "bbm": "planet revolution period chart"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Explain the result of observations about Solar System through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the center of the Solar System.",
+      "Name the member of the Solar System.",
+      "Arrange in sequence the planets in the Solar System.",
+      "Make generalisation that planets revolve around the Sun on their orbits.",
+      "Summarize the relationship between the positions of the planets from the Sun with the time taken for the planets to revolve around the Sun.",
+      "Build and present a model of the Solar System creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "MACHINE",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Pulley",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "State the meaning and the uses of pulleys.",
+       "bbm": "pulley pictures"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Describe how a fixed pulley works using a model.",
+       "bbm": "fixed pulley model, string"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Give examples of the application of pulleys in life.",
+       "bbm": "pulley application pictures"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Create a functional model of a pulley.",
+       "bbm": "spool, string, wood"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Explain the result of observations about pulley through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that pulley is an example of a machine.",
+      "Give examples of the uses of pulleys in life.",
+      "Describe how a fixed pulley works.",
+      "Build a model of a pulley and explain how it works.",
+      "Give reasons on the importance of pulleys in daily life.",
+      "Communicate and present the type of pulley creatively and innovatively."
+     ]
+    }
+   ]
+  }
+ ]
+}

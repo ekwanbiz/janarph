@@ -1,0 +1,2219 @@
+{
+ "subjek": "BIOLOGI",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Biologi - SMK.pdf",
+ "rujukan": "Buku teks Biologi Tingkatan 4",
+ "nilai": "Menghargai kehidupan",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN KEPADA BIOLOGI DAN PERATURAN MAKMAL",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Bidang Biologi dan Kerjaya",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan maksud biologi.",
+       "bbm": "kad maklumat bidang biologi"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menyenaraikan bidang kajian biologi, kerjaya dan kemajuan dalam bidang berkaitan.",
+       "bbm": "kad maklumat bidang biologi"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menjana idea tentang perkembangan bidang biologi dan sumbangan teknologi biologi kepada manusia.",
+       "bbm": "kad isu perbincangan bidang biologi"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Memberikan contoh kerjaya yang berkaitan dengan bidang biologi.",
+       "bbm": "carta bidang biologi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengenalan kepada biologi dan peraturan makmal.",
+      "Memahami pengenalan kepada biologi dan peraturan makmal serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Keselamatan dan Peraturan dalam Makmal Biologi",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menjelaskan peralatan perlindungan diri dan fungsinya.",
+       "bbm": "carta keselamatan dan peraturan"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengenal pasti dan mewajarkan bahan yang boleh dibuang ke dalam sinki.",
+       "bbm": "kad isu perbincangan keselamatan"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengenal pasti dan mewajarkan bahan yang tidak boleh dibuang ke dalam sinki.",
+       "bbm": "kad isu perbincangan keselamatan"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Memerihalkan kaedah mengurus bahan sisa biologi.",
+       "bbm": "carta keselamatan dan peraturan"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Berkomunikasi mengenai langkah-langkah mengurus kemalangan dalam makmal.",
+       "bbm": "persembahan multimedia keselamatan dan peraturan"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Merumuskan amalan-amalan dalam makmal biologi.",
+       "bbm": "carta keselamatan dan peraturan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengenalan kepada biologi dan peraturan makmal.",
+      "Memahami pengenalan kepada biologi dan peraturan makmal serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Berkomunikasi dalam Biologi",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Berkomunikasi tentang data eksperimen dengan membina jadual berdasarkan data daripada eksperimen yang dijalankan.",
+       "bbm": "radas eksperimen berkomunikasi dalam biologi"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Melukis graf yang sesuai berdasarkan data daripada eksperimen yang dijalankan.",
+       "bbm": "radas eksperimen berkomunikasi dalam biologi"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Melakarkan lukisan biologi berdasarkan pemerhatian yang dibuat.",
+       "bbm": "gambar rajah berlabel berkomunikasi"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Mengenal pasti satah badan, keratan dan istilah arah dalam organisma.",
+       "bbm": "kad maklumat berkomunikasi dalam biologi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengenalan kepada biologi dan peraturan makmal.",
+      "Memahami pengenalan kepada biologi dan peraturan makmal serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Penyiasatan Saintifik dalam Biologi",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Mereka bentuk eksperimen untuk menyelesaikan masalah dengan menggunakan kaedah penyiasatan saintifik.",
+       "bbm": "radas eksperimen penyiasatan saintifik"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengenalan kepada biologi dan peraturan makmal.",
+      "Memahami pengenalan kepada biologi dan peraturan makmal serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengenalan kepada biologi dan peraturan makmal dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "BIOLOGI SEL DAN ORGANISASI SEL",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Struktur dan Fungsi Sel",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyediakan slaid sel haiwan dan sel tumbuhan.",
+       "bbm": "carta struktur dan fungsi"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengenal pasti struktur sel haiwan dan sel tumbuhan berdasarkan pemerhatian menerusi mikroskop cahaya.",
+       "bbm": "kad maklumat struktur dan fungsi"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menganalisis komponen dalam sel haiwan dan sel tumbuhan seperti yang dilihat pada mikrograf.",
+       "bbm": "carta struktur dan fungsi"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menyatakan fungsi utama komponen dalam sel haiwan dan sel tumbuhan seperti yang dilihat pada mikrograf.",
+       "bbm": "kad maklumat struktur dan fungsi"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Membanding dan membezakan komponen antara sel haiwan dengan sel tumbuhan.",
+       "bbm": "jadual perbandingan struktur dan fungsi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai biologi sel dan organisasi sel.",
+      "Memahami biologi sel dan organisasi sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai biologi sel dan organisasi sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai biologi dan organisasi sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Proses Hidup Organisma Unisel",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengkonsepsikan proses hidup organisma unisel seperti Amoeba sp. dan Paramecium sp..",
+       "bbm": "carta proses hidup organisma"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Mengitlak proses hidup organisma unisel seperti yang dilihat menerusi mikroskop cahaya.",
+       "bbm": "carta proses hidup organisma"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai biologi sel dan organisasi sel.",
+      "Memahami biologi sel dan organisasi sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai biologi sel dan organisasi sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai biologi dan organisasi sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Proses Hidup Organisma Multisel",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menghubung kait keunikan struktur sel khusus dengan fungsi sel dalam organisma multisel.",
+       "bbm": "carta proses hidup organisma"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mengenal pasti sel khusus dalam organisma multisel.",
+       "bbm": "kad maklumat proses hidup organisma"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Mencerakinkan kepadatan organel tertentu dengan fungsi sel khusus dalam organisma multisel.",
+       "bbm": "carta proses hidup organisma"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menghuraikan kesan kekurangan, ketiadaan atau kegagalan fungsi suatu organel bagi sel tertentu dalam organisma multisel.",
+       "bbm": "carta proses hidup organisma"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai biologi sel dan organisasi sel.",
+      "Memahami biologi sel dan organisasi sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai biologi sel dan organisasi sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai biologi dan organisasi sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Aras Organisasi",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Membuat urutan aras organisasi dalam organisma multisel.",
+       "bbm": "carta aras organisasi"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Mengenal pasti sel, tisu atau organ dalam suatu sistem organ.",
+       "bbm": "kad maklumat aras organisasi"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Berkomunikasi tentang sistem organ dengan fungsi utamanya dalam organisma multisel.",
+       "bbm": "persembahan multimedia aras organisasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai biologi sel dan organisasi sel.",
+      "Memahami biologi sel dan organisasi sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai biologi sel dan organisasi sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai biologi dan organisasi sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan biologi sel dan organisasi sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PERGERAKAN BAHAN MERENTASI MEMBRAN PLASMA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Struktur Membran Plasma",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mewajarkan keperluan pergerakan bahan merentasi membran plasma.",
+       "bbm": "kad isu perbincangan struktur membran"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Memerihalkan komponen membran plasma dan fungsinya berdasarkan model mozek bendalir.",
+       "bbm": "carta struktur membran plasma"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Melukis dan melabelkan komponen membran plasma berdasarkan model mozek bendalir.",
+       "bbm": "gambar rajah berlabel struktur membran"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menghuraikan ketelapan membran plasma.",
+       "bbm": "carta struktur membran plasma"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pergerakan bahan merentasi membran plasma.",
+      "Memahami pergerakan bahan merentasi membran plasma serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pergerakan bahan merentasi membran plasma untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Konsep Pergerakan Bahan Merentasi Membran Plasma",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan ciri bahan yang dapat merentasi membran plasma dari aspek: (i) saiz molekul. (ii) kekutuban molekul. (iii) cas ion.",
+       "bbm": "kad maklumat konsep pergerakan bahan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menjalankan eksperimen untuk mengkaji pergerakan bahan merentasi membran telap memilih dengan menggunakan: (i) tiub Visking. (ii) osmometer ringkas.",
+       "bbm": "radas eksperimen konsep pergerakan bahan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menghuraikan dengan contoh pergerakan bahan merentasi membran plasma: (i) pengangkutan pasif. (ii) pengangkutan aktif.",
+       "bbm": "carta konsep pergerakan bahan"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Membanding dan membezakan antara pengangkutan pasif dengan pengangkutan aktif.",
+       "bbm": "jadual perbandingan konsep pergerakan bahan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pergerakan bahan merentasi membran plasma.",
+      "Memahami pergerakan bahan merentasi membran plasma serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pergerakan bahan merentasi membran plasma untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Pergerakan Bahan Merentasi Membran Plasma dalam Organisma Hidup",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menjelaskan dengan contoh proses pengangkutan pasif dalam organisma.",
+       "bbm": "carta pergerakan bahan merentasi"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menjelaskan dengan contoh proses pengangkutan aktif dalam organisma.",
+       "bbm": "carta pergerakan bahan merentasi"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Mendefinisikan larutan: (i) hipotonik. (ii) hipertonik. (iii) isotonik.",
+       "bbm": "kad maklumat pergerakan bahan merentasi"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Mengeksperimen untuk mengkaji kesan larutan yang berlainan kepekatan terhadap sel haiwan dan sel tumbuhan.",
+       "bbm": "radas eksperimen pergerakan bahan merentasi"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Berkomunikasi tentang kesan larutan hipotonik, hipertonik dan isotonik terhadap sel berdasarkan pergerakan molekul air: (i) sel haiwan. (ii) sel tumbuhan.",
+       "bbm": "persembahan multimedia pergerakan bahan merentasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pergerakan bahan merentasi membran plasma.",
+      "Memahami pergerakan bahan merentasi membran plasma serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pergerakan bahan merentasi membran plasma untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Pergerakan Bahan Merentasi Membran Plasma dalam Kehidupan Harian",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Mengeksperimen untuk menentukan kepekatan sap sel tisu tumbuhan.",
+       "bbm": "radas eksperimen pergerakan bahan merentasi"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menghubung kait kepekatan sap sel suatu tisu tumbuhan dengan fenomena kelayuan tumbuhan.",
+       "bbm": "carta pergerakan bahan merentasi"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menghuraikan dengan contoh aplikasi konsep pergerakan bahan merentasi membran plasma dalam kehidupan harian.",
+       "bbm": "carta pergerakan bahan merentasi"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Berkomunikasi tentang proses osmosis berbalik dalam penulenan air.",
+       "bbm": "persembahan multimedia pergerakan bahan merentasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pergerakan bahan merentasi membran plasma.",
+      "Memahami pergerakan bahan merentasi membran plasma serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pergerakan bahan merentasi membran plasma untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pergerakan bahan merentasi membran plasma dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KOMPOSISI KIMIA DALAM SEL",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Air",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Memerihalkan sifat molekul air.",
+       "bbm": "carta air"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menghubung kait sifat air dengan kepentingannya dalam sel.",
+       "bbm": "carta air"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai komposisi kimia dalam sel.",
+      "Memahami komposisi kimia dalam sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai komposisi kimia dalam sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Karbohidrat",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menyenaraikan unsur dalam karbohidrat.",
+       "bbm": "kad maklumat karbohidrat"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menjelaskan jenis karbohidrat: (i) monosakarida. (ii) disakarida. (iii) polisakarida.",
+       "bbm": "carta karbohidrat"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Mengkonsepsikan pembentukan dan penguraian: (i) disakarida. (ii) polisakarida.",
+       "bbm": "carta karbohidrat"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menulis dan menerangkan persamaan perkataan bagi pembentukan dan penguraian disakarida.",
+       "bbm": "carta karbohidrat"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Mewajarkan kepentingan karbohidrat dalam sel.",
+       "bbm": "kad isu perbincangan karbohidrat"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai komposisi kimia dalam sel.",
+      "Memahami komposisi kimia dalam sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai komposisi kimia dalam sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Protein",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menyenaraikan unsur-unsur dalam protein.",
+       "bbm": "kad maklumat protein"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Mengkonsepsikan pembentukan dan penguraian dipeptida dan polipeptida.",
+       "bbm": "carta protein"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menulis dan menerangkan persamaan perkataan bagi pembentukan dan penguraian dipeptida.",
+       "bbm": "carta protein"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Mewajarkan kepentingan protein dalam sel.",
+       "bbm": "kad isu perbincangan protein"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai komposisi kimia dalam sel.",
+      "Memahami komposisi kimia dalam sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai komposisi kimia dalam sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Lipid",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menyenaraikan unsur dalam lipid.",
+       "bbm": "kad maklumat lipid"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Menjelaskan jenis lipid yang utama.",
+       "bbm": "carta lipid"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Memerihalkan pembentukan dan penguraian trigliserida.",
+       "bbm": "carta lipid"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Menulis dan menerangkan persamaan perkataan bagi pembentukan dan penguraian trigliserida.",
+       "bbm": "carta lipid"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Mewajarkan kepentingan lipid dalam sel dan organisma multisel.",
+       "bbm": "kad isu perbincangan lipid"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai komposisi kimia dalam sel.",
+      "Memahami komposisi kimia dalam sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai komposisi kimia dalam sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Asid nukleik",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Menyenaraikan unsur dalam asid nukleik.",
+       "bbm": "kad maklumat asid nukleik"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Menerangkan struktur nukleotida: (i) gula bes bernitrogen. (ii) ribosa atau gula deoksiribosa. (iii) fosfat.",
+       "bbm": "carta asid nukleik"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Menghuraikan struktur polinukleotida: (i) asid deoksiribonukleik (DNA). (ii) asid ribonukleik (RNA).",
+       "bbm": "carta asid nukleik"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Mewajarkan kepentingan asid nukleik dalam sel: (i) pembawa maklumat pewarisan. (ii) penghasilan protein.",
+       "bbm": "kad isu perbincangan asid nukleik"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Memerihalkan pembentukan kromosom daripada DNA dan protein.",
+       "bbm": "carta asid nukleik"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai komposisi kimia dalam sel.",
+      "Memahami komposisi kimia dalam sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai komposisi kimia dalam sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan komposisi kimia dalam sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "METABOLISME DAN ENZIM",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Metabolisme",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mendefinisikan metabolisme.",
+       "bbm": "kad maklumat metabolisme"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menyatakan jenis metabolisme dalam sel: (i) anabolisme. (ii) katabolisme.",
+       "bbm": "kad maklumat metabolisme"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai metabolisme dan enzim.",
+      "Memahami metabolisme dan enzim serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai metabolisme dan enzim dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai metabolisme dan enzim dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai kesan pengetahuan mengenai metabolisme dan enzim dalam kehidupan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan metabolisme dan enzim dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan tugasan/ aktiviti dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Enzim",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Mendefinisikan enzim.",
+       "bbm": "kad maklumat enzim"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menaakul keperluan enzim dalam metabolisme.",
+       "bbm": "carta enzim"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Memerihalkan penamaan enzim dengan penambahan –ase pada substrat.",
+       "bbm": "carta enzim"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Mencirikan sifat umum enzim.",
+       "bbm": "carta enzim"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Berkomunikasi tentang penglibatan organel khusus dalam penghasilan: (i) enzim intrasel. (ii) enzim ekstrasel.",
+       "bbm": "persembahan multimedia enzim"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Menerangkan mekanisme tindakan enzim dengan menggunakan hipotesis ‘mangga dan kunci’.",
+       "bbm": "carta enzim"
+      },
+      {
+       "kod": "5.2.7",
+       "teks": "Mentafsir rajah tenaga untuk menerangkan mekanisme tindakan enzim.",
+       "bbm": "carta enzim"
+      },
+      {
+       "kod": "5.2.8",
+       "teks": "Menghubung kait mekanisme tindakan enzim dengan perubahan faktor berikut: (i) suhu. (ii) pH. (iii) kepekatan substrat. (iv) kepekatan enzim.",
+       "bbm": "carta enzim"
+      },
+      {
+       "kod": "5.2.9",
+       "teks": "Mengeksperimen untuk mengkaji kesan suhu dan pH terhadap aktiviti enzim amilase dan pepsin.",
+       "bbm": "radas eksperimen enzim"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai metabolisme dan enzim.",
+      "Memahami metabolisme dan enzim serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai metabolisme dan enzim dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai metabolisme dan enzim dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai kesan pengetahuan mengenai metabolisme dan enzim dalam kehidupan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan metabolisme dan enzim dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan tugasan/ aktiviti dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Aplikasi Enzim dalam Kehidupan Harian",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menjelaskan dengan contoh aplikasi enzim dalam kehidupan harian.",
+       "bbm": "carta aplikasi enzim"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai metabolisme dan enzim.",
+      "Memahami metabolisme dan enzim serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai metabolisme dan enzim dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai metabolisme dan enzim dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai kesan pengetahuan mengenai metabolisme dan enzim dalam kehidupan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan metabolisme dan enzim dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan tugasan/ aktiviti dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "PEMBAHAGIAN SEL",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Pembahagian Sel",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Memerihalkan: (i) kariokinesis (pembahagian nukleus). (ii) sitokinesis (pembahagian sitoplasma).",
+       "bbm": "carta pembahagian sel"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Memerihalkan haploid, diploid, kromatin, kromosom homolog, kromosom paternal dan kromosom maternal.",
+       "bbm": "carta pembahagian sel"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembahagian sel.",
+      "Memahami pembahagian sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi konsep pembahagian sel dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembahagian sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam dalam kehidupan.",
+      "Menilai pengetahuan mengenai kesan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Kitar Sel dan Mitosis",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Memerihalkan fasa dalam kitar sel. (i) interfasa. (ii) fasa G1. (iii) fasa S. (iv) fasa G2. (v) fasa M. (vi) mitosis. (vii) sitokinesis.",
+       "bbm": "carta kitar sel"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menyusun peringkat mitosis mengikut urutan.",
+       "bbm": "carta kitar sel"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Berkomunikasi tentang struktur sel dalam setiap peringkat mitosis dan sitokinesis melalui lukisan berlabel.",
+       "bbm": "persembahan multimedia kitar sel"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Membanding dan membezakan mitosis dan sitokinesis antara sel haiwan dengan sel tumbuhan.",
+       "bbm": "jadual perbandingan kitar sel"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Membincangkan keperluan mitosis dalam: (i) perkembangan embrio. (ii) pertumbuhan organisma. (iii) penyembuhan luka pada kulit. (iv) penjanaan semula. (v) pembiakan aseks.",
+       "bbm": "carta kitar sel"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembahagian sel.",
+      "Memahami pembahagian sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi konsep pembahagian sel dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembahagian sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam dalam kehidupan.",
+      "Menilai pengetahuan mengenai kesan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Meiosis",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menyatakan pengertian meiosis.",
+       "bbm": "kad maklumat meiosis"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Mengenal pasti jenis sel yang menjalankan meiosis.",
+       "bbm": "kad maklumat meiosis"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menyatakan keperluan meiosis dalam: (i) pembentukan gamet (gametogenesis). (ii) menghasilkan variasi genetik. (iii) mengekalkan bilangan kromosom diploid dari generasi ke generasi.",
+       "bbm": "bahan projek meiosis"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Menerangkan peringkat-peringkat dalam meiosis mengikut urutan yang betul: (i) meiosis i. (ii) meiosis ii.",
+       "bbm": "carta meiosis"
+      },
+      {
+       "kod": "6.3.5",
+       "teks": "Melukis dan melabel struktur sel dalam setiap peringkat meiosis I, meiosis II dan sitokinesis.",
+       "bbm": "gambar rajah berlabel meiosis"
+      },
+      {
+       "kod": "6.3.6",
+       "teks": "Membanding dan membezakan antara meiosis dengan mitosis.",
+       "bbm": "jadual perbandingan meiosis"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembahagian sel.",
+      "Memahami pembahagian sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi konsep pembahagian sel dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembahagian sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam dalam kehidupan.",
+      "Menilai pengetahuan mengenai kesan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Isu Pembahagian Sel Terhadap Kesihatan Manusia",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menghuraikan kesan ketidaknormalan mitosis terhadap kesihatan manusia: (i) tumor. (ii) kanser.",
+       "bbm": "carta isu pembahagian sel"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Menilai kesan ketidaknormalan meiosis terhadap individu: (i) sindrom Down.",
+       "bbm": "kad isu perbincangan isu pembahagian"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembahagian sel.",
+      "Memahami pembahagian sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi konsep pembahagian sel dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembahagian sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam dalam kehidupan.",
+      "Menilai pengetahuan mengenai kesan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembahagian sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "RESPIRASI SEL",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Penghasilan Tenaga melalui Respirasi Sel",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Mewajarkan keperluan tenaga dalam proses metabolisme.",
+       "bbm": "kad isu perbincangan penghasilan tenaga"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Mengenal pasti substrat utama dalam penghasilan tenaga.",
+       "bbm": "kad maklumat penghasilan tenaga melalui"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menyenaraikan jenis respirasi sel: (i) respirasi aerob. (ii) respirasi anaerob. (iii) fermentasi.",
+       "bbm": "kad maklumat penghasilan tenaga melalui"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai respirasi sel.",
+      "Memahami respirasi sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai resprasi sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai respirasi sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai respirasi sel dalam konteks peyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sains respirasi sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Respirasi Aerob",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Mengkonsepsikan penghasilan tenaga daripada glukosa semasa respirasi aerob dalam sel.",
+       "bbm": "carta respirasi aerob"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menulis persamaan perkataan bagi respirasi aerob dalam sel.",
+       "bbm": "carta respirasi aerob"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Mengeksperimen untuk mengkaji proses respirasi aerob.",
+       "bbm": "radas eksperimen respirasi aerob"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai respirasi sel.",
+      "Memahami respirasi sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai resprasi sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai respirasi sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai respirasi sel dalam konteks peyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sains respirasi sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Fermentasi",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menyatakan faktor yang menyebabkan fermentasi berlaku dalam sel.",
+       "bbm": "kad maklumat fermentasi"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Menjelaskan dengan contoh penghasilan tenaga daripada glukosa semasa fermentasi dalam: (i) sel otot manusia. (ii) Lactobacillus. (iii) yis. (iv) tumbuhan seperti padi.",
+       "bbm": "carta fermentasi"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menulis dan menerangkan persamaan perkataan: (i) fermentasi asid laktik. (ii) fermentasi alkohol.",
+       "bbm": "carta fermentasi"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Mengeksperimen untuk mengkaji fermentasi yis.",
+       "bbm": "radas eksperimen fermentasi"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Membanding dan membezakan antara respirasi aerob dengan fermentasi.",
+       "bbm": "jadual perbandingan fermentasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai respirasi sel.",
+      "Memahami respirasi sel serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai resprasi sel untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai respirasi sel dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai respirasi sel dalam konteks peyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sains respirasi sel dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "SISTEM RESPIRASI DALAM MANUSIA DAN HAIWAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Jenis Sistem Respirasi",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Mengenal pasti struktur respirasi dalam: (i) serangga. (ii) ikan. (iii) amfibia. (iv) manusia.",
+       "bbm": "kad maklumat jenis sistem respirasi"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Memerihalkan penyesuaian struktur respirasi dan fungsinya dalam pertukaran gas bagi: (i) haiwan. (ii) manusia.",
+       "bbm": "carta jenis sistem respirasi"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Membanding dan membezakan antara struktur respirasi manusia dengan haiwan.",
+       "bbm": "jadual perbandingan jenis sistem respirasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sistem respirasi dalam manusia dan haiwan.",
+      "Memahami sistem respirasi dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sistem respirasi dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Mekanisme Pernafasan",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Membanding dan membezakan antara mekanisme pernafasan dalam manusia dengan haiwan.",
+       "bbm": "jadual perbandingan mekanisme pernafasan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sistem respirasi dalam manusia dan haiwan.",
+      "Memahami sistem respirasi dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sistem respirasi dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Pertukaran Gas dalam Manusia",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Berkomunikasi tentang respirasi luar dan respirasi dalam: (i) pertukaran gas antara peparu dengan darah. (ii) pengangkutan gas respirasi dari peparu ke tisu. (iii) pertukaran gas antara darah dengan tisu. (iv) pengangkutan gas respirasi dari tisu ke peparu.",
+       "bbm": "persembahan multimedia pertukaran gas"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sistem respirasi dalam manusia dan haiwan.",
+      "Memahami sistem respirasi dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sistem respirasi dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Isu Kesihatan Berkaitan Sistem Respirasi Manusia",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Bercerita tentang kesan Chronic Obstructive Pulmonary Disease (COPD) terhadap sistem respirasi manusia: (i) asma. (ii) bronkitis kronik. (iii) emfisema.",
+       "bbm": "carta isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sistem respirasi dalam manusia dan haiwan.",
+      "Memahami sistem respirasi dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sistem respirasi dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan suatu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sistem respirasi dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "NUTRISI DAN SISTEM PENCERNAAN MANUSIA",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Sistem Pencernaan",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Mengenal pasti struktur sistem pencernaan manusia.",
+       "bbm": "kad maklumat sistem pencernaan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dan sistem pencernaan manusia.",
+      "Memahami nutrisi dan sistem pencernaan manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai nutrisi dan sistem pencernaan manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Pencernaan",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Memerihalkan jenis pencernaan: (i) pencernaan fizikal. (ii) pencernaan kimia.",
+       "bbm": "carta pencernaan"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Mencerakinkan proses dan hasil pencernaan karbohidrat dalam mulut.",
+       "bbm": "carta pencernaan"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Mencerakinkan proses dan hasil pencernaan protein dalam perut.",
+       "bbm": "carta pencernaan"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Memerihalkan pencernaan karbohidrat, protein dan lipid dalam usus kecil.",
+       "bbm": "carta pencernaan"
+      },
+      {
+       "kod": "9.2.5",
+       "teks": "Mengeksperimen untuk mengkaji pencernaan kanji, protein dan lipid dalam sampel makanan.",
+       "bbm": "radas eksperimen pencernaan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dan sistem pencernaan manusia.",
+      "Memahami nutrisi dan sistem pencernaan manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai nutrisi dan sistem pencernaan manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Penyerapan",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Mengenal pasti struktur vilus dalam ileum.",
+       "bbm": "kad maklumat penyerapan"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Berkomunikasi tentang penyesuaian ileum dan vilus dalam penyerapan makanan tercerna.",
+       "bbm": "persembahan multimedia penyerapan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dan sistem pencernaan manusia.",
+      "Memahami nutrisi dan sistem pencernaan manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai nutrisi dan sistem pencernaan manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Asimilasi",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Memerihalkan peranan sistem peredaran dalam asimilasi makanan tercerna.",
+       "bbm": "carta asimilasi"
+      },
+      {
+       "kod": "9.4.2",
+       "teks": "Membincangkan fungsi hati dalam asimilasi makanan tercerna: (i) metabolisme makanan tercerna (karbohidrat dan protein). (ii) penyimpanan nutrien. (iii) penyahtoksinan.",
+       "bbm": "carta asimilasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dan sistem pencernaan manusia.",
+      "Memahami nutrisi dan sistem pencernaan manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai nutrisi dan sistem pencernaan manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.5",
+     "teks": "Penyahtinjaan",
+     "sp": [
+      {
+       "kod": "9.5.1",
+       "teks": "Menerangkan fungsi usus besar: (i) penyerapan air dan vitamin. (ii) pembentukan tinja.",
+       "bbm": "carta penyahtinjaan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dan sistem pencernaan manusia.",
+      "Memahami nutrisi dan sistem pencernaan manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai nutrisi dan sistem pencernaan manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.6",
+     "teks": "Gizi Seimbang",
+     "sp": [
+      {
+       "kod": "9.6.1",
+       "teks": "Mengeksperimen untuk mengkaji nilai tenaga dalam sampel makanan.",
+       "bbm": "radas eksperimen gizi seimbang"
+      },
+      {
+       "kod": "9.6.2",
+       "teks": "Mengeksperimen untuk menentukan kandungan vitamin C dalam jus buah-buahan atau jus sayur-sayuran.",
+       "bbm": "radas eksperimen gizi seimbang"
+      },
+      {
+       "kod": "9.6.3",
+       "teks": "Mewajarkan pengubahsuaian diet bagi individu yang: (i) mengalami obesiti. (ii) menghidap penyakit tertentu: - diabetes mellitus. - kardiovaskular. - kanser.",
+       "bbm": "kad isu perbincangan gizi seimbang"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dan sistem pencernaan manusia.",
+      "Memahami nutrisi dan sistem pencernaan manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai nutrisi dan sistem pencernaan manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.7",
+     "teks": "Isu Kesihatan Berkaitan Sistem Pencernaan dan Tabiat Pemakanan",
+     "sp": [
+      {
+       "kod": "9.7.1",
+       "teks": "Meramalkan kesan mengubahsuai organ pencernaan terhadap kesihatan manusia.",
+       "bbm": "carta isu kesihatan berkaitan"
+      },
+      {
+       "kod": "9.7.2",
+       "teks": "Merangkakan isu-isu kesihatan berkaitan penyahtinjaan.",
+       "bbm": "carta isu kesihatan berkaitan"
+      },
+      {
+       "kod": "9.7.3",
+       "teks": "Menghubungkaitkan isu kesihatan yang berkaitan tabiat pemakanan.",
+       "bbm": "carta isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dan sistem pencernaan manusia.",
+      "Memahami nutrisi dan sistem pencernaan manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai nutrisi dan sistem pencernaan manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dan sistem pencernaan manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "PENGANGKUTAN DALAM MANUSIA DAN HAIWAN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Jenis Sistem Peredaran",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Mewajarkan keperluan sistem pengangkutan dalam organisma multisel kompleks.",
+       "bbm": "kad isu perbincangan jenis sistem"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Mengenal pasti bahan yang diangkut oleh sistem pengangkutan: (i) bahan keperluan sel. (ii) bahan buangan sel.",
+       "bbm": "kad maklumat jenis sistem peredaran"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Mengkonsepsikan jenis sistem peredaran dalam organisma multisel: (i) terbuka. (ii) tertutup.",
+       "bbm": "carta jenis sistem peredaran"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Membanding dan membezakan antara sistem peredaran dalam organisma multisel: (i) serangga. (ii) ikan. (iii) amfibia. (iv) manusia.",
+       "bbm": "jadual perbandingan jenis sistem peredaran"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Sistem Peredaran Manusia",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Memerihalkan komponen sistem peredaran manusia: (i) jantung. (ii) salur darah. (iii) darah.",
+       "bbm": "carta sistem peredaran manusia"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Menerangkan komposisi darah: (i) plasma. (ii) sel darah.",
+       "bbm": "carta sistem peredaran manusia"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Membanding dan membezakan antara jenis salur darah: (i) arteri. (ii) vena. (iii) kapilari.",
+       "bbm": "jadual perbandingan sistem peredaran manusia"
+      },
+      {
+       "kod": "10.2.4",
+       "teks": "Melabel struktur jantung manusia dan salur darah berkaitan: (i) aorta. (ii) vena kava. (iii) arteri pulmonari dan vena pulmonari. (iv) arteri koronari dan vena koronari. (v) injap sabit. (vi) injap bikuspid dan injap trikuspid. (vii) septum.",
+       "bbm": "gambar rajah berlabel sistem peredaran"
+      },
+      {
+       "kod": "10.2.5",
+       "teks": "Memerihalkan fungsi bahagian jantung.",
+       "bbm": "carta sistem peredaran manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Mekanisme Denyutan Jantung",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Memerihalkan mekanisme denyutan jantung manusia: (i) nodus sinoatrium (perentak jantung). (ii) nodus atrioventrikel. (iii) berkas His. (iv) gentian Purkinje.",
+       "bbm": "carta mekanisme denyutan jantung"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Berkomunikasi tentang daya yang menyebabkan peredaran darah dalam manusia: (i) pengepaman jantung. (ii) pengecutan otot rangka.",
+       "bbm": "persembahan multimedia mekanisme denyutan jantung"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.4",
+     "teks": "Mekanisme Pembekuan Darah",
+     "sp": [
+      {
+       "kod": "10.4.1",
+       "teks": "Mewajarkan keperluan mekanisme pembekuan darah.",
+       "bbm": "kad isu perbincangan mekanisme pembekuan"
+      },
+      {
+       "kod": "10.4.2",
+       "teks": "Memerihalkan mekanisme pembekuan darah.",
+       "bbm": "carta mekanisme pembekuan darah"
+      },
+      {
+       "kod": "10.4.3",
+       "teks": "Memerihalkan isu kesihatan yang berkaitan dengan pembekuan darah: (i) trombosis. (ii) embolisme. (iii) hemofilia.",
+       "bbm": "carta mekanisme pembekuan darah"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.5",
+     "teks": "Kumpulan Darah Manusia",
+     "sp": [
+      {
+       "kod": "10.5.1",
+       "teks": "Memerihalkan kumpulan darah ABO.",
+       "bbm": "carta kumpulan darah manusia"
+      },
+      {
+       "kod": "10.5.2",
+       "teks": "Menghubung kait kumpulan darah ABO dengan pendermaan darah.",
+       "bbm": "carta kumpulan darah manusia"
+      },
+      {
+       "kod": "10.5.3",
+       "teks": "Memerihalkan faktor Rhesus.",
+       "bbm": "carta kumpulan darah manusia"
+      },
+      {
+       "kod": "10.5.4",
+       "teks": "Menaakul faktor Rhesus yang tidak sepadan terhadap kehamilan.",
+       "bbm": "carta kumpulan darah manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.6",
+     "teks": "Isu Kesihatan Berkaitan Sistem Peredaran Manusia",
+     "sp": [
+      {
+       "kod": "10.6.1",
+       "teks": "Mewajarkan keperluan sistem peredaran yang sihat.",
+       "bbm": "kad isu perbincangan isu kesihatan"
+      },
+      {
+       "kod": "10.6.2",
+       "teks": "Berkomunikasi tentang penyakit kardiovaskular.",
+       "bbm": "persembahan multimedia isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.7",
+     "teks": "Sistem Limfa Manusia",
+     "sp": [
+      {
+       "kod": "10.7.1",
+       "teks": "Mensintesis proses pembentukan bendalir tisu dan limfa.",
+       "bbm": "carta sistem limfa manusia"
+      },
+      {
+       "kod": "10.7.2",
+       "teks": "Membanding dan membezakan antara kandungan limfa dengan: (i) bendalir tisu. (ii) darah.",
+       "bbm": "jadual perbandingan sistem limfa manusia"
+      },
+      {
+       "kod": "10.7.3",
+       "teks": "Menghuraikan komponen sistem limfa: (i) limfa. (ii) kapilari limfa. (iii) salur limfa. (iv) nodus limfa. (v) organ limfa.",
+       "bbm": "carta sistem limfa manusia"
+      },
+      {
+       "kod": "10.7.4",
+       "teks": "Mewajarkan keperluan sistem limfa: (i) pelengkap kepada sistem peredaran darah. (ii) pengangkutan bahan larut lemak. (iii) pertahanan badan.",
+       "bbm": "kad isu perbincangan sistem limfa"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "10.8",
+     "teks": "Isu Kesihatan Berkaitan Sistem Limfa Manusia",
+     "sp": [
+      {
+       "kod": "10.8.1",
+       "teks": "Memerihalkan isu kesihatan berkaitan sistem limfa.",
+       "bbm": "carta isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam manusia dan haiwan.",
+      "Memahami pengangkutan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pengangkutan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "KEIMUNAN MANUSIA",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Pertahanan Badan",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Mendefinisikan: (i) keimunan. (ii) antigen. (iii) antibodi.",
+       "bbm": "kad maklumat pertahanan badan"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Memerihalkan tiga barisan pertahanan manusia: (i) barisan pertahanan pertama. - fizikal. - kimia. (ii) barisan pertahanan kedua. - demam. - keradangan. - fagositosis. (iii) barisan pertahanan ketiga. - antibodi. - sel memori.",
+       "bbm": "carta pertahanan badan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai keimunan dalam manusia.",
+      "Memahami keimunan dalam manusia dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai keimunan dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Tindakan Antibodi",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Menjelaskan tindakan antibodi terhadap antigen asing: (i) peneutralan. (ii) pengaglutinan. (iii) pemendakan. (iv) pengopsoninan. (v) penguraian.",
+       "bbm": "carta tindakan antibodi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai keimunan dalam manusia.",
+      "Memahami keimunan dalam manusia dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai keimunan dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Jenis Keimunan",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Berkomunikasi tentang jenis-jenis keimunan: (i) keimunan pasif. (ii) keimunan aktif.",
+       "bbm": "persembahan multimedia jenis keimunan"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Membanding dan membezakan antara keimunan pasif dengan keimunan aktif.",
+       "bbm": "jadual perbandingan jenis keimunan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai keimunan dalam manusia.",
+      "Memahami keimunan dalam manusia dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai keimunan dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "11.4",
+     "teks": "Isu Kesihatan Berkaitan Keimunan Manusia",
+     "sp": [
+      {
+       "kod": "11.4.1",
+       "teks": "Memerihalkan isu kesihatan berkaitan Acquired Immuno Deficiency Syndrome (AIDS).",
+       "bbm": "carta isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai keimunan dalam manusia.",
+      "Memahami keimunan dalam manusia dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai keimunan dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan keimunan dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "KOORDINASI DAN GERAK BALAS DALAM MANUSIA",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Koordinasi dan Gerak Balas",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Membuat urutan dan memerihalkan komponen dalam koordinasi manusia: (i) rangsangan. (ii) reseptor. (iii) pusat integrasi. (iv) efektor. (v) gerak balas.",
+       "bbm": "carta koordinasi dan gerak"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Mengenal pasti dan memerihalkan rangsangan luar dan rangsangan dalam.",
+       "bbm": "kad maklumat koordinasi dan gerak"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Menyenaraikan jenis reseptor deria berdasarkan rangsangan yang terlibat: (i) kemoreseptor. (ii) mekanoreseptor. (iii) fotoreseptor. (iv) termoreseptor. (v) baroreseptor. (vi) nosireseptor.",
+       "bbm": "kad maklumat koordinasi dan gerak"
+      },
+      {
+       "kod": "12.1.4",
+       "teks": "Mewajarkan keperluan bergerak balas terhadap rangsangan luar dan rangsangan dalam.",
+       "bbm": "kad isu perbincangan koordinasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai koordinasi dan gerak balas dalam manusia.",
+      "Memahami koordinasi dan gerak balas dalam manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai koordinasi dan gerak balas dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Sistem Saraf",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Membina carta organisasi dan menerangkan struktur sistem saraf manusia: (i) sistem saraf pusat. - otak. - saraf tunjang. (ii) sistem saraf periferi. - reseptor deria. - saraf kranium. - saraf spina.",
+       "bbm": "carta sistem saraf"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Menerangkan fungsi bahagian sistem saraf pusat dalam koordinasi dan gerak balas: (i) otak. - serebrum. - serebelum. - medula oblongata. - hipotalamus. - kelenjar pituitari. (ii) saraf tunjang.",
+       "bbm": "carta sistem saraf"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Berkomunikasi tentang fungsi bahagian sistem saraf periferi dalam koordinasi dan gerak balas.",
+       "bbm": "persembahan multimedia sistem saraf"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai koordinasi dan gerak balas dalam manusia.",
+      "Memahami koordinasi dan gerak balas dalam manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai koordinasi dan gerak balas dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Neuron dan Sinaps",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Melukis dan melabel struktur neuron deria dan neuron motor: (i) dendrit. (ii) akson. (iii) badan sel. (iv) salut mielin. (v) nodus Ranvier.",
+       "bbm": "gambar rajah berlabel neuron"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Mencerakinkan fungsi setiap jenis neuron dalam penghantaran impuls.",
+       "bbm": "carta neuron dan sinaps"
+      },
+      {
+       "kod": "12.3.3",
+       "teks": "Menjelaskan struktur sinaps dan fungsinya.",
+       "bbm": "carta neuron dan sinaps"
+      },
+      {
+       "kod": "12.3.4",
+       "teks": "Menerangkan penghantaran impuls merentasi sinaps.",
+       "bbm": "carta neuron dan sinaps"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai koordinasi dan gerak balas dalam manusia.",
+      "Memahami koordinasi dan gerak balas dalam manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai koordinasi dan gerak balas dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.4",
+     "teks": "Tindakan Terkawal dan Tindakan Luar Kawal",
+     "sp": [
+      {
+       "kod": "12.4.1",
+       "teks": "Membanding dan membezakan antara tindakan terkawal dengan tindakan luar kawal.",
+       "bbm": "jadual perbandingan tindakan terkawal"
+      },
+      {
+       "kod": "12.4.2",
+       "teks": "Memerihalkan tindakan refleks yang melibatkan: (i) dua neuron. (ii) tiga neuron.",
+       "bbm": "carta tindakan terkawal"
+      },
+      {
+       "kod": "12.4.3",
+       "teks": "Melukis arka refleks.",
+       "bbm": "gambar rajah berlabel tindakan terkawal"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai koordinasi dan gerak balas dalam manusia.",
+      "Memahami koordinasi dan gerak balas dalam manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai koordinasi dan gerak balas dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.5",
+     "teks": "Isu Kesihatan Berkaitan Sistem Saraf Manusia",
+     "sp": [
+      {
+       "kod": "12.5.1",
+       "teks": "Berkomunikasi tentang isu kesihatan yang berkaitan dengan sistem saraf.",
+       "bbm": "persembahan multimedia isu kesihatan berkaitan"
+      },
+      {
+       "kod": "12.5.2",
+       "teks": "Memerihalkan kesan penyalahgunaan dadah dan alkohol terhadap koordinasi dan gerak balas manusia.",
+       "bbm": "carta isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai koordinasi dan gerak balas dalam manusia.",
+      "Memahami koordinasi dan gerak balas dalam manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai koordinasi dan gerak balas dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.6",
+     "teks": "Sistem Endokrin",
+     "sp": [
+      {
+       "kod": "12.6.1",
+       "teks": "Menyatakan peranan kelenjar endokrin dalam manusia.",
+       "bbm": "kad maklumat sistem endokrin"
+      },
+      {
+       "kod": "12.6.2",
+       "teks": "Mengenal pasti dan melabel kelenjar endokrin dalam manusia.",
+       "bbm": "gambar rajah berlabel sistem endokrin"
+      },
+      {
+       "kod": "12.6.3",
+       "teks": "Mencerakinkan fungsi hormon yang dirembeskan oleh setiap jenis kelenjar endokrin: (i) hipotalamus. - hormon perembes gonadotrofin (GnRH). (ii) lobus anterior pituitari. - hormon pertumbuhan (GH). - hormon perangsang folikel (FSH). - hormon peluteinan (LH). - hormon perangsang tiroid (TSH). - hormon adrenokortikotrof (ACTH). (iii) lobus posterior pituitari. - hormon oksitosin. - hormon antidiuresis (ADH). (iv) tiroid. - hormon tiroksina. (v) pankreas. - hormon insulin. - hormon glukagon. (vi) adrenal. - hormon adrenalina. - hormon aldosteron. (vii) ovari. - hormon estrogen. - hormon progesteron. (viii) testis. - hormon testosteron.",
+       "bbm": "carta sistem endokrin"
+      },
+      {
+       "kod": "12.6.4",
+       "teks": "Membincangkan penglibatan sistem saraf dan sistem endokrin dalam situasi cemas.",
+       "bbm": "carta sistem endokrin"
+      },
+      {
+       "kod": "12.6.5",
+       "teks": "Membanding dan membezakan antara sistem saraf dengan sistem endokrin.",
+       "bbm": "jadual perbandingan sistem endokrin"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai koordinasi dan gerak balas dalam manusia.",
+      "Memahami koordinasi dan gerak balas dalam manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai koordinasi dan gerak balas dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "12.7",
+     "teks": "Isu Kesihatan Berkaitan Sistem Endokrin Manusia",
+     "sp": [
+      {
+       "kod": "12.7.1",
+       "teks": "Meramalkan kesan ketidakseimbangan hormon terhadap kesihatan manusia.",
+       "bbm": "carta isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai koordinasi dan gerak balas dalam manusia.",
+      "Memahami koordinasi dan gerak balas dalam manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai koordinasi dan gerak balas dalam manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan koordinasi dan gerak balas dalam manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "HOMEOSTASIS DAN SISTEM URINARI MANUSIA",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Homeostasis",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Menerangkan maksud homeostasis.",
+       "bbm": "carta homeostasis"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Mewajarkan keperluan untuk mengekalkan faktor fizikal dan faktor kimia persekitaran dalam.",
+       "bbm": "kad isu perbincangan homeostasis"
+      },
+      {
+       "kod": "13.1.3",
+       "teks": "Memerihalkan penglibatan pelbagai jenis sistem organ untuk mengekalkan persekitaran dalam yang optimum.",
+       "bbm": "carta homeostasis"
+      },
+      {
+       "kod": "13.1.4",
+       "teks": "Mengaplikasikan pengetahuan tentang konsep homeostasis dalam pengawalaturan: (i) suhu badan. (ii) aras gula darah. (iii) tekanan separa karbon dioksida. (iv) tekanan darah.",
+       "bbm": "carta homeostasis"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai homeostasis dan sistem urinari manusia.",
+      "Memahami homeostasis dan sistem urinari manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai homeostasis dan sistem urinari manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Sistem Urinari",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Mengenal pasti struktur dan fungsi ginjal.",
+       "bbm": "kad maklumat sistem urinari"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Melukis, melabel dan menerangkan struktur nefron dan tubul pengumpul.",
+       "bbm": "gambar rajah berlabel sistem urinari"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Memerihalkan proses pembentukan air kencing: (i) ultraturasan. (ii) penyerapan semula. (iii) rembesan.",
+       "bbm": "carta sistem urinari"
+      },
+      {
+       "kod": "13.2.4",
+       "teks": "Mensintesiskan konsep homeostasis dengan konsep suap balik negatif dalam pengosmokawalaturan.",
+       "bbm": "carta sistem urinari"
+      },
+      {
+       "kod": "13.2.5",
+       "teks": "Mengeksperimen untuk mengkaji kesan pengambilan isipadu air yang berbeza terhadap pembentukan air kencing.",
+       "bbm": "radas eksperimen sistem urinari"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai homeostasis dan sistem urinari manusia.",
+      "Memahami homeostasis dan sistem urinari manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai homeostasis dan sistem urinari manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "13.3",
+     "teks": "Isu Kesihatan Berkaitan Sistem Urinari",
+     "sp": [
+      {
+       "kod": "13.3.1",
+       "teks": "Memerihalkan isu kesihatan yang berkaitan dengan sistem urinari.",
+       "bbm": "carta isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai homeostasis dan sistem urinari manusia.",
+      "Memahami homeostasis dan sistem urinari manusia serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai homeostasis dan sistem urinari manusia untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan homeostasis dan sistem urinari manusia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "14.0",
+   "tajuk": "SOKONGAN DAN PERGERAKAN DALAM MANUSIA DAN HAIWAN",
+   "sk": [
+    {
+     "kod": "14.1",
+     "teks": "Jenis Rangka",
+     "sp": [
+      {
+       "kod": "14.1.1",
+       "teks": "Menyenaraikan jenis rangka dalam manusia dan haiwan: (i) rangka hidrostatik. (ii) rangka luar. (iii) rangka dalam.",
+       "bbm": "kad maklumat jenis rangka"
+      },
+      {
+       "kod": "14.1.2",
+       "teks": "Mewajarkan keperluan rangka pada manusia dan haiwan.",
+       "bbm": "kad isu perbincangan jenis rangka"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sokongan dan pergerakan dalam manusia dan haiwan.",
+      "Memahami sokongan dan pergerakan dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "14.2",
+     "teks": "Sistem Otot Rangka Manusia",
+     "sp": [
+      {
+       "kod": "14.2.1",
+       "teks": "Mengenal pasti tulang yang membentuk sistem rangka manusia: (i) rangka paksi. (ii) rangka apendaj.",
+       "bbm": "kad maklumat sistem otot rangka"
+      },
+      {
+       "kod": "14.2.2",
+       "teks": "Mencirikan jenis vertebra dalam tulang belakang: (i) vertebra serviks (termasuk atlas dan axis). (ii) vertebra toraks. (iii) vertebra lumbar. (iv) vertebra sakrum. (v) vertebra kaudal.",
+       "bbm": "carta sistem otot rangka"
+      },
+      {
+       "kod": "14.2.3",
+       "teks": "Membanding dan membezakan antara jenis vertebra.",
+       "bbm": "jadual perbandingan sistem otot rangka"
+      },
+      {
+       "kod": "14.2.4",
+       "teks": "Menyatakan jenis sendi dalam sistem rangka manusia: (i) sendi tidak bergerak. (ii) sendi bergerak sedikit. (iii) sendi bebas bergerak.",
+       "bbm": "kad maklumat sistem otot rangka"
+      },
+      {
+       "kod": "14.2.5",
+       "teks": "Melukis, melabel dan menerangkan struktur sendi engsel lengan manusia: (i) tulang. (ii) rawan. (iii) otot rangka. (iv) tendon. (v) ligamen. (vi) membran sinovia. (vii) bendalir sinovia.",
+       "bbm": "gambar rajah berlabel sistem otot"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sokongan dan pergerakan dalam manusia dan haiwan.",
+      "Memahami sokongan dan pergerakan dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "14.3",
+     "teks": "Mekanisme Pergerakan dan Gerakalih",
+     "sp": [
+      {
+       "kod": "14.3.1",
+       "teks": "Menerangkan mekanisme pergerakan pada: (i) lengan manusia. (ii) kaki manusia(berjalan).",
+       "bbm": "carta mekanisme pergerakan"
+      },
+      {
+       "kod": "14.3.2",
+       "teks": "Memerihalkan secara ringkas mekanisme gerak alih haiwan.",
+       "bbm": "carta mekanisme pergerakan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sokongan dan pergerakan dalam manusia dan haiwan.",
+      "Memahami sokongan dan pergerakan dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "14.4",
+     "teks": "Isu Kesihatan Sistem Otot Rangka Manusia",
+     "sp": [
+      {
+       "kod": "14.4.1",
+       "teks": "Memerihalkan isu kesihatan yang berkaitan dengan sistem otot rangka manusia: (i) osteoporosis. (ii) osteomalasia. (iii) rikets. (iv) artritis. (v) skoliosis.",
+       "bbm": "carta isu kesihatan sistem"
+      },
+      {
+       "kod": "14.4.2",
+       "teks": "Mewajarkan amalan untuk menjaga kesihatan sistem otot rangka.",
+       "bbm": "kad isu perbincangan isu kesihatan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai sokongan dan pergerakan dalam manusia dan haiwan.",
+      "Memahami sokongan dan pergerakan dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan sokongan dan pergerakan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "15.0",
+   "tajuk": "PEMBIAKAN SEKS, PERKEMBANGAN DAN PERTUMBUHAN DALAM MANUSIA DAN HAIWAN",
+   "sk": [
+    {
+     "kod": "15.1",
+     "teks": "Sistem Pembiakan Manusia",
+     "sp": [
+      {
+       "kod": "15.1.1",
+       "teks": "Mencirikan anatomi: (i) sistem pembiakan lelaki. (ii) sistem pembiakan wanita.",
+       "bbm": "carta sistem pembiakan manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan.",
+      "Memahami pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "15.2",
+     "teks": "Gametogenesis Manusia",
+     "sp": [
+      {
+       "kod": "15.2.1",
+       "teks": "Mewajarkan keperluan gametogenesis.",
+       "bbm": "kad isu perbincangan gametogenesis manusia"
+      },
+      {
+       "kod": "15.2.2",
+       "teks": "Memerihalkan pembentukan gamet: (i) spermatogenesis. (ii) oogenesis.",
+       "bbm": "carta gametogenesis manusia"
+      },
+      {
+       "kod": "15.2.3",
+       "teks": "Mengenal pasti struktur: (i) sperma. - kepala. - bahagian tengah. - ekor. (ii) folikel Graaf. - oosit sekunder. - sel folikel.",
+       "bbm": "kad maklumat gametogenesis manusia"
+      },
+      {
+       "kod": "15.2.4",
+       "teks": "Membanding dan membezakan antara spermatogenesis dengan oogenesis.",
+       "bbm": "jadual perbandingan gametogenesis manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan.",
+      "Memahami pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "15.3",
+     "teks": "Kitar Haid",
+     "sp": [
+      {
+       "kod": "15.3.1",
+       "teks": "Menganalisis perubahan aras hormon yang terlibat semasa: (i) haid. (ii) perkembangan folikel. (iii) penebalan endometrium. (iv) ovulasi. (v) pembentukan korpus luteum.",
+       "bbm": "carta kitar haid"
+      },
+      {
+       "kod": "15.3.2",
+       "teks": "Menghubung kait perubahan aras hormon yang terlibat dengan: (i) kehamilan. (ii) keguguran.",
+       "bbm": "carta kitar haid"
+      },
+      {
+       "kod": "15.3.3",
+       "teks": "Menyatakan maksud sindrom prahaid dan sindrom putus haid.",
+       "bbm": "kad maklumat kitar haid"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan.",
+      "Memahami pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "15.4",
+     "teks": "Perkembangan Fetus Manusia",
+     "sp": [
+      {
+       "kod": "15.4.1",
+       "teks": "Menghuraikan proses persenyawaan dan pembentukan zigot.",
+       "bbm": "carta perkembangan fetus manusia"
+      },
+      {
+       "kod": "15.4.2",
+       "teks": "Membuat urutan dan menerangkan perkembangan awal embrio sehingga penempelan: (i) embrio dua sel. (ii) morula. (iii) blastosista.",
+       "bbm": "carta perkembangan fetus manusia"
+      },
+      {
+       "kod": "15.4.3",
+       "teks": "Menerangkan peranan hormon gonadotropin korion manusia (HCG) pada peringkat awal kehamilan.",
+       "bbm": "carta perkembangan fetus manusia"
+      },
+      {
+       "kod": "15.4.4",
+       "teks": "Berkomunikasi tentang peranan struktur berikut dalam perkembangan fetus: (i) plasenta. (ii) tali pusat.",
+       "bbm": "persembahan multimedia perkembangan fetus manusia"
+      },
+      {
+       "kod": "15.4.5",
+       "teks": "Mewajarkan keperluan sistem peredaran darah fetus dan sistem peredaran darah ibu yang berasingan.",
+       "bbm": "kad isu perbincangan perkembangan fetus"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan.",
+      "Memahami pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "15.5",
+     "teks": "Pembentukan Kembar",
+     "sp": [
+      {
+       "kod": "15.5.1",
+       "teks": "Memerihalkan proses pembentukan kembar: (i) kembar seiras. (ii) kembar tak seiras.",
+       "bbm": "carta pembentukan kembar"
+      },
+      {
+       "kod": "15.5.2",
+       "teks": "Membanding dan membezakan antara kembar seiras dengan kembar tak seiras.",
+       "bbm": "jadual perbandingan pembentukan kembar"
+      },
+      {
+       "kod": "15.5.3",
+       "teks": "Menghubung kait pembahagian sel dengan pembentukan kembar Siam.",
+       "bbm": "carta pembentukan kembar"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan.",
+      "Memahami pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "15.6",
+     "teks": "Isu Kesihatan Berkaitan Sistem Pembiakan Manusia",
+     "sp": [
+      {
+       "kod": "15.6.1",
+       "teks": "Menyatakan maksud kemandulan.",
+       "bbm": "kad maklumat isu kesihatan berkaitan"
+      },
+      {
+       "kod": "15.6.2",
+       "teks": "Berkomunikasi tentang punca kemandulan manusia.",
+       "bbm": "persembahan multimedia isu kesihatan berkaitan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan.",
+      "Memahami pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "15.7",
+     "teks": "Pertumbuhan Dalam Manusia dan Haiwan",
+     "sp": [
+      {
+       "kod": "15.7.1",
+       "teks": "Menerangkan maksud pertumbuhan organisma.",
+       "bbm": "carta pertumbuhan dalam manusia"
+      },
+      {
+       "kod": "15.7.2",
+       "teks": "Menentukan parameter untuk mengukur pertumbuhan manusia dan haiwan.",
+       "bbm": "lembaran kerja pertumbuhan dalam manusia"
+      },
+      {
+       "kod": "15.7.3",
+       "teks": "Memerihalkan pertumbuhan serangga: (i) metamorfosis lengkap. (ii) metamorfosis tidak lengkap.",
+       "bbm": "carta pertumbuhan dalam manusia"
+      },
+      {
+       "kod": "15.7.4",
+       "teks": "Menganalisis fasa pertumbuhan dalam lengkung pertumbuhan sigmoid manusia dan haiwan.",
+       "bbm": "carta pertumbuhan dalam manusia"
+      },
+      {
+       "kod": "15.7.5",
+       "teks": "Mencerakinkan lengkung pertumbuhan berbentuk tangga bagi haiwan berangka luar.",
+       "bbm": "carta pertumbuhan dalam manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan.",
+      "Memahami pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks, perkembangan dan pertumbuhan dalam manusia dan haiwan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  }
+ ]
+}

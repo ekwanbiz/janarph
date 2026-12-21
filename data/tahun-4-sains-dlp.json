@@ -1,0 +1,810 @@
+{
+ "subjek": "SAINS (DLP)",
+ "label": "TAHUN",
+ "tahun": 4,
+ "sumber": "Tahun 4 - Sains - DLP.pdf",
+ "rujukan": "Textbook Science Year 4",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SCIENTIFIC SKILLS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Science process skills",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Observe by using all the senses involved and tools if necessary to make qualitative observations to explain the phenomena or changes that occur.",
+       "bbm": "magnifying glass, real objects"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Classify by comparing or identifying similarities and differences based on common characteristics.",
+       "bbm": "picture cards, classification chart"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Measure and use numbers by using appropriate tools and standard units with correct techniques.",
+       "bbm": "ruler, balance, thermometer"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Make inferences by stating the initial conclusion or by giving reasonable explanations for the observation made using the information gathered.",
+       "bbm": "situation pictures, worksheet"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Predict by making reasonable assumptions about an event or phenomenon based on observations, prior experiences or data.",
+       "bbm": "data table, worksheet"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Communicate by recording information or ideas in suitable forms and presenting them systematically.",
+       "bbm": "chart, graph, mahjong paper"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Use space - time relationship by arranging occurrences of phenomenon or event in a chronological order based on time.",
+       "bbm": "event sequence cards"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Interpret data by selecting relevant ideas about an object, event or trend found in the data to make an explanation.",
+       "bbm": "data table, graph"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Define operationally by describing an interpretation of a task carried out and observed in a situation according to determined aspects.",
+       "bbm": "situation worksheet"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Control variables by determining the responding and constant variables after the manipulated variable in the investigation have been determined.",
+       "bbm": "variables table"
+      },
+      {
+       "kod": "1.1.11",
+       "teks": "Make a hypothesis by making a general statement that can be tested based on the relationship between the variables in the investigation.",
+       "bbm": "hypothesis statement cards"
+      },
+      {
+       "kod": "1.1.12",
+       "teks": "Experiment by using the basic science process skills to collect and interpret data, summarise to prove the hypothesis and write a report.",
+       "bbm": "experiment apparatus, report template"
+      }
+     ],
+     "tp": [
+      "Recall the science process skills.",
+      "Describe the science process skills.",
+      "Apply the science process skills.",
+      "Analyse the science process skills to solve problems or to perform a task.",
+      "Evaluate the science process skills to solve a problem or to perform a task.",
+      "Design an experiment to solve a problem systematically and be responsible to oneself, peers and the environment."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "HUMAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Breathing process",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Identify the organs involved in the breathing process.",
+       "bbm": "torso model, lung chart"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Describe the breathing process in terms of air passage and exchange of gases in the lungs through observation by using various media.",
+       "bbm": "breathing process video"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Differentiate the content of oxygen and carbon dioxide during inhalation and exhalation.",
+       "bbm": "limewater, straw, beaker"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Describe the chest movement during inhalation and exhalation by carrying out activities.",
+       "bbm": "balloon lung model"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Make generalisation that the rate of breathing depends on the types of activities carried out.",
+       "bbm": "stopwatch, record table"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Explain the observations on human breathing through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Label the organs involved during the breathing process.",
+      "Explain the breathing process in terms of air passage.",
+      "Make generalisation on the chest movement during the breathing process.",
+      "Differentiate the content of oxygen and carbon dioxide during the breathing process.",
+      "Conclude that the rate of breathing depends on the types of activities.",
+      "Communicate creatively and innovatively on situations which give good and bad effects on human breathing and provide suggestions to keep the lungs healthy"
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Excretion and defecation",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "State the meaning of excretion and defecation.",
+       "bbm": "definition cards, chart"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Identify the organs and products of excretion.",
+       "bbm": "excretory organs chart"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Make inferences on the importance to rid products of excretion and defecation.",
+       "bbm": "situation pictures, worksheet"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Explain the observations on human excretion and defecation through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the meaning of defecation.",
+      "List the products of excretion and defecation.",
+      "Describe excretion and defecation.",
+      "Match the organs with the products of excretion using graphic organisers.",
+      "Provide reasoning on the importance of excretion and defecation in human.",
+      "Communicate creatively and innovatively good practices to ensure excretion and defecation are not disrupted."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Humans respond to stimuli",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "State that humans respond when the sensory organs receive stimuli.",
+       "bbm": "sense organs chart"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Explain with examples humans respond to stimuli in daily life.",
+       "bbm": "stimulus situation cards"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Make inferences on the importance of human response to stimuli.",
+       "bbm": "situation pictures, worksheet"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Explain habits that disrupt the process of human response to stimuli.",
+       "bbm": "daily habits pictures"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Explain the observations on human response to stimuli through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the sensory organs of human.",
+      "State that humans respond to stimuli.",
+      "Match a stimulus to its response(s) in a situation.",
+      "Give examples on how humans respond to stimuli.",
+      "Summarise the importance of humans response to stimuli.",
+      "Communicate creatively and innovatively concerning habits that should be avoided to prevent damage to the sensory organs and present the findings."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "ANIMAL",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Breathing organs of animals",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Identify the breathing organs of animals.",
+       "bbm": "animal picture cards"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Classify animals according to their breathing organs.",
+       "bbm": "animal classification chart"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Make generalisation that some animals have more than one breathing organ.",
+       "bbm": "frog and fish pictures"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Explain the observations about the breathing organs of animals through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Label the breathing organs of animals.",
+      "List the examples of vertebrates and invertebrates.",
+      "Give examples of specific charateristics for each class of vertebrates.",
+      "Classify vertebrates based on their specific charateristics.",
+      "Summarise that some animals have more than one breathing organ.",
+      "Communicate creatively and innovatively on the breathing organs of animals and classify vertebrates and their specific charateristics to each class and present the findings."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Vertebrates",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "State the meaning of vertebrates and invertebrates.",
+       "bbm": "vertebrate, invertebrate chart"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Give examples of vertebrates and invertebrates.",
+       "bbm": "animal picture cards"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Classify vertebrates based on specific characteristics for mammals, reptiles, amphibians, birds and fish.",
+       "bbm": "vertebrate classes chart"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Explain the observations about vertebrates through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Label the breathing organs of animals.",
+      "List the examples of vertebrates and invertebrates.",
+      "Give examples of specific charateristics for each class of vertebrates.",
+      "Classify vertebrates based on their specific charateristics.",
+      "Summarise that some animals have more than one breathing organ.",
+      "Communicate creatively and innovatively on the breathing organs of animals and classify vertebrates and their specific charateristics to each class and present the findings."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PLANT",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Plants respond to stimuli",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "State that plants respond to stimuli through observation using various media.",
+       "bbm": "plant response video"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Relate parts of plants that respond to different types of stimuli.",
+       "bbm": "mimosa plant, seedlings"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Conclude that parts of plants respond to stimuli by carrying out investigations.",
+       "bbm": "seedlings, box, cotton wool"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Explain the observations on responses of plants to stimuli through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State parts of plants that respond to stimuli.",
+      "Describe the process of photosynthesis.",
+      "Explain with examples the responses of parts of plants to stimuli.",
+      "Provide reasoning on the importance of photosynthesis for living things.",
+      "Test the hypothesis that plants respond to stimuli.",
+      "Communicate creatively and innovatively on the importance of plants’ responses that help photosynthesis."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Photosynthesis",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "State the meaning of photosynthesis.",
+       "bbm": "photosynthesis chart"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "List the needs of plants for the process of photosynthesis.",
+       "bbm": "potted plant, chart"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "State the products of photosynthesis through observations using various media.",
+       "bbm": "photosynthesis products video"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Provide reasoning on the importance of photosynthesis for living things.",
+       "bbm": "food chain pictures"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Explain the observations on photosynthesis through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State parts of plants that respond to stimuli.",
+      "Describe the process of photosynthesis.",
+      "Explain with examples the responses of parts of plants to stimuli.",
+      "Provide reasoning on the importance of photosynthesis for living things.",
+      "Test the hypothesis that plants respond to stimuli.",
+      "Communicate creatively and innovatively on the importance of plants’ responses that help photosynthesis."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PROPERTIES OF LIGHT",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Light travels in a straight line",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "State that light travels in a straight line by carrying out activities.",
+       "bbm": "torchlight, holed cardboard"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Compare and contrast the shadows formed when light is blocked by transparent, translucent and opaque objects by carrying out activities.",
+       "bbm": "glass, tracing paper, cardboard"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Carry out experiment to determine the factors that affect the size and shape of the shadow.",
+       "bbm": "torchlight, opaque object, screen"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Explain the observations that light travels in a straight line through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that light travels in a straight line, can be reflected and refracted.",
+      "Sketch a ray diagram to show reflection of light from a mirror.",
+      "Give examples of situations in daily life that show light travels in a straight line, can be reflected and refracted.",
+      "Provide reasoning on the importance of properties of light in daily life.",
+      "Conclude the factors that affect the size and shape of the shadow.",
+      "Communicate creatively and innovatively on innovations of device that apply properties of light to solve problems in daily life."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Reflection of light",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "State that light can be reflected by carrying out activities.",
+       "bbm": "plane mirror, torchlight"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Describe the uses of reflection of light in daily life.",
+       "bbm": "periscope, side mirror"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Draw a ray diagram to show the reflection of light from a mirror.",
+       "bbm": "mirror, paper, ruler"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Explain the observations of reflection of light through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that light travels in a straight line, can be reflected and refracted.",
+      "Sketch a ray diagram to show reflection of light from a mirror.",
+      "Give examples of situations in daily life that show light travels in a straight line, can be reflected and refracted.",
+      "Provide reasoning on the importance of properties of light in daily life.",
+      "Conclude the factors that affect the size and shape of the shadow.",
+      "Communicate creatively and innovatively on innovations of device that apply properties of light to solve problems in daily life."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Refraction of light",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "State that light can be refracted, through observation using various media.",
+       "bbm": "light refraction video"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Explain through examples that light can be refracted by carrying out activities.",
+       "bbm": "glass of water, pencil"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Describe the formation of rainbow by carrying out activities.",
+       "bbm": "prism, water spray"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Explain the observations on refraction of light through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that light travels in a straight line, can be reflected and refracted.",
+      "Sketch a ray diagram to show reflection of light from a mirror.",
+      "Give examples of situations in daily life that show light travels in a straight line, can be reflected and refracted.",
+      "Provide reasoning on the importance of properties of light in daily life.",
+      "Conclude the factors that affect the size and shape of the shadow.",
+      "Communicate creatively and innovatively on innovations of device that apply properties of light to solve problems in daily life."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "SOUND",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sound",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "State that sound is produced by vibrations, by carrying out activities.",
+       "bbm": "tuning fork, drum"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Describe that sound travels in all directions.",
+       "bbm": "bell, classroom"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Give examples of phenomenon that show sound can be reflected in daily life.",
+       "bbm": "echo video"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Describe the sound that is useful and harmful in daily life.",
+       "bbm": "various sound recordings"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Generate ideas to solve problems in reducing sound pollution.",
+       "bbm": "earplugs, sponge"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Explain the observation of sound through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "List ways to produce sound.",
+      "State that sound is produced by vibrations.",
+      "Make generalisation that sound travels in all directions.",
+      "Explain through examples the phenomena that show sound can be reflected.",
+      "Solve problems to reduce sound pollution in daily life.",
+      "Communicate creatively and innovatively on the effects of sound in daily life and present the findings."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "ENERGY",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Sources and forms of energy",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "State the meaning of energy.",
+       "bbm": "energy definition cards"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Describe various sources of energy through observation using various media.",
+       "bbm": "energy sources video"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Explain with examples the various forms of energy.",
+       "bbm": "energy forms picture cards"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Explain through examples the transformation of energy in daily life.",
+       "bbm": "torchlight, radio, fan"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Make generalisation that energy cannot be created or destroyed but can be transformed.",
+       "bbm": "energy change chart"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Explain the observations on the sources and forms of energy through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "List the sources and forms of energy.",
+      "Describe renewable and non-renewable energy sources.",
+      "Explain with examples the tranformation of energy.",
+      "Provide reasoning on the importance of saving energy for sustainability of energy sources.",
+      "Carry out activities to prove the transformation of energy that occurs in daily life.",
+      "Communicate creatively and innovatively on innovations in the use of energy resources in the future."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Renewable and non-renewable energy sources",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Explain with examples renewable and non-renewable energy sources through observation using various media.",
+       "bbm": "energy sources pictures"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Generate ideas on the importance of using energy wisely.",
+       "bbm": "energy saving poster"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Explain the observations on renewable and non-renewable energy sources through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "List the sources and forms of energy.",
+      "Describe renewable and non-renewable energy sources.",
+      "Explain with examples the tranformation of energy.",
+      "Provide reasoning on the importance of saving energy for sustainability of energy sources.",
+      "Carry out activities to prove the transformation of energy that occurs in daily life.",
+      "Communicate creatively and innovatively on innovations in the use of energy resources in the future."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "MATERIAL",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Basic sources of materials",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Explain through examples the basic sources of materials used to make objects.",
+       "bbm": "wood, metal, plastic objects"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Classify objects based on basic sources.",
+       "bbm": "object sorting boxes"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Explain the observations on the basic sources of materials through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Match materials to their basic sources.",
+      "Characterise objects based on type of materials and basic sources.",
+      "Classify objects based on materials or basic sources.",
+      "Make generalisation on the properties of materials by carrying out investigation.",
+      "Make inferences on the materials used for each part of the object.",
+      "Create an object by applying the knowledge of the properties of the materials and present it in a creative and innovative way."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Properties of materials",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Describe the properties of materials by carrying out activities.",
+       "bbm": "various materials, water container"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Create an object by applying the knowledge of properties of materials.",
+       "bbm": "recycled materials, glue"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Provide reasoning on the types of materials chosen in creating the object.",
+       "bbm": "daily objects, worksheet"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Explain the observations on the properties of materials through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Match materials to their basic sources.",
+      "Characterise objects based on type of materials and basic sources.",
+      "Classify objects based on materials or basic sources.",
+      "Make generalisation on the properties of materials by carrying out investigation.",
+      "Make inferences on the materials used for each part of the object.",
+      "Create an object by applying the knowledge of the properties of the materials and present it in a creative and innovative way."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "EARTH",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Gravity of Earth",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Describe the gravitational pull of Earth based on observation by carrying out activities.",
+       "bbm": "ball, various objects"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Make generalisation that all objects on Earth remain in their positions, by carrying out activities.",
+       "bbm": "globe, small objects"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Explain the observations on gravity of Earth through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that the Earth rotates on its axis and at the same time revolves around the Sun in its orbit.",
+      "Explain the gravitational pull of Earth.",
+      "Describe the effects of rotation of the Earth.",
+      "Provide reasoning on the importance of the gravitational pull on the Earth.",
+      "Summarise the rotation and revolution of the Earth using graphic organisers.",
+      "Communicate creatively and innovatively on other effects of the rotation and revolution of the Earth."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Rotation and revolution of Earth",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "State that the Earth rotates on its axis and at the same time revolves around the Sun in its orbit.",
+       "bbm": "globe, torchlight"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Describe the rotation and revolution of the Earth in terms of direction and duration by carrying out activities.",
+       "bbm": "Sun and Earth model"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Describe the effects of the rotation of the Earth on its axis by carrying out activities.",
+       "bbm": "globe, torchlight"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Explain the observations on the rotation and revolution of the Earth through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that the Earth rotates on its axis and at the same time revolves around the Sun in its orbit.",
+      "Explain the gravitational pull of Earth.",
+      "Describe the effects of rotation of the Earth.",
+      "Provide reasoning on the importance of the gravitational pull on the Earth.",
+      "Summarise the rotation and revolution of the Earth using graphic organisers.",
+      "Communicate creatively and innovatively on other effects of the rotation and revolution of the Earth."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "MACHINES",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Lever",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Identify the load, fulcrum and force on the lever by carrying out activities.",
+       "bbm": "ruler, weights, pencil"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Make generalisation on the relationship between the distance of load from fulcrum with the required force.",
+       "bbm": "ruler, weights, spring balance"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Explain the observations about the lever through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Give examples for each type of simple machines.",
+      "Describe the simple machines found in a complex machine.",
+      "Make generalisation on the relationship between the distance of load from fulcrum with the required force.",
+      "Generate ideas to solve problems involving the use of machines.",
+      "Communicate to show the importance of inventing sustainable machines.",
+      "Design a model of complex machine and present it creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Simple machines and complex machines",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Explain with examples the types and uses of simple machines by carrying out activities.",
+       "bbm": "pulley, inclined plane, screw"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Solve problems using two or more simple machines.",
+       "bbm": "pulley, string, load"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Summarise the meaning of complex machines.",
+       "bbm": "scissors, toy bicycle"
+      },
+      {
+       "kod": "10.2.4",
+       "teks": "Explain the observations of the simple and complex machines through written or verbal forms, sketches or ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Give examples for each type of simple machines.",
+      "Describe the simple machines found in a complex machine.",
+      "Make generalisation on the relationship between the distance of load from fulcrum with the required force.",
+      "Generate ideas to solve problems involving the use of machines.",
+      "Communicate to show the importance of inventing sustainable machines.",
+      "Design a model of complex machine and present it creatively and innovatively."
+     ]
+    }
+   ]
+  }
+ ]
+}

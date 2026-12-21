@@ -1,0 +1,863 @@
+{
+ "subjek": "ADDITIONAL SCIENCE",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Additional Science - SMK.pdf",
+ "rujukan": "Textbook Additional Science Form 5",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "ANATOMY AND PHYSIOLOGY",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Trasmission of impulse in the nervous system",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Explain the types, structures and functions of the neurons.",
+       "bbm": "chart trasmission of impulse"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Communicate about the transmission of impulse across neurons.",
+       "bbm": "multimedia presentation trasmission of impulse"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Describe the effects of pesticides and drugs on nerve function.",
+       "bbm": "chart trasmission of impulse"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Communicate about neurological diseases.",
+       "bbm": "multimedia presentation trasmission of impulse"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on anatomy and physiology.",
+      "Understand and explain anatomy and physiology.",
+      "Apply knowledge about anatomy and physiology and able to carry out simple tasks.",
+      "Analyse knowledge about anatomy and physiology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about anatomy and physiology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on anatomy and physiology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Skeletal muscle movement in the musculoskeletal system",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Describe the need for movement and support in human.",
+       "bbm": "chart skeletal muscle movement"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Identify the axial and appendicular skeletons in the human skeletal system.",
+       "bbm": "info cards skeletal muscle movement"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Design a model that describes the actions and functions of muscles, ligaments and tendons during the movement of human limbs.",
+       "bbm": "project materials skeletal muscle movement"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Carry out an experiment to test the strength of the bone.",
+       "bbm": "apparatus for skeletal muscle movement"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Carry out an experiment to test the relationship between the calsium composition and bone density.",
+       "bbm": "apparatus for skeletal muscle movement"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Communicate about diseases related to the musculoskeletal system.",
+       "bbm": "multimedia presentation skeletal muscle movement"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on anatomy and physiology.",
+      "Understand and explain anatomy and physiology.",
+      "Apply knowledge about anatomy and physiology and able to carry out simple tasks.",
+      "Analyse knowledge about anatomy and physiology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about anatomy and physiology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on anatomy and physiology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Blood clotting mechanism in the blood circulatory system",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Explain the mechanism of blood clotting.",
+       "bbm": "chart blood clotting mechanism"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Relate blood clotting to human health.",
+       "bbm": "chart blood clotting mechanism"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on anatomy and physiology.",
+      "Understand and explain anatomy and physiology.",
+      "Apply knowledge about anatomy and physiology and able to carry out simple tasks.",
+      "Analyse knowledge about anatomy and physiology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about anatomy and physiology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on anatomy and physiology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Urine production in the urinary system",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Explains the structure and function of the urinary system.",
+       "bbm": "chart urine production"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Communicate about urinary system related diseases.",
+       "bbm": "multimedia presentation urine production"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on anatomy and physiology.",
+      "Understand and explain anatomy and physiology.",
+      "Apply knowledge about anatomy and physiology and able to carry out simple tasks.",
+      "Analyse knowledge about anatomy and physiology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about anatomy and physiology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on anatomy and physiology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SALT",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Salt",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Explain by examples, the meaning of salt and its uses in daily life.",
+       "bbm": "chart salt"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Describe the process of preparing soluble salts and insoluble salts.",
+       "bbm": "chart salt"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Carry out an experiment to compare the solubility of nitrate, sulphate, carbonate and chloride salts in water.",
+       "bbm": "apparatus for salt"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Explain the importance of purification process of soluble salt.",
+       "bbm": "chart salt"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Solve quantitative problems in stoichiometric reactions.",
+       "bbm": "worksheet salt"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on salt.",
+      "Understand and explain salt.",
+      "Apply knowledge about salt and able to carry out simple tasks.",
+      "Analyse knowledge about salt in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about salt in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on salt in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Qualitative analysis of salt",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "State the meaning of qualitative analysis.",
+       "bbm": "info cards qualitative analysis"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Make inferences on salts based on colour and solubility in water.",
+       "bbm": "chart qualitative analysis"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Determine tests to identify gases.",
+       "bbm": "worksheet qualitative analysis"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Describe the action of heat on salts.",
+       "bbm": "chart qualitative analysis"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Identify chemical tests for anions and cations.",
+       "bbm": "info cards qualitative analysis"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Plan qualitative analysis to identify salts.",
+       "bbm": "info cards qualitative analysis"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on salt.",
+      "Understand and explain salt.",
+      "Apply knowledge about salt and able to carry out simple tasks.",
+      "Analyse knowledge about salt in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about salt in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on salt in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "CARBON COMPOUNDS IN DAILY LIFE",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Green technology and management of used palm oil.",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Compare and contrast the characteristics of palm oil and used palm oil.",
+       "bbm": "comparison table green technology"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Identify factors that cause the spoilage of palm oil.",
+       "bbm": "info cards green technology"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Justify the needs to process used palm oil.",
+       "bbm": "discussion cards green technology"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Break down of used palm oil to produce biodiesel and glycerol.",
+       "bbm": "project materials green technology"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Elaborate the uses of by-product that is glycerol.",
+       "bbm": "chart green technology"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Justify the usage of green technology in managing used palm oil.",
+       "bbm": "discussion cards green technology"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on carbon compounds in daily life.",
+      "Understand and explain carbon compounds in daily life.",
+      "Apply knowledge about carbon compounds in daily life and able to carry out simple tasks.",
+      "Analyse knowledge about carbon compounds in daily life in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about carbon compounds in daily life in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on carbon compounds in daily life in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "ENERGY AND CHEMICAL CHANGE",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Light energy in chemical reactions",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain with examples the chemical reactions that require light.",
+       "bbm": "chart light energy"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Communicate about the effect of light to produce chemical reactions.",
+       "bbm": "project materials light energy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on energy and chemical change.",
+      "Understand and explain energy and chemical change.",
+      "Apply knowledge about energy and chemical change and able to carry out simple tasks.",
+      "Analyse knowledge about energy and chemical change in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about energy and chemical change in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on energy and chemical change in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Heat energy in chemical reactions",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Describe the heat changes in chemical reactions.",
+       "bbm": "chart heat energy"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Determine the heat of displacement in chemical reactions.",
+       "bbm": "worksheet heat energy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on energy and chemical change.",
+      "Understand and explain energy and chemical change.",
+      "Apply knowledge about energy and chemical change and able to carry out simple tasks.",
+      "Analyse knowledge about energy and chemical change in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about energy and chemical change in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on energy and chemical change in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Electrical energy in chemical reactions",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Describe the energy changes in electrolytic cell and chemical cell.",
+       "bbm": "chart electrical energy"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Explain with examples the half equation for reactions occurring in electrolytic cells and chemical cells.",
+       "bbm": "chart electrical energy"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Communicate about the application of electrolytic cell in industry.",
+       "bbm": "multimedia presentation electrical energy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on energy and chemical change.",
+      "Understand and explain energy and chemical change.",
+      "Apply knowledge about energy and chemical change and able to carry out simple tasks.",
+      "Analyse knowledge about energy and chemical change in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about energy and chemical change in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on energy and chemical change in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "MATERIAL CHEMISTRY",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Advanced material",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Describe with examples of advanced material.",
+       "bbm": "chart advanced material"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Communicate about polymer and copolymers.",
+       "bbm": "multimedia presentation advanced material"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Justify the needs of composite material.",
+       "bbm": "discussion cards advanced material"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Explain with examples the uses of superCarry outors.",
+       "bbm": "apparatus for advanced material"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Describe the application of nanocarbon tubes.",
+       "bbm": "chart advanced material"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Justify the use of advanced materials in daily life.",
+       "bbm": "discussion cards advanced material"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Communicate about electronic waste.",
+       "bbm": "multimedia presentation advanced material"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on material chemistry.",
+      "Understand and explain material chemistry.",
+      "Apply knowledge about material chemistry and able to carry out simple tasks.",
+      "Analyse knowledge about material chemistry in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about material chemistry in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on material chemistry in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "WAVES",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Production of waves",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Explain how waves are produced.",
+       "bbm": "project materials production of waves"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Define and give examples of transverse and longitudinal waves.",
+       "bbm": "info cards production of waves"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Communicate about characteristics of waves.",
+       "bbm": "multimedia presentation production of waves"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Conduct an experiment to determine the relationship between frequency and wavelength.",
+       "bbm": "apparatus for production of waves"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Explain damping in an oscillating system.",
+       "bbm": "chart production of waves"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Communicate about examples of damping in oscillating systems in daily life.",
+       "bbm": "multimedia presentation production of waves"
+      }
+     ],
+     "tp": [
+      "Recall scientific knowledge and science skills on waves.",
+      "Understand and explain waves.",
+      "Apply knowledge about waves and able to carry out simple tasks.",
+      "Analyse knowledge on waves in the context of problem solving about the occurrence on events or natural phenomena of nature.",
+      "Evaluate knowledge on waves in the context of problem solving and desicion making to carry out a task.",
+      "Design a task using knowledge and science skills on waves in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Resonance",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Explain resonance in an oscillating system.",
+       "bbm": "chart resonance"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Communicate about the uses of resonance in daily life.",
+       "bbm": "multimedia presentation resonance"
+      }
+     ],
+     "tp": [
+      "Recall scientific knowledge and science skills on waves.",
+      "Understand and explain waves.",
+      "Apply knowledge about waves and able to carry out simple tasks.",
+      "Analyse knowledge on waves in the context of problem solving about the occurrence on events or natural phenomena of nature.",
+      "Evaluate knowledge on waves in the context of problem solving and desicion making to carry out a task.",
+      "Design a task using knowledge and science skills on waves in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Properties of waves",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Explain the properties of waves.",
+       "bbm": "chart properties of waves"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Communicate about the application of wave properties in daily life.",
+       "bbm": "multimedia presentation properties of waves"
+      }
+     ],
+     "tp": [
+      "Recall scientific knowledge and science skills on waves.",
+      "Understand and explain waves.",
+      "Apply knowledge about waves and able to carry out simple tasks.",
+      "Analyse knowledge on waves in the context of problem solving about the occurrence on events or natural phenomena of nature.",
+      "Evaluate knowledge on waves in the context of problem solving and desicion making to carry out a task.",
+      "Design a task using knowledge and science skills on waves in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Mechanical and electromagnetic waves",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Explain with examples mechanical and electromagnetic waves.",
+       "bbm": "chart mechanical and electromagnetic"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Differentiate mechanical and electromagnetic waves.",
+       "bbm": "chart mechanical and electromagnetic"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Determine the position of different types of signals in the spectrum of electromagnetic wave.",
+       "bbm": "worksheet mechanical and electromagnetic"
+      }
+     ],
+     "tp": [
+      "Recall scientific knowledge and science skills on waves.",
+      "Understand and explain waves.",
+      "Apply knowledge about waves and able to carry out simple tasks.",
+      "Analyse knowledge on waves in the context of problem solving about the occurrence on events or natural phenomena of nature.",
+      "Evaluate knowledge on waves in the context of problem solving and desicion making to carry out a task.",
+      "Design a task using knowledge and science skills on waves in a creative and innovative way in the context of problem solving and decision making or carry out a task in a new situation with regards to the social values/economy/culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "ELECTRIC",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Electric current and potential difference",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Define electric current.",
+       "bbm": "info cards electric current"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Explain potential difference.",
+       "bbm": "chart electric current"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Solve numerical problems involving electric current and potential differences.",
+       "bbm": "worksheet electric current"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on electric.",
+      "Understand and explain electric.",
+      "Apply knowledge about electric and able to carry out simple tasks.",
+      "Analyse knowledge about electric in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electric in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on electric in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Electrical resistance",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Conduct an experiment to determine the relationship between current and potential difference of conductor.",
+       "bbm": "apparatus for electrical resistance"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Differentiate between characteristics of an ohmic conductor and a non-ohmic conductor.",
+       "bbm": "apparatus for electrical resistance"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Carry out an experiment to study factors that affect the resistance of a conductor.",
+       "bbm": "apparatus for electrical resistance"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Justify choosing materials with high resistance as heating elements.",
+       "bbm": "discussion cards electrical resistance"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on electric.",
+      "Understand and explain electric.",
+      "Apply knowledge about electric and able to carry out simple tasks.",
+      "Analyse knowledge about electric in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electric in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on electric in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Electrical energy and power.",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Relate electrical energy (E), potential difference (V), electrical current (I) and time (t).",
+       "bbm": "chart electrical energy"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Relate power (P), potential difference (V) and current (I).",
+       "bbm": "chart electrical energy"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Determine the appropriate fuse value for electrical equipment in daily life.",
+       "bbm": "worksheet electrical energy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on electric.",
+      "Understand and explain electric.",
+      "Apply knowledge about electric and able to carry out simple tasks.",
+      "Analyse knowledge about electric in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electric in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on electric in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "OCEANOGRAPHY",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Ocean",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Explain the early history and reasons for ocean exploration.",
+       "bbm": "chart ocean"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Identify major oceans on the world map.",
+       "bbm": "info cards ocean"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Explain by a visual drawing the structure of sea floor.",
+       "bbm": "labelled diagram ocean"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Relate continental drift theory and tectonic plates to the evolution of the ocean floor.",
+       "bbm": "chart ocean"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on oceanography.",
+      "Understand and explain oceanography.",
+      "Apply knowledge about oceanography and able to carry out simple tasks.",
+      "Analyse knowledge about oceanography in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about oceanography in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on oceanography in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Sea floor mapping",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Explain how sea floor mapping is done using formula and sonar.",
+       "bbm": "chart sea floor mapping"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Communicate about the importance of ocean floor mapping.",
+       "bbm": "multimedia presentation sea floor mapping"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on oceanography.",
+      "Understand and explain oceanography.",
+      "Apply knowledge about oceanography and able to carry out simple tasks.",
+      "Analyse knowledge about oceanography in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about oceanography in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on oceanography in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Physical properties of sea water",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Determine physical properties of seawater.",
+       "bbm": "worksheet physical properties"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Describe the temperature profile of seawater.",
+       "bbm": "chart physical properties"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Describe factors affecting the salinity of seawater.",
+       "bbm": "chart physical properties"
+      },
+      {
+       "kod": "8.3.4",
+       "teks": "Relate the effect of transparency on seawater to distribution of aquatic organisms.",
+       "bbm": "chart physical properties"
+      },
+      {
+       "kod": "8.3.5",
+       "teks": "Explain the effect of different seawater pressures and densities on aquatic organisms.",
+       "bbm": "chart physical properties"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on oceanography.",
+      "Understand and explain oceanography.",
+      "Apply knowledge about oceanography and able to carry out simple tasks.",
+      "Analyse knowledge about oceanography in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about oceanography in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on oceanography in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Ocean biology",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Explain with examples how marine organisms are classified.",
+       "bbm": "chart ocean biology"
+      },
+      {
+       "kod": "8.4.2",
+       "teks": "Communicate about the dynamic interactions in the coral reef ecosystem.",
+       "bbm": "multimedia presentation ocean biology"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on oceanography.",
+      "Understand and explain oceanography.",
+      "Apply knowledge about oceanography and able to carry out simple tasks.",
+      "Analyse knowledge about oceanography in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about oceanography in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on oceanography in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.5",
+     "teks": "Seawater circulation",
+     "sp": [
+      {
+       "kod": "8.5.1",
+       "teks": "Communicate about the circulation of seawater.",
+       "bbm": "multimedia presentation seawater circulation"
+      },
+      {
+       "kod": "8.5.2",
+       "teks": "Justify how upwelling affects the distribution of marine life.",
+       "bbm": "discussion cards seawater circulation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on oceanography.",
+      "Understand and explain oceanography.",
+      "Apply knowledge about oceanography and able to carry out simple tasks.",
+      "Analyse knowledge about oceanography in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about oceanography in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on oceanography in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.6",
+     "teks": "Ocean resources",
+     "sp": [
+      {
+       "kod": "8.6.1",
+       "teks": "Identify types of food obtained from a marine environment.",
+       "bbm": "info cards ocean resources"
+      },
+      {
+       "kod": "8.6.2",
+       "teks": "Identify factors that influence a country’s dependence on the sea for food sources.",
+       "bbm": "info cards ocean resources"
+      },
+      {
+       "kod": "8.6.3",
+       "teks": "Explain with examples the economic importance of marine products and related issues.",
+       "bbm": "chart ocean resources"
+      },
+      {
+       "kod": "8.6.4",
+       "teks": "Justify the role of aquaculture in meeting the demand for global seafood needs.",
+       "bbm": "discussion cards ocean resources"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on oceanography.",
+      "Understand and explain oceanography.",
+      "Apply knowledge about oceanography and able to carry out simple tasks.",
+      "Analyse knowledge about oceanography in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about oceanography in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on oceanography in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "8.7",
+     "teks": "Issues and challenges related to ocean",
+     "sp": [
+      {
+       "kod": "8.7.1",
+       "teks": "Communicate about issues related to the marine ecosystem.",
+       "bbm": "multimedia presentation issues and challenges"
+      },
+      {
+       "kod": "8.7.2",
+       "teks": "Design and create a product to solve problems/issues related to the ocean.",
+       "bbm": "project materials issues and challenges"
+      },
+      {
+       "kod": "8.7.3",
+       "teks": "Describe careers in oceanology.",
+       "bbm": "chart issues and challenges"
+      },
+      {
+       "kod": "8.7.4",
+       "teks": "Reasoning and making analogies on a hypothetical situation when humans can live in the ocean.",
+       "bbm": "chart issues and challenges"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on oceanography.",
+      "Understand and explain oceanography.",
+      "Apply knowledge about oceanography and able to carry out simple tasks.",
+      "Analyse knowledge about oceanography in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about oceanography in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on oceanography in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  }
+ ]
+}

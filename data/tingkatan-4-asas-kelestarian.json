@@ -1,0 +1,548 @@
+{
+ "subjek": "ASAS KELESTARIAN",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4 - Asas Kelestarian - SMK.pdf",
+ "rujukan": "Buku teks Asas Kelestarian Tingkatan 4",
+ "nilai": "Kasih sayang",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PERKEMBANGAN TEKNOLOGI DAN KELESTARIAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Evolusi pembangunan ke arah kelestarian",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menerangkan evolusi pembangunan ke arah kelestarian.",
+       "bbm": "poster SDG"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menghubungkait kesan evolusi pembangunan ke arah kelestarian terhadap kehidupan manusia dan pembangunan negara.",
+       "bbm": "poster SDG"
+      }
+     ],
+     "tp": [
+      "Menyatakan kesan evolusi pembangunan ke arah kelestarian terhadap kehidupan manusia.",
+      "Menerangkan perkembangan teknologi melalui elemen kelestarian iaitu ekonomi, sosial dan alam sekitar.",
+      "Menyediakan lakaran bagi menggambarkan perkaitan elemen kelestarian serta disesuaikan mengikut konsep kelestarian.",
+      "Menilai kesan persefahaman Agenda Tempatan 21 (LA 21) dengan pembangunan lestari berdasarkan keperluan dan kehendak masyarakat di Malaysia.",
+      "Mempertimbangkan kesesuaian penggunaan Teknologi Hijau dalam bidang Sumber tenaga, Pengangkutan, Pembinaan, Rawatan air dan Rawatan sisa pepejal di Malaysia.",
+      "Mencadangkan strategi penambahbaikan bagi mengatasi isu-isu semasa dalam pembangunan lestari."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Teknologi ke arah kelestarian",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Membanding beza definisi teknologi dengan kelestarian.",
+       "bbm": "komputer, laman e-dagang"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Membuat justifikasi perkembangan teknologi melalui 3 elemen kelestarian iaitu Ekonomi, Sosial dan Alam sekitar.",
+       "bbm": "komputer, laman e-dagang"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menilai hubung kait elemen kelestarian terhadap 3 konsep kelestarian iaitu: (i) Closing the loop (ii) More from less (iii) Efficient design.",
+       "bbm": "poster SDG"
+      }
+     ],
+     "tp": [
+      "Menyatakan kesan evolusi pembangunan ke arah kelestarian terhadap kehidupan manusia.",
+      "Menerangkan perkembangan teknologi melalui elemen kelestarian iaitu ekonomi, sosial dan alam sekitar.",
+      "Menyediakan lakaran bagi menggambarkan perkaitan elemen kelestarian serta disesuaikan mengikut konsep kelestarian.",
+      "Menilai kesan persefahaman Agenda Tempatan 21 (LA 21) dengan pembangunan lestari berdasarkan keperluan dan kehendak masyarakat di Malaysia.",
+      "Mempertimbangkan kesesuaian penggunaan Teknologi Hijau dalam bidang Sumber tenaga, Pengangkutan, Pembinaan, Rawatan air dan Rawatan sisa pepejal di Malaysia.",
+      "Mencadangkan strategi penambahbaikan bagi mengatasi isu-isu semasa dalam pembangunan lestari."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Agenda tempatan 21 (LA 21)",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengesan kronologi perlaksanaan persefahaman Agenda Tempatan 21 (LA 21).",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Membahas keberkesanan pihak berkuasa tempatan (PBT), masyarakat dan sektor swasta dalam melaksanakan Agenda Tempatan 21 (LA 21).",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan kesan evolusi pembangunan ke arah kelestarian terhadap kehidupan manusia.",
+      "Menerangkan perkembangan teknologi melalui elemen kelestarian iaitu ekonomi, sosial dan alam sekitar.",
+      "Menyediakan lakaran bagi menggambarkan perkaitan elemen kelestarian serta disesuaikan mengikut konsep kelestarian.",
+      "Menilai kesan persefahaman Agenda Tempatan 21 (LA 21) dengan pembangunan lestari berdasarkan keperluan dan kehendak masyarakat di Malaysia.",
+      "Mempertimbangkan kesesuaian penggunaan Teknologi Hijau dalam bidang Sumber tenaga, Pengangkutan, Pembinaan, Rawatan air dan Rawatan sisa pepejal di Malaysia.",
+      "Mencadangkan strategi penambahbaikan bagi mengatasi isu-isu semasa dalam pembangunan lestari."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Teknologi hijau",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Mengesan kronologi perlaksanaan dan perkembangan Teknologi Hijau di Malaysia.",
+       "bbm": "komputer, laman e-dagang"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Menilai kesesuaian objektif pelaksanaan Teknologi Hijau terhadap elemen kelestarian.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Membuat justifikasi perkembangan Teknologi Hijau di Malaysia dalam bidang: (i) Sumber tenaga (ii) Pengangkutan dan kuasa (iii) Pembinaan (iv) Rawatan air (v) Rawatan sisa pepejal.",
+       "bbm": "komputer, laman e-dagang"
+      }
+     ],
+     "tp": [
+      "Menyatakan kesan evolusi pembangunan ke arah kelestarian terhadap kehidupan manusia.",
+      "Menerangkan perkembangan teknologi melalui elemen kelestarian iaitu ekonomi, sosial dan alam sekitar.",
+      "Menyediakan lakaran bagi menggambarkan perkaitan elemen kelestarian serta disesuaikan mengikut konsep kelestarian.",
+      "Menilai kesan persefahaman Agenda Tempatan 21 (LA 21) dengan pembangunan lestari berdasarkan keperluan dan kehendak masyarakat di Malaysia.",
+      "Mempertimbangkan kesesuaian penggunaan Teknologi Hijau dalam bidang Sumber tenaga, Pengangkutan, Pembinaan, Rawatan air dan Rawatan sisa pepejal di Malaysia.",
+      "Mencadangkan strategi penambahbaikan bagi mengatasi isu-isu semasa dalam pembangunan lestari."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Isu-isu pembangunan lestari",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Membahaskan isu-isu semasa mengenai pembangunan lestari dari aspek peranan dan tanggungjawab yang dilakukan oleh: (i) Negara maju (ii) Kerajaan (iii) Industri (iv) Institusi pendidikan.",
+       "bbm": "keratan akhbar belanjawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kesan evolusi pembangunan ke arah kelestarian terhadap kehidupan manusia.",
+      "Menerangkan perkembangan teknologi melalui elemen kelestarian iaitu ekonomi, sosial dan alam sekitar.",
+      "Menyediakan lakaran bagi menggambarkan perkaitan elemen kelestarian serta disesuaikan mengikut konsep kelestarian.",
+      "Menilai kesan persefahaman Agenda Tempatan 21 (LA 21) dengan pembangunan lestari berdasarkan keperluan dan kehendak masyarakat di Malaysia.",
+      "Mempertimbangkan kesesuaian penggunaan Teknologi Hijau dalam bidang Sumber tenaga, Pengangkutan, Pembinaan, Rawatan air dan Rawatan sisa pepejal di Malaysia.",
+      "Mencadangkan strategi penambahbaikan bagi mengatasi isu-isu semasa dalam pembangunan lestari."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "REKA BENTUK",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Faktor reka bentuk",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menjelaskan definisi dan tujuan reka bentuk.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menilai kesesuaian penghasilan sebuah produk berdasarkan faktor reka bentuk iaitu manusia, fungsi, kekuatan, estetika dan bahan.",
+       "bbm": "kajian kes etika"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi dan tujuan reka bentuk.",
+      "Memberikan contoh produk sedia ada yang memenuhi setiap justifikasi faktor reka bentuk berikut: (i) Manusia (ii) Fungsi (iii) Kekuatan (iv) Estetika (v) Bahan",
+      "Mengkelaskan ciri-ciri beserta kefungsian produk sedia ada berdasarkan reka bentuk konvensional dan reka bentuk yang lestari.",
+      "Menilai dan mengaplikasi keperluan carta alir proses reka bentuk semasa merancang proses reka bentuk.",
+      "Membuat justifikasi pemilihan jenis model reka bentuk berdasarkan keperluan produk serta memenuhi carta alir proses rekabentuk.",
+      "Menghasilkan model reka bentuk mengikut tema secara berkumpulan berdasarkan pemilihan jenis bahan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Kelestarian reka bentuk",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengesan ciri-ciri lestari dalam reka bentuk produk.",
+       "bbm": "poster SDG"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Membanding beza produk yang dihasilkan melalui reka bentuk konvensional dan reka bentuk yang lestari.",
+       "bbm": "poster SDG"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Membuat justifikasi pemilihan produk terhadap konsep kelestarian.",
+       "bbm": "poster SDG"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi dan tujuan reka bentuk.",
+      "Memberikan contoh produk sedia ada yang memenuhi setiap justifikasi faktor reka bentuk berikut: (i) Manusia (ii) Fungsi (iii) Kekuatan (iv) Estetika (v) Bahan",
+      "Mengkelaskan ciri-ciri beserta kefungsian produk sedia ada berdasarkan reka bentuk konvensional dan reka bentuk yang lestari.",
+      "Menilai dan mengaplikasi keperluan carta alir proses reka bentuk semasa merancang proses reka bentuk.",
+      "Membuat justifikasi pemilihan jenis model reka bentuk berdasarkan keperluan produk serta memenuhi carta alir proses rekabentuk.",
+      "Menghasilkan model reka bentuk mengikut tema secara berkumpulan berdasarkan pemilihan jenis bahan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Carta alir proses reka bentuk",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Mencadangkan carta alir proses reka bentuk berdasarkan fungsi setiap proses mengikut urutan: (i) Situasi dan masalah (ii) Brif reka bentuk (iii) Pengumpulan maklumat (iv) Idea awalan (v) Mengembangkan idea melalui lakaran perkembangan (vi) Idea penyelesaian dan perincian melalui lukisan kerja; unjuran ortografik, lukisan isometri atau lukisan oblik (vii) Membina model (viii) Menguji reka bentuk (ix) Pendokumentasian melalui lukisan persembahan atau folio reka bentuk.",
+       "bbm": "kad situasi, kajian kes"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi dan tujuan reka bentuk.",
+      "Memberikan contoh produk sedia ada yang memenuhi setiap justifikasi faktor reka bentuk berikut: (i) Manusia (ii) Fungsi (iii) Kekuatan (iv) Estetika (v) Bahan",
+      "Mengkelaskan ciri-ciri beserta kefungsian produk sedia ada berdasarkan reka bentuk konvensional dan reka bentuk yang lestari.",
+      "Menilai dan mengaplikasi keperluan carta alir proses reka bentuk semasa merancang proses reka bentuk.",
+      "Membuat justifikasi pemilihan jenis model reka bentuk berdasarkan keperluan produk serta memenuhi carta alir proses rekabentuk.",
+      "Menghasilkan model reka bentuk mengikut tema secara berkumpulan berdasarkan pemilihan jenis bahan."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Model reka bentuk yang lestari",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Membezakan model reka bentuk berdasarkan kriteria. (i) Model berskala (ii) Model berkomputer (iii) Prototaip.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menilai kriteria pengujian bagi setiap model reka bentuk.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Mencadangkan bahan yang sesuai dalam proses penghasilan model reka bentuk.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Membina model reka bentuk yang lestari berdasarkan carta alir proses reka bentuk.",
+       "bbm": "poster SDG"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi dan tujuan reka bentuk.",
+      "Memberikan contoh produk sedia ada yang memenuhi setiap justifikasi faktor reka bentuk berikut: (i) Manusia (ii) Fungsi (iii) Kekuatan (iv) Estetika (v) Bahan",
+      "Mengkelaskan ciri-ciri beserta kefungsian produk sedia ada berdasarkan reka bentuk konvensional dan reka bentuk yang lestari.",
+      "Menilai dan mengaplikasi keperluan carta alir proses reka bentuk semasa merancang proses reka bentuk.",
+      "Membuat justifikasi pemilihan jenis model reka bentuk berdasarkan keperluan produk serta memenuhi carta alir proses rekabentuk.",
+      "Menghasilkan model reka bentuk mengikut tema secara berkumpulan berdasarkan pemilihan jenis bahan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "SUMBER TENAGA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Sumber tenaga",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menerangkan definisi tenaga dalam kehidupan.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menyesuaikan kepentingan sumber tenaga dalam kehidupan.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Membezakan penghasilan tenaga elektrik yang menggunakan sumber tenaga yang tidak boleh diperbaharui menggunakan kaedah kemagnetan: (i) Gas asli (ii) Arang batu (iii) Petroleum (iv) Nuklear.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mencerakinkan gambarajah blok penghasilan tenaga elektrik daripada sumber tenaga lestari. (i) Hidro (ii) Angin (iii) Suria (iv) Ombak (v) Biojisim.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menghuraikan kaedah penghasilan sumber tenaga elektrik daripada sumber tenaga lestari.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Membahaskan idea penghasilan tenaga elektrik daripada sumber tenaga lestari melalui tindak balas kimia iaitu solar PV (Photo Voltoic).",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Mencadangkan idea kaedah penghasilan tenaga elektrik lestari berdasarkan bentuk muka bumi dan keadaan iklim di negara kita.",
+       "bbm": "bil elektrik, meter"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi tenaga dalam kehidupan.",
+      "Menerangkan kepentingan sumber tenaga dalam kehidupan.",
+      "Menggambarkan penghasilan tenaga yang tidak boleh diperbaharui melalui kemagnetan.",
+      "Membezakan kaedah penghasilan pelbagai sumber tenaga elektrik daripada sumber tenaga lestari.",
+      "Membuat justifikasi penghasilan tenaga elektrik daripada sumber tenaga lestari melalui tindak balas kimia iaitu solar PV (Photo Voltoic).",
+      "Menjana idea kaedah penghasilan tenaga elektrik lestari berdasarkan bentuk muka bumi dan keadaan iklim di negara kita."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Penjana, penghantaran dan pengagihan tenaga elektrik",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menerangkan fungsi penjana.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Memaparkan prinsip asas kendalian penjana AT dan AU.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mencerakinkan proses penghantaran dan pengagihan elektrik kepada pengguna domestik dan industri.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menentukan Keutamaan penggunaan sistem 3 fasa dan 1 fasa bagi pengguna domestik dan industri berdasarkan peraturan IEE.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Mengkategorikan komponen utama pendawaian mudah unit kawalan pengguna 1 fasa. (i) Litar Masukan AU (ii) Litar Pembumian (iii) Meter Kwj (iv) Suis Utama (v) Papan Agihan.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Memasang litar pendawaian mudah untuk satu unit kawalan pengguna 1 fasa berdasarkan aspek litar dan kefungsian. (i) 1 suis 1 lampu 5A (ii) 1 soket alir keluar 3 pin 13A.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "3.2.7",
+       "teks": "Mencadangkan idea untuk penggunaan aksesori elektrik yang lestari bagi pengguna domestik.",
+       "bbm": "poster SDG"
+      }
+     ],
+     "tp": [
+      "Menyatakan fungsi penjana",
+      "Menjelaskan prinsip asas kendalian penjana AT dan AU.",
+      "Mencerakinkan proses penghantaran dan pengagihan elektrik kepada pengguna domestik dan industri.",
+      "Menentukan keutamaan pengguna sistem 3 fasa dan 1 fasa bagi pengguna domestik dan industri berdasarkan peraturan IEE.",
+      "Memasang litar pendawaian mudah untuk satu unit kawalan pengguna 1 fasa berdasarkan aspek litar dan kefungsian.",
+      "Menjana idea untuk penggunaan aksesori elektrik yang lestari untuk pengguna domestik."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PENGANGKUTAN DAN KUASA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Sistem penggerak utama kenderaan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menerangkan perkembangan sistem pengangkutan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menggambarkan tiga peringkat perkembangan sistem pengangkutan iaitu: (i) Peringkat permulaan (ii) Peringkat mesin mudah (iii) Peringkat enjin dan motor.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mengelaskan kenderaan berdasarkan tiga jenis pengangkutan iaitu pengangkutan darat, air dan udara.",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Membezakan kendalian asas enjin pembakaran dalam pada: (i) Enjin petrol (a) Enjin dua lejang (b) Enjin empat lejang (ii) Enjin diesel.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Merumuskan fungsi sistem sokongan enjin iaitu: (i) Sistem bahan api (ii) Sistem penyalaan (iii) Sistem penyejukan (iv) Sistem pelinciran.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkembangan sistem pengangkutan.",
+      "Menerangkan peringkat perkembangan sistem pengangkutan.",
+      "Mengelaskan kenderaan berdasarkan pengangkutan darat,air dan udara.",
+      "Membezakan kendalian enjin pembakaran dalam: (i) Enjin petrol (a) Enjin dua lejang (b) Enjin empat lejang (ii) Enjin diesel",
+      "Membahaskan tentang sistem sokongan enjin iaitu: (i) Sistem bahan api (ii) Sistem penyalaan (iii) Sistem penyejukan (iv) Sistem pelinciran",
+      "Mencadangkan jenis sistem sokongan enjin yang perlu diselenggara apabila enjin mengalami kegagalan berdasarkan inferens yang dibuat."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Kenderaan cekap tenaga",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Membahaskan perkembangan kenderaan cekap tenaga di malaysia.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Mengkategorikan kenderaan cekap tenaga (EEV) iaitu: (i) Kenderaan elektrik (ii) Kenderaan hibrid (iii) Kenderaan berbahan bakar alternatif.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Merumuskan kesan penggunaan kenderaaan cekap tenaga terhadap ekonomi, sosial dan alam sekitar berdasarkan aspek kelestarian.",
+       "bbm": "bil elektrik, meter"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud kenderaan cekap tenaga.",
+      "Memberi contoh kenderaan cekap tenaga.",
+      "Mengelaskan jenis kenderaan cekap tenaga. (i) Kenderaan elektrik (ii) Kenderaan hibrid (iii) Kenderaan solar (iv) Kenderaan gas asli",
+      "Membezakan kendalian asas kenderaan cekap tenaga. (i) Kenderaan elektrik (ii) Kenderaan hibrid (iii) Kenderaan solar (iv) Kenderaan gas asli",
+      "Membahaskan keberkesanan penggunaan kenderaan cekap tenaga di Malaysia.",
+      "Mereka bentuk pelbagai media persembahan secara kreatif dan inovatif berkaitan kenderaan masa hadapan bagi mempromosikan penggunaan kenderaan cekap tenaga berdasarkan elemen kelestarian."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Kawalan hidraulik",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menerangkan konsep daya, tekanan, kerja dan kuasa dalam litar kawalan hidraulik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Mengelaskan bahagian dan komponen utama litar kawalan hidraulik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Melakar litar kawalan hidraulik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Menghuraikan kendalian litar kawalan hidraulik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Mereka bentuk litar kawalan hidraulik berdasarkan situasi tertentu.",
+       "bbm": "templat akaun kawalan"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep daya, tekanan, kerja dan kuasa dalam litar kawalan hidraulik mudah.",
+      "Mengira daya, tekanan, kerja dan kuasa dalam litar kawalan hidraulik.",
+      "Melakar komponen dan litar kawalan hidraulik.",
+      "Menghuraikan kendalian litar kawalan hidraulik.",
+      "Menentukan masalah yang berlaku pada litar kawalan hidraulik berdasarkan situasi.",
+      "Mencadangkan penyelesaian dan penambahbaikkan terhadap sistem kawalan hidraulik melalui lakaran litar hidraulik."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Kawalan pneumatik",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menerangkan konsep sistem pneumatik.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Mengelaskan bahagian dan komponen utama litar kawalan pneumatik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Melakar litar kawalan pneumatik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Menghuraikan kendalian litar kawalan pneumatik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Mereka bentuk litar kawalan pneumatik berdasarkan situasi tertentu.",
+       "bbm": "templat akaun kawalan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi sistem pneumatik.",
+      "Menerangkan fungsi komponen litar kawalan pneumatik.",
+      "Melakar litar kawalan pneumatik.",
+      "Menghuraikan kendalian litar kawalan pneumatik.",
+      "Menentukan masalah yang berlaku pada litar kawalan pneumatik berdasarkan situasi.",
+      "Mencadangkan penyelesaian dan penambahbaikkan terhadap sistem kawalan pneumatik melalui lakaran litar kawalan pneumatik."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Kawalan elektrik",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Menerangkan konsep asas dan komponen litar kawalan elektrik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Mencerakinkan litar kawalan elektrik: (i) litar utama (ii) litar kawalan.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Membezakan empat jenis litar kawalan elektrik: (i) Litar pemula terus pada talian (ii) Litar kawalan jujukan (iii) Litar kawalan palam (iv) Litar kawalan jogging.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Menghuraikan kendalian empat jenis litar kawalan elektrik.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "4.5.6",
+       "teks": "Mereka bentuk litar kawalan elektrik berdasarkan situasi yang diberi.",
+       "bbm": "templat akaun kawalan"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep litar kawalan elektrik.",
+      "Menerangkan fungsi bagi setiap komponen kawalan elektrik.",
+      "Mengelaskan setiap jenis litar kawalan elektrik beserta komponen asasnya.",
+      "Melakar empat jenis litar kawalan elektrik. (i) Litar pemula terus pada talian (ii) Litar kawalan jujukan (iii) Litar kawalan palam (iv) Litar kawalan jogging",
+      "Menghuraikan kendalian setiap jenis litar kawalan elektrik berdasarkan kendalianya pada situasi sebenar dalam kehidupan harian.",
+      "Mereka bentuk litar kawalan elektrik berdasarkan pada situasi yang diberi."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,694 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Pendidikan Moral - SMK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tingkatan 2",
+ "nilai": "Kasih sayang",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN MORAL",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Sumber moral berdasarkan agama, kepercayaan dan norma masyarakat",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menamakan sumber moral.",
+       "bbm": "peta minda sumber moral"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menghuraikan sumber agama atau kepercayaan yang menjadi asas kepada prinsip moral.",
+       "bbm": "kad sumber agama"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menjelaskan melalui contoh norma masyarakat Malaysia yang menjadi sumber moral.",
+       "bbm": "gambar adat masyarakat"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Merumuskan kepentingan sumber moral bagi membentuk insan bermoral.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Mengekspresikan perasaan apabila membuat tindakan berdasarkan sumber moral.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Melaksanakan sikap berdasarkan sumber moral dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan sumber moral.",
+      "Menerangkan sumber agama atau kepercayaan yang menjadi asas kepada prinsip moral.",
+      "Menilai norma masyarakat Malaysia yang menjadi sumber moral.",
+      "Menghubungkait sumber moral dan kepentingannya.",
+      "Menghayati dan mempamerkan perasaan apabila membuat tindakan berdasarkan sumber moral dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap berdasarkan sumber moral dalam hidup bermasyarakat secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "DIRI, KELUARGA DAN PERSAHABATAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Agama atau kepercayaan membentuk keperibadian diri",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mendefinisikan keperibadian diri.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menghuraikan ciri individu yang mempunyai pegangan agama atau kepercayaan.",
+       "bbm": "kad ciri keperibadian"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mengkaji kesan jika tiada pegangan agama atau kepercayaan dalam membentuk keperibadian diri.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menjelaskan kepentingan pegangan agama atau kepercayaan dalam membentuk keperibadian diri.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Memerihalkan perasaan apabila melaksanakan ajaran agama atau kepercayaan dalam membentuk keperibadian diri.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Merealisasikan perlakuan berdasarkan ajaran agama atau kepercayaan dalam membentuk keperibadian diri.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud keperibadian diri.",
+      "Menerangkan ciri individu yang mempunyai pegangan agama atau kepercayaan.",
+      "Menilai kesan jika tiada pegangan agama atau kepercayaan dalam membentuk keperibadian diri.",
+      "Menghubungkait pegangan agama atau kepercayaan dalam membentuk keperibadian diri dan kepentingannya.",
+      "Menghayati dan mempamerkan perasaan apabila melaksanakan ajaran agama atau kepercayaan dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan perlakuan berdasarkan ajaran agama atau kepercayaan secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Tanggungjawab diri",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyenaraikan tanggungjawab diri.",
+       "bbm": "senarai semak tanggungjawab"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelaskan dengan contoh cara melaksanakan tanggungjawab diri.",
+       "bbm": "kad contoh situasi"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menaakul kepentingan menjalankan tanggungjawab diri.",
+       "bbm": "video pendek"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menghuraikan kesan mengabaikan tanggungjawab diri.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Mengekspresikan perasaan apabila dapat melaksanakan tanggungjawab diri.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Merealisasikan tanggungjawab diri dalam kehidupan seharian.",
+       "bbm": "jadual amalan harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan tanggungjawab diri.",
+      "Menerangkan cara melaksanakan tanggungjawab diri.",
+      "Menilai kesan menjalankan tanggungjawab diri.",
+      "Menghubungkait pelaksanaan tanggungjawab diri dan kesanya.",
+      "Menghayati dan mempamerkan perasaan apabila melaksanakan tanggungjawab diri dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan perlakuan tanggungjawab diri secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Tanggungjawab diri dalam keluarga",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menyenaraikan tanggungjawab diri sebagai anggota keluarga.",
+       "bbm": "carta tugas keluarga"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menjelaskan cara melaksanakan tanggungjawab diri sebagai anggota keluarga.",
+       "bbm": "kad peranan keluarga"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Merumus kepentingan melaksanakan tanggungjawab diri dalam keluarga.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menghuraikan kesan mengabaikan tanggungjawab diri terhadap keluarga.",
+       "bbm": "kajian kes keluarga"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Mengekspresikan perasaan apabila dapat melaksanakan tanggungjawab diri dalam keluarga.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.3.6",
+       "teks": "Merealisasikan tanggungjawab diri terhadap keluarga.",
+       "bbm": "buku log amalan"
+      }
+     ],
+     "tp": [
+      "Menyatakan tanggungjawab diri sebagai anggota keluarga.",
+      "Menerangkan cara melaksanakan tanggungjawab diri sebagai anggota keluarga.",
+      "Menilai kepentingan menjalankan tanggungjawab diri dalam keluarga.",
+      "Menghubungkait tanggungjawab diri terhadap keluarga dan kesannya.",
+      "Menghayati dan mempamerkan perasaan apabila melaksanakan tanggungjawab diri terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan perlakuan tanggungjawab diri terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Adab persahabatan",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menyenaraikan perlakuan beradab dalam persahabatan.",
+       "bbm": "senarai semak adab"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menjelaskan melalui contoh kepentingan adab dalam persahabatan.",
+       "bbm": "kad contoh situasi"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Membezakan perlakuan beradab dan tidak beradab dalam persahabatan.",
+       "bbm": "carta T banding"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Menghuraikan batasan adab persahabatan.",
+       "bbm": "kad situasi batasan"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Mengekspresikan perasaan apabila dapat menjalinkan persahabatan yang beradab.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.4.6",
+       "teks": "Mempraktikkan amalan hidup beradab dalam menjalin persahabatan pelbagai kaum.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan perlakuan beradab dalam persahabatan.",
+      "Menerangkan kepentingan adab dalam persahabatan.",
+      "Menilai perlakuan beradab dan tidak beradab dalam persahabatan.",
+      "Menghubungkait adab persahabatan dan batasannya.",
+      "Menghayati dan mempamerkan perasaan apabila menjalinkan persahabatan yang beradab dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan hidup beradab dalam menjalin persahabatan pelbagai kaum secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "HUBUNGAN ANTARA DIRI, KOMUNITI DAN MASYARAKAT",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Hidup berjiran",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menakrifkan konsep kejiranan.",
+       "bbm": "kad konsep kejiranan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelaskan manfaat hidup berjiran.",
+       "bbm": "peta minda manfaat"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mencirikan sikap jiran yang positif dan negatif.",
+       "bbm": "carta T sikap"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mencadangkan cara untuk merapatkan hubungan sesama jiran.",
+       "bbm": "kertas mahjung"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Mengekspresikan perasaan apabila dapat hidup berjiran.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Merealisasikan hidup berjiran dalam masyarakat pelbagai agama, bangsa, budaya dan bahasa.",
+       "bbm": "gambar gotong-royong"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep kejiranan.",
+      "Menerangkan manfaat hidup berjiran.",
+      "Menilai sikap jiran yang positif dan negatif.",
+      "Menghubungkait cara untuk merapatkan hubungan hidup berjiran dengan keharmonian setempat.",
+      "Menghayati dan mempamerkan perasaan apabila hidup berjiran dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan hidup berjiran dalam masyarakat pelbagai agama, bangsa, budaya dan bahasa secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Masyarakat penyayang",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyenaraikan ciri masyarakat penyayang.",
+       "bbm": "senarai ciri penyayang"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Memerihalkan kepentingan memperkukuh masyarakat penyayang.",
+       "bbm": "video komuniti prihatin"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menjana idea tentang cara menyantuni masyarakat yang berkeperluan.",
+       "bbm": "peta minda idea"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Mewajarkan keutamaan dalam membantu masyarakat yang berkeperluan bagi merealisasikan masyarakat penyayang.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Mengekspresikan perasaan apabila dapat membantu mewujudkan masyarakat penyayang.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Mempraktikkan amalan masyarakat penyayang dalam konteks kepelbagaian agama, bangsa, budaya dan bahasa.",
+       "bbm": "projek khidmat komuniti"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri masyarakat penyayang.",
+      "Menerangkan kepentingan memperkukuh masyarakat penyayang.",
+      "Menilai cara menyantuni masyarakat yang berkeperluan.",
+      "Menghubungkait keutamaan dalam membantu masyarakat yang berkeperluan untuk merealisasikan masyarakat penyayang.",
+      "Menghayati dan mempamerkan perasaan apabila membantu mewujudkan masyarakat penyayang dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan amalan masyarakat penyayang secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Perkhidmatan awam menjamin kesejahteraan hidup",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Mengenal pasti agensi perkhidmatan awam yang terdapat di Malaysia.",
+       "bbm": "logo agensi kerajaan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menerangkan kepentingan agensi perkhidmatan awam kepada masyarakat.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menghuraikan cara menghargai agensi perkhidmatan awam.",
+       "bbm": "kad ucapan penghargaan"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menjelaskan peranan agensi perkhidmatan awam yang efektif untuk meningkatkan kesejahteraan hidup.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Menyatakan perasaan terhadap keberkesanan agensi perkhidmatan awam yang disediakan.",
+       "bbm": "borang maklum balas"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Mengamalkan tingkah laku berhemah terhadap agensi perkhidmatan awam yang disediakan.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan agensi perkhidmatan awam yang terdapat di Malaysia.",
+      "Menjelaskan kepentingan agensi perkhidmatan awam kepada masyarakat.",
+      "Menilai cara menghargai agensi perkhidmatan awam.",
+      "Menghubungkait peranan agensi perkhidmatan awam yang efektif dengan kesejahteraan hidup.",
+      "Menghayati dan mempamerkan perasaan terhadap agensi perkhidmatan awam dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan tingkah laku berhemah terhadap agensi perkhidmatan awam secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Lindungi alam sekitar",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Mengenal pasti peranan masyarakat dalam melindungi alam sekitar.",
+       "bbm": "gambar aktiviti alam"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menghuraikan langkah-langkah badan kerajaan dalam melindungi alam sekitar.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menjelaskan sumbangan badan bukan kerajaan untuk melindungi alam sekitar.",
+       "bbm": "risalah NGO alam"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Mengkaji kesan aktiviti manusia terhadap keseimbangan alam sekitar.",
+       "bbm": "video pencemaran"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Mengekspresikan perasaan apabila melibatkan diri dalam aktiviti melindungi alam sekitar.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.4.6",
+       "teks": "Mengamalkan tingkah laku ke arah melindungi alam sekitar.",
+       "bbm": "tong kitar semula"
+      }
+     ],
+     "tp": [
+      "Menyatakan peranan masyarakat dalam melindungi alam sekitar.",
+      "Menerangkan langkah-langkah badan kerajaan dalam melindungi alam sekitar.",
+      "Menilai sumbangan badan bukan kerajaan untuk melindungi alam sekitar.",
+      "Menghubungkait kesan aktiviti manusia dengan keseimbangan alam sekitar.",
+      "Menghayati dan mempamerkan perasaan apabila melibatkan diri dalam aktiviti melindungi alam sekitar dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan tingkah laku ke arah melindungi alam sekitar secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Gaya hidup sihat dan selamat",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Mendefinisikan gaya hidup sihat dan selamat.",
+       "bbm": "poster gaya hidup sihat"
+      },
+      {
+       "kod": "3.5.2",
+       "teks": "Menghuraikan aktiviti gaya hidup sihat dan selamat.",
+       "bbm": "piramid makanan"
+      },
+      {
+       "kod": "3.5.3",
+       "teks": "Mengkaji kesan amalan gaya hidup sihat dan selamat terhadap diri, komuniti dan masyarakat.",
+       "bbm": "peta minda kesan"
+      },
+      {
+       "kod": "3.5.4",
+       "teks": "Mengenal pasti amalan gaya hidup sihat dan selamat demi kesejahteraan hidup.",
+       "bbm": "senarai semak amalan"
+      },
+      {
+       "kod": "3.5.5",
+       "teks": "Melahirkan perasaan apabila mengamalkan gaya hidup sihat dan selamat.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.5.6",
+       "teks": "Mengamalkan gaya hidup sihat dan selamat dalam kehidupan seharian.",
+       "bbm": "jadual aktiviti harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan gaya hidup sihat dan selamat.",
+      "Menerangkan aktiviti gaya hidup sihat dan selamat.",
+      "Menilai kesan amalan gaya hidup sihat dan selamat.",
+      "Menghubungkait amalan gaya hidup sihat dan selamat dengan kesejahteraan hidup.",
+      "Menghayati dan mempamerkan perasaan apabila mengamalkan gaya hidup sihat dan selamat dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan gaya hidup sihat dan selamat secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "MORAL, PERATURAN DAN UNDANG-UNDANG",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Adab di tempat awam",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menyenaraikan tempat-tempat awam.",
+       "bbm": "gambar tempat awam"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menghuraikan cara beradab di tempat awam.",
+       "bbm": "kad adab"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Merumuskan kepentingan beradab di tempat awam.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Membanding beza amalan beradab dan tidak beradab di tempat awam.",
+       "bbm": "carta T banding"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Mengekspresikan perasaan beradab di tempat awam berdasarkan kepada situasi.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Mempraktikkan amalan beradab di tempat awam.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan tempat-tempat awam.",
+      "Menerangkan cara beradab di tempat awam.",
+      "Menilai kepentingan beradab di tempat awam.",
+      "Menghubungkait amalan beradab dan tidak beradab di tempat awam dengan keharmonian masyarakat.",
+      "Menghayati dan mempamerkan perasaan apabila beradab di tempat awam dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan adab di tempat awam secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Etika dan undang-undang siber",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menyenaraikan etika semasa berkomunikasi dalam siber.",
+       "bbm": "senarai etika siber"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menjelaskan etika dan undang-undang siber.",
+       "bbm": "petikan Akta Komunikasi"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Memerihalkan kepentingan mematuhi etika dan undang-undang siber.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Mengkaji kesan penggunaan internet secara tidak beretika dan menyalahi undang-undang siber.",
+       "bbm": "keratan akhbar siber"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Melahirkan perasaan apabila mematuhi etika dan undang-undang siber.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.2.6",
+       "teks": "Mengamalkan tingkah laku berhemah semasa berkomunikasi dalam siber.",
+       "bbm": "simulasi media sosial"
+      }
+     ],
+     "tp": [
+      "Menyatakan etika berkomunikasi dalam siber.",
+      "Menerangkan etika dan undang-undang siber.",
+      "Menilai kepentingan mematuhi etika dan undang-undang siber.",
+      "Menghubungkait penggunaan internet secara tidak beretika dan menyalahi undang-undang siber dengan kesannya.",
+      "Menghayati dan mempamerkan perasaan apabila mematuhi etika dan undang-undang siber dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan tingkah laku berhemah semasa berkomunikasi dalam sibersecara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Keselamatan jalan raya",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menyenaraikan peraturan jalan raya dan undang-undang jalan raya.",
+       "bbm": "papan tanda jalan raya"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Membanding beza peraturan jalan raya dan undang-undang jalan raya.",
+       "bbm": "carta T banding"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menjelaskan kepentingan mematuhi peraturan dan undang-undang jalan raya.",
+       "bbm": "video keselamatan jalan"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Menghuraikan langkah-langkah untuk meningkatkan kesedaran keselamatan jalan raya.",
+       "bbm": "poster kempen"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Mengekspresikan perasaan apabila mematuhi peraturan dan undang-undang jalan raya.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.3.6",
+       "teks": "Mengamalkan sikap mengutamakan keselamatan ketika berada di jalan raya.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan peraturan jalan raya dan undang-undang jalan raya.",
+      "Menerangkan perbezaan di antara peraturan jalan raya dan undang-undang jalan raya.",
+      "Menilai kepentingan mematuhi peraturan dan undang-undang jalan raya.",
+      "Menghubungkait kesedaran mematuhi peraturan dan undang-undang jalan raya dengan keselamatan jalan raya.",
+      "Menghayati dan mempamerkan perasaan apabila mematuhi peraturan dan undang-undang jalan raya dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap mengutamakan keselamatan jalan raya secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Konflik identiti diri",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Mendefinisikan konflik identiti diri sebagai remaja.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Menghuraikan faktor yang mempengaruhi konflik identiti diri sebagai remaja.",
+       "bbm": "peta minda faktor"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Mencadangkan cara mengatasi konflik identiti diri yang dihadapi oleh golongan remaja.",
+       "bbm": "kajian kes remaja"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Memerihalkan kepentingan menangani konflik identiti diri.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Menceritakan perasaan apabila berjaya menangani konflik identiti diri sebagai remaja.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.4.6",
+       "teks": "Mengamalkan penyelesaian konflik identiti diri sebagai remaja mengikut cara yang betul.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud konflik identiti diri sebagai remaja.",
+      "Menerangkan faktor yang mempengaruhi konflik identiti diri sebagai remaja.",
+      "Menilai cara mengatasi konflik identiti diri sebagai remaja.",
+      "Menghubungkait menangani konflik identiti diri dan kepentingannya.",
+      "Menghayati dan mempamerkan perasaan apabila berjaya menangani konflik identiti diri dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap menangani konflik identiti diri mengikut cara yang betul secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Lindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja demi kesejahteraan bersama",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Menyenaraikan hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+       "bbm": "kad hak asasi"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Menjelaskan kepentingan melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Menghuraikan langkah yang diambil oleh badan kerajaan untuk melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Mencadangkan sumbangan yang boleh diberikan oleh badan bukan kerajaan untuk melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+       "bbm": "risalah NGO"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Menceritakan perasaan jika hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja dilindungi.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.5.6",
+       "teks": "Mengamalkan sikap melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+       "bbm": "poster kempen hak"
+      }
+     ],
+     "tp": [
+      "Menyatakan hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+      "Menerangkan kepentingan melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+      "Menilai langkah yang diambil oleh badan kerajaan untuk melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+      "Menghubungkait sumbangan yang boleh diberikan oleh badan bukan kerajaan dalam melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja.",
+      "Menghayati dan mempamerkan perasaan apabila hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja dilindungi dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap melindungi hak wanita, hak pengguna, hak orang kurang upaya dan hak pekerja secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

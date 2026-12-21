@@ -1,0 +1,1057 @@
+{
+ "subjek": "MATEMATIK",
+ "label": "TAHUN",
+ "tahun": 4,
+ "sumber": "Tahun 4 - Matematik - SK.pdf",
+ "rujukan": "Buku teks Matematik Tahun 4",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "NOMBOR BULAT DAN OPERASI ASAS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Nilai nombor",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan nombor hingga 100 000: (i) Membaca sebarang nombor yang diberi dalam perkataan. (ii) Menyebut sebarang nombor yang diberi dalam bentuk angka. (iii) Menulis nombor dalam angka dan perkataan.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menentukan nilai nombor hingga 100 000: (i) Menyatakan nilai tempat dan nilai digit bagi sebarang nombor. (ii) Mencerakin sebarang nombor mengikut nilai tempat dan nilai digit. (iii) Membandingkan nilai dua nombor. (iv) Menyusun nombor mengikut tertib menaik dan tertib menurun. (v) Melengkapkan sebarang rangkaian nombor secara tertib menaik dan tertib menurun.",
+       "bbm": "carta nilai tempat"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Nombor genap dan nombor ganjil",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mencirikan nombor genap dan nombor ganjil.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengelaskan nombor genap dan nombor ganjil.",
+       "bbm": "kad nombor"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Penganggaran",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Memberi anggaran kuantiti berdasarkan set rujukan yang diberi dan menentukan kewajaran jawapan.",
+       "bbm": "balang guli"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Pembundaran",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Membundarkan nombor bulat hingga puluh ribu terdekat.",
+       "bbm": "garis nombor"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Pola nombor",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Mengenal pasti pola bagi siri nombor yang diberi secara tertib menaik dan tertib menurun satu-satu hingga sepuluh-sepuluh, seratus-seratus, seribu-seribu dan sepuluh ribu-sepuluh ribu.",
+       "bbm": "kad pola nombor"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Melengkapkan pelbagai pola nombor yang diberi secara tertib menaik dan tertib menurun satu-satu hingga sepuluh-sepuluh, seratus-seratus, seribu-seribu dan sepuluh ribu-sepuluh ribu.",
+       "bbm": "kad pola nombor"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.6",
+     "teks": "Operasi asas dalam lingkungan 100 000",
+     "sp": [
+      {
+       "kod": "1.6.1",
+       "teks": "Menyelesaikan ayat matematik tambah hingga empat nombor, hasil tambahnya dalam lingkungan 100 000.",
+       "bbm": "abakus 4:1"
+      },
+      {
+       "kod": "1.6.2",
+       "teks": "Menyelesaikan ayat matematik tolak melibatkan dua nombor dalam lingkungan 100 000.",
+       "bbm": "batang aiskrim"
+      },
+      {
+       "kod": "1.6.3",
+       "teks": "Menyelesaikan ayat matematik tolak melibatkan dua nombor dari satu nombor dalam lingkungan 100 000.",
+       "bbm": "batang aiskrim"
+      },
+      {
+       "kod": "1.6.4",
+       "teks": "Menyelesaikan ayat matematik darab bagi sebarang nombor hingga lima digit dengan nombor hingga dua digit, 100, 1000, hasil darabnya hingga 100 000.",
+       "bbm": "kad fakta darab"
+      },
+      {
+       "kod": "1.6.5",
+       "teks": "Menyelesaikan ayat matematik bahagi bagi sebarang nombor dalam lingkungan 100 000 dengan nombor hingga dua digit, 100 dan 1000.",
+       "bbm": "biji guli"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.7",
+     "teks": "Operasi bergabung",
+     "sp": [
+      {
+       "kod": "1.7.1",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan 100 000.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "1.7.2",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan 100 000.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.8",
+     "teks": "Penggunaan anu",
+     "sp": [
+      {
+       "kod": "1.8.1",
+       "teks": "Menentukan nilai anu bagi ayat matematik tambah melibatkan dua nombor hingga dua digit dengan satu anu.",
+       "bbm": "kad ayat matematik"
+      },
+      {
+       "kod": "1.8.2",
+       "teks": "Menentukan nilai anu bagi ayat matematik tolak melibatkan dua nombor hingga dua digit dengan satu anu.",
+       "bbm": "kad ayat matematik"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "1.9",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "1.9.1",
+       "teks": "Menyelesaikan masalah melibatkan nombor bulat, operasi bergabung tambah dan tolak serta operasi bergabung darab dan bahagi dalam lingkungan 100 000 melibatkan situasi harian.",
+       "bbm": "kad masalah harian"
+      },
+      {
+       "kod": "1.9.2",
+       "teks": "Menyelesaikan masalah tambah dan tolak dalam situasi harian melibatkan satu anu.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100 000. Membaca ayat matematik yang melibatkan operasi asas dan operasi bergabung.",
+      "Menjelaskan nilai nombor hingga 100 000. Menerangkan langkah-langkah menyelesaikan operasi asas dan operasi bergabung.",
+      "Menentukan nilai nombor termasuk menganggar dan membundar hingga 100 000. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan operasi asas dan operasi bergabung. Menentukan kewajaran jawapan dan menyelesaikan ayat matematik yang melibatkan nilai anu dalam operasi tambah dan tolak.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak melibatkan satu anu hingga 100 000.",
+      "Menyelesaikan masalah harian rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan nombor bulat, tambah dan tolak hingga 100 000 secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PECAHAN, PERPULUHAN DAN PERATUS",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pecahan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menukarkan pecahan tak wajar kepada nombor bercampur dan sebaliknya.",
+       "bbm": "kad pecahan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menambah hingga tiga nombor melibatkan pecahan wajar, nombor bulat dan nombor bercampur.",
+       "bbm": "kad pecahan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Penolakan pecahan: (i) Menolak sebarang dua nombor melibatkan nombor bulat, pecahan wajar dan nombor bercampur. (ii) Menolak sebarang dua nombor daripada satu nombor melibatkan nombor bulat, pecahan wajar dan nombor bercampur.",
+       "bbm": "kad pecahan"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Operasi bergabung tambah dan tolak melibatkan nombor bulat, pecahan wajar dan nombor bercampur.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menentukan nilai bagi pecahan wajar dan nombor bercampur daripada sesuatu kuantiti.",
+       "bbm": "kad pecahan"
+      }
+     ],
+     "tp": [
+      "Menyatakan pecahan tak wajar dan nombor bercampur.",
+      "Menukar pecahan tak wajar kepada nombor bercampur dan sebaliknya.",
+      "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak melibatkan nombor bulat, pecahan wajar dan nombor bercampur.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus dengan pelbagai strategi.",
+      "Menyelesaikan masalah bukan rutin melibatkan pecahan, perpuluhan dan peratus secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Perpuluhan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menambah hingga tiga perpuluhan hingga tiga tempat perpuluhan.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menolak hingga dua perpuluhan daripada satu perpuluhan hingga tiga tempat perpuluhan.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Mendarab perpuluhan dengan nombor satu digit, 10, 100 dan 1000, hasil darabnya hingga tiga tempat perpuluhan.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Membahagi perpuluhan dengan nombor satu digit, 10, 100 dan 1000, hasil bahaginya hingga tiga tempat perpuluhan.",
+       "bbm": "petak seratus"
+      }
+     ],
+     "tp": [
+      "Menyatakan pecahan tak wajar dan nombor bercampur.",
+      "Menukar pecahan tak wajar kepada nombor bercampur dan sebaliknya.",
+      "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak melibatkan nombor bulat, pecahan wajar dan nombor bercampur.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus dengan pelbagai strategi.",
+      "Menyelesaikan masalah bukan rutin melibatkan pecahan, perpuluhan dan peratus secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Peratus",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menukarkan pecahan kepada peratus dan sebaliknya.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mengira peratusan daripada suatu kuantiti objek.",
+       "bbm": "petak seratus"
+      }
+     ],
+     "tp": [
+      "Menyatakan pecahan tak wajar dan nombor bercampur.",
+      "Menukar pecahan tak wajar kepada nombor bercampur dan sebaliknya.",
+      "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak melibatkan nombor bulat, pecahan wajar dan nombor bercampur.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus dengan pelbagai strategi.",
+      "Menyelesaikan masalah bukan rutin melibatkan pecahan, perpuluhan dan peratus secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menyelesaikan masalah pecahan, perpuluhan dan peratus.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan pecahan tak wajar dan nombor bercampur.",
+      "Menukar pecahan tak wajar kepada nombor bercampur dan sebaliknya.",
+      "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak melibatkan nombor bulat, pecahan wajar dan nombor bercampur.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus.",
+      "Menyelesaikan masalah rutin melibatkan pecahan, perpuluhan dan peratus dengan pelbagai strategi.",
+      "Menyelesaikan masalah bukan rutin melibatkan pecahan, perpuluhan dan peratus secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "WANG",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Operasi asas wang",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyelesaikan ayat matematik tambah hingga tiga nilai wang dan hasil tambahnya hingga RM100 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menyelesaikan ayat matematik tolak hingga dua nilai wang dari satu nilai wang dalam lingkungan RM100 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menyelesaikan ayat matematik darab melibatkan nilai wang dengan nombor hingga dua digit, hasil darabnya hingga RM100 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menyelesaikan ayat matematik bahagi melibatkan nilai wang dalam lingkungan RM100 000 dengan nombor hingga dua digit.",
+       "bbm": "wang mainan"
+      }
+     ],
+     "tp": [
+      "Mengenal mata wang utama dunia. Menyatakan nilai wang RM1 dengan nilai mata wang negara lain.",
+      "Menjelaskan keperluan merekod simpanan dan perbelanjaan.",
+      "Menentukan kewajaran jawapan, menyelesaikan ayat matematik operasi asas dan operasi bergabung melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan wang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Operasi bergabung wang",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan RM100 000.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan RM100 000.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "Mengenal mata wang utama dunia. Menyatakan nilai wang RM1 dengan nilai mata wang negara lain.",
+      "Menjelaskan keperluan merekod simpanan dan perbelanjaan.",
+      "Menentukan kewajaran jawapan, menyelesaikan ayat matematik operasi asas dan operasi bergabung melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan wang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Pengurusan kewangan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Merancang bajet harian, mingguan dan bulanan bagi mencapai matlamat kewangan jangka pendek.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Merekodkan simpanan dan perbelanjaan bagi mencapai matlamat kewangan.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menjelaskan keperluan menyimpan rekod simpanan dan perbelanjaan.",
+       "bbm": "tabung simpanan"
+      }
+     ],
+     "tp": [
+      "Mengenal mata wang utama dunia. Menyatakan nilai wang RM1 dengan nilai mata wang negara lain.",
+      "Menjelaskan keperluan merekod simpanan dan perbelanjaan.",
+      "Menentukan kewajaran jawapan, menyelesaikan ayat matematik operasi asas dan operasi bergabung melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan wang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Tanggungjawab dalam membuat keputusan berkaitan kewangan",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menjelaskan kesan sesuatu keputusan kewangan yang dibuat.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Membuat keputusan kewangan berdasarkan keutamaan keperluan dan kehendak.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Membuat keputusan kewangan dengan menganalisis maklumat kewangan yang diperolehi daripada pelbagai sumber.",
+       "bbm": "tabung simpanan"
+      }
+     ],
+     "tp": [
+      "Mengenal mata wang utama dunia. Menyatakan nilai wang RM1 dengan nilai mata wang negara lain.",
+      "Menjelaskan keperluan merekod simpanan dan perbelanjaan.",
+      "Menentukan kewajaran jawapan, menyelesaikan ayat matematik operasi asas dan operasi bergabung melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan wang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Mata wang asing",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Mengenal mata wang negara utama dunia.",
+       "bbm": "contoh mata wang asing"
+      },
+      {
+       "kod": "3.5.2",
+       "teks": "Menyatakan nilai wang RM1 dengan nilai mata wang semasa negara lain.",
+       "bbm": "contoh mata wang asing"
+      }
+     ],
+     "tp": [
+      "Mengenal mata wang utama dunia. Menyatakan nilai wang RM1 dengan nilai mata wang negara lain.",
+      "Menjelaskan keperluan merekod simpanan dan perbelanjaan.",
+      "Menentukan kewajaran jawapan, menyelesaikan ayat matematik operasi asas dan operasi bergabung melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan wang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "3.6",
+     "teks": "Instrumen pembayaran",
+     "sp": [
+      {
+       "kod": "3.6.1",
+       "teks": "Mengenal pelbagai instrumen pembayaran.",
+       "bbm": "contoh kad dan cek"
+      },
+      {
+       "kod": "3.6.2",
+       "teks": "Menjelaskan penggunaan pelbagai instrumen pembayaran dalam transaksi barangan dan perkhidmatan.",
+       "bbm": "contoh kad dan cek"
+      }
+     ],
+     "tp": [
+      "Mengenal mata wang utama dunia. Menyatakan nilai wang RM1 dengan nilai mata wang negara lain.",
+      "Menjelaskan keperluan merekod simpanan dan perbelanjaan.",
+      "Menentukan kewajaran jawapan, menyelesaikan ayat matematik operasi asas dan operasi bergabung melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan wang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "3.7",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "3.7.1",
+       "teks": "Menyelesaikan masalah wang dalam lingkungan RM100 000 melibatkan operasi asas dan operasi bergabung dalam situasi harian.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Mengenal mata wang utama dunia. Menyatakan nilai wang RM1 dengan nilai mata wang negara lain.",
+      "Menjelaskan keperluan merekod simpanan dan perbelanjaan.",
+      "Menentukan kewajaran jawapan, menyelesaikan ayat matematik operasi asas dan operasi bergabung melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang.",
+      "Menyelesaikan masalah harian rutin melibatkan wang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan wang secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "MASA DAN WAKTU",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Sistem 12 jam dan 24 jam",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengetahui perkaitan antara sistem 12 jam dengan sistem 24 jam.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan antara unit masa.",
+      "Menerangkan langkah-langkah menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan unit masa secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Tempoh masa",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menentukan tempoh masa melibatkan unit jam dan minit dalam tempoh 24 jam.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan antara unit masa.",
+      "Menerangkan langkah-langkah menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan unit masa secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Anggaran masa",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Memberi anggaran masa melibatkan jam dan minit berdasarkan set rujukan yang diberi dalam situasi harian.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan antara unit masa.",
+      "Menerangkan langkah-langkah menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan unit masa secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Perkaitan dalam masa",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menyatakan perkaitan antara alaf, abad, dekad dan tahun.",
+       "bbm": "model muka jam"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Menukar unit masa melibatkan: (i) jam dan hari, (ii) hari dan minggu, (iii) bulan dan tahun, (iv) tahun, dekad dan abad.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan antara unit masa.",
+      "Menerangkan langkah-langkah menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan unit masa secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Operasi asas masa",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga nilai masa melibatkan: (i) jam dan hari, (ii) hari dan minggu, (iii) bulan dan tahun, (iv) tahun, dekad dan abad.",
+       "bbm": "model muka jam"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Menyelesaikan ayat matematik darab dan bahagi melibatkan masa: (i) jam dan hari, (ii) hari dan minggu, (iii) bulan dan tahun, (iv) tahun dan dekad, (v) tahun dan abad, dengan nombor hingga dua digit.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan antara unit masa.",
+      "Menerangkan langkah-langkah menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan unit masa secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "4.6",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "4.6.1",
+       "teks": "Menyelesaikan masalah berkaitan masa dan waktu dalam situasi harian.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan antara unit masa.",
+      "Menerangkan langkah-langkah menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa.",
+      "Menyelesaikan masalah harian rutin melibatkan unit masa dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan unit masa secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "UKURAN DAN SUKATAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Panjang",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mengenal unit panjang milimeter dan kilometer.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menyatakan perkaitan melibatkan unit ukuran panjang milimeter dan sentimeter serta meter dan kilometer.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menukar unit ukuran panjang melibatkan milimeter dan sentimeter serta meter dan kilometer.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Mengukur objek dalam unit milimeter.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menganggar jarak dalam unit kilometer.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Menyelesaikan ayat matematik tambah hingga tiga ukuran panjang melibatkan milimeter dan sentimeter serta meter dan kilometer.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Menyelesaikan ayat matematik tolak ukuran panjang hingga dua nilai dari satu nilai melibatkan milimeter dan sentimeter serta meter dan kilometer.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.8",
+       "teks": "Menyelesaikan ayat matematik darab melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.9",
+       "teks": "Menyelesaikan ayat matematik bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer.",
+       "bbm": "pembaris meter"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan unit milimeter dengan sentimeter, sentimeter dengan meter, meter dengan kilometer, gram dengan kilogram, mililiter dengan liter.",
+      "Menerangkan unit bagi panjang, jisim dan isi padu cecair dalam sesuatu ukuran dan sukatan.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ukuran dan sukatan secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Jisim",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak jisim melibatkan unit gram dan kilogram.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung darab dan bahagi jisim melibatkan unit gram dan kilogram.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan unit milimeter dengan sentimeter, sentimeter dengan meter, meter dengan kilometer, gram dengan kilogram, mililiter dengan liter.",
+      "Menerangkan unit bagi panjang, jisim dan isi padu cecair dalam sesuatu ukuran dan sukatan.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ukuran dan sukatan secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Isi padu cecair",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung tambah dan tolak isi padu cecair melibatkan unit mililiter dan liter.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menyelesaikan ayat matematik operasi bergabung darab dan bahagi isi padu cecair melibatkan unit mililiter dan liter.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan unit milimeter dengan sentimeter, sentimeter dengan meter, meter dengan kilometer, gram dengan kilogram, mililiter dengan liter.",
+      "Menerangkan unit bagi panjang, jisim dan isi padu cecair dalam sesuatu ukuran dan sukatan.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ukuran dan sukatan secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Menyelesaikan masalah berkaitan ukuran dan sukatan dalam situasi harian.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkaitan unit milimeter dengan sentimeter, sentimeter dengan meter, meter dengan kilometer, gram dengan kilogram, mililiter dengan liter.",
+      "Menerangkan unit bagi panjang, jisim dan isi padu cecair dalam sesuatu ukuran dan sukatan.",
+      "Menentukan kewajaran jawapan dan menyelesaikan ayat matematik melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan.",
+      "Menyelesaikan masalah harian rutin melibatkan ukuran dan sukatan dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ukuran dan sukatan secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "RUANG",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sudut",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Mengenal dan menamakan sudut tegak, sudut tirus dan sudut cakah pada bentuk segi empat tepat, segi empat sama dan segi tiga.",
+       "bbm": "protraktor dan kepingan bentuk"
+      }
+     ],
+     "tp": [
+      "Mengenal dan menamakan sudut pada bentuk segi empat tepat, segi empat sama dan segi tiga. Mengenal pasti garis selari dan garis serenjang.",
+      "Menyatakan ciri-ciri garis selari dan garis serenjang. Menyatakan maksud perimeter, luas dan isi padu dengan menggunakan rumus.",
+      "Melukis garis selari dan serenjang. Mengira perimeter bentuk poligon, luas dan isi padu.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ruang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Garis selari dan garis serenjang",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Mengenal dan menamakan garis selari dan garis serenjang.",
+       "bbm": "pembaris dan sesiku"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Melukis garis selari dan garis serenjang.",
+       "bbm": "pembaris dan sesiku"
+      }
+     ],
+     "tp": [
+      "Mengenal dan menamakan sudut pada bentuk segi empat tepat, segi empat sama dan segi tiga. Mengenal pasti garis selari dan garis serenjang.",
+      "Menyatakan ciri-ciri garis selari dan garis serenjang. Menyatakan maksud perimeter, luas dan isi padu dengan menggunakan rumus.",
+      "Melukis garis selari dan serenjang. Mengira perimeter bentuk poligon, luas dan isi padu.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ruang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Perimeter dan luas",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menentukan perimeter bagi bentuk poligon sehingga lapan sisi.",
+       "bbm": "kertas grid sentimeter"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menentukan luas segi empat sama, segi empat tepat, segi tiga bersudut tegak, segi tiga sama sisi dan segi tiga sama kaki menggunakan petak segi empat sama 1 unit persegi dan rumus.",
+       "bbm": "kertas grid sentimeter"
+      }
+     ],
+     "tp": [
+      "Mengenal dan menamakan sudut pada bentuk segi empat tepat, segi empat sama dan segi tiga. Mengenal pasti garis selari dan garis serenjang.",
+      "Menyatakan ciri-ciri garis selari dan garis serenjang. Menyatakan maksud perimeter, luas dan isi padu dengan menggunakan rumus.",
+      "Melukis garis selari dan serenjang. Mengira perimeter bentuk poligon, luas dan isi padu.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ruang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Isi padu pepejal",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menentukan isi padu kubus dan kuboid menggunakan kubus 1 unit padu dan rumus.",
+       "bbm": "kubus unit"
+      }
+     ],
+     "tp": [
+      "Mengenal dan menamakan sudut pada bentuk segi empat tepat, segi empat sama dan segi tiga. Mengenal pasti garis selari dan garis serenjang.",
+      "Menyatakan ciri-ciri garis selari dan garis serenjang. Menyatakan maksud perimeter, luas dan isi padu dengan menggunakan rumus.",
+      "Melukis garis selari dan serenjang. Mengira perimeter bentuk poligon, luas dan isi padu.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ruang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "6.5",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "6.5.1",
+       "teks": "Menyelesaikan masalah melibatkan ruang.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Mengenal dan menamakan sudut pada bentuk segi empat tepat, segi empat sama dan segi tiga. Mengenal pasti garis selari dan garis serenjang.",
+      "Menyatakan ciri-ciri garis selari dan garis serenjang. Menyatakan maksud perimeter, luas dan isi padu dengan menggunakan rumus.",
+      "Melukis garis selari dan serenjang. Mengira perimeter bentuk poligon, luas dan isi padu.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang.",
+      "Menyelesaikan masalah harian rutin melibatkan ruang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan ruang secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "KOORDINAT, NISBAH DAN KADARAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Koordinat pada sukuan pertama",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Mengenal paksi-x, paksi-y dan asalan (O).",
+       "bbm": "grid koordinat"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menentukan koordinat bagi sesuatu titik pada sukuan pertama dan juga sebaliknya.",
+       "bbm": "grid koordinat"
+      }
+     ],
+     "tp": [
+      "Menyatakan: paksi-x, paksi-y dan asalan. notasi dan maksud unitari.",
+      "Menerangkan langkah-langkah: Membaca koordinat titik dan menanda titik pada sukuan pertama. Menentukan nilai berdasarkan nisbah yang diberi. Membanding nilai untuk satu unit.",
+      "Membaca koordinat titik dan menanda titik diberi koordinat pada sukuan pertama. Menentukan suatu nilai berdasarkan nisbah yang diberi. Mencari nilai menggunakan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan koordinat, nisbah dan kaedah unitari secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Nisbah",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Mewakilkan hubungan antara dua kuantiti dalam nisbah 1:1 hingga 1:10, 1:100 dan 1:1000.",
+       "bbm": "kad nisbah"
+      }
+     ],
+     "tp": [
+      "Menyatakan: paksi-x, paksi-y dan asalan. notasi dan maksud unitari.",
+      "Menerangkan langkah-langkah: Membaca koordinat titik dan menanda titik pada sukuan pertama. Menentukan nilai berdasarkan nisbah yang diberi. Membanding nilai untuk satu unit.",
+      "Membaca koordinat titik dan menanda titik diberi koordinat pada sukuan pertama. Menentukan suatu nilai berdasarkan nisbah yang diberi. Mencari nilai menggunakan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan koordinat, nisbah dan kaedah unitari secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Kadaran",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menentukan suatu nilai yang tidak diketahui menggunakan kaedah unitari.",
+       "bbm": "kad nisbah"
+      }
+     ],
+     "tp": [
+      "Menyatakan: paksi-x, paksi-y dan asalan. notasi dan maksud unitari.",
+      "Menerangkan langkah-langkah: Membaca koordinat titik dan menanda titik pada sukuan pertama. Menentukan nilai berdasarkan nisbah yang diberi. Membanding nilai untuk satu unit.",
+      "Membaca koordinat titik dan menanda titik diberi koordinat pada sukuan pertama. Menentukan suatu nilai berdasarkan nisbah yang diberi. Mencari nilai menggunakan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan koordinat, nisbah dan kaedah unitari secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Menyelesaikan masalah melibatkan koordinat, nisbah dan kadaran dalam situasi harian.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan: paksi-x, paksi-y dan asalan. notasi dan maksud unitari.",
+      "Menerangkan langkah-langkah: Membaca koordinat titik dan menanda titik pada sukuan pertama. Menentukan nilai berdasarkan nisbah yang diberi. Membanding nilai untuk satu unit.",
+      "Membaca koordinat titik dan menanda titik diberi koordinat pada sukuan pertama. Menentukan suatu nilai berdasarkan nisbah yang diberi. Mencari nilai menggunakan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari.",
+      "Menyelesaikan masalah harian rutin melibatkan koordinat, nisbah dan kaedah unitari dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan koordinat, nisbah dan kaedah unitari secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "PENGURUSAN DATA",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Piktograf dan carta palang",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Membina piktograf dan carta palang bagi data tak terkumpul.",
+       "bbm": "carta piktograf"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mentafsir piktograf dan carta palang yang dibina.",
+       "bbm": "carta piktograf"
+      }
+     ],
+     "tp": [
+      "Membaca maklumat dari piktograf dan carta palang.",
+      "Menerangkan langkah-langkah membina piktograf dan carta palang.",
+      "Membina piktograf dan carta palang. Mentafsir maklumat dari piktograf dan carta palang.",
+      "Menyelesaikan masalah harian rutin melibatkan piktograf dan carta palang.",
+      "Menyelesaikan masalah harian rutin melibatkan piktograf dan carta palang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan piktograf dan carta palang secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Penyelesaian masalah",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Menyelesaikan masalah melibatkan pengurusan data dalam situasi harian.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Membaca maklumat dari piktograf dan carta palang.",
+      "Menerangkan langkah-langkah membina piktograf dan carta palang.",
+      "Membina piktograf dan carta palang. Mentafsir maklumat dari piktograf dan carta palang.",
+      "Menyelesaikan masalah harian rutin melibatkan piktograf dan carta palang.",
+      "Menyelesaikan masalah harian rutin melibatkan piktograf dan carta palang dengan pelbagai strategi.",
+      "Menyelesaikan masalah harian bukan rutin melibatkan piktograf dan carta palang secara kreatif dan inovatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

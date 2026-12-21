@@ -1,0 +1,622 @@
+{
+ "subjek": "SAINS",
+ "label": "TAHUN",
+ "tahun": 3,
+ "sumber": "Tahun 3 - Sains - SK.pdf",
+ "rujukan": "Buku teks Sains Tahun 3",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN SAINTIFIK",
+   "sk": [
+    {
+     "kod": "1.1.1",
+     "teks": "Kemahiran proses sains: Memerhati",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Memerhati.",
+       "bbm": "kanta pembesar, objek maujud"
+      }
+     ],
+     "tp": [
+      "Menyatakan semua deria yang terlibat untuk membuat pemerhatian tentang fenomena atau perubahan yang berlaku.",
+      "Memerihalkan penggunaan semua deria yang terlibat untuk membuat pemerhatian tentang fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat untuk membuat pemerhatian tentang fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif bagi menerangkan fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif dan kuantitatif bagi menerangkan fenomena atau perubahan yang berlaku.",
+      "Menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif dan kuantitatif bagi menerangkan fenomena atau perubahan yang berlaku secara sistematik."
+     ]
+    },
+    {
+     "kod": "1.1.2",
+     "teks": "Kemahiran proses sains: Mengelas",
+     "sp": [
+      {
+       "kod": "1.1.2",
+       "teks": "Mengelas.",
+       "bbm": "kad gambar haiwan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri yang terdapat pada objek atau fenomena.",
+      "Memerihalkan ciri objek atau fenomena dengan menyatakan persamaan dan perbezaan.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza serta menyatakan ciri sepunya yang digunakan.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza serta menyatakan ciri sepunya yang digunakan kemudian boleh menggunakan ciri lain untuk mengasing dan mengumpul.",
+      "Mengasing dan mengumpul objek atau fenomena berdasarkan ciri sepunya dan berbeza sehingga peringkat terakhir dengan menyatakan ciri yang digunakan."
+     ]
+    },
+    {
+     "kod": "1.1.3",
+     "teks": "Kemahiran proses sains: Mengukur dan menggunakan nombor",
+     "sp": [
+      {
+       "kod": "1.1.3",
+       "teks": "Mengukur dan menggunakan nombor.",
+       "bbm": "pembaris, silinder penyukat"
+      }
+     ],
+     "tp": [
+      "Memilih peralatan yang sesuai bagi mengukur suatu kuantiti.",
+      "Memerihalkan penggunaan peralatan dan cara mengukur yang sesuai bagi suatu kuantiti.",
+      "Mengukur menggunakan alat dan unit piawai yang sesuai dengan teknik yang betul.",
+      "Mengukur menggunakan alat dan unit piawai yang sesuai dengan teknik yang betul serta merekod dalam jadual.",
+      "Membuat justifikasi kesesuaian alat dan unit piawai yang digunakan bagi aktiviti yang dijalankan.",
+      "Menunjuk cara untuk mengukur menggunakan alat, unit piawai dengan teknik yang betul serta merekod dalam jadual secara kreatif, inovatif dan sistematik."
+     ]
+    },
+    {
+     "kod": "1.1.4",
+     "teks": "Kemahiran proses sains: Membuat inferens",
+     "sp": [
+      {
+       "kod": "1.1.4",
+       "teks": "Membuat inferens.",
+       "bbm": "gambar situasi, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan pemerhatian bagi satu situasi yang diberikan.",
+      "Menyatakan satu penerangan bagi pemerhatian.",
+      "Menyatakan lebih dari satu penerangan bagi pemerhatian yang sama.",
+      "Memilih penerangan yang paling munasabah bagi satu pemerhatian menggunakan maklumat yang diperolehi.",
+      "Membuat kesimpulan awal yang munasabah berdasarkan penerangan yang dipilih dengan menggunakan maklumat yang diperolehi.",
+      "Menyokong kesimpulan awal yang dibuat dengan menggunakan maklumat atau pemerhatian lain."
+     ]
+    },
+    {
+     "kod": "1.1.5",
+     "teks": "Kemahiran proses sains: Meramal",
+     "sp": [
+      {
+       "kod": "1.1.5",
+       "teks": "Meramal.",
+       "bbm": "jadual data, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan satu jangkaan bagi pemerhatian terhadap peristiwa/fenomena.",
+      "Membuat satu jangkaan tentang satu peristiwa/fenomena berdasarkan pemerhatian, pengalaman lalu, data atau pola.",
+      "Membuat lebih daripada satu jangkaan tentang satu peristiwa/fenomena berdasarkan pemerhatian, pengalaman lalu, data atau pola.",
+      "Menjelaskan jangkaan tentang satu peristiwa/fenomena berdasarkan pemerhatian, pengalaman lalu, data atau pola.",
+      "Menyokong jangkaan yang telah dibuat dengan menggunakan maklumat tambahan.",
+      "Membuat jangkaan melalui intrapolasi atau ekstrapolasi berdasarkan pemerhatian, pengalaman lalu, data atau pola."
+     ]
+    },
+    {
+     "kod": "1.1.6",
+     "teks": "Kemahiran proses sains: Berkomunikasi",
+     "sp": [
+      {
+       "kod": "1.1.6",
+       "teks": "Berkomunikasi.",
+       "bbm": "lembaran kerja, carta"
+      }
+     ],
+     "tp": [
+      "Menyatakan maklumat yang diperoleh.",
+      "Merekod maklumat atau idea dalam sebarang bentuk.",
+      "Merekod maklumat atau idea dalam bentuk yang sesuai.",
+      "Merekod maklumat atau idea dalam bentuk yang sesuai dan mempersembahkan maklumat atau idea tersebut secara sistematik.",
+      "Merekodkan maklumat atau idea dalam lebih dari satu bentuk yang sesuai dan mempersembahkan maklumat atau idea tersebut secara sistematik.",
+      "Menghasilkan persembahan yang kreatif dan inovatif berdasarkan maklumat atau idea yang direkodkan secara sistematik serta boleh memberi maklum balas."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Kemahiran manipulatif",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menggunakan dan mengendalikan peralatan dan bahan sains dengan betul.",
+       "bbm": "radas dan bahan sains"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengendalikan spesimen dengan betul dan cermat.",
+       "bbm": "spesimen, sarung tangan"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Melakar spesimen, peralatan dan bahan sains dengan betul.",
+       "bbm": "kertas lukisan, pensel"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Membersihkan peralatan sains dengan cara yang betul.",
+       "bbm": "berus, sabun, kain lap"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Menyimpan peralatan dan bahan sains dengan betul dan selamat.",
+       "bbm": "kotak simpanan radas"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti peralatan, bahan sains dan spesimen yang diperlukan bagi suatu aktiviti.",
+      "Memerihalkan penggunaan peralatan, bahan sains dan spesimen yang diperlukan bagi suatu aktiviti.",
+      "Mengguna dan mengendalikan peralatan, bahan sains dan spesimen yang diperlukan bagi suatu aktiviti dengan kaedah yang betul.",
+      "Mengguna, mengendali, melakar, membersih dan menyimpan peralatan, bahan sains dan spesimen yang digunakan dalam suatu aktiviti dengan kaedah yang betul dan cermat",
+      "Mengguna, mengendali, melakar, membersih dan menyimpan peralatan, bahan sains dan spesimen yang digunakan dalam suatu aktiviti dengan kaedah yang betul, bersistematik dan berhemah.",
+      "Mengguna, mengendali, melakar, membersih dan menyimpan peralatan, bahan sains dan spesimen yang digunakan dalam suatu aktiviti dengan kaedah yang betul, bersistematik, berhemah dan menjadi contoh kepada rakan lain."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PERATURAN BILIK SAINS",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Peraturan bilik sains",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mematuhi peraturan bilik sains.",
+       "bbm": "carta peraturan bilik sains"
+      }
+     ],
+     "tp": [
+      "Menyatakan peraturan bilik sains.",
+      "Menerangkan peraturan bilik sains.",
+      "Mematuhi peraturan bilik sains.",
+      "Menaakul kepentingan peraturan bilik sains perlu dipatuhi.",
+      "Menjana idea tindakan yang perlu diambil sekiranya terdapat situasi menyalahi peraturan bilik sains.",
+      "Mengamalkan konsep pematuhan peraturan bilik sains sebagai budaya dalam kehidupan seharian."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MANUSIA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Gigi",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Memerihalkan jenis gigi dan fungsinya.",
+       "bbm": "model gigi, cermin"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Melabelkan struktur gigi.",
+       "bbm": "carta keratan rentas gigi"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Membanding dan membezakan set gigi susu dan set gigi kekal.",
+       "bbm": "model gigi susu dan kekal"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menghubung kait penjagaan kesihatan gigi dengan struktur gigi.",
+       "bbm": "berus gigi, ubat gigi"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menjelaskan pemerhatian tentang gigi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis gigi.",
+      "Memerihalkan fungsi setiap jenis gigi.",
+      "Melabelkan keratan rentas struktur gigi.",
+      "Membanding dan membezakan set gigi susu dan set gigi kekal.",
+      "Menaakul kepentingan amalan harian penjagaan kesihatan gigi.",
+      "Berkomunikasi secara kreatif dan inovatif tentang penggunaan teknologi dalam rawatan gigi."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kelas makanan",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Memberi contoh makanan bagi setiap kelas makanan.",
+       "bbm": "kad gambar makanan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mengitlak kepentingan makanan mengikut kelasnya kepada tubuh manusia.",
+       "bbm": "carta kelas makanan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menjelas dengan contoh makanan seimbang berdasarkan piramid makanan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menaakul kesan pengambilan makanan yang tidak seimbang.",
+       "bbm": "gambar kesan pemakanan"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Menjelaskan pemerhatian tentang kelas makanan menerusi lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh makanan.",
+      "Menyenaraikan contoh makanan bagi setiap kelas makanan.",
+      "Menjelas dengan contoh kepentingan setiap kelas makanan.",
+      "Menaakul kesan pengambilan makanan yang tidak berdasarkan piramid makanan.",
+      "Merancang satu hidangan makanan berdasarkan piramid makanan dan membuat penaakulan tentang cadangan tersebut.",
+      "Berkomunikasi secara kreatif dan inovatif jenis makanan yang perlu dielakkan oleh seseorang yang mempunyai masalah kesihatan serta mempersembahkannya."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Pencernaan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Memerihalkan proses pencernaan.",
+       "bbm": "carta sistem pencernaan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Membuat urutan aliran makanan semasa pencernaan.",
+       "bbm": "model sistem pencernaan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Merumus tentang makanan tercerna yang tidak diperlukan oleh badan.",
+       "bbm": "carta sistem pencernaan"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menjelaskan pemerhatian tentang pencernaan menerusi lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan makanan dihancurkan oleh gigi, lidah dan air liur.",
+      "Melabelkan bahagian yang terlibat dalam pencernaan.",
+      "Membuat urutan aliran makanan semasa pencernaan.",
+      "Mengitlak tentang apa yang berlaku kepada makanan tercerna.",
+      "Membuat kesimpulan maksud pencernaan berdasarkan urutan semasa pencernaan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang perbuatan yang boleh mengganggu pencernaan makanan dan kesannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "HAIWAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Tabiat pemakanan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengelas haiwan mengikut tabiat pemakanan.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menjelaskan dengan contoh tabiat pemakanan haiwan herbivor, karnivor dan omnivor.",
+       "bbm": "gambar herbivor, karnivor, omnivor"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Membuat inferens tentang kumpulan haiwan berdasarkan tabiat pemakanan.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Membanding dan membezakan kegigian haiwan herbivor, karnivor, dan omnivor.",
+       "bbm": "gambar tengkorak dan gigi haiwan"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Menjelaskan pemerhatian tentang tabiat pemakanan haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan tabiat pemakanan haiwan.",
+      "Mengelas haiwan berdasarkan tabiat pemakanan.",
+      "Mengitlak tentang tabiat pemakanan haiwan herbivor, karnivor dan omnivor.",
+      "Menaakul kegigian haiwan herbivor, karnivor dan omnivor berdasarkan tabiat pemakanan.",
+      "Menjelaskan melalui contoh haiwan yang berubah tabiat pemakanan semula jadinya.",
+      "Berkomunikasi untuk menunjukkan haiwan yang berubah tabiat pemakanan semula jadinya dan memberi justifikasi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "TUMBUHAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Pembiakan tumbuhan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Memberi contoh tumbuhan bagi setiap cara pembiakan.",
+       "bbm": "spesimen tumbuhan, keratan batang"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menaakul kepentingan pembiakan tumbuhan kepada hidupan.",
+       "bbm": "gambar tumbuhan dan haiwan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Mengitlak satu tumbuhan boleh membiak melalui pelbagai cara dengan menjalankan projek.",
+       "bbm": "keratan batang, pasu, tanah"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menjelaskan pemerhatian tentang pembiakan tumbuhan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara tumbuhan membiak.",
+      "Memberi contoh tumbuhan dan cara pembiakan",
+      "Menjana idea tentang kepentingan pembiakan tumbuhan kepada hidupan.",
+      "Mengitlak terdapat tumbuhan yang boleh membiak lebih dari satu cara.",
+      "Berkomunikasi secara kreatif dan inovatif tentang projek pembiakan tumbuhan yang dijalankan.",
+      "Menjelaskan melalui contoh penggunaan teknologi dalam pembiakan tumbuhan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "PENGUKURAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Pengukuran luas dan isi padu",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan unit yang digunakan untuk mengukur luas dan isi padu.",
+       "bbm": "kertas petak, pembaris"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Mengukur luas permukaan sekata menggunakan petak yang berukuran 1cm x 1cm.",
+       "bbm": "kertas petak 1cm x 1cm"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menyelesaikan masalah untuk menganggar luas permukaan yang tidak sekata.",
+       "bbm": "kertas petak, daun"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Mengukur isi padu kotak lohong dengan menggunakan kubus yang berukuran 1cm x 1cm x 1cm.",
+       "bbm": "kubus 1cm, kotak lohong"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Mengukur isi padu cecair menggunakan alat dan teknik yang betul.",
+       "bbm": "silinder penyukat, bikar"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Menyelesaikan masalah untuk menentukan isi padu pepejal tidak sekata melalui kaedah sesaran air.",
+       "bbm": "silinder penyukat, batu"
+      },
+      {
+       "kod": "6.1.7",
+       "teks": "Menjelaskan pemerhatian tentang pengukuran luas dan isi padu melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan unit yang digunakan untuk mengukur luas dan isi padu.",
+      "Memerihalkan kaedah mengukur luas dan isi padu.",
+      "Mengukur luas dan isi padu.",
+      "Menyelesaikan masalah untuk menganggar luas permukaan tidak sekata.",
+      "Menyelesaikan masalah untuk menentukan isi padu pepejal tidak sekata.",
+      "Menaakul kepentingan pengukuran dalam kehidupan harian."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "KETUMPATAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Objek atau bahan yang lebih tumpat atau kurang tumpat daripada air",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Membuat inferens tentang objek atau bahan yang timbul dan objek atau bahan yang tenggelam dengan menjalankan aktiviti.",
+       "bbm": "besen air, objek pelbagai"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menghubung kait objek atau bahan yang timbul dan objek atau bahan yang tenggelam dengan ketumpatan.",
+       "bbm": "besen air, objek pelbagai"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menyelesaikan masalah bagi mengenal pasti kaedah untuk menjadikan air lebih tumpat.",
+       "bbm": "air, garam, telur"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menjelaskan pemerhatian tentang objek atau bahan yang lebih tumpat dan kurang tumpat daripada air melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan objek atau bahan yang timbul dan objek atau bahan yang tenggelam.",
+      "Membuat inferens tentang objek atau bahan yang timbul dan objek atau bahan yang tenggelam.",
+      "Mengitlak tentang objek atau bahan yang lebih tumpat daripada air dan objek atau bahan yang kurang tumpat daripada air.",
+      "Membuat kesimpulan cara yang membolehkan air menjadi lebih tumpat.",
+      "Mengaplikasikan pengetahuan tentang ketumpatan dengan menjalankan projek atau aktiviti.",
+      "Berkomunikasi secara kreatif dan inovatif aplikasi ketumpatan dalam kehidupan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "ASID DAN ALKALI",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Asid dan alkali",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menguji bahan yang berasid, beralkali dan neutral dari segi perubahan warna kertas litmus dengan menjalankan penyiasatan.",
+       "bbm": "kertas litmus, cuka, sabun"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mengitlak bahan yang berasid, beralkali dan neutral dari aspek rasa dan sentuhan dengan menguji beberapa contoh bahan.",
+       "bbm": "limau, gula, sabun"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Meneroka bahan lain yang boleh menguji bahan berasid, beralkali dan neutral.",
+       "bbm": "kunyit, kubis ungu"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Menjelaskan pemerhatian tentang asid dan alkali melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan kertas litmus digunakan untuk menguji bahan berasid, beralkali atau neutral.",
+      "Memberi contoh bahan berasid, beralkali dan neutral berdasarkan perubahan warna kertas litmus.",
+      "Menerangkan sifat bahan berasid, beralkali dan neutral dari segi perubahan warna kertas litmus, rasa dan sentuhan.",
+      "Mengitlak bahawa rasa dan sentuhan bukan petunjuk saintifik kepada sifat bahan berasid, beralkali dan neutral.",
+      "Menjelaskan melalui contoh kegunaan bahan berasid, beralkali dan neutral dalam kehidupan.",
+      "Berkomunikasi secara kreatif dan inovatif kaedah lain untuk mengenal pasti bahan yang berasid, beralkali dan neutral."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "SISTEM SURIA",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Sistem Suria",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menyenaraikan ahli dalam Sistem Suria melalui pemerhatian menerusi pelbagai media.",
+       "bbm": "model Sistem Suria"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Mengitlak suhu planet berdasarkan urutan dalam Sistem Suria.",
+       "bbm": "carta suhu planet"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Memerihalkan planet beredar mengelilingi Matahari mengikut orbit.",
+       "bbm": "model orbit planet"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menghubung kait kedudukan planet dari Matahari dengan masa planet beredar mengelilingi Matahari.",
+       "bbm": "carta tempoh peredaran planet"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Menjelaskan pemerhatian tentang sistem suria melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan pusat Sistem Suria.",
+      "Menamakan ahli dalam Sistem Suria.",
+      "Membuat urutan planet dalam Sistem Suria.",
+      "Mengitlak bahawa planet beredar mengelilingi Matahari mengikut orbit masing-masing.",
+      "Merumuskan hubungan antara kedudukan planet dari Matahari dengan masa planet beredar mengelilingi Matahari.",
+      "Membina model Sistem Suria secara kreatif dan inovatif dan mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "MESIN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Takal",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menyatakan maksud dan kegunaan takal.",
+       "bbm": "gambar takal"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Memerihalkan cara takal tetap berfungsi dengan menggunakan model.",
+       "bbm": "model takal tetap, tali"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Memberi contoh aplikasi takal dalam kehidupan.",
+       "bbm": "gambar aplikasi takal"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Mereka cipta model takal yang berfungsi.",
+       "bbm": "gelendong, tali, kayu"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Menjelaskan pemerhatian tentang takal melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan takal ialah satu contoh mesin.",
+      "Memberi contoh penggunaan takal dalam kehidupan.",
+      "Memerihalkan bagaimana takal tetap berfungsi.",
+      "Membina model takal dan menerangkan bagaimana takal berfungsi.",
+      "Menaakul kepentingan takal dalam kehidupan harian.",
+      "Berkomunikasi secara kreatif dan inovatif tentang jenis takal dan mempersembahkannya."
+     ]
+    }
+   ]
+  }
+ ]
+}

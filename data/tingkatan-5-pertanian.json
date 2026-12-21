@@ -1,0 +1,315 @@
+{
+ "subjek": "PERTANIAN",
+ "sumber": "Tingkatan 5 - Pertanian - SMK.pdf",
+ "rujukan": "Buku teks Pertanian Tingkatan 5",
+ "nilai": "Bertanggungjawab",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "bidang": [
+  {
+   "kod": "3.0",
+   "tajuk": "SAINS TUMBUHAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Fisiologi tumbuhan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pasti jenis tumbuhan monokotiledon dan dikotiledon.",
+       "bbm": "spesimen tumbuhan, carta"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menganalisis struktur luaran tumbuhan dan fungsinya iaitu akar, batang, daun dan bunga.",
+       "bbm": "spesimen tumbuhan, carta"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menganalisis struktur dalaman tumbuhan dan fungsinya iaitu epidermis, stomata, tisu xilem, tisu floem dan kambium.",
+       "bbm": "spesimen tumbuhan, carta"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Membandingkan struktur luaran tumbuhan monokotiledon dan dikotiledon.",
+       "bbm": "spesimen tumbuhan, carta"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Melakar dan merekabentuk struktur dalaman dan luaran tumbuhan.",
+       "bbm": "spesimen tumbuhan, carta"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Mencipta model struktur dalaman dan luaran tumbuhan.",
+       "bbm": "spesimen tumbuhan, carta"
+      }
+     ],
+     "tp": [
+      "Menyatakan struktur luaran dan dalaman tumbuhan serta fungsinya.",
+      "Menerangkan struktur luaran dan dalaman tumbuhan dikotiledon atau monokotiledon.",
+      "Menyediakan sampel dan melakar struktur luaran dan dalaman tumbuhan.",
+      "Menganalisis fungsi struktur luaran dan dalaman tumbuhan monokotiledon dan dikotiledon.",
+      "Menilai rekabentuk struktur dalaman dan luaran tumbuhan.",
+      "Menghasilkan satu model struktur dalaman dan luaran tumbuhan dengan kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Proses utama fisiologi tumbuhan",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menerangkan proses utama dalam fisiologi tumbuhan iaitu fotosintesis, respirasi, penyerapan, translokasi dan transpirasi.",
+       "bbm": "carta proses tumbuhan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menghuraikan perkaitan antara proses fotosintesis dengan respirasi, penyerapan, translokasi dan transpirasi.",
+       "bbm": "carta proses tumbuhan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mengkaji faktor yang mempengaruhi kadar fotosintesis dari aspek suhu, karbon dioksida, klorofil, cahaya dan air.",
+       "bbm": "carta proses tumbuhan"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menghubungkaitkan kesan perubahan suhu, karbon dioksida, klorofil, cahaya dan air terhadap pertumbuhan tumbuhan.",
+       "bbm": "carta proses tumbuhan"
+      }
+     ],
+     "tp": [
+      "Menyatakan proses utama fisiologi tumbuhan.",
+      "Menerangkan proses utama fisiologi tumbuhan serta faktor yang mempengaruhi kadar fotosintesis.",
+      "Melaksanakan kajian terhadap faktor yang mempengaruhi kadar fotosintesis.",
+      "Menganalisis hubungkait fotosintesis dengan respirasi, penyerapan, translokasi dan transpirasi.",
+      "Menilai dan membuat kesimpulan terhadap hasil kajian faktor yang mempengaruhi kadar fotosintesis.",
+      "Menunjukkan bukti hubungkait proses dalam fisiologi tumbuhan dan kepentingan faktor yang mempengaruhi kadar fotosistesis dalam laporan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PENGELUARAN TANAMAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Projek penanaman",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menerangkan jenis tanaman makanan iaitu bijirin, sayuran, umbisi, kekacang dan tanaman komoditi.",
+       "bbm": "lembaran kerja, carta"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menggunakan mekanisasi pertanian bagi pembersihan kawasan, penyediaan tanah dan penanaman tanaman.",
+       "bbm": "sampel tanah, kit pH"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menjelaskan spesifikasi penanaman dari aspek jarak antara tanaman, jarak antara barisan dan kepadatan tanaman.",
+       "bbm": "lembaran kerja, carta"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menerangkan kepentingan nutrien terhadap peningkatan kualiti hasil dan daya tahan tanaman terhadap penyakit.",
+       "bbm": "spesimen perosak, gambar"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Membezakan kaedah penanaman menggunakan tanah dan tanpa tanah.",
+       "bbm": "sampel tanah, kit pH"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Menunjuk cara kaedah pembajaan bagi penanaman di tanah iaitu tabur, alur, poket dan semburan.",
+       "bbm": "sampel tanah, kit pH"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Menunjuk cara kaedah pembajaan bagi penanaman tanpa tanah iaitu Nutrient Film Technique (hidroponik), titisan (fertigasi), dan semburan kabus (aeroponik).",
+       "bbm": "sampel tanah, kit pH"
+      },
+      {
+       "kod": "4.1.8",
+       "teks": "Melakar dan mereka bentuk kaedah penanaman secara hidroponik, fertigasi, dan aeroponik.",
+       "bbm": "spesimen tumbuhan, carta"
+      },
+      {
+       "kod": "4.1.9",
+       "teks": "Menjalankan satu projek penanaman secara hidroponik, fertigasi dan aeroponik.",
+       "bbm": "set sistem hidroponik"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis tanaman makanan dan spesifikasi penanaman.",
+      "Menerangkan kaedah penanaman tanaman menggunakan tanah dan tanpa tanah. Menerangkan kepentingan nutrien kepada tanaman.",
+      "Menunjuk cara penggunaan mekanisasi pertanian mengikut langkah-langkah yang betul.",
+      "Menganalisis kaedah pembajaan tanaman tanpa tanah antara tabur, alur, poket dan sembur. Membandingkan kaedah pembajaan tanaman tanpa tanah antara hidroponik, fertigasi dan aeroponik.",
+      "Menilai beberapa rekabentuk penanaman secara hidroponik, fertigasi dan aeroponik.",
+      "Mencipta dan melaksanakan satu reka bentuk sistem penanaman hidroponik, fertigasi dan aeroponik secara kreatif dan inovatif."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Pengawalan perosak tanaman",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menerangkan perundangan alam sekitar berkaitan pengawalan perosak tanaman iaitu Akta Racun Makhluk Perosak (1974), Akta Kuarantin Tumbuhan (1976), Akta Kualiti Alam Sekitar 1974: (1985).",
+       "bbm": "spesimen perosak, gambar"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menerangkan garis panduan alam sekitar berkaitan pengawalan perosak tanaman berpandukan Amalan Pertanian Baik Malaysia (MyGAP), Skim Amalan Ladang Baik Malaysia (SALM) dan Sijil Organik Malaysia (SOM).",
+       "bbm": "spesimen perosak, gambar"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Meneroka kaedah pengawalan perosak tanaman seperti kaedah kultura, fizikal, biologi, kimia, organik dan perundangan dari mana-mana laman sesawang.",
+       "bbm": "spesimen perosak, gambar"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Mengkaji kesan pengawalan perosak tanaman menggunakan kaedah seperti kultura, fizikal, biologi, kimia dan organik.",
+       "bbm": "spesimen perosak, gambar"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Menghuraikan kesan aktiviti pengawalan perosak tanaman terhadap alam sekitar.",
+       "bbm": "spesimen perosak, gambar"
+      }
+     ],
+     "tp": [
+      "Menentukan undang-undang alam sekitar yang digunakan untuk kawalan pengawalan perosak tanaman.",
+      "Menerangkan kawalan aktiviti pengawalan perosak melalui MyGAP, SALM dan SOM.",
+      "Melakukan amali pengawalan perosak tanaman secara kultura, fizikal, biologi, kimia dan organik.",
+      "Menganalisis keberkesanan satu kaedah pengawalan perosak tanaman dengan mana-mana kaedah yang lain.",
+      "Menilai kaedah pengawalan perosak tanaman yang paling selamat dan lestari alam sekitar.",
+      "Menghasilkan satu kaedah pengawalan perosak tanaman yang bercirikan lestari alam sekitar."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Penuaian dan penyimpanan hasil tanaman",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menerangkan aktiviti penuaian hasil iaitu sebelum, semasa dan pasca tuai.",
+       "bbm": "alatan penuaian, gambar"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menjelaskan kaedah penyimpanan hasil tuaian mengikut jenis hasil iaitu bijirin, sayur, buah dan umbisi.",
+       "bbm": "alatan penuaian, gambar"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Melakukan aktiviti penuaian dan penyimpanan hasil tuaian tanaman.",
+       "bbm": "alatan penuaian, gambar"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Mengkaji aspek kelembapan, suhu, pengudaraan dan tempoh masa penyimpanan terhadap kualiti hasil tanaman.",
+       "bbm": "alatan penuaian, gambar"
+      }
+     ],
+     "tp": [
+      "Menyatakan aktiviti penuaian dan penyimpanan hasil.",
+      "Menerangkan cara penuaian dan kaedah penyimpanan hasil tanaman.",
+      "Mengaplikasikan amalan pertanian baik dalam melaksanakan aktiviti penuaian dan penyimpanan hasil tanaman.",
+      "Menganalisis kualiti hasil tanaman di tempat penyimpanan.",
+      "Menilai kaedah penyimpanan hasil tanaman.",
+      "Menghasilkan cadangan kaedah penuaian dan penyimpanan yang kreatif dan inovatif bagi mengekalkan kualiti hasil tanaman."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Pemasaran hasil tanaman",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menerangkan strategi pemasaran hasil pertanian iaitu produk, harga, tempat dan promosi.",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Menilai kehendak pasaran iaitu produk, harga, rupa luaran, sasaran pengguna dan keselamatan makanan.",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Melakukan aktiviti pemasaran hasil pertanian.",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Mengkaji data harga semasa beberapa hasil tanaman di pasaran.",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Menganalisis kadar harga semasa tanaman dengan harga musim perayaan, bandar dan luar bandar.",
+       "bbm": "borang rekod kewangan"
+      }
+     ],
+     "tp": [
+      "Menerangkan empat strategi pemasaran hasil pertanian.",
+      "Menjelaskan semua elemen dalam menentukan kehendak pasaran.",
+      "Memasarkan hasil tanaman dan merekod hasil jualan.",
+      "Menganalisis perbezaan harga semasa tanaman dengan harga pada musim perayaan, bandar dan luar bandar.",
+      "Menilai kadar kenaikan atau penurunan harga beberapa hasil tanaman.",
+      "Menghasilkan satu strategi pemasaran produk pertanian dengan menunjukkan hasil yang kreatif dan inovasi."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Tafsir untung atau rugi projek tanaman",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Memerihalkan modal permulaan dan modal akhir projek penanaman dan pengeluaran tanaman secara hidroponik, fertigasi dan aeroponik.",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Mengumpul dokumen dan menghitung kos projek penanaman dan pengeluaran tanaman secara hidroponik, fertigasi dan aeroponik.",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Mengumpul dokumen dan menghitung hasil pendapatan projek penanaman dan pengeluaran tanaman secara hidroponik, fertigasi dan aeroponik.",
+       "bbm": "set sistem hidroponik"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Menghasilkan penyata untung rugi bagi projek penanaman dan pengeluaran tanaman secara hidroponik, fertigasi dan aeroponik.",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Menghitung Pulangan Modal (PM) dan Titik Pulangan Modal (TPM).",
+       "bbm": "borang rekod kewangan"
+      },
+      {
+       "kod": "4.5.6",
+       "teks": "Membuat keputusan terhadap sesuatu bidang usaha.",
+       "bbm": "borang rekod kewangan"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep modal permulaan, modal akhir dan penyata untung rugi.",
+      "Menjelaskan butiran yang digunakan untuk menghitung modal permulaan, modal akhir dan penyata untung rugi.",
+      "Menyediakan penyata untung rugi mudah dari dokumen kos projek dan dokumen hasil pendapatan.",
+      "Menganalisis penyata untung rugi mudah bagi ketiga-tiga projek yang dijalankan.",
+      "Menilai keuntungan atau kerugian dari penyata untung rugi mudah yang dihasilkan.",
+      "Membuat keputusan yang betul untuk penambahbaikan untung atau rugi dari projek yang dijalankan."
+     ]
+    }
+   ]
+  }
+ ]
+}

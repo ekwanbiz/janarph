@@ -1,0 +1,617 @@
+{
+ "subjek": "MATEMATIK",
+ "label": "TINGKATAN",
+ "tahun": 3,
+ "sumber": "Tingkatan 3 - Matematik - SMK.pdf",
+ "rujukan": "Buku teks Matematik Tingkatan 3",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "INDEKS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Tatatanda indeks",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mewakilkan pendaraban berulang dalam bentuk indeks dan menghuraikan maksudnya.",
+       "bbm": "kad nombor indeks"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menukar suatu nombor kepada nombor dalam bentuk indeks dan sebaliknya.",
+       "bbm": "kad nombor indeks"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bentuk indeks.",
+      "Mempamerkan kefahaman tentang bentuk indeks.",
+      "Mengaplikasikan kefahaman tentang hukum indeks untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang hukum indeks dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang hukum indeks dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang hukum indeks dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Hukum indeks",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menghubung kait pendaraban nombor dalam bentuk indeks yang mempunyai asas yang sama dengan pendaraban berulang, dan seterusnya membuat generalisasi.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menghubung kait pembahagian nombor dalam bentuk indeks yang mempunyai asas yang sama dengan pendaraban berulang, dan seterusnya membuat generalisasi.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menghubung kait nombor dalam bentuk indeks yang dikuasakan dengan pendaraban berulang, dan seterusnya membuat generalisasi.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menentusahkan a⁰ = 1 dan a⁻ⁿ = 1/aⁿ ; a ≠ 0.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Menentu dan menyatakan hubungan antara indeks pecahan dengan punca kuasa dan kuasa.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Melaksanakan operasi yang melibatkan hukum indeks.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "1.2.7",
+       "teks": "Menyelesaikan masalah yang melibatkan hukum indeks.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bentuk indeks.",
+      "Mempamerkan kefahaman tentang bentuk indeks.",
+      "Mengaplikasikan kefahaman tentang hukum indeks untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang hukum indeks dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang hukum indeks dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang hukum indeks dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "BENTUK PIAWAI",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Angka bererti",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menerangkan maksud angka bererti dan seterusnya menentukan bilangan angka bererti suatu nombor.",
+       "bbm": "kad nombor perpuluhan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Membundarkan suatu nombor kepada bilangan angka bererti yang tertentu.",
+       "bbm": "kad nombor perpuluhan"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang angka bererti dan bentuk piawai.",
+      "Mempamerkan kefahaman tentang angka bererti dan bentuk piawai.",
+      "Mengaplikasikan kefahaman tentang angka bererti dan bentuk piawai untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk piawai dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk piawai dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk piawai dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Bentuk piawai",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal dan menulis nombor dalam bentuk piawai.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Melaksanakan operasi asas aritmetik yang melibatkan nombor dalam bentuk piawai.",
+       "bbm": "kalkulator saintifik"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan nombor dalam bentuk piawai.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang angka bererti dan bentuk piawai.",
+      "Mempamerkan kefahaman tentang angka bererti dan bentuk piawai.",
+      "Mengaplikasikan kefahaman tentang angka bererti dan bentuk piawai untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk piawai dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk piawai dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk piawai dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MATEMATIK PENGGUNA: SIMPANAN DAN PELABURAN, KREDIT DAN HUTANG",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Simpanan dan pelaburan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pelbagai jenis simpanan dan pelaburan.",
+       "bbm": "risalah simpanan dan pelaburan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Membuat pengiraan yang melibatkan faedah mudah dan faedah kompaun bagi simpanan, dan seterusnya menerangkan kesan perubahan tempoh, kadar faedah atau pulangan dan kekerapan pengkompaunan terhadap nilai masa hadapan simpanan.",
+       "bbm": "risalah simpanan dan pelaburan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Membuat pengiraan yang melibatkan nilai pulangan pelaburan, dan seterusnya menerangkan faktor yang mempengaruhi pulangan pelaburan serta kesannya.",
+       "bbm": "risalah simpanan dan pelaburan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Membanding dan membeza potensi risiko, pulangan dan kecairan pelbagai jenis simpanan dan pelaburan.",
+       "bbm": "risalah simpanan dan pelaburan"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Mengira purata kos sesyer bagi pelaburan saham menggunakan strategi pemurataan kos ringgit dan menjelaskan manfaat strategi ini.",
+       "bbm": "risalah simpanan dan pelaburan"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menyelesaikan masalah yang melibatkan simpanan dan pelaburan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang simpanan, pelaburan, kredit dan hutang.",
+      "Mempamerkan kefahaman tentang simpanan, pelaburan, kredit dan hutang.",
+      "Mengaplikasikan kefahaman tentang simpanan, pelaburan, kredit dan hutang untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang simpanan, pelaburan, kredit dan hutang dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang simpanan, pelaburan, kredit dan hutang dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang simpanan, pelaburan, kredit dan hutang dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Pengurusan kredit dan hutang",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menjelaskan maksud kredit dan hutang, dan seterusnya menghuraikan pengurusan yang bijaksana tentang kredit dan hutang.",
+       "bbm": "contoh penyata kad kredit"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mengkaji dan menghuraikan kelebihan dan kekurangan kad kredit dan penggunaannya secara bijaksana.",
+       "bbm": "contoh penyata kad kredit"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mengkaji dan menghuraikan kesan pembayaran minimum dan pembayaran lewat bagi penggunaan kad kredit.",
+       "bbm": "contoh penyata kad kredit"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menyelesaikan masalah yang melibatkan penggunaan kad kredit.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Mengira jumlah bayaran balik pinjaman dan bayaran ansuran, dengan pelbagai kadar faedah dan tempoh pinjaman yang berbeza.",
+       "bbm": "contoh penyata kad kredit"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Menyelesaikan masalah yang melibatkan pinjaman.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang simpanan, pelaburan, kredit dan hutang.",
+      "Mempamerkan kefahaman tentang simpanan, pelaburan, kredit dan hutang.",
+      "Mengaplikasikan kefahaman tentang simpanan, pelaburan, kredit dan hutang untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang simpanan, pelaburan, kredit dan hutang dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang simpanan, pelaburan, kredit dan hutang dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang simpanan, pelaburan, kredit dan hutang dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "LUKISAN BERSKALA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Lukisan berskala",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengkaji dan menerangkan hubungan antara ukuran sebenar objek dan lukisan pelbagai saiz objek tersebut, dan seterusnya menerangkan maksud lukisan berskala.",
+       "bbm": "kertas grid dan pembaris"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Mentafsirkan skala suatu lukisan berskala.",
+       "bbm": "kertas grid dan pembaris"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menentukan skala, ukuran objek atau ukuran lukisan berskala.",
+       "bbm": "kertas grid dan pembaris"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Melukis lukisan berskala bagi suatu objek dan sebaliknya.",
+       "bbm": "kertas grid dan pembaris"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Menyelesaikan masalah yang melibatkan lukisan berskala.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang lukisan berskala.",
+      "Mempamerkan kefahaman tentang lukisan berskala.",
+      "Mengaplikasikan kefahaman tentang lukisan berskala untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lukisan berskala dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lukisan berskala dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lukisan berskala dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "NISBAH TRIGONOMETRI",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Sinus, kosinus dan tangen bagi sudut tirus dalam segi tiga bersudut tegak",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mengenal pasti sisi bertentangan dan sisi bersebelahan berdasarkan suatu sudut tirus dalam segi tiga bersudut tegak.",
+       "bbm": "segi tiga bersudut tegak"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membuat dan menentusahkan konjektur tentang hubungan antara sudut tirus dan nisbah sisi segi tiga bersudut tegak, dan seterusnya mentakrifkan sinus, kosinus dan tangen.",
+       "bbm": "segi tiga bersudut tegak"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Membuat dan menentusahkan konjektur tentang kesan perubahan saiz sudut terhadap nilai sinus, kosinus dan tangen.",
+       "bbm": "segi tiga bersudut tegak"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menentukan nilai sinus, kosinus dan tangen suatu sudut tirus.",
+       "bbm": "segi tiga bersudut tegak"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menentukan nilai sinus, kosinus dan tangen sudut 30°, 45° dan 60° tanpa menggunakan kalkulator.",
+       "bbm": "segi tiga bersudut tegak"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Melakukan pengiraan yang melibatkan sinus, kosinus dan tangen.",
+       "bbm": "segi tiga bersudut tegak"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Menyelesaikan masalah yang melibatkan sinus, kosinus dan tangen.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang sisi dalam segi tiga bersudut tegak berdasarkan suatu sudut tirus.",
+      "Mempamerkan kefahaman tentang sinus, kosinus dan tangen.",
+      "Mengaplikasikan kefahaman tentang sinus, kosinus dan tangen untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sinus, kosinus dan tangen dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sinus, kosinus dan tangen dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sinus, kosinus dan tangen dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "SUDUT DAN TANGEN BAGI BULATAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sudut pada lilitan dan sudut pusat yang dicangkum oleh suatu lengkok",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Membuat dan menentusahkan konjektur tentang hubungan antara (i) sudut-sudut pada lilitan, (ii) sudut pada lilitan dan sudut pusat yang dicangkum oleh lengkok tertentu, dan seterusnya menggunakan hubungan tersebut untuk menentukan nilai sudut dalam bulatan.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menyelesaikan masalah yang melibatkan sudut dalam bulatan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mempamerkan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mengaplikasikan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Sisi empat kitaran",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Mengenal dan memerihalkan sisi empat kitaran.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Membuat dan menentusahkan konjektur tentang hubungan antara sudut-sudut pada sisi empat kitaran, dan seterusnya menggunakan hubungan tersebut untuk menentukan nilai sudut pada sisi empat kitaran.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan sisi empat kitaran.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mempamerkan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mengaplikasikan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Tangen kepada bulatan",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Mengenal dan memerihalkan tangen kepada bulatan.",
+       "bbm": "jangka lukis dan pembaris"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Membuat dan menentusahkan konjektur tentang (i) sudut di antara tangen dengan jejari bulatan pada titik ketangenan, (ii) sifat-sifat berkaitan dengan dua tangen kepada suatu bulatan, (iii) hubungan sudut di antara tangen dan perentas dengan sudut dalam tembereng selang-seli yang dicangkum oleh perentas itu, dan seterusnya melakukan pengiraan yang berkaitan.",
+       "bbm": "jangka lukis dan pembaris"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menyelesaikan masalah yang melibatkan tangen kepada bulatan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mempamerkan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mengaplikasikan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Sudut dan tangen bagi bulatan",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menyelesaikan masalah yang melibatkan sudut dan tangen bagi bulatan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mempamerkan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan.",
+      "Mengaplikasikan kefahaman tentang sudut dalam bulatan, sisi empat kitaran dan tangen kepada bulatan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sudut dan tangen bagi bulatan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "PELAN DAN DONGAKAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Unjuran ortogon",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Melukis unjuran ortogon.",
+       "bbm": "model kuboid"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Membanding dan membeza antara objek dan unjuran ortogon yang sepadan.",
+       "bbm": "model kuboid"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang unjuran ortogon.",
+      "Mempamerkan kefahaman tentang unjuran ortogon.",
+      "Mengaplikasikan kefahaman tentang pelan dan dongakan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pelan dan dongakan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pelan dan dongakan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pelan dan dongakan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Pelan dan dongakan",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Melukis pelan dan dongakan suatu objek mengikut skala.",
+       "bbm": "blok binaan dan kertas grid"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Mensintesis pelan dan dongakan suatu objek dan melakar objek tersebut.",
+       "bbm": "blok binaan dan kertas grid"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan pelan dan dongakan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang unjuran ortogon.",
+      "Mempamerkan kefahaman tentang unjuran ortogon.",
+      "Mengaplikasikan kefahaman tentang pelan dan dongakan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pelan dan dongakan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pelan dan dongakan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pelan dan dongakan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "LOKUS DALAM DUA DIMENSI",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Lokus",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Mengenal lokus dalam situasi kehidupan sebenar, dan seterusnya menerangkan maksud lokus.",
+       "bbm": "video situasi lokus"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang lokus.",
+      "Mempamerkan kefahaman tentang lokus.",
+      "Mengaplikasikan kefahaman tentang lokus dalam dua dimensi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lokus dalam dua dimensi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lokus dalam dua dimensi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lokus dalam dua dimensi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Lokus dalam dua dimensi",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Memerihal lokus bagi titik yang (i) berjarak tetap dari satu titik tetap, (ii) berjarak sama dari dua titik tetap, (iii) berjarak tetap dari satu garis lurus, (iv) berjarak sama dari dua garis lurus yang selari, dan (v) berjarak sama dari dua garis lurus yang bersilang, dan seterusnya membina lokus tersebut.",
+       "bbm": "jangka lukis dan pembaris"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Menentukan lokus yang memenuhi dua atau lebih syarat.",
+       "bbm": "jangka lukis dan pembaris"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan lokus.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang lokus.",
+      "Mempamerkan kefahaman tentang lokus.",
+      "Mengaplikasikan kefahaman tentang lokus dalam dua dimensi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lokus dalam dua dimensi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lokus dalam dua dimensi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang lokus dalam dua dimensi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "GARIS LURUS",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Garis lurus",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Membuat perkaitan antara persamaan, y = mx + c, dengan kecerunan dan pintasan-y, dan seterusnya membuat generalisasi tentang persamaan garis lurus.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menyiasat dan mentafsir persamaan garis lurus dalam bentuk lain seperti ax + by = c dan x/a + y/b = 1, serta menukarkan kepada bentuk y = mx + c dan sebaliknya.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menyiasat dan membuat inferens tentang hubungan antara titik pada garis lurus dengan persamaan garis lurus tersebut.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menyiasat dan membuat inferens tentang kecerunan garis selari.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Menentukan persamaan suatu garis lurus.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "9.1.6",
+       "teks": "Menentukan titik persilangan bagi dua garis lurus.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "9.1.7",
+       "teks": "Menyelesaikan masalah yang melibatkan garis lurus.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang kecerunan dan pintasan-y dalam persamaan garis lurus.",
+      "Mempamerkan kefahaman tentang garis lurus.",
+      "Mengaplikasikan kefahaman tentang garis lurus untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang garis lurus dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang garis lurus dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang garis lurus dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1381 @@
+{
+ "subjek": "BIOLOGI",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Biologi - SMK.pdf",
+ "rujukan": "Buku teks Biologi Tingkatan 5",
+ "nilai": "Menghargai kehidupan",
+ "bidang": [
+  {
+   "kod": "16.0",
+   "tajuk": "ORGANISASI TISU TUMBUHAN DAN PERTUMBUHAN",
+   "sk": [
+    {
+     "kod": "16.1",
+     "teks": "Organisasi Tisu Tumbuhan",
+     "sp": [
+      {
+       "kod": "16.1.1",
+       "teks": "Berkomunikasi tentang jenis tisu tumbuhan dan fungsi utamanya.",
+       "bbm": "persembahan multimedia organisasi tisu tumbuhan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai organisasi tisu tumbuhan dan pertumbuhan.",
+      "Memahami organisasi tisu tumbuhan dan pertumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "16.2",
+     "teks": "Tisu Meristem dan Pertumbuhan",
+     "sp": [
+      {
+       "kod": "16.2.1",
+       "teks": "Mengenal pasti jenis dan bahagia dan tisu yang terlibat dalam pertumbuhan.",
+       "bbm": "kad maklumat tisu meristem"
+      },
+      {
+       "kod": "16.2.2",
+       "teks": "Menghuraikan kedudukan zon pembahagian sel, zon pemanjangan sel dan zon pembezaan sel dalam pucuk dan akar.",
+       "bbm": "carta tisu meristem"
+      },
+      {
+       "kod": "16.2.3",
+       "teks": "Mengenal pasti zon pembahagian sel, zon pemanjangan sel dan zon pembezaan sel dalam radikel anak benih.",
+       "bbm": "kad maklumat tisu meristem"
+      },
+      {
+       "kod": "16.2.4",
+       "teks": "Memerihalkan jenis pertumbuhan: (i) primer. (ii) sekunder.",
+       "bbm": "carta tisu meristem"
+      },
+      {
+       "kod": "16.2.5",
+       "teks": "Mewajarkan kepentingan pertumbuhan primer dan pertumbuhan sekunder.",
+       "bbm": "kad isu perbincangan tisu meristem"
+      },
+      {
+       "kod": "16.2.6",
+       "teks": "Membanding dan membezakan antara pertumbuhan primer dengan pertumbuhan sekunder dalam tumbuhan eudikot.",
+       "bbm": "jadual perbandingan tisu meristem"
+      },
+      {
+       "kod": "16.2.7",
+       "teks": "Menilai kepentingan tumbuhan yang mengalami pertumbuhan sekunder dari segi ekonomi.",
+       "bbm": "kad isu perbincangan tisu meristem"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai organisasi tisu tumbuhan dan pertumbuhan.",
+      "Memahami organisasi tisu tumbuhan dan pertumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "16.3",
+     "teks": "Lengkung Pertumbuhan",
+     "sp": [
+      {
+       "kod": "16.3.1",
+       "teks": "Memerihalkan jenis tumbuhan berdasarkan kitar hidup.",
+       "bbm": "carta lengkung pertumbuhan"
+      },
+      {
+       "kod": "16.3.2",
+       "teks": "Mencerakinkan lengkung pertumbuhan: (i) tumbuhan semusim. (ii) tumbuhan dwimusim. (iii) tumbuhan saka.",
+       "bbm": "carta lengkung pertumbuhan"
+      },
+      {
+       "kod": "16.3.3",
+       "teks": "Mengeksperimen untuk mengkaji lengkung pertumbuhan dalam tumbuhan.",
+       "bbm": "radas eksperimen lengkung pertumbuhan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai organisasi tisu tumbuhan dan pertumbuhan.",
+      "Memahami organisasi tisu tumbuhan dan pertumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan organisasi tisu tumbuhan dan pertumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "17.0",
+   "tajuk": "STRUKTUR DAN FUNGSI DAUN",
+   "sk": [
+    {
+     "kod": "17.1",
+     "teks": "Struktur Daun",
+     "sp": [
+      {
+       "kod": "17.1.1",
+       "teks": "Memerihalkan struktur luar daun: (i) lamina. (ii) petiol.",
+       "bbm": "carta struktur daun"
+      },
+      {
+       "kod": "17.1.2",
+       "teks": "Mengenal pasti struktur dalaman lamina daun: (i) epidermis atas. (ii) mesofil palisad. (iii) mesofil berspan. (iv) epidermis bawah. (v) berkas vaskular.",
+       "bbm": "kad maklumat struktur daun"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai struktur dan fungsi daun.",
+      "Memahami struktur dan fungsi daun serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai struktur dan fungsi daun untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "17.2",
+     "teks": "Organ Utama Pertukaran Gas",
+     "sp": [
+      {
+       "kod": "17.2.1",
+       "teks": "Mewajarkan keperluan pertukaran gas dalam tumbuhan.",
+       "bbm": "kad isu perbincangan organ utama"
+      },
+      {
+       "kod": "17.2.2",
+       "teks": "Menjelaskan mekanisme pembukaan dan penutupan stoma berdasarkan: (i) pengambilan ion kalium. (ii) perubahan kepekatan sukrosa.",
+       "bbm": "carta organ utama pertukaran"
+      },
+      {
+       "kod": "17.2.3",
+       "teks": "Mengeksperimen untuk membandingkan taburan stoma pada epidermis atas dan epidermis bawah daun monokotiledon dan daun eudikot.",
+       "bbm": "radas eksperimen organ utama pertukaran"
+      },
+      {
+       "kod": "17.2.4",
+       "teks": "Meramalkan kesan kekurangan air dalam tumbuhan terhadap pembukaan dan penutupan stoma.",
+       "bbm": "carta organ utama pertukaran"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai struktur dan fungsi daun.",
+      "Memahami struktur dan fungsi daun serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai struktur dan fungsi daun untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "17.3",
+     "teks": "Organ Utama Transpirasi",
+     "sp": [
+      {
+       "kod": "17.3.1",
+       "teks": "Mewajarkan keperluan transpirasi dalam tumbuhan.",
+       "bbm": "kad isu perbincangan organ utama"
+      },
+      {
+       "kod": "17.3.2",
+       "teks": "Memerihalkan faktor persekitaran yang mempengaruhi kadar transpirasi: (i) keamatan cahaya. (ii) suhu. (iii) pergerakan udara. (iv) kelembapan relatif udara.",
+       "bbm": "carta organ utama transpirasi"
+      },
+      {
+       "kod": "17.3.3",
+       "teks": "Mengeksperimen untuk mengkaji kesan faktor persekitaran terhadap kadar transpirasi dengan menggunakan potometer.",
+       "bbm": "radas eksperimen organ utama transpirasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai struktur dan fungsi daun.",
+      "Memahami struktur dan fungsi daun serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai struktur dan fungsi daun untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "17.4",
+     "teks": "Organ Utama Fotosintesis",
+     "sp": [
+      {
+       "kod": "17.4.1",
+       "teks": "Mewajarkan keperluan fotosintesis dalam tumbuhan.",
+       "bbm": "kad isu perbincangan organ utama"
+      },
+      {
+       "kod": "17.4.2",
+       "teks": "Menghubung kait penyesuaian struktur dalaman daun dengan fotosintesis.",
+       "bbm": "carta organ utama fotosintesis"
+      },
+      {
+       "kod": "17.4.3",
+       "teks": "Mengenal pasti struktur kloroplas: (i) granum. (ii) tilakoid. (iii) stroma.",
+       "bbm": "kad maklumat organ utama fotosintesis"
+      },
+      {
+       "kod": "17.4.4",
+       "teks": "Menghubung kait tindak balas bersandarkan cahaya dan tindak balas tidak bersandarkan cahaya dalam fotosintesis.",
+       "bbm": "carta organ utama fotosintesis"
+      },
+      {
+       "kod": "17.4.5",
+       "teks": "Menulis persamaan kimia bagi mewakili proses fotosintesis.",
+       "bbm": "carta organ utama fotosintesis"
+      },
+      {
+       "kod": "17.4.6",
+       "teks": "Membanding dan membezakan antara tindak balas bersandarkan cahaya dengan tindak balas tidak bersandarkan cahaya dalam fotosintesis.",
+       "bbm": "jadual perbandingan organ utama fotosintesis"
+      },
+      {
+       "kod": "17.4.7",
+       "teks": "Menerangkan faktor persekitaran yang mempengaruhi kadar fotosintesis: (i) keamatan cahaya. (ii) suhu. (iii) kepekatan karbon dioksida.",
+       "bbm": "carta organ utama fotosintesis"
+      },
+      {
+       "kod": "17.4.8",
+       "teks": "Mengeksperimen untuk mengkaji kesan faktor persekitaran terhadap kadar fotosintesis.",
+       "bbm": "radas eksperimen organ utama fotosintesis"
+      },
+      {
+       "kod": "17.4.9",
+       "teks": "Menganalisis kesan perubahan keamatan cahaya dan warna cahaya terhadap kadar fotosintesis.",
+       "bbm": "carta organ utama fotosintesis"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai struktur dan fungsi daun.",
+      "Memahami struktur dan fungsi daun serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai struktur dan fungsi daun untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "17.5",
+     "teks": "Titik Pampasan",
+     "sp": [
+      {
+       "kod": "17.5.1",
+       "teks": "Memerihalkan titik pampasan.",
+       "bbm": "carta titik pampasan"
+      },
+      {
+       "kod": "17.5.2",
+       "teks": "Membanding dan membezakan antara fotosintesis dengan respirasi sel dalam tumbuhan.",
+       "bbm": "jadual perbandingan titik pampasan"
+      },
+      {
+       "kod": "17.5.3",
+       "teks": "Menganalisis keamatan cahaya dan pencapaian titik pampasan dengan menggunakan graf.",
+       "bbm": "carta titik pampasan"
+      },
+      {
+       "kod": "17.5.4",
+       "teks": "Meramalkan kesan kadar fotosintesis dan kadar respirasi sel yang kekal pada titik pampasan terhadap pertumbuhan dalam tumbuhan.",
+       "bbm": "carta titik pampasan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai struktur dan fungsi daun.",
+      "Memahami struktur dan fungsi daun serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai struktur dan fungsi daun untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan struktur dan fungsi daun dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "18.0",
+   "tajuk": "NUTRISI DALAM TUMBUHAN",
+   "sk": [
+    {
+     "kod": "18.1",
+     "teks": "Nutrien Tak Organik Utama",
+     "sp": [
+      {
+       "kod": "18.1.1",
+       "teks": "Mengenal pasti makronutrien dan mikronutrien yang diperlukan oleh tumbuhan.",
+       "bbm": "kad maklumat nutrien tak organik"
+      },
+      {
+       "kod": "18.1.2",
+       "teks": "Mewajarkan kepentingan makronutrien dan mikronutrien dalam tumbuhan.",
+       "bbm": "kad isu perbincangan nutrien tak"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dalam tumbuhan.",
+      "Memahami nutrisi dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "18.2",
+     "teks": "Organ Pengambilan Air dan Garam Mineral",
+     "sp": [
+      {
+       "kod": "18.2.1",
+       "teks": "Memerihalkan struktur akar dalam pengambilan air dan garam mineral.",
+       "bbm": "carta organ pengambilan air"
+      },
+      {
+       "kod": "18.2.2",
+       "teks": "Mewajarkan penyesuaian akar untuk pengambilan air dan garam mineral.",
+       "bbm": "kad isu perbincangan organ pengambilan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dalam tumbuhan.",
+      "Memahami nutrisi dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "18.3",
+     "teks": "Kepelbagaian dalam Nutrisi Tumbuhan",
+     "sp": [
+      {
+       "kod": "18.3.1",
+       "teks": "Menerangkan penyesuaian nutrisi dalam tumbuhan.",
+       "bbm": "carta kepelbagaian dalam nutrisi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai nutrisi dalam tumbuhan.",
+      "Memahami nutrisi dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan nutrisi dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "19.0",
+   "tajuk": "PENGANGKUTAN DALAM TUMBUHAN",
+   "sk": [
+    {
+     "kod": "19.1",
+     "teks": "Tisu Vaskular",
+     "sp": [
+      {
+       "kod": "19.1.1",
+       "teks": "Mewajarkan keperluan pengangkutan dalam tumbuhan.",
+       "bbm": "kad isu perbincangan tisu vaskular"
+      },
+      {
+       "kod": "19.1.2",
+       "teks": "Menghubung kait penyesuaian struktur salur xilem dan trakeid dengan pengangkutan air dan garam mineral.",
+       "bbm": "carta tisu vaskular"
+      },
+      {
+       "kod": "19.1.3",
+       "teks": "Menghubung kait penyesuaian struktur tiub tapis dan sel rakan dengan pengangkutan bahan organik.",
+       "bbm": "carta tisu vaskular"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam tumbuhan.",
+      "Memahami pengangkutan dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pengangkutan dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "19.2",
+     "teks": "Pengangkutan Air dan Garam Mineral",
+     "sp": [
+      {
+       "kod": "19.2.1",
+       "teks": "Menghuraikan faktor yang yang terlibat dalam laluan air dan garam mineral dari tanih ke daun: (i) tekanan akar. (ii) tindakan kapilari. (iii) tarikan transpirasi.",
+       "bbm": "carta pengangkutan air"
+      },
+      {
+       "kod": "19.2.2",
+       "teks": "Menerangkan gutasi dalam tumbuhan.",
+       "bbm": "carta pengangkutan air"
+      },
+      {
+       "kod": "19.2.3",
+       "teks": "Membanding dan membezakan antara gutasi dengan transpirasi dalam tumbuhan.",
+       "bbm": "jadual perbandingan pengangkutan air"
+      },
+      {
+       "kod": "19.2.4",
+       "teks": "Meramalkan keadaan tumbuhan yang tidak menjalankan transpirasi dan gutasi.",
+       "bbm": "carta pengangkutan air"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam tumbuhan.",
+      "Memahami pengangkutan dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pengangkutan dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "19.3",
+     "teks": "Translokasi",
+     "sp": [
+      {
+       "kod": "19.3.1",
+       "teks": "Mendefinisikan translokasi.",
+       "bbm": "kad maklumat translokasi"
+      },
+      {
+       "kod": "19.3.2",
+       "teks": "Mewajarkan keperluan translokasi dalam tumbuhan.",
+       "bbm": "kad isu perbincangan translokasi"
+      },
+      {
+       "kod": "19.3.3",
+       "teks": "Memerihalkan laluan translokasi dalam tumbuhan.",
+       "bbm": "carta translokasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam tumbuhan.",
+      "Memahami pengangkutan dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pengangkutan dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "19.4",
+     "teks": "Fitoremediasi",
+     "sp": [
+      {
+       "kod": "19.4.1",
+       "teks": "Mendefinisikan fitoremediasi.",
+       "bbm": "kad maklumat fitoremediasi"
+      },
+      {
+       "kod": "19.4.2",
+       "teks": "Menerangkan penggunaan fitoremediasi dalam kehidupan.",
+       "bbm": "carta fitoremediasi"
+      },
+      {
+       "kod": "19.4.3",
+       "teks": "Mengeksperimen untuk mengkaji keberkesanan tumbuhan fitoremediasi dalam pengawalan: (i) pencemaran air. (ii) pencemaran tanih.",
+       "bbm": "radas eksperimen fitoremediasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pengangkutan dalam tumbuhan.",
+      "Memahami pengangkutan dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pengangkutan dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pengangkutan dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "20.0",
+   "tajuk": "GERAK BALAS DALAM TUMBUHAN",
+   "sk": [
+    {
+     "kod": "20.1",
+     "teks": "Jenis Gerak Balas",
+     "sp": [
+      {
+       "kod": "20.1.1",
+       "teks": "Memerihalkan jenis gerak balas tumbuhan: (i) tropisme. (ii) nasti.",
+       "bbm": "carta jenis gerak balas"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai gerak balas dalam tumbuhan.",
+      "Memahami gerak balas dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai gerak balas dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai gerak balas dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai gerak balas dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan gerak balas dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "20.2",
+     "teks": "Fitohormon",
+     "sp": [
+      {
+       "kod": "20.2.1",
+       "teks": "Memerihalkan fitohormon.",
+       "bbm": "carta fitohormon"
+      },
+      {
+       "kod": "20.2.2",
+       "teks": "Menyatakan fungsi fitohormon: (i) auksin. (ii) giberelin. (iii) sitokinin. (iv) asid absisik. (v) etilena.",
+       "bbm": "kad maklumat fitohormon"
+      },
+      {
+       "kod": "20.2.3",
+       "teks": "Membuat inferens tentang kesan auksin terhadap gerak balas pertumbuhan.",
+       "bbm": "carta fitohormon"
+      },
+      {
+       "kod": "20.2.4",
+       "teks": "Menerangkan peranan auksin dalam gerak balas tumbuhan. (i) fototropisme. (ii) geotropisme.",
+       "bbm": "carta fitohormon"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai gerak balas dalam tumbuhan.",
+      "Memahami gerak balas dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai gerak balas dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai gerak balas dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai gerak balas dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan gerak balas dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "20.3",
+     "teks": "Aplikasi Fitohormon dalam Pertanian",
+     "sp": [
+      {
+       "kod": "20.3.1",
+       "teks": "Mewajarkan penggunaan fitohormon dalam pertanian.",
+       "bbm": "kad isu perbincangan aplikasi fitohormon"
+      },
+      {
+       "kod": "20.3.2",
+       "teks": "Mengeksperimen untuk membandingkan kesan pemasakan buah dengan kehadiran fitohormon.",
+       "bbm": "radas eksperimen aplikasi fitohormon"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai gerak balas dalam tumbuhan.",
+      "Memahami gerak balas dalam tumbuhan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai gerak balas dalam tumbuhan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai gerak balas dalam tumbuhan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai gerak balas dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan gerak balas dalam tumbuhan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "21.0",
+   "tajuk": "PEMBIAKAN SEKS DALAM TUMBUHAN BERBUNGA",
+   "sk": [
+    {
+     "kod": "21.1",
+     "teks": "Struktur Bunga",
+     "sp": [
+      {
+       "kod": "21.1.1",
+       "teks": "Mengenal pasti struktur bunga.",
+       "bbm": "kad maklumat struktur bunga"
+      },
+      {
+       "kod": "21.1.2",
+       "teks": "Membanding dan membezakan struktur jantan dengan struktur betina dalam bunga.",
+       "bbm": "jadual perbandingan struktur bunga"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks dalam tumbuhan berbunga.",
+      "Memahami pembiakan seks dalam tumbuhan berbunga serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "21.2",
+     "teks": "Pembentukan Debunga dan Pundi Embrio",
+     "sp": [
+      {
+       "kod": "21.2.1",
+       "teks": "Menghuraikan pembentukan debunga di dalam anter.",
+       "bbm": "carta pembentukan debunga"
+      },
+      {
+       "kod": "21.2.2",
+       "teks": "Menghuraikan pembentukan pundi embrio di dalam ovul.",
+       "bbm": "carta pembentukan debunga"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks dalam tumbuhan berbunga.",
+      "Memahami pembiakan seks dalam tumbuhan berbunga serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "21.3",
+     "teks": "Pendebungaan dan Persenyawaan",
+     "sp": [
+      {
+       "kod": "21.3.1",
+       "teks": "Memerihalkan pendebungaan.",
+       "bbm": "carta pendebungaan dan persenyawaan"
+      },
+      {
+       "kod": "21.3.2",
+       "teks": "Menghuraikan pembentukan tiub debunga dan pembentukan gamet jantan.",
+       "bbm": "carta pendebungaan dan persenyawaan"
+      },
+      {
+       "kod": "21.3.3",
+       "teks": "Menerangkan persenyawaan ganda dua dalam pembentukan zigot diploid dan pembentukan nukleus triploid.",
+       "bbm": "carta pendebungaan dan persenyawaan"
+      },
+      {
+       "kod": "21.3.4",
+       "teks": "Mewajarkan kepentingan persenyawaan ganda dua dalam kemandirian tumbuhan berbunga.",
+       "bbm": "kad isu perbincangan pendebungaan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks dalam tumbuhan berbunga.",
+      "Memahami pembiakan seks dalam tumbuhan berbunga serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "21.4",
+     "teks": "Perkembangan Biji Benih dan Buah",
+     "sp": [
+      {
+       "kod": "21.4.1",
+       "teks": "Menghuraikan persenyawaan ganda dua dengan perkembangan biji benih dan buah.",
+       "bbm": "carta perkembangan biji benih"
+      },
+      {
+       "kod": "21.4.2",
+       "teks": "Menghubung kait struktur biji benih dengan ovul.",
+       "bbm": "carta perkembangan biji benih"
+      },
+      {
+       "kod": "21.4.3",
+       "teks": "Menghubung kait struktur buah dengan ovari.",
+       "bbm": "carta perkembangan biji benih"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks dalam tumbuhan berbunga.",
+      "Memahami pembiakan seks dalam tumbuhan berbunga serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "21.5",
+     "teks": "Kepentingan Biji Benih untuk Kemandirian",
+     "sp": [
+      {
+       "kod": "21.5.1",
+       "teks": "Mewajarkan kepentingan biji benih untuk kemandirian tumbuhan.",
+       "bbm": "kad isu perbincangan kepentingan biji"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai pembiakan seks dalam tumbuhan berbunga.",
+      "Memahami pembiakan seks dalam tumbuhan berbunga serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pembiakan seks dalam tumbuhan berbunga dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "22.0",
+   "tajuk": "PENYESUAIAN TUMBUHAN PADA HABITAT",
+   "sk": [
+    {
+     "kod": "22.1",
+     "teks": "Penyesuaian Tumbuhan",
+     "sp": [
+      {
+       "kod": "22.1.1",
+       "teks": "Mengelaskan tumbuhan berdasarkan habitat.",
+       "bbm": "carta penyesuaian tumbuhan"
+      },
+      {
+       "kod": "22.1.2",
+       "teks": "Menerangkan ciri penyesuaian hidrofit, halofit dan xerofit dari aspek: (i) pengambilan air dan garam mineral. (ii) pertukaran gas. (iii) sokongan. (iv) fotosintesis.",
+       "bbm": "carta penyesuaian tumbuhan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai penyesuaian tumbuhan pada habitat.",
+      "Memahami penyesuaian tumbuhan pada habitat serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai penyesuaian tumbuhan pada habitat untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai penyesuaian tumbuhan pada habitat dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai penyesuaian tumbuhan pada habitat dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan penyesuaian tumbuhan pada habitat dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "23.0",
+   "tajuk": "BIODIVERSITI",
+   "sk": [
+    {
+     "kod": "23.1",
+     "teks": "Sistem Pengelasan dan Penamaan Organisma",
+     "sp": [
+      {
+       "kod": "23.1.1",
+       "teks": "Menerangkan keperluan sistem pengelasan dan penamaan organisma.",
+       "bbm": "carta sistem pengelasan"
+      },
+      {
+       "kod": "23.1.2",
+       "teks": "Memerihalkan pengelasan organisma secara heirarki dalam enam alam: (i) Archaebacteria. (ii) Eubacteria. (iii) Protista. (iv) Fungi. (v) Plantae. (vi) Animalia.",
+       "bbm": "carta sistem pengelasan"
+      },
+      {
+       "kod": "23.1.3",
+       "teks": "Memerihalkan ciri utama organisma dalam setiap alam.",
+       "bbm": "carta sistem pengelasan"
+      },
+      {
+       "kod": "23.1.4",
+       "teks": "Memerihalkan penamaan organisma mengikut Sistem Penamaan Binomial.",
+       "bbm": "carta sistem pengelasan"
+      },
+      {
+       "kod": "23.1.5",
+       "teks": "Membina kekunci dikotomi untuk mengelaskan organisma.",
+       "bbm": "carta sistem pengelasan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai biodiversiti.",
+      "Memahami biodiversiti serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai biodiversiti untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai biodiversiti dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai biodiversiti dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan biodiversiti dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "23.2",
+     "teks": "Biodiversiti",
+     "sp": [
+      {
+       "kod": "23.2.1",
+       "teks": "Mensintesiskan konsep biodiversiti berdasarkan diversiti: (i) ekosistem. (ii) spesies. (iii) genetik.",
+       "bbm": "carta biodiversiti"
+      },
+      {
+       "kod": "23.2.2",
+       "teks": "Memerihalkan maksud pokok filogeni.",
+       "bbm": "carta biodiversiti"
+      },
+      {
+       "kod": "23.2.3",
+       "teks": "Mewajarkan kepentingan biodiversiti terhadap alam sekitar dan manusia.",
+       "bbm": "kad isu perbincangan biodiversiti"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai biodiversiti.",
+      "Memahami biodiversiti serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai biodiversiti untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai biodiversiti dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai biodiversiti dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan biodiversiti dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "23.3",
+     "teks": "Mikroorganisma dan Virus",
+     "sp": [
+      {
+       "kod": "23.3.1",
+       "teks": "Mengenal pasti ciri utama mikroorganisma dan virus: (i) bakteria. (ii) protozoa. (iii) alga. (iv) kulat. (v) virus.",
+       "bbm": "kad maklumat mikroorganisma dan virus"
+      },
+      {
+       "kod": "23.3.2",
+       "teks": "Memerihalkan peranan mikroorganisma dalam kitar nitrogen.",
+       "bbm": "carta mikroorganisma dan virus"
+      },
+      {
+       "kod": "23.3.3",
+       "teks": "Memerihalkan peranan mikroorganisma sebagai: (i) pengeluar. (ii) pengurai. (iii) simbion. (iv) parasit.",
+       "bbm": "carta mikroorganisma dan virus"
+      },
+      {
+       "kod": "23.3.4",
+       "teks": "Mendefinisikan istilah: (i) patogen. (ii) vektor.",
+       "bbm": "kad maklumat mikroorganisma dan virus"
+      },
+      {
+       "kod": "23.3.5",
+       "teks": "Memerihalkan kesan patogen terhadap kesihatan manusia.",
+       "bbm": "carta mikroorganisma dan virus"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai biodiversiti.",
+      "Memahami biodiversiti serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai biodiversiti untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai biodiversiti dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai biodiversiti dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan biodiversiti dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "24.0",
+   "tajuk": "EKOSISTEM",
+   "sk": [
+    {
+     "kod": "24.1",
+     "teks": "Komuniti dan Ekosistem",
+     "sp": [
+      {
+       "kod": "24.1.1",
+       "teks": "Mendefinisikan: (i) spesies. (ii) populasi. (iii) komuniti. (iv) habitat. (v) nic. (vi) ekosistem.",
+       "bbm": "kad maklumat komuniti dan ekosistem"
+      },
+      {
+       "kod": "24.1.2",
+       "teks": "Mengenal pasti komponen biosis dan komponen abiosis dalam ekosistem.",
+       "bbm": "kad maklumat komuniti dan ekosistem"
+      },
+      {
+       "kod": "24.1.3",
+       "teks": "Memerihalkan nutrisi autotrof dan nutrisi heterotrof.",
+       "bbm": "carta komuniti dan ekosistem"
+      },
+      {
+       "kod": "24.1.4",
+       "teks": "Berkomunikasi tentang komponen biosis mengikut aras trof.",
+       "bbm": "persembahan multimedia komuniti dan ekosistem"
+      },
+      {
+       "kod": "24.1.5",
+       "teks": "Memerihalkan pengaliran tenaga dalam rantai makanan.",
+       "bbm": "carta komuniti dan ekosistem"
+      },
+      {
+       "kod": "24.1.6",
+       "teks": "Memerihalkan piramid ekologi: (i) piramid bilangan. (ii) piramid biojisim. (iii) piramid tenaga.",
+       "bbm": "carta komuniti dan ekosistem"
+      },
+      {
+       "kod": "24.1.7",
+       "teks": "Mencerakinkan jenis interaksi antara komponen biosis: (i) parasitisme. (ii) komensalisme. (iii) mutualisme. (iv) saprofitisme. (v) persaingan. (vi) pemangsaan.",
+       "bbm": "carta komuniti dan ekosistem"
+      },
+      {
+       "kod": "24.1.9",
+       "teks": "Menerangkan ekosistem paya bakau dari aspek: (i) komponen biosis. (ii) komponen abiosis. (iii) penyesuaian pokok bakau. (iv) pengkolonian dan sesaran. (v) kepentingan ekosistem paya bakau.",
+       "bbm": "carta komuniti dan ekosistem"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai ekosistem.",
+      "Memahami ekosistem serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai ekosistem untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai ekosistem dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai ekosistem dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran biologi dalam ekosistem dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "24.2",
+     "teks": "Ekologi Populasi",
+     "sp": [
+      {
+       "kod": "24.2.1",
+       "teks": "Menghuraikan faktor yang mempengaruhi taburan populasi.",
+       "bbm": "carta ekologi populasi"
+      },
+      {
+       "kod": "24.2.2",
+       "teks": "Menganalisis data untuk menganggarkan saiz populasi organisma yang menggunakan: (i) teknik persampelan kuadrat. (ii) teknik tangkap-tanda-lepas-tangkap semula.",
+       "bbm": "carta ekologi populasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai ekosistem.",
+      "Memahami ekosistem serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai ekosistem untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai ekosistem dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai ekosistem dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran biologi dalam ekosistem dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "25.0",
+   "tajuk": "KELESTARIAN ALAM SEKITAR",
+   "sk": [
+    {
+     "kod": "25.1",
+     "teks": "Ancaman Alam Sekitar",
+     "sp": [
+      {
+       "kod": "25.1.1",
+       "teks": "Menghuraikan maksud kelestarian alam sekitar.",
+       "bbm": "carta ancaman alam sekitar"
+      },
+      {
+       "kod": "25.1.2",
+       "teks": "Menganalisis ancaman alam sekitar: (i) perubahan iklim. (ii) penyahutanan. (iii) pencemaran. (iv) kehilangan biodiversiti. (v) ledakan pertumbuhan populasi manusia. (vi) pemanasan global. (vii) eutrofikasi. (viii) pemanasan global.",
+       "bbm": "carta ancaman alam sekitar"
+      },
+      {
+       "kod": "25.1.3",
+       "teks": "Mengeksperimen untuk membanding tahap keperluan oksigen biokimia(BOD) dalam sampel air yang berbeza.",
+       "bbm": "radas eksperimen ancaman alam sekitar"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai kelestarian alam.",
+      "Memahami kelestarian alam serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah yang melibatkan isu alam.",
+      "Menganalisis pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Menilai pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka bentuk dengan menggunakan pengetahuan dan kemahiran sains berkaitan kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "25.2",
+     "teks": "Pemeliharaan, Pemuliharaan dan Pemulihan Ekosistem",
+     "sp": [
+      {
+       "kod": "25.2.1",
+       "teks": "Mendefinisikan: (i) pemeliharaan ekosistem. (ii) pemuliharaan ekosistem. (iii) pemulihan ekosistem.",
+       "bbm": "kad maklumat pemeliharaan"
+      },
+      {
+       "kod": "25.2.2",
+       "teks": "Mewajarkan keperluan: (i) pemeliharaan ekosistem. (ii) pemuliharaan ekosistem. (iii) pemulihan ekosistem.",
+       "bbm": "kad isu perbincangan pemeliharaan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai kelestarian alam.",
+      "Memahami kelestarian alam serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah yang melibatkan isu alam.",
+      "Menganalisis pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Menilai pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka bentuk dengan menggunakan pengetahuan dan kemahiran sains berkaitan kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "25.3",
+     "teks": "Amalan dalam Melestarikan Alam Sekitar",
+     "sp": [
+      {
+       "kod": "25.3.1",
+       "teks": "Menjana idea berkaitan amalan yang menyumbang kepada kelestarian alam.",
+       "bbm": "kad isu perbincangan amalan"
+      },
+      {
+       "kod": "25.3.2",
+       "teks": "Membincangkan status sekuriti makanan di Malaysia.",
+       "bbm": "carta amalan dalam melestarikan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai kelestarian alam.",
+      "Memahami kelestarian alam serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah yang melibatkan isu alam.",
+      "Menganalisis pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Menilai pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka bentuk dengan menggunakan pengetahuan dan kemahiran sains berkaitan kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "25.4",
+     "teks": "Teknologi Hijau",
+     "sp": [
+      {
+       "kod": "25.4.1",
+       "teks": "Mendefinisikan teknologi hijau.",
+       "bbm": "kad maklumat teknologi hijau"
+      },
+      {
+       "kod": "25.4.2",
+       "teks": "Mewajarkan penggunaan teknologi hijau dalam melestarikan alam.",
+       "bbm": "kad isu perbincangan teknologi hijau"
+      },
+      {
+       "kod": "25.4.3",
+       "teks": "Berkomunikasi tentang aplikasi sains sosial untuk menyelesaikan masalah dan cabaran alam sekitar.",
+       "bbm": "persembahan multimedia teknologi hijau"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai kelestarian alam.",
+      "Memahami kelestarian alam serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah yang melibatkan isu alam.",
+      "Menganalisis pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Menilai pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka bentuk dengan menggunakan pengetahuan dan kemahiran sains berkaitan kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "26.0",
+   "tajuk": "PEWARISAN",
+   "sk": [
+    {
+     "kod": "26.1",
+     "teks": "Pewarisan Monohibrid",
+     "sp": [
+      {
+       "kod": "26.1.1",
+       "teks": "Menghuraikan maksud kacukan monohibrid.",
+       "bbm": "carta pewarisan monohibrid"
+      },
+      {
+       "kod": "26.1.2",
+       "teks": "Menerangkan kacukan monohibrid berdasarkan eksperimen Mendel.",
+       "bbm": "radas eksperimen pewarisan monohibrid"
+      },
+      {
+       "kod": "26.1.3",
+       "teks": "Membezakan istilah yang berhubung dengan pewarisan: (i) gen dan alel. (ii) ciri dan trait. (iii) fenotip dan genotip. (iv) alel dominan dan alel resesif. (v) trait dominan dan trait resesif. (vi) homozigot dan heterozigot. (vii) baka tulen dan hibrid. (viii) generasi induk dan generasi filial.",
+       "bbm": "jadual perbandingan pewarisan monohibrid"
+      },
+      {
+       "kod": "26.1.4",
+       "teks": "Membina rajah kacukan pewarisan monohibrid.",
+       "bbm": "carta pewarisan monohibrid"
+      },
+      {
+       "kod": "26.1.5",
+       "teks": "Menentukan nisbah genotip dan nisbah fenotip bagi generasi filial dalam kacukan monohibrid.",
+       "bbm": "lembaran kerja pewarisan monohibrid"
+      },
+      {
+       "kod": "26.1.6",
+       "teks": "Memerihalkan Hukum Mendel I.",
+       "bbm": "carta pewarisan monohibrid"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali tentang pengetahuan dan kemahiran asas sains mengenai pewarisan.",
+      "Memahami pewarisan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pewarisan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pewarisan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "26.2",
+     "teks": "Pewarisan Dihibrid",
+     "sp": [
+      {
+       "kod": "26.2.1",
+       "teks": "Menghuraikan maksud pewarisan kacukan dihibrid.",
+       "bbm": "carta pewarisan dihibrid"
+      },
+      {
+       "kod": "26.2.2",
+       "teks": "Menerangkan kacukan dihibrid berdasarkan eksperimen Mendel.",
+       "bbm": "radas eksperimen pewarisan dihibrid"
+      },
+      {
+       "kod": "26.2.3",
+       "teks": "Membina rajah kacukan pewarisan dihibrid.",
+       "bbm": "carta pewarisan dihibrid"
+      },
+      {
+       "kod": "26.2.4",
+       "teks": "Menentukan nisbah genotip dan nisbah fenotip bagi generasi filial dalam kacukan dihibrid.",
+       "bbm": "lembaran kerja pewarisan dihibrid"
+      },
+      {
+       "kod": "26.2.5",
+       "teks": "Memerihalkan Hukum Mendel II.",
+       "bbm": "carta pewarisan dihibrid"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali tentang pengetahuan dan kemahiran asas sains mengenai pewarisan.",
+      "Memahami pewarisan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pewarisan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pewarisan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "26.3",
+     "teks": "Gen dan Alel",
+     "sp": [
+      {
+       "kod": "26.3.1",
+       "teks": "Menghuraikan maksud lokus.",
+       "bbm": "carta gen dan alel"
+      },
+      {
+       "kod": "26.3.2",
+       "teks": "Menghubung kait alel dan lokus dengan gen pada kromosom.",
+       "bbm": "carta gen dan alel"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali tentang pengetahuan dan kemahiran asas sains mengenai pewarisan.",
+      "Memahami pewarisan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pewarisan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pewarisan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "26.4",
+     "teks": "Pewarisan Manusia",
+     "sp": [
+      {
+       "kod": "26.4.1",
+       "teks": "Mengenal pasti jenis kromosom manusia: (i) autosom. (ii) kromosom seks.",
+       "bbm": "kad maklumat pewarisan manusia"
+      },
+      {
+       "kod": "26.4.2",
+       "teks": "Menganalisis dan menghuraikan kariotip manusia.",
+       "bbm": "carta pewarisan manusia"
+      },
+      {
+       "kod": "26.4.3",
+       "teks": "Memadankan kromosom paternal dan kromosom maternal dalam lukisan/ mikrograf kromosom manusia untuk membina kariotip lengkap seseorang individu.",
+       "bbm": "carta pewarisan manusia"
+      },
+      {
+       "kod": "26.4.4",
+       "teks": "Memerihalkan Hukum Mendel dengan pewarisan manusia.",
+       "bbm": "carta pewarisan manusia"
+      },
+      {
+       "kod": "26.4.5",
+       "teks": "Menganalisis pewarisan manusia dengan membina rajah kacukan pewarisan.",
+       "bbm": "carta pewarisan manusia"
+      },
+      {
+       "kod": "26.4.6",
+       "teks": "Menganalisis pewarisan manusia dengan mengkaji pedigri keluarga.",
+       "bbm": "radas eksperimen pewarisan manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali tentang pengetahuan dan kemahiran asas sains mengenai pewarisan.",
+      "Memahami pewarisan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai pewarisan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai pewarisan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan pewarisan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "27.0",
+   "tajuk": "VARIASI",
+   "sk": [
+    {
+     "kod": "27.1",
+     "teks": "Jenis dan Faktor Variasi",
+     "sp": [
+      {
+       "kod": "27.1.1",
+       "teks": "Menghuraikan maksud variasi.",
+       "bbm": "carta jenis dan faktor"
+      },
+      {
+       "kod": "27.1.2",
+       "teks": "Mewajarkan keperluan variasi untuk kemandirian spesies.",
+       "bbm": "kad isu perbincangan jenis"
+      },
+      {
+       "kod": "27.1.3",
+       "teks": "Memerihalkan jenis variasi: (i) variasi selanjar. (ii) variasi tak selanjar.",
+       "bbm": "carta jenis dan faktor"
+      },
+      {
+       "kod": "27.1.4",
+       "teks": "Membanding dan membezakan antara variasi selanjar dengan variasi tak selanjar.",
+       "bbm": "jadual perbandingan jenis dan faktor"
+      },
+      {
+       "kod": "27.1.5",
+       "teks": "Menghubung kait punca variasi dengan jenis variasi: (i) faktor genetik. - pindah silang - penyusunan bebas kromosom - persenyawaan rawak - mutasi. (ii) faktor persekitaran. - suhu - cahaya - pH.",
+       "bbm": "carta jenis dan faktor"
+      },
+      {
+       "kod": "27.1.6",
+       "teks": "Memerihalkan variasi yang berpunca daripada interaksi antara faktor genetik dengan faktor persekitaran.",
+       "bbm": "carta jenis dan faktor"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai variasi.",
+      "Memahami variasi serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai variasi dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai variasi dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai kesan pengetahuan mengenai variasi dalam kehidupan harian dan dalam industry dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan variasi dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "27.2",
+     "teks": "Variasi dalam Manusia",
+     "sp": [
+      {
+       "kod": "27.2.1",
+       "teks": "Menghubung kait jenis variasi dengan pewarisan manusia.",
+       "bbm": "carta variasi dalam manusia"
+      },
+      {
+       "kod": "27.2.2",
+       "teks": "Mengeksperimen untuk mengkaji variasi selanjar dan variasi tak selanjar dalam manusia dalam manusia.",
+       "bbm": "radas eksperimen variasi dalam manusia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai variasi.",
+      "Memahami variasi serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai variasi dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai variasi dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai kesan pengetahuan mengenai variasi dalam kehidupan harian dan dalam industry dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan variasi dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "27.3",
+     "teks": "Mutasi",
+     "sp": [
+      {
+       "kod": "27.3.1",
+       "teks": "Menghuraikan maksud: (i) mutagen. (ii) mutasi. (iii) mutan.",
+       "bbm": "carta mutasi"
+      },
+      {
+       "kod": "27.3.2",
+       "teks": "Memerihalkan jenis mutagen: (i) agen fizikal. (ii) agen kimia. (iii) agen biologi.",
+       "bbm": "carta mutasi"
+      },
+      {
+       "kod": "27.3.3",
+       "teks": "Menghuraikan jenis mutasi dengan contoh: (i) mutasi gen. (ii) mutasi kromosom.",
+       "bbm": "carta mutasi"
+      },
+      {
+       "kod": "27.3.4",
+       "teks": "Menghubung kait mutasi sel soma dan sel gamet dengan variasi.",
+       "bbm": "carta mutasi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai variasi.",
+      "Memahami variasi serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai variasi dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai variasi dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai kesan pengetahuan mengenai variasi dalam kehidupan harian dan dalam industry dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan variasi dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "28.0",
+   "tajuk": "TEKNOLOGI GENETIK",
+   "sk": [
+    {
+     "kod": "28.1",
+     "teks": "Kejuruteraan Genetik",
+     "sp": [
+      {
+       "kod": "28.1.1",
+       "teks": "Menghuraikan maksud: (i) kejuruteraan genetik. (ii) organisma terubahsuai genetik (genetically modified organism- GMO).",
+       "bbm": "carta kejuruteraan genetik"
+      },
+      {
+       "kod": "28.1.2",
+       "teks": "Menerangkan aplikasi kejuruteraan genetik dalam penghasilan: (i) organisma terubahsuai genetik (GMO). (ii) makanan terubahsuai genetik (GMF). (iii) insulin.",
+       "bbm": "carta kejuruteraan genetik"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemairan asas sains mengenai tenologi genetik.",
+      "Memahami teknologi genetik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai teknologi genetik dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan konsep teknologi genetik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan kesan teknologi genetik dalam kehidupan harian dan dalam industri dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan teknologi genetik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "28.2",
+     "teks": "Bioteknologi",
+     "sp": [
+      {
+       "kod": "28.2.1",
+       "teks": "Menghuraikan maksud bioteknologi.",
+       "bbm": "carta bioteknologi"
+      },
+      {
+       "kod": "28.2.2",
+       "teks": "Memerihalkan aplikasi bioteknologi dalam kehidupan.",
+       "bbm": "carta bioteknologi"
+      },
+      {
+       "kod": "28.2.3",
+       "teks": "Mewajarkan kepentingan bioteknologi dalam kehidupan.",
+       "bbm": "kad isu perbincangan bioteknologi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemairan asas sains mengenai tenologi genetik.",
+      "Memahami teknologi genetik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasi pengetahuan mengenai teknologi genetik dalam kehidupan harian untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan konsep teknologi genetik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan kesan teknologi genetik dalam kehidupan harian dan dalam industri dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan teknologi genetik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  }
+ ]
+}

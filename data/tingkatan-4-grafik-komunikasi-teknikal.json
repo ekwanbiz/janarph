@@ -1,0 +1,1147 @@
+{
+ "subjek": "GRAFIK KOMUNIKASI TEKNIKAL",
+ "sumber": "Tingkatan 4 - Grafik Komunikasi Teknikal - SMK.pdf",
+ "rujukan": "Buku teks Grafik Komunikasi Teknikal Tingkatan 4",
+ "nilai": "Ketekunan",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN KEPADA GKT",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Pengenalan kepada GKT",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menerangkan evolusi lukisan teknikal.",
+       "bbm": "tayangan video, carta"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengenalpasti agensi yang terlibat dalam kepiawaian lukisan teknikal di dalam dan luar negara.",
+       "bbm": "tayangan video, carta"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Membezakan sistem unjuran: (i) Sistem Unjuran Berpusat (ii) Sistem Unjuran Selari.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Mentafsir GKT sebagai: (i) Media komunikasi dalam bentuk grafik (ii) Memberi maklumat berkaitan bidang teknikal.",
+       "bbm": "set peralatan lukisan teknikal"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Mencadangkan bidang kerjaya yang berkaitan dengan GKT.",
+       "bbm": "tayangan video, carta"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkembangan evolusi lukisan teknikal dengan jelas.",
+      "Memberi contoh agensi yang terlibat dengan kepiawaian lukisan teknikal dengan betul.",
+      "Mengelaskan sistem unjuran dengan jelas.",
+      "Mentafsir asas GKT dalam kehidupan dengan jelas.",
+      "Mempertimbangkan kesan GKT dalam perkembangan teknologi",
+      "Mencadangkan bidang kerjaya yang berkaitan dengan GKT"
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Media dan peralatan GKT",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menamakan peralatan Teknikal (i) Papan Lukisan (Drawing Board) (ii) Sesiku T (iii) Set sesiku 45°, 60° dan 30° (iv) Set Jangka Lukis (v) Lengkung Perancis / Lengkung Fleksibel (vi) Pensel (vii) Pemadam (viii) Plat pencontoh.",
+       "bbm": "set peralatan lukisan teknikal"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menerangkan fungsi peralatan GKT.",
+       "bbm": "set peralatan lukisan teknikal"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan peralatan GKT dengan betul.",
+      "Menjelaskan fungsi peralatan GKT.",
+      "Menggunakan peralatan GKT.",
+      "Memeriksa peralatan GKT untuk menentukan ketepatannya.",
+      "Membuat justifikasi peralatan GKT.",
+      "Menghasilkan lukisan dengan menggabungkan beberapa peralatan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Menyediakan kertas lukisan teknikal",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengenalpasti saiz kertas (i) Kertas A4 (ii) Kertas A3 (iii) Kertas A2 (iv) Kertas A1 (v) Kertas A0.",
+       "bbm": "set peralatan lukisan teknikal"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Melaraskan kertas di atas papan lukisan.",
+       "bbm": "set peralatan lukisan teknikal"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti saiz kertas lukisan dengan betul.",
+      "Melaras kertas dengan menggunakan kaedah yang betul.",
+      "Melukiskan jenis garisan dengan betul.",
+      "Membezakan jenis dan kegunaan garisan dengan betul.",
+      "Membina garisan pada darjah kehitaman dan ketebalan yang seragam dengan menggunakan peralatan serta teknik yang betul",
+      "Menghasilkan garisan sempadan dan ruang tajuk pada kertas yang telah dilaraskan dengan abjad garisan dan jenis garisan yang betul."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Melukis garisan dan menulis huruf dengan teknik yang betul",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Menyatakan abjad garisan dan ciri-cirinya. (i) Garisan Binaan (ii) Garisan Objek (iii)Garisan Terlindung (iv) Garisan Tengah (v) Garisan Satah Pemotongan (vi) Garisan Dimensi (vii) Garisan Fantom (viii) Garisan Tambahan / Unjuran.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Menyatakan jenis-jenis garisan dan kegunaannya dalam GKT (i) Garisan lurus tegak (ii) Garisan mengufuk (iii) Garisan condong (iv) Garisan serenjang (v) Garisan selari.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Membina garisan sempadan dan ruang tajuk dengan abjad garisan yang betul.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "1.4.4",
+       "teks": "Menghasilkan garisan pada darjah kehitaman dan ketebalan yang seragam dengan menggunakan peralatan serta teknik yang betul.",
+       "bbm": "set peralatan lukisan teknikal"
+      },
+      {
+       "kod": "1.4.5",
+       "teks": "Menghasilkan huruf mengikut teknik penghurufan yang betul.",
+       "bbm": "set sesiku, papan lukisan"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti saiz kertas lukisan dengan betul.",
+      "Melaras kertas dengan menggunakan kaedah yang betul.",
+      "Melukiskan jenis garisan dengan betul.",
+      "Membezakan jenis dan kegunaan garisan dengan betul.",
+      "Membina garisan pada darjah kehitaman dan ketebalan yang seragam dengan menggunakan peralatan serta teknik yang betul",
+      "Menghasilkan garisan sempadan dan ruang tajuk pada kertas yang telah dilaraskan dengan abjad garisan dan jenis garisan yang betul."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Melakar Lukisan Ortografik, Lukisan Isometri, Lukisan Oblik dan Lukisan Perspektif",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Menerangkan prinsip lakaran.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Melakar garisan lurus, bulatan, lengkok, lengkung dan bentuk dengan kaedah yang betul.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "1.5.3",
+       "teks": "Menghasilkan lakaran bongkah asas mengikut perkadaran yang betul : (i) Prisma (ii) Silinder (iii) Kon (iv) Piramid.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "1.5.4",
+       "teks": "Melakar jenis-jenis lukisan berikut: (i) Ortografik (ii) Isometri (iii) Oblik (iv) Perspektif.",
+       "bbm": "kertas lakaran, pensel"
+      }
+     ],
+     "tp": [
+      "Menerangkan prinsip lakaran dengan betul",
+      "Melakar garisan lurus, bulatan, lengkok, lengkung dan bentuk di atas kertas kosong dengan kaedah yang betul",
+      "Melakar bongkah asas mengikut anggaran perkadaran dengan kaedah yang betul",
+      "Memaparkan lakaran bongkah asas dalam bentuk Lukisan Ortografik, Lukisan Isometri, Lukisan Oblik, Lukisan Perspektif dan Lukisan Aksonometri dengan betul.",
+      "Menentukan lakaran Lukisan Isometri,Lukisan Oblik dan Lukisan Perspektif dengan betul.",
+      "Menghasilkan lakaran mengikut perkadaran yang betul dalam bentuk Lukisan Ortografik, Lukisan Isometri ,Lukisan Oblik dan Lukisan Perspektif dan dengan betul berpandukan bongkah yang diberikan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "GARISAN, SUDUT DAN BULATAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Melukis dan membahagi garisan dengan kaedah geometri",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Melukis garisan serenjang pada : (i) Satu titik di garisan (ii) Satu titik di luar garisan dengan kaedah geometri.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Melukis garisan selari dengan kaedah geometri.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Melukis dan membahagi dua sama garisan dengan kaedah geometri.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Melukis dan membahagi garisan kepada beberapa bahagian yang sama dengan kaedah geometri.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Melukis dan membahagi garisan mengikut nisbah tertentu dengan kaedah geometri.",
+       "bbm": "kertas grid, pembaris"
+      }
+     ],
+     "tp": [
+      "Melukis dengan betul : (i) garisan serenjang (ii) garisan selari (iii) sudut asas menggunakan sesiku set (iv) Membahagi dua sama garisan dan sudut",
+      "Membahagi garisan dengan betul kepada (i) beberapa bahagian yang sama (ii) mengikut nisbah yang diberi",
+      "Melukis sudut 90°,45°,60°,30°,15° dan 75° dengan menggunakan kaedah geometri dengan tepat",
+      "Memindahkan garisan dan sudut pada kedudukan baru dengan betul",
+      "Melukis semula gambarajah yang mengandungi beberapa garisan dan sudut",
+      "Menghasilkan semula gambarajah yang mengandungi beberapa garisan dan sudut dengan betul, tepat dan jitu"
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Melukis pelbagai sudut dengan kaedah geometri",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menamakan pelbagai jenis sudut (i) Sudut Tirus (ii) Sudut Tepat (iii)Sudut Cakah (iv)Sudut Penggenap (v)Sudut Refleks (vi) Sudut Pelengkap.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Membahagi dua sama sudut dengan kaedah geometri.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Membina pelbagai sudut dengan menggunakan sesiku set.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Membina pelbagai sudut dengan kaedah geometri.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Memindahkan sudut dengan kaedah geometri.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Menghasilkan semula gambarajah yang mengandungi beberapa garisan dan sudut dengan betul, tepat dan jitu.",
+       "bbm": "set sesiku, papan lukisan"
+      }
+     ],
+     "tp": [
+      "Melukis dengan betul : (i) garisan serenjang (ii) garisan selari (iii) sudut asas menggunakan sesiku set (iv) Membahagi dua sama garisan dan sudut",
+      "Membahagi garisan dengan betul kepada (i) beberapa bahagian yang sama (ii) mengikut nisbah yang diberi",
+      "Melukis sudut 90°,45°,60°,30°,15° dan 75° dengan menggunakan kaedah geometri dengan tepat",
+      "Memindahkan garisan dan sudut pada kedudukan baru dengan betul",
+      "Melukis semula gambarajah yang mengandungi beberapa garisan dan sudut",
+      "Menghasilkan semula gambarajah yang mengandungi beberapa garisan dan sudut dengan betul, tepat dan jitu"
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Melukis bulatan mengikut kriteria yang diberi",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menyatakan istilah dan ciri-ciri bulatan (i) Jejari (ii) Diameter (iii) Pusat (iv) Lilitan (v) Tembereng (vi) Perentas (vii) Sukuan (viii) Lengkok (ix) Sektor.",
+       "bbm": "jangka lukis, set sesiku"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menggunakan kaedah membahagi dua sama serenjang sesuatu perentas untuk menentukan pusat bulatan dan lengkok.",
+       "bbm": "jangka lukis, set sesiku"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Melukis bulatan dan lengkok apabila diberi : (i) jejari (ii) diameter (iii) tiga titik.",
+       "bbm": "jangka lukis, set sesiku"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Melukis bulatan terterap lilit pada segi tiga.",
+       "bbm": "jangka lukis, set sesiku"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Melukis bulatan terterap dalam segi tiga.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan istilah-istilah dalam bulatan.",
+      "Menentukan pusat bulatan atau lengkok dengan tepat",
+      "Melukis bulatan dan lengkok apabila diberi jejari, diameter dan tiga titik.",
+      "Melukis bulatan dan lengkok apabila diberi jejari, diameter dan tiga titik dengan betul dan tepat",
+      "Melukis bulatan terterap lilit pada segi tiga dan bulatan terterap dalam dengan betul, tepat dan jitu",
+      "Melukis bulatan terterap dalam segi tiga dengan betul, tepat dan jitu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "SEGITIGA, SEGIEMPAT DAN POLIGON",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Melukis segi tiga mengikut kriteria yang diberi",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan jenis-jenis dan ciri-ciri segitiga (i) Segi tiga sama sisi (ii) Segi tiga kaki sama (iii) Segi tiga tepat (iv) Segi tak sama kaki.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Melukis segi tiga sama sisi apabila diberi sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Melukis segi tiga tepat apabila diberi hipotenus dan satu sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Melukis segi tiga apabila diberi perimeter dan nisbah sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Melukis segitiga apabila diberi tiga penengah.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Melukis segi tiga apabila diberi tapak, sudut puncak dan satu sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Melukis segi tiga apabila diberi tapak, sudut puncak dan satu sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.8",
+       "teks": "Melukis segi tiga apabila diberi tapak, sudut puncak dan tinggi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.9",
+       "teks": "Melukis segi tiga apabila diberi tapak, sudut puncak dan satu sudut tapak.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.1.10",
+       "teks": "Menghasilkan lukisan gabungan pelbagai segi tiga.",
+       "bbm": "jangka lukis, pembaris"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan dengan betul : (i) ciri-ciri segitiga (ii) jenis segitiga",
+      "Melukis jenis segi tiga berikut : (i) segi tiga sisi sama apabila diberi satu sisi dengan tepat (ii) segi tiga yang diberi sudut tepat , hipotenus dan satu sisi dengan tepat.",
+      "Melukis segitiga yang diberi panjang perimeter dan nisbah sisi dengan tepat.",
+      "Melukis segitiga yang diberi tiga penengah dengan tepat.",
+      "Melukis segitiga dengan betul dan tepat apabila diberi panjang tapak, sudut puncak dan: (i) satu sisi (ii) tinggi (iii) sudut tapak",
+      "Menghasilan semula gambarajah yang mempunyai gabungan bentuk segitiga mengikut kriteria yang diberi dengan tepat dan kemas"
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Melukis segi empat mengikut kriteria yang diberi",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan jenis-jenis segi empat dan ciri-cirinya. (i) Segi empat sama (ii) Segi empat tepat (iii) Segi empat selari (iv) Rombus (v) Lelayang (vi) Trapezium.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Melukis segi empat sama apabila diberi sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Melukis segi empat sama apabila diberi pepenjuru.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Melukis segi empat tepat apabila diberi dua sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Melukis segi empat tepat apabila diberi pepenjuru.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Menghasilkan lukisan gabungan pelbagai segi empat.",
+       "bbm": "jangka lukis, pembaris"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan dengan betul jenis dan ciri-ciri poligon",
+      "Membanding poligon sekata dengan poligon tak sekata",
+      "Melukis pentagon sekata yang diberi panjang sisi dengan betul",
+      "Melukis pentagon sekata yang diberi bulatan terterap lilit dengan betul.",
+      "Melukis heksagon sekata dengan betul apabila diberi: (i) jarak menyerong sudut (ii) jarak menyerong rata",
+      "Menghasilkan rajah dengan betul dan tepat yang mepunyai gabungan : (i) poligon dengan segitiga (ii) poligon dengan segiempat"
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Melukis poligon sekata mengikut kriteria yang diberi",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menyatakan jenis-jenis dan ciri poligon (i) Pentagon (ii) Heksagon (iii) Heptagon (iv) Oktagon (v) Nonagon (vi) Dekagon.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Melukis pentagon sekata apabila diberi sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Melukis pentagon sekata apabila diberi bulatan terterap lilit.",
+       "bbm": "jangka lukis, set sesiku"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Melukis heksagon sekata apabila diberi sisi.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Melukis heksagon sekata apabila diberi jarak menyerong sudut.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Melukis heksagon sekata apabila diberi jarak menyerong rata.",
+       "bbm": "jangka lukis, pembaris"
+      },
+      {
+       "kod": "3.3.7",
+       "teks": "Menghasilkan lukisan gabungan pelbagai poligon.",
+       "bbm": "jangka lukis, pembaris"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan dengan betul jenis dan ciri-ciri poligon",
+      "Membanding poligon sekata dengan poligon tak sekata",
+      "Melukis pentagon sekata yang diberi panjang sisi dengan betul",
+      "Melukis pentagon sekata yang diberi bulatan terterap lilit dengan betul.",
+      "Melukis heksagon sekata dengan betul apabila diberi: (i) jarak menyerong sudut (ii) jarak menyerong rata",
+      "Menghasilkan rajah dengan betul dan tepat yang mepunyai gabungan : (i) poligon dengan segitiga (ii) poligon dengan segiempat"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PEMBESARAN DAN PENGECILAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Konsep pembesaran dan pengecilan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menerangkan konsep pembesaran dan pengecilan nisbah sisi dan nisbah luas.",
+       "bbm": "kertas grid, pembaris"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Membandingkan pembesaran dan pengecilan antara nisbah sisi dengan nisbah luas.",
+       "bbm": "kertas grid, pembaris"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep pembesaran dan pengecilan dengan betul",
+      "Menjelaskan perbezaan pembesaran dan pengecilan antara nisbah sisi dengan nisbah luas dengan betul",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah sisi dengan betul.",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah luas dengan betul.",
+      "Melukis pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah sisi dengan betul",
+      "Menghasilkan pembesaran atau pengecilan rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah luas dengan betul."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Melukis rajah pengecilan mengikut nisbah sisi",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Melukis pengecilan rajah satah yang mempunyai sisi lurus mengikut nisbah sisi.",
+       "bbm": "kertas grid, pembaris"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Melukis pengecilan rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah sisi.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep pembesaran dan pengecilan dengan betul",
+      "Menjelaskan perbezaan pembesaran dan pengecilan antara nisbah sisi dengan nisbah luas dengan betul",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah sisi dengan betul.",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah luas dengan betul.",
+      "Melukis pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah sisi dengan betul",
+      "Menghasilkan pembesaran atau pengecilan rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah luas dengan betul."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Melukis rajah pembesaran mengikut nisbah sisi",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Melukis pembesaran rajah satah yang mempunyai sisi lurus mengikut nisbah sisi.",
+       "bbm": "kertas grid, pembaris"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Membina pembesaran rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah sisi.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep pembesaran dan pengecilan dengan betul",
+      "Menjelaskan perbezaan pembesaran dan pengecilan antara nisbah sisi dengan nisbah luas dengan betul",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah sisi dengan betul.",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah luas dengan betul.",
+      "Melukis pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah sisi dengan betul",
+      "Menghasilkan pembesaran atau pengecilan rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah luas dengan betul."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Melukis rajah pengecilan mengikut nisbah luas",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Melukis pengecilan rajah satah yang mempunyai sisi lurus mengikut nisbah luas.",
+       "bbm": "kertas grid, pembaris"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Membina pengecilan rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah luas.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep pembesaran dan pengecilan dengan betul",
+      "Menjelaskan perbezaan pembesaran dan pengecilan antara nisbah sisi dengan nisbah luas dengan betul",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah sisi dengan betul.",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah luas dengan betul.",
+      "Melukis pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah sisi dengan betul",
+      "Menghasilkan pembesaran atau pengecilan rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah luas dengan betul."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Melukis rajah pembesaran mengikut nisbah luas",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Melukis pembesaran rajah satah yang mempunyai sisi lurus mengikut nisbah luas.",
+       "bbm": "kertas grid, pembaris"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Membina pembesaran rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah luas.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep pembesaran dan pengecilan dengan betul",
+      "Menjelaskan perbezaan pembesaran dan pengecilan antara nisbah sisi dengan nisbah luas dengan betul",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah sisi dengan betul.",
+      "Melukis rajah pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus mengikut nisbah luas dengan betul.",
+      "Melukis pembesaran atau pengecilan bagi rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah sisi dengan betul",
+      "Menghasilkan pembesaran atau pengecilan rajah satah yang mempunyai sisi lurus, lengkok dan bulatan mengikut nisbah luas dengan betul."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ELIPS, PARABOLA DAN TANGEN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Konsep Elips dan Parabola",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan ciri-ciri Elips dan Parabola. (i) Elips a) Pusat b) Paksi Major c) Paksi Minor (ii) Parabola a) Mercu b) Paksi Simetri.",
+       "bbm": "jangka lukis, set sesiku"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membezakan Elips dan Parabola.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan ciri dengan betul bagi : (i) elips (ii) parabola",
+      "Menerangkan perbezaaan di antara Elips dan Parabola dengan betul",
+      "Melukis Elips mengikut kaedah bulatan sepusat dengan betul",
+      "Melukis parabola mengikut kaedah segi empat tepat dengan betul",
+      "Melukis dengan betul dan tepat : (i) Suku elips (ii) Separuh parabola pada paksi simetri yang diberi",
+      "Menghasilkan lukisan rajah yang mempunyai gabungan elips dan parabola dengan betul dan tepat."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Melukis Elips kaedah yang ditentukan",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Melukis Elips mengikut kaedah bulatan sepusat.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan ciri dengan betul bagi : (i) elips (ii) parabola",
+      "Menerangkan perbezaaan di antara Elips dan Parabola dengan betul",
+      "Melukis Elips mengikut kaedah bulatan sepusat dengan betul",
+      "Melukis parabola mengikut kaedah segi empat tepat dengan betul",
+      "Melukis dengan betul dan tepat : (i) Suku elips (ii) Separuh parabola pada paksi simetri yang diberi",
+      "Menghasilkan lukisan rajah yang mempunyai gabungan elips dan parabola dengan betul dan tepat."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Melukis Parabola mengikut kaedah yang ditentukan",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Melukis parabola mengikut kaedah segi empat tepat.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan ciri dengan betul bagi : (i) elips (ii) parabola",
+      "Menerangkan perbezaaan di antara Elips dan Parabola dengan betul",
+      "Melukis Elips mengikut kaedah bulatan sepusat dengan betul",
+      "Melukis parabola mengikut kaedah segi empat tepat dengan betul",
+      "Melukis dengan betul dan tepat : (i) Suku elips (ii) Separuh parabola pada paksi simetri yang diberi",
+      "Menghasilkan lukisan rajah yang mempunyai gabungan elips dan parabola dengan betul dan tepat."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Mengenalpasti konsep dan ciri-ciri ketangenan",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Menerangkan konsep dan ciri-ciri ketangenan (i) garisan lurus dan bulatan (ii) bulatan dan bulatan di sebelah dalam (iii) bulatan dan bulatan di sebelah luar.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Penerangan konsep ketangenan dengan betul bagi lukisan seperti berikut: (i) garisan lurus dan bulatan (ii) bulatan dan bulatan di sebelah dalam (iii) bulatan dan bulatan di sebelah luar",
+      "Melukis garisan bertangen kepada bulatan dengan betul apabila: (i) titik berada di lilitan bulatan (ii) titik berada pada luar bulatan (iii) dua bulatan secara luar (iv) dua bulatan secara dalam",
+      "Melukis bulatan bertangen dengan betul kepada: (i) garis lurus apabila diberi jejari bulatan (ii) dua garis lurus apabila diberi jejari bulatan (iii) dua garis lurus apabila diberi satu titik tangen",
+      "Melukis bulatan bertangen dengan tepat dan betul kepada: (i) satu bulatan lain dan menyentuh di sebelah luar (ii) satu bulatan lain dan menyentuh di sebelah dalam (iii) dua bulatan lain dan menyentuh di sebelah dalam (iv) dua bulatan lain dan menyentuh di sebelah luar (v) dua bulatan lain yang menyentuh di sebelah dalam dan luar (vi) satu bulatan lain melalui titik tangen dan satu titik lain yang diberi (vii) satu bulatan lain yang menyentuh di sebelah luar dan melalui titik tangen yang diberi",
+      "Melukis semula rajah bertangen yang melibatkan titik, garisan dan bulatan",
+      "Menghasilkan rajah satah yang mengandungi gabungan: (i) Tangen dan Elips (ii) Tangen dan Parabola (iii) Tangen , Elips dan Parabola"
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Melukis garisan bertangen pada bulatan dalam pelbagai keadaan",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Melukis garisan bertangen kepada bulatan apabila: (i) titik berada di lilitan bulatan (ii) titik berada pada luar bulatan (iii) dua bulatan secara luar (iv) dua bulatan secara dalam.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Penerangan konsep ketangenan dengan betul bagi lukisan seperti berikut: (i) garisan lurus dan bulatan (ii) bulatan dan bulatan di sebelah dalam (iii) bulatan dan bulatan di sebelah luar",
+      "Melukis garisan bertangen kepada bulatan dengan betul apabila: (i) titik berada di lilitan bulatan (ii) titik berada pada luar bulatan (iii) dua bulatan secara luar (iv) dua bulatan secara dalam",
+      "Melukis bulatan bertangen dengan betul kepada: (i) garis lurus apabila diberi jejari bulatan (ii) dua garis lurus apabila diberi jejari bulatan (iii) dua garis lurus apabila diberi satu titik tangen",
+      "Melukis bulatan bertangen dengan tepat dan betul kepada: (i) satu bulatan lain dan menyentuh di sebelah luar (ii) satu bulatan lain dan menyentuh di sebelah dalam (iii) dua bulatan lain dan menyentuh di sebelah dalam (iv) dua bulatan lain dan menyentuh di sebelah luar (v) dua bulatan lain yang menyentuh di sebelah dalam dan luar (vi) satu bulatan lain melalui titik tangen dan satu titik lain yang diberi (vii) satu bulatan lain yang menyentuh di sebelah luar dan melalui titik tangen yang diberi",
+      "Melukis semula rajah bertangen yang melibatkan titik, garisan dan bulatan",
+      "Menghasilkan rajah satah yang mengandungi gabungan: (i) Tangen dan Elips (ii) Tangen dan Parabola (iii) Tangen , Elips dan Parabola"
+     ]
+    },
+    {
+     "kod": "5.6",
+     "teks": "Melukis bulatan bertangen pada garisan dalam pelbagai keadaan",
+     "sp": [
+      {
+       "kod": "5.6.1",
+       "teks": "Melukis bulatan bertangen kepada: (i) garis lurus apabila diberi jejari bulatan (ii) dua garis lurus apabila diberi jejari bulatan (iii) dua garis lurus apabila diberi satu titik tangen.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Penerangan konsep ketangenan dengan betul bagi lukisan seperti berikut: (i) garisan lurus dan bulatan (ii) bulatan dan bulatan di sebelah dalam (iii) bulatan dan bulatan di sebelah luar",
+      "Melukis garisan bertangen kepada bulatan dengan betul apabila: (i) titik berada di lilitan bulatan (ii) titik berada pada luar bulatan (iii) dua bulatan secara luar (iv) dua bulatan secara dalam",
+      "Melukis bulatan bertangen dengan betul kepada: (i) garis lurus apabila diberi jejari bulatan (ii) dua garis lurus apabila diberi jejari bulatan (iii) dua garis lurus apabila diberi satu titik tangen",
+      "Melukis bulatan bertangen dengan tepat dan betul kepada: (i) satu bulatan lain dan menyentuh di sebelah luar (ii) satu bulatan lain dan menyentuh di sebelah dalam (iii) dua bulatan lain dan menyentuh di sebelah dalam (iv) dua bulatan lain dan menyentuh di sebelah luar (v) dua bulatan lain yang menyentuh di sebelah dalam dan luar (vi) satu bulatan lain melalui titik tangen dan satu titik lain yang diberi (vii) satu bulatan lain yang menyentuh di sebelah luar dan melalui titik tangen yang diberi",
+      "Melukis semula rajah bertangen yang melibatkan titik, garisan dan bulatan",
+      "Menghasilkan rajah satah yang mengandungi gabungan: (i) Tangen dan Elips (ii) Tangen dan Parabola (iii) Tangen , Elips dan Parabola"
+     ]
+    },
+    {
+     "kod": "5.7",
+     "teks": "Melukis bulatan bertangen pada bulatan dalam pelbagai keadaan",
+     "sp": [
+      {
+       "kod": "5.7.1",
+       "teks": "Menghasilkan bulatan bertangen kepada: (i) satu bulatan lain dan menyentuh di sebelah luar (ii) satu bulatan lain dan menyentuh di sebelah dalam (iii) dua bulatan lain dan menyentuh di sebelah dalam (iv) dua bulatan lain dan menyentuh di sebelah luar (v) dua bulatan lain yang menyentuh di sebelah dalam dan luar (vi) satu bulatan lain melalui titik tangen pada bulatan dan satu titik lain yang diberi (vii) satu bulatan lain yang menyentuh di sebelah luar dan melalui titik tangen pada garisan atau bulatan yang diberi.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Penerangan konsep ketangenan dengan betul bagi lukisan seperti berikut: (i) garisan lurus dan bulatan (ii) bulatan dan bulatan di sebelah dalam (iii) bulatan dan bulatan di sebelah luar",
+      "Melukis garisan bertangen kepada bulatan dengan betul apabila: (i) titik berada di lilitan bulatan (ii) titik berada pada luar bulatan (iii) dua bulatan secara luar (iv) dua bulatan secara dalam",
+      "Melukis bulatan bertangen dengan betul kepada: (i) garis lurus apabila diberi jejari bulatan (ii) dua garis lurus apabila diberi jejari bulatan (iii) dua garis lurus apabila diberi satu titik tangen",
+      "Melukis bulatan bertangen dengan tepat dan betul kepada: (i) satu bulatan lain dan menyentuh di sebelah luar (ii) satu bulatan lain dan menyentuh di sebelah dalam (iii) dua bulatan lain dan menyentuh di sebelah dalam (iv) dua bulatan lain dan menyentuh di sebelah luar (v) dua bulatan lain yang menyentuh di sebelah dalam dan luar (vi) satu bulatan lain melalui titik tangen dan satu titik lain yang diberi (vii) satu bulatan lain yang menyentuh di sebelah luar dan melalui titik tangen yang diberi",
+      "Melukis semula rajah bertangen yang melibatkan titik, garisan dan bulatan",
+      "Menghasilkan rajah satah yang mengandungi gabungan: (i) Tangen dan Elips (ii) Tangen dan Parabola (iii) Tangen , Elips dan Parabola"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "UNJURAN ORTOGRAFIK",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Konsep dan simbol satah unjuran ortografik",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menerangkan konsep dan simbol satah : (i) Unjuran sudut pertama (ii) Unjuran sudut ketiga.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan simbol satah dengan betul bagi : (i) Unjuran sudut pertama (ii) Unjuran sudut ketiga",
+      "Mengenalpasti perbezaan antara satah unjuran sudut pertama dengan sudut ketiga.",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata (ii) bongkah yang mempunyai permukaan rata dan condong",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata, condong dan bulatan (ii) bongkah yang mempunyai permukaan rata, condong dan oblik",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi bongkah yang mempunyai gabungan permukaan rata, condong dan lengkung",
+      "Menghasilkan lukisan ortografik berdimensi yang mempunyai gabungan permukaan dengan betul dan tepat."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Prinsip sukuan ortografik",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Membandingkan prinsip sukuan: (i) unjuran sudut pertama (ii) unjuran sudut ketiga.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan simbol satah dengan betul bagi : (i) Unjuran sudut pertama (ii) Unjuran sudut ketiga",
+      "Mengenalpasti perbezaan antara satah unjuran sudut pertama dengan sudut ketiga.",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata (ii) bongkah yang mempunyai permukaan rata dan condong",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata, condong dan bulatan (ii) bongkah yang mempunyai permukaan rata, condong dan oblik",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi bongkah yang mempunyai gabungan permukaan rata, condong dan lengkung",
+      "Menghasilkan lukisan ortografik berdimensi yang mempunyai gabungan permukaan dengan betul dan tepat."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Melukis Lukisan Ortografik menggunakan unjuran sudut ketiga bagi pelbagai bongkah",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Melukis Lukisan Ortografik menggunakan unjuran sudut ketiga bagi bongkah yang mempunyai: (i) permukaan rata (ii) permukaan rata dan condong (iii) permukaan rata, condong dan bulatan (iv) permukaan rata, condong dan oblik (v) permukaan rata, condong dan lengkung (vi) gabungan pelbagai permukaan.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan simbol satah dengan betul bagi : (i) Unjuran sudut pertama (ii) Unjuran sudut ketiga",
+      "Mengenalpasti perbezaan antara satah unjuran sudut pertama dengan sudut ketiga.",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata (ii) bongkah yang mempunyai permukaan rata dan condong",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata, condong dan bulatan (ii) bongkah yang mempunyai permukaan rata, condong dan oblik",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi bongkah yang mempunyai gabungan permukaan rata, condong dan lengkung",
+      "Menghasilkan lukisan ortografik berdimensi yang mempunyai gabungan permukaan dengan betul dan tepat."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Pendimensian Lukisan Ortografik",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menerangkan komponen dalam pendimensian. (i) Garisan dimensi (ii) Garisan penunjuk (iii) Garisan tambahan (iv) Ruang kelegaan.",
+       "bbm": "set sesiku, papan lukisan"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Penerangan konsep dan pendimensian menggunakan sistem terjajar dan ekaarah.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Menyatakan jenis-jenis dimensi. (i) Dimensi saiz (ii) Dimensi Kedudukan (iii) Dimensi jejari (iv) Dimensi bulatan dan lengkok (v) Dimensi sudut.",
+       "bbm": "jangka lukis, set sesiku"
+      },
+      {
+       "kod": "6.4.4",
+       "teks": "Mendimensikan Lukisan Ortografik mengikut sistem Ekaarah dan terjajar bagi: (i) Dimensi Kedudukan (ii) Dimensi Saiz (iii) Dimensi Sudut (iv) Dimensi Jejari (v) Dimensi Diameter.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan simbol satah dengan betul bagi : (i) Unjuran sudut pertama (ii) Unjuran sudut ketiga",
+      "Mengenalpasti perbezaan antara satah unjuran sudut pertama dengan sudut ketiga.",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata (ii) bongkah yang mempunyai permukaan rata dan condong",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi: (i) bongkah yang mempunyai permukaan rata, condong dan bulatan (ii) bongkah yang mempunyai permukaan rata, condong dan oblik",
+      "Melukis Lukisan Ortografik dengan tepat dan betul menggunakan unjuran sudut ketiga bagi bongkah yang mempunyai gabungan permukaan rata, condong dan lengkung",
+      "Menghasilkan lukisan ortografik berdimensi yang mempunyai gabungan permukaan dengan betul dan tepat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "LUKISAN PANDANGAN TAMBAHAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Konsep dan jenis Pandangan Tambahan",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menerangkan konsep dan kegunaan Pandangan Tambahan.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Membandingkan antara Pandangan Tambahan dan Pandangan Ortografik.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep Pandangan Tambahan dengan betul",
+      "(i) Membandingkan antara Pandangan Tambahan dan Pandangan Ortografik dengan betul (ii) Menerangkan jenis Pandangan Tambahan",
+      "Menerangkan dan membezakan konsep panjang , sudut sebenar dan bentuk sebenar dalam lukisan pandangan tambahan.",
+      "Melukis Pandangan Tambahan bagi permukaan condong bongkah geometri yang diberi dua pandangan ortografik apabila : (i) Diberi pandangan hadapan dan pandangan sisi (ii) Diberi pandangan atas dan pandangan hadapan",
+      "Melukis Pandangan Tambahan bagi permukaan condong bongkah geometri yang diberi dua pandangan ortografik dengan betul apabila : (i) Diberi pandangan hadapan dan pandangan sisi (ii) Diberi pandangan atas dan pandangan hadapan",
+      "Menghasilkan Pandangan Tambahan bagi bongkah geometri permukaan condong dan lengkung yang diberi dua pandangan ortografik dengan betul dan tepat apabila (i) Diberi pandangan hadapan dan pandangan sisi (ii) Diberi pandangan atas dan Pandangan hadapan"
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Melukis Pandangan Tambahan bagi pelbagai bongkah",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menentukan satah rujukan bagi pandangan tambahan.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Melukis Pandangan Tambahan bagi permukaan condong bongkah geometri yang diberi dua pandangan ortografik iaitu: (i) Diberi pandangan hadapan dan pandangan sisi (ii) Diberi pandangan atas dan pandangan hadapan.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menghasilkan Pandangan Tambahan bagi bongkah geometri permukaan condong dan lengkung yang diberi dua pandangan ortografik iaitu: (i) Diberi pandangan hadapan dan pandangan (ii) Diberi pandangan atas dan pandangan hadapan.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep Pandangan Tambahan dengan betul",
+      "(i) Membandingkan antara Pandangan Tambahan dan Pandangan Ortografik dengan betul (ii) Menerangkan jenis Pandangan Tambahan",
+      "Menerangkan dan membezakan konsep panjang , sudut sebenar dan bentuk sebenar dalam lukisan pandangan tambahan.",
+      "Melukis Pandangan Tambahan bagi permukaan condong bongkah geometri yang diberi dua pandangan ortografik apabila : (i) Diberi pandangan hadapan dan pandangan sisi (ii) Diberi pandangan atas dan pandangan hadapan",
+      "Melukis Pandangan Tambahan bagi permukaan condong bongkah geometri yang diberi dua pandangan ortografik dengan betul apabila : (i) Diberi pandangan hadapan dan pandangan sisi (ii) Diberi pandangan atas dan pandangan hadapan",
+      "Menghasilkan Pandangan Tambahan bagi bongkah geometri permukaan condong dan lengkung yang diberi dua pandangan ortografik dengan betul dan tepat apabila (i) Diberi pandangan hadapan dan pandangan sisi (ii) Diberi pandangan atas dan Pandangan hadapan"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "LUKISAN ISOMETRI",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Konsep dan ciri-ciri Lukisan Isometri",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menerangkan konsep isometri bagi paksi biasa, paksi panjang dan paksi terbalik.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Membezakan ciri garisan Isometri dan garisan bukan Isometri.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menerangkan ciri sudut, bulatan dan lengkung dalam Isometri.",
+       "bbm": "kertas grid isometri, model bongkah"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan isometri dengan betul",
+      "Menjelaskan dengan betul (i) kaedah kotak dan kaedah kerangka untuk melukis Lukisan Isometri (ii) kaedah empat pusat dan kaedah koordinat dalam melukis bulatan dan lengkok dalam lukisan isometri",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong dan oblik dengan dengan betul dan tepat",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong, oblik, bulatan dan lengkung dengan dengan betul dan tepat",
+      "Mendimensikan Lukisan Isometri dengan menggunakan sistem ekaarah dan sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Isometri berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Kaedah melukis Lukisan Isometri",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Menerangkan kaedah melukis Lukisan Isometri dengan kaedah: (i) kotak (ii) kerangka.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Melukis bulatan dan lengkok dengan kaedah : i) empat pusat ii) kaedah koordinat.",
+       "bbm": "jangka lukis, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan isometri dengan betul",
+      "Menjelaskan dengan betul (i) kaedah kotak dan kaedah kerangka untuk melukis Lukisan Isometri (ii) kaedah empat pusat dan kaedah koordinat dalam melukis bulatan dan lengkok dalam lukisan isometri",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong dan oblik dengan dengan betul dan tepat",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong, oblik, bulatan dan lengkung dengan dengan betul dan tepat",
+      "Mendimensikan Lukisan Isometri dengan menggunakan sistem ekaarah dan sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Isometri berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Melukis Lukisan Isometri paksi biasa bagi pelbagai bongkah",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Membina Lukisan Isometri bongkah geometri dengan kaedah kotak.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Membina Lukisan Isometri bongkah geometri dengan kaedah kerangka.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Membina bulatan isometri dengan kaedah empat pusat.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.4",
+       "teks": "Membina lengkung isometri dengan kaedah koordinat.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.5",
+       "teks": "Membina Lukisan Isometri bagi bongkah yang mempunyai permukaan rata.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.6",
+       "teks": "Membina Lukisan Isometri bagi bongkah yang mempunyai permukaan rata dan condong.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.7",
+       "teks": "Membina Lukisan Isometri bagi bongkah yang mempunyai permukaan lengkok / bulat.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.8",
+       "teks": "Menghasilkan Lukisan Isometri bagi bongkah yang mempunyai permukaan rata, condong dan oblik.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.9",
+       "teks": "Membina Lukisan Isometri bagi bongkah yang mempunyai permukaan lengkung.",
+       "bbm": "kertas grid isometri, model bongkah"
+      },
+      {
+       "kod": "8.3.10",
+       "teks": "Menghasilkan Lukisan Isometri bagi bongkah yang mempunyai gabungan permukaan.",
+       "bbm": "kertas grid isometri, model bongkah"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan isometri dengan betul",
+      "Menjelaskan dengan betul (i) kaedah kotak dan kaedah kerangka untuk melukis Lukisan Isometri (ii) kaedah empat pusat dan kaedah koordinat dalam melukis bulatan dan lengkok dalam lukisan isometri",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong dan oblik dengan dengan betul dan tepat",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong, oblik, bulatan dan lengkung dengan dengan betul dan tepat",
+      "Mendimensikan Lukisan Isometri dengan menggunakan sistem ekaarah dan sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Isometri berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Mendimensi Lukisan Isometri",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Menghasilkan Lukisan Isometri berdimensi dengan menggunakan sistem ekaarah dan sistem terjajar.",
+       "bbm": "kertas grid isometri, model bongkah"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan isometri dengan betul",
+      "Menjelaskan dengan betul (i) kaedah kotak dan kaedah kerangka untuk melukis Lukisan Isometri (ii) kaedah empat pusat dan kaedah koordinat dalam melukis bulatan dan lengkok dalam lukisan isometri",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong dan oblik dengan dengan betul dan tepat",
+      "Melukis Lukisan Isometri bongkah geometri yang mempunyai permukaan rata, condong, oblik, bulatan dan lengkung dengan dengan betul dan tepat",
+      "Mendimensikan Lukisan Isometri dengan menggunakan sistem ekaarah dan sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Isometri berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "LUKISAN OBLIK",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Konsep dan ciri-ciri Lukisan Oblik",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menerangkan konsep oblik.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Membezakan ciri-ciri oblik (i) garisan oblik (ii) garisan bukan oblik (iii) sudut dalam oblik (iv) bulatan dalam oblik (v) lengkok dalam Oblik.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menerangkan jenis Lukisan Oblik (i) Oblik Kavalier (ii) Oblik Kabinet (iii) Oblik Am.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menentukan orientasi Lukisan oblik yang sesuai.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan oblik dengan betul",
+      "Menjelaskan 3 jenis Lukisan Oblik dan pemilihan orientasi dengan betul",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai (i) permukaan rata (ii) permukaan condong (iii) permukaan oblik dengan betul dan tepat",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai permukaan dengan betul dan tepat bagi permukaan berikut: (i) rata (ii) condong (iii) oblik (iv) bulat (v) lengkok",
+      "Mendimensikan Lukisan Oblik dengan menggunakan sistem ekaarah atau sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Oblik berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Melukis Lukisan Oblik",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Membina Lukisan Oblik dengan kaedah (i) Kotak (ii) Kerangka.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menghasilkan bulatan Oblik dan lengkok Oblik dengan kaedah Empat Pusat dan Koordinat.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan oblik dengan betul",
+      "Menjelaskan 3 jenis Lukisan Oblik dan pemilihan orientasi dengan betul",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai (i) permukaan rata (ii) permukaan condong (iii) permukaan oblik dengan betul dan tepat",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai permukaan dengan betul dan tepat bagi permukaan berikut: (i) rata (ii) condong (iii) oblik (iv) bulat (v) lengkok",
+      "Mendimensikan Lukisan Oblik dengan menggunakan sistem ekaarah atau sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Oblik berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Melukis Lukisan Oblik bagi pelbagai bongkah",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Membina Lukisan Oblik bagi bongkah yang mempunyai permukaan rata, condong dan oblik.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Menghasilkan Lukisan Oblik bagi bongkah yang mempunyai (i) permukaan bulat (ii) lengkok.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Menghasilkan Lukisan Oblik bagi bongkah yang mempunyai gabungan permukaan.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan oblik dengan betul",
+      "Menjelaskan 3 jenis Lukisan Oblik dan pemilihan orientasi dengan betul",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai (i) permukaan rata (ii) permukaan condong (iii) permukaan oblik dengan betul dan tepat",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai permukaan dengan betul dan tepat bagi permukaan berikut: (i) rata (ii) condong (iii) oblik (iv) bulat (v) lengkok",
+      "Mendimensikan Lukisan Oblik dengan menggunakan sistem ekaarah atau sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Oblik berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Mendimensi Lukisan Oblik",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Membina Lukisan Oblik berdimensi dengan menggunakan sistem ekaarah dan terjajar.",
+       "bbm": "model bongkah, set sesiku"
+      }
+     ],
+     "tp": [
+      "Menerangkan konsep dan ciri-ciri lukisan oblik dengan betul",
+      "Menjelaskan 3 jenis Lukisan Oblik dan pemilihan orientasi dengan betul",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai (i) permukaan rata (ii) permukaan condong (iii) permukaan oblik dengan betul dan tepat",
+      "Melukis Lukisan Oblik bagi bongkah yang mempunyai permukaan dengan betul dan tepat bagi permukaan berikut: (i) rata (ii) condong (iii) oblik (iv) bulat (v) lengkok",
+      "Mendimensikan Lukisan Oblik dengan menggunakan sistem ekaarah atau sistem terjajar dengan betul",
+      "Menghasilkan Lukisan Oblik berdimensi bagi bongkah yang mempunyai gabungan permukaan dengan betul dan tepat"
+     ]
+    }
+   ]
+  }
+ ]
+}

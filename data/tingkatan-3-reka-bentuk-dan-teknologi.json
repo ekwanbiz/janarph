@@ -1,0 +1,190 @@
+{
+ "subjek": "REKA BENTUK DAN TEKNOLOGI",
+ "label": "TINGKATAN",
+ "tahun": 3,
+ "sumber": "Tingkatan 3 - Reka Bentuk dan Teknologi - SMK.pdf",
+ "rujukan": "Buku teks Reka Bentuk dan Teknologi Tingkatan 3",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "APLIKASI TEKNOLOGI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Reka bentuk mekatronik",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan maksud reka bentuk mekatronik.",
+       "bbm": "video produk mekatronik"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengenal pasti elemen mekatronik.",
+       "bbm": "carta elemen mekatronik"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menerangkan fungsi elemen mekatronik pada produk sedia ada.",
+       "bbm": "produk mekatronik sedia ada"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menghasilkan gambar rajah blok (block diagram) produk mekatronik sedia ada.",
+       "bbm": "templat gambar rajah blok"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menghasilkan lakaran bahagian reka bentuk produk yang akan diubahsuai berdasarkan gambarajah blok yang terlibat.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Membuat penambahbaikan kepada produk berdasarkan lakaran yang telah dibuat.",
+       "bbm": "kit mekatronik, alatan"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Membuat penilaian kefungsian produk yang telah diubahsuai.",
+       "bbm": "borang penilaian kefungsian"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud reka bentuk mekatronik.",
+      "Menerangkan fungsi elemen mekatronik pada produk sedia ada.",
+      "Melakar dan melabel gambar rajah blok produk yang hendak diubahsuai.",
+      "Menganalisis elemen mekatronik yang ada pada produk.",
+      "Menilai kekuatan dan kelemahan produk yang telah diubahsuai serta memberi cadangan untuk penambahbaikan.",
+      "Membuat pengubahsuaian pada produk berdasarkan lakaran secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PEMBANGUNAN PRODUK",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Penghasilan produk",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan produk yang hendak dihasilkan berdasarkan: (i) Kajian keperluan pelanggan; (ii) Projek brief.",
+       "bbm": "borang kajian keperluan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengenal pasti asas teknologi yang sesuai dengan kehendak reka bentuk produk.",
+       "bbm": "contoh produk berteknologi"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Merancang konsep, elemen dan prinsip reka bentuk yang dipersetujui dalam bentuk lakaran.",
+       "bbm": "kertas lakaran konsep"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menghasilkan lakaran produk yang hendak dibuat.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menyediakan jadual kerja.",
+       "bbm": "templat jadual kerja"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Membuat senarai bahan, peralatan dan bajet produk.",
+       "bbm": "templat senarai bajet"
+      },
+      {
+       "kod": "2.1.7",
+       "teks": "Menghasilkan produk berfungsi atau berfungsi sebahagian.",
+       "bbm": "bahan dan alatan bengkel"
+      },
+      {
+       "kod": "2.1.8",
+       "teks": "Membuat pengujian dan penilaian kefungsian serta kesesuaian produk.",
+       "bbm": "borang ujian produk"
+      },
+      {
+       "kod": "2.1.9",
+       "teks": "Membuat cadangan penambahbaikan produk berdasarkan laporan keputusan ujian.",
+       "bbm": "laporan keputusan ujian"
+      },
+      {
+       "kod": "2.1.10",
+       "teks": "Menyediakan dokumentasi.",
+       "bbm": "templat folio dokumentasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan fungsi produk yang akan dihasilkan.",
+      "Menerangkan lakaran idea awal yang mengintegrasikan teknologi dalam reka bentuk produk.",
+      "Mengaplikasikan jadual kerja untuk pembangunan produk.",
+      "Menganalisis lakaran produk dari aspek elemen dan prinsip reka bentuk.",
+      "Menjustifikasi penambahbaikan produk berdasarkan analisis lakaran.",
+      "Menghasilkan produk yang mencapai objektif dan membuat dokumentasi secara sistematik."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "REKA BENTUK DALAM PERNIAGAAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Reka bentuk sebagai instrumen pemasaran",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan maksud pemasaran.",
+       "bbm": "contoh iklan produk"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menerangkan peranan reka bentuk dalam pemasaran.",
+       "bbm": "video iklan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengenal pasti kaedah reka bentuk pengiklanan.",
+       "bbm": "contoh media pengiklanan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Memilih kaedah reka bentuk pengiklanan yang sesuai untuk memasarkan produk yang dihasilkan.",
+       "bbm": "contoh poster, brosur"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menganalisis kaedah reka bentuk pengiklanan yang dipilih.",
+       "bbm": "jadual analisis iklan"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Membuat rumusan kaedah reka bentuk pengiklanan yang sesuai dengan produk.",
+       "bbm": "peta minda rumusan"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Menghasilkan reka bentuk pengiklanan.",
+       "bbm": "perisian reka grafik"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi pemasaran.",
+      "Menerangkan peranan reka bentuk dalam pemasaran.",
+      "Merancang reka bentuk dan pemilihan media pengiklanan.",
+      "Membanding beza jenis media dan reka bentuk pengiklanan.",
+      "Merumus kaedah reka bentuk pengiklanan yang sesuai.",
+      "Membuat reka bentuk pengiklanan untuk memasarkan produk yang dihasilkan."
+     ]
+    }
+   ]
+  }
+ ]
+}

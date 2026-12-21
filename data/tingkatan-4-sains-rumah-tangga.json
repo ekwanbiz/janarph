@@ -1,0 +1,1080 @@
+{
+ "subjek": "SAINS RUMAH TANGGA",
+ "sumber": "Tingkatan 4 - Sains Rumah Tangga - SMK.pdf",
+ "rujukan": "Buku teks Sains Rumah Tangga Tingkatan 4",
+ "nilai": "Bertanggungjawab",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KERJA SEPASUKAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Organisasi kerja",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyenaraikan kaedah serta langkah menyelesaikan sesuatu tugasan/ aktiviti/ program/ projek yang dianggotai oleh bilangan ahli yang ramai.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menerangkan fungsi dan kepentingan: (i) Jawatankuasa (ii) Carta Organisasi (iii) Jadual Tugas (iv) Panduan dan Peraturan menjalankan tugas di tempat kerja.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menghuraikan kepentingan: (i) Bekerja mengikut garis masa (ii) Mengikut arahan dengan betul (iii) Menjaga kebersihan dan kekemasan ruang kerja.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membina carta organisasi dan senarai tugas ahli di dalam satu kumpulan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Membina satu jadual tugas yang mempamerkan garis masa untuk menyelesaikan tugasan/ aktiviti / program/ projek.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Mengaplikasi semangat bekerjasama untuk menyelesaikan tugasan/ aktiviti/ program/ projek.",
+       "bbm": "kad tugasan kumpulan"
+      }
+     ],
+     "tp": [
+      "Mengetahui kaedah serta langkah mengorganisasi kerja.",
+      "Memahami fungsi dan kepentingan diadakan jawatankuasa, carta organisasi, jadual tugas dan panduan serta peraturan melaksanakan tugas.",
+      "Mengenal pasti dan menentukan tugasan/ aktiviti/ program/ projek kumpulan.",
+      "Menganalisis kelebihan dan kekurangan tugasan/ aktiviti/ program/ projek yang dipilih.",
+      "Menilai dengan memberi justifikasi kebolehlaksanaan tugasan/ aktiviti/ program/ projek yang dipilih.",
+      "Menghasilkan carta organisasi, spesifikasi tugas setiap ahli dan jadual tindakan untuk melaksanakan tugasan/ aktiviti/ program/ projek yang ditetapkan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Semangat kerja sepasukan",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menerangkan maksud dan kepentingan semangat kerja sepasukan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menerangkan maksud dan kepentingan berkomunikasi dengan berkesan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengenal pasti kaedah (lisan serta bukan lisan) dan teknik menyampaikan maklumat kepada ahli sepasukan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menggariskan kaedah untuk mengekalkan hubungan baik semasa bekerja sepasukan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Melaksanakan tugasan/ aktiviti/ program/ projek yang ditetapkan oleh kumpulan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Menganalisis dan menilai masalah yang dihadapi dalam melaksanakan kerja sepasukan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.2.7",
+       "teks": "Menyediakan laporan tugasan/ aktiviti/ program/ projek yang telah dilaksanakan.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.2.8",
+       "teks": "Membentangkan laporan tugasan/ aktiviti/ program/ projek dan mengendalikan sesi soal jawab.",
+       "bbm": "kad tugasan kumpulan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud dan kepentingan amalan semangat kerja sepasukan.",
+      "Memahami konsep Komunikasi Berkesan.",
+      "Melaksanakan tugasan/ aktiviti/ program/ projek yang dirancang dengan mempamerkan semangat kerja sepasukan dan komunikasi berkesan.",
+      "Mencatat dan mengkategorikan masalah yang dihadapi semasa melaksanakan tugasan/ aktiviti/ program/ projek dalam kerja sepasukan.",
+      "Mencadangkan langkah penyelesaian masalah semasa melaksanakan tugasan/ aktiviti/ program/ projek dalam kerja sepasukan.",
+      "Menyediakan laporan lengkap tentang tugasan/ aktiviti/ projek yang telah dilaksanakan secara sepasukan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Peningkatan kendiri",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengenal kelebihan dan kelemahan diri dari aspek fizikal, kebolehan, kemahiran, minat, bakat, sikap, dan nilai.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menerangkan maksud dan kepentingan peningkatan kendiri.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menjelaskan kaedah untuk mendapatkan maklum balas dalam proses peningkatan kendiri.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Membandingkan tahap pendidikan, kemahiran dan pilihan kerjaya dengan matlamat pendapatan peribadi.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.3.5",
+       "teks": "Menganalisis kaitan antara pelbagai kerjaya dengan matlamat pendapatan individu.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.3.6",
+       "teks": "Membuat jadual aktiviti yang dapat membantu pembelajaran kendiri.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "1.3.7",
+       "teks": "Menyediakan pelan dan jadual garis masa untuk mencapai matlamat kerjaya dan peningkatan kendiri dengan mengambilkira keperluan pendidikan, latihan, kos dan kemungkinan hutang yang ditanggung.",
+       "bbm": "kad tugasan kumpulan"
+      }
+     ],
+     "tp": [
+      "Mengetahui konsep Peningkatan Kendiri.",
+      "Memahami peranan matlamat dan nilai personal dalam membuat keputusan untuk mencapai sesuatu matlamat.",
+      "Menyediakan matlamat jangka pendek dan matlamat jangka panjang mengikut keutamaan.",
+      "Membandingkan pelbagai cara dan kaedah yang dapat membantu pembelajaran kendiri yang berkesan.",
+      "Menilai dan memilih pelan pembelajaran untuk Peningkatan Kendiri.",
+      "Menghasil dan membentangkan pelan dan jadual garis masa untuk mencapai matlamat kerjaya dan pembelajaran kendiri."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PENGURUSAN SUMBER KELUARGA DAN TEMPAT KEDIAMAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pengurusan sumber keluarga",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menerangkan struktur, fungsi dan peranan keluarga dalam budaya rakyat Malaysia.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menjelaskan maksud sumber keluarga.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menyenaraikan kategori, jenis dan contoh sumber keluarga.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menerangkan maksud pengurusan sumber serta kepentingan menguruskan sumber keluarga dengan betul.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menghuraikan faktor yang mempengaruhi pengurusan sumber yang berkesan.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Menganalisis isu terkini dan cabaran yang dihadapi oleh keluarga dalam menguruskan sumber keluarga.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.1.7",
+       "teks": "Mengusulkan kaedah untuk mengatasi isu dan masalah yang dihadapi keluarga untuk mengurus sumber keluarga dengan lebih baik dan berkesan.",
+       "bbm": "gambar susun atur rumah"
+      }
+     ],
+     "tp": [
+      "Mengetahui konsep Pengurusan Sumber Keluarga.",
+      "Memahami kepentingan pengurusan sumber keluarga yang berkesan.",
+      "Meneroka dan mencatat maklumat tentang isu dan cabaran terkini dihadapi oleh keluarga berdasarkan tajuk kajian yang disediakan.",
+      "Menganalisis isu atau masalah yang dibangkitkan.",
+      "Menilai, merumus dan membuat cadangan terhadap isu atau masalah yang dibangkitkan.",
+      "Menyedia dan membentangkan hasil kajian menggunakan alatan teknologi maklumat dan komunikasi."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Pengurusan sumber kewangan keluarga",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyenaraikan punca utama sumber pendapatan dan sumber alternatif bagi keluarga.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menerangkan faktor yang menyumbang ke arah jumlah pendapatan dan perbelanjaan keluarga.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menganalisis kesan jumlah pendapatan kepada gaya hidup, pilihan dan keputusan berbelanja.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menerangkan maksud dan tujuan menyediakan bajet.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Menggariskan langkah-langkah menyediakan bajet.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Menerangkan matlamat kewangan jangka pendek (kurang 6 bulan), jangka sederhana (6 bulan - 1 tahun) dan jangka panjang (lebih dari 1 tahun).",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.7",
+       "teks": "Menjelaskan perbezaan antara keperluan dan kehendak.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.8",
+       "teks": "Menganalisis keperluan dan kehendak diri sendiri dalam menentukan keutamaan.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.9",
+       "teks": "Menetapkan matlamat berdasarkan kehendak dan keperluan.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.10",
+       "teks": "Menilai kesan penetapan matlamat dalam kejayaan pengurusan kewangan keluarga.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.11",
+       "teks": "Menyediakan satu pelan kewangan keluarga secara sistematik dan bertanggungjawab dengan mengambil kira pelbagai alternatif serta kesan yang akan dihadapi.",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "2.2.12",
+       "teks": "Menghuraikan kepentingan elemen simpanan dan pelaburan dalam pelan kewangan yang disediakan.",
+       "bbm": "borang belanjawan keluarga"
+      }
+     ],
+     "tp": [
+      "Mengetahui konsep Pengurusan Sumber Kewangan Keluarga.",
+      "Memahamii faktor yang mempengaruhi pengurusan sumber kewangan keluarga yang berkesan.",
+      "Menyediakankan satu matlamat jangka pendek, jangka sederhana dan jangka panjang kewangan keluarga.",
+      "Menganalisis isu, masalah dan cabaran keluarga dalam menguruskan kewangan.",
+      "Menilai keberkesanan dan membuat rumusan tentang pengurusan sumber kewangan keluarga.",
+      "Mencadangkan pengubahsuaian pelan kewangan mengikut kemampuan dan matlamat keluarga beserta justifikasinya."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Pengurusan konflik dalam keluarga",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menyatakan maksud konflik serta contoh konflik yang berlaku dalam kalangan ahli keluarga.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menghuraikan punca berlakunya konflik dalam kalangan ahli keluarga.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menganalisis kesan konflik kepada remaja.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menilai dan mencadangkan kaedah yang berkesan untuk remaja mengatasi konflik yang dihadapi.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Mencadangkan cara untuk membantu meningkatkan hubungan baik dalam kalangan ahli keluarga.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.3.6",
+       "teks": "Mengaplikasi kemahiran menjalinkan hubungan yang baik dengan ahli keluarga dan orang bukan ahli keluarga.",
+       "bbm": "gambar susun atur rumah"
+      }
+     ],
+     "tp": [
+      "Mengetahui konsep Pengurusan Konflik dalam Keluarga.",
+      "Memahami punca yang menyebabkan berlakunya konflik dalam kalangan ahli keluarga.",
+      "Mengkaji pelbagai isu dan masalah yang dihadapi oleh remaja.",
+      "Menganalisis dan mengkategorikan punca konflik remaja.",
+      "Menilai, membuat rumusan dan mencadangkan cara-cara remaja mengatasi konflik yang dihadapinya.",
+      "Mengarang atau menghasilkan bahan seni yang menggambarkan hasrat jiwa seorang remaja yang positif."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Pengurusan tempat kediaman",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Mengenal pelbagai jenis tempat kediaman.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menerangkan faktor yang mempengaruhi pemilihan jenis dan kawasan tempat kediaman.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menerangkan jenis ruang dan fungsinya dalam tempat kediaman.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Mengenal pasti faktor yang mempengaruh keselesaan setiap ruang kediaman.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Menyenaraikan alatan berteknologi yang diguna dalam tempat kediaman.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.4.6",
+       "teks": "Menghuraikan pengaruh teknologi terhadap pengurusan tempat kediaman.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "2.4.7",
+       "teks": "Merancang kedudukan alatan berteknologi mengikut jenis ruang dalam tempat kediaman dengan memberi justifikasinya.",
+       "bbm": "gambar susun atur rumah"
+      }
+     ],
+     "tp": [
+      "Mengetahui konsep Pengurusan Tempat Kediaman.",
+      "Menjelaskan faktor yang mempengaruhi keselesaan setiap ruang dalam tempat kediaman.",
+      "Melakar dan melabel pelan lantai ruang-ruang dalam tempat kediaman yang diidamkan.",
+      "Menganalisis pengaruh teknologi dalam pengurusan tempat kediaman.",
+      "Menentukan keutamaan pembelian alatan berteknologi dengan memberi justifikasinya.",
+      "Menghasilkan lakaran susunan kedudukan alatan berteknologi mengikut jenis ruang dengan mengambil kira elemen keselesaan tempat kediaman."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PAKAIAN DAN JAHITAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pemilihan pakaian",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal jenis gentian serta sumbernya.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menamakan contoh fabrik gentian asli dan fabrik gentian buatan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menerangkan ciri-ciri fabrik gentian asli dan fabrik gentian buatan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menjalankan uji kaji fabrik mengikut prosedur Ujian Pembakaran Fabrik.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Merekodkan hasil ujian pembakaran fabrik berdasarkan kriteria pada borang yang disediakan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menganalisis hasil ujian pembakaran fabrik.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Membentangkan hasil ujian pembakaran fabrik.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.8",
+       "teks": "Menerangkan kesesuaian fabrik untuk membuat pakaian mengikut fungsi.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.9",
+       "teks": "Menghuraikan peranan dan faktor yang mempengaruhi pemilihan pakaian.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.10",
+       "teks": "Menghuraikan prinsip asas pemilihan pakaian mengikut bentuk badan individu.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.11",
+       "teks": "Mengenal pasti elemen untuk mereka bentuk stail pakaian.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.12",
+       "teks": "Melakar dan melabelkan stail pakaian mengikut jenis bentuk badan untuk majlis rasmi.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.1.13",
+       "teks": "Menghuraikan justifikasi stail pakaian yang siap direkabentuk.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      }
+     ],
+     "tp": [
+      "Mengetahui gentian fabrik.",
+      "Memahami prinsip pemilihan pakaian merujuk pada bentuk badan yang berbeza.",
+      "Membuat uji kaji dengan mengikut prosedur dan merekodkan hasil ujian pembakaran fabrik.",
+      "Menganalisis dan membuat kesimpulan dari dapatan uji kaji yang dijalankan.",
+      "Menilai pemilihan stail pakaian mengikut bentuk badan.",
+      "Mereka bentuk dan melabel stail pakaian rasmi mengikut tema atau budaya."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Mendraf pola rompi atau blaus",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Melakar dan melabel rompi/ blaus mengikut ciri stail yang dipilih.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menamakan alatan yang digunakan untuk mengambil ukuran badan dan mendraf pola.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menyenaraikan bahagian badan yang perlu diukur dengan betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Mengukur dan mencatat ukuran badan berdasarkan borang ukuran badan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Membuat pengiraan ukuran badan untuk penyediaan pola asas.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Menamakan bahagian-bahagian pola pakaian yang umum dan pola rompi/ blaus.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.7",
+       "teks": "Menyatakan maksud tanda-tanda pola dengan betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.8",
+       "teks": "Mengguna alatan dan bahan mendraf pola dengan betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.9",
+       "teks": "Mendraf pola rompi/ blaus yang dipilih mengikut teknik yang betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.2.10",
+       "teks": "Melukis tanda pola dengan betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      }
+     ],
+     "tp": [
+      "Melakar dan melabel rompi atau blaus mengikut ciri stail yang dipilih.",
+      "Memahami maksud pola dan tanda pola.",
+      "Mengambil dan mencatat ukuran badan dengan teknik yang betul.",
+      "Membuat pengiraan ukuran badan sendiri dengan tepat dalam borang yang disediakan.",
+      "Mendraf pola rompi/ blaus mengikut ukuran badan sendiri menggunakan alatan dan teknik yang betul.",
+      "Menghasilkan pola rompi/ blaus yang lengkap dan dilukis tanda pola dengan betul."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Persediaan bahan jahitan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menyenaraikan jenis fabrik yang sesuai untuk membuat rompi/ blaus.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengenal pasti ira, sebelah luar dan sebelah dalam fabrik, corak dan kecacatan pada fabrik.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menerangkan peraturan susun atur pola yang betul di atas fabrik.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menyusun atur pola di atas fabrik dengan teknik yang betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Menyemat pola dengan teknik yang betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Menggunting fabrik dengan teknik yang betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.3.7",
+       "teks": "Memindahkan tanda pola ke fabrik dengan teknik yang betul dan kemas.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      }
+     ],
+     "tp": [
+      "Mengetahui jenis fabrik yang sesuai untuk membuat rompi atau blaus.",
+      "Memahami peraturan menyediakan fabrik serta cara yang betul menyusun atur pola di atas fabrik.",
+      "Menyediakan fabrik, menyusun atur pola dan menyemat pola dengan teknik yang betul.",
+      "Menggunting fabrik dengan teknik yang betul.",
+      "Memindahkan tanda pola ke fabrik dengan teknik yang betul dan kemas.",
+      "Menghasilkan potongan fabrik mengikut pola dan memindahkan tanda pola, dengan mengamalkan sikap bekerjasama, menjaga keselamatan dan kebersihan."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Menghasilkan rompi atau blaus",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menyenaraikan proses jahitan yang digunakan untuk membuat rompi/ blaus dengan betul: (i) Kelim (ii) Garis leher (iii) Penghilangan gelembung (iv) Penyudah tepi (v) Kancing.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menerangkan langkah menjahit rompi/ blaus.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menggunakan mesin jahit dengan teknik yang betul dan selamat.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Menjahit rompi/ blaus mengikut langkah yang betul.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Menekan rompi/ blaus dengan cara yang betul dan kemas.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.6",
+       "teks": "Menghias rompi/ blaus dengan hiasan yang sesuai dan menepati kegunaan rompi/ blaus.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.7",
+       "teks": "Membuat pentaksiran kendiri pada rompi/ blaus yang dihasilkan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.8",
+       "teks": "Mengira anggaran kos menghasilkan sehelai rompi/ blaus dan menetapkan harga jualan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "3.4.9",
+       "teks": "Menulis refleksi yang berkaitan pengalaman menghasilkan projek jahitan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      }
+     ],
+     "tp": [
+      "Mengetahui proses jahitan yang digunakan untuk membuat rompi/ blaus.",
+      "Memahami peraturan penggunaan mesin jahit yang betul.",
+      "Menjahit rompi/ blaus dengan cara yang betul serta selamat.",
+      "Membuat pentaksiran kendiri pada rompi/ blaus yang dihasilkan berdasarkan senarai kriteria yang disediakan.",
+      "Mengira anggaran kos menghasilkan sehelai rompi/ blaus dan menetapkan harga jualan.",
+      "Menghias rompi/ blaus dengan hiasan yang sesuai dan menepati kegunaannya. Menghasilkan rompi/ blaus yang menepati kriteria penilaian."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "MAKANAN DAN PEMAKANAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Keperluan Makanan, nutrien dan fungsinya",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mendefinisikan makanan, pemakanan, nutrien dan pelawas.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menerangkan kepentingan pengambilan makanan, air dan pelawas kepada manusia.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mengklasifikasikan nutrien serta fungsi setiap nutrien.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menamakan sumber makanan bagi setiap nutrien.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Menghuraikan kesan kekurangan dan berlebihan setiap nutrien terhadap tubuh badan (seperti obesiti, penyakit jantung, diabetes, skurvi, ketosis, anemia, dan rabun malam).",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Menjalankan uji kaji nutrien dalam bahan makanan dengan mengikut prosedur.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Merekodkan hasil uji kaji pada borang yang disediakan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.1.8",
+       "teks": "Menganalisis dan membuat rumusan hasil uji kaji.",
+       "bbm": "carta piramid makanan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud makanan, pemakanan, nutrien dan pelawas.",
+      "Memahami kepentingan makanan, kajian pemakanan, nutrien dan pelawas.",
+      "Menjalankan uji kaji untuk menganalisis kehadiran nutrien dalam makanan sumber protein, karbohidrat dan lemak.",
+      "Menganalisis, merumus dan membentangkan hasil dapatan terhadap kehadiran nutrien dalam makanan.",
+      "Menghuraikan kesan kekurangan dan berlebihan nutrien karbohidrat, protein dan lemak terhadap tubuh.",
+      "Menghasilkan brosur bertemakan amalan pemakanan yang sihat untuk mengelakkan berbagai masalah kesihatan dan penyakit."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Sistem pencernaan dan penyerapan Makanan",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Mendefinisikan pencernaan, penyerapan dan enzim.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menerangkan peranan enzim dalam sistem pencernaan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Melakar dan menamakan organ-organ utama yang terlibat dalam proses pencernaan dan penyerapan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menghurai proses tindakbalas enzim dalam sistem pencernaan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Menghurai proses penyerapan hasil akhir pencernaan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.2.6",
+       "teks": "Mencadangkan cara yang lebih berkesan untuk menggalakkan proses pencernaan bahan makanan dan penyerapan nutrien di dalam tubuh.",
+       "bbm": "carta piramid makanan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud pencernaan, penyerapan dan enzim.",
+      "Memahami peranan pelbagai jenis enzim dalam sistem pencernaan.",
+      "Melakar serta melabelkan organ pencernaan dan penyerapan dengan betul.",
+      "Membuat ujikaji mudah tentang tindak balas enzim pada bahan makanan.",
+      "Membentangkan hasil ujikaji dan membuat rumusan tentang proses pecernaan dan penyerapan.",
+      "Mencadangkan cara-cara yang betul untuk menggalakkan proses pecernaan dan penyerapan nutrien berlaku dengan lebih berkesan."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Diet seimbang",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menjelaskan maksud diet dan diet seimbang.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menerangkan faktor yang mempengaruhi pengambilan diet individu.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menerangkan konsep Piramid Makanan dan kegunaannya.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Menghuraikan kepentingan pengambilan diet yang seimbang berpandukan Piramid Makanan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Menyediakan maklumat pengambilan makanan harian kendiri.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "4.3.6",
+       "teks": "Menilai dan merumus corak pengambilan makanan harian kendiri.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "4.3.7",
+       "teks": "Mencadangkan menu yang sesuai untuk berbagai kumpulan individu berdasarkan diet seimbang.",
+       "bbm": "carta piramid makanan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud diet dan diet seimbang.",
+      "Memahami konsep Piramid Makanan.",
+      "Mencatat pengambilan makanan harian kendiri untuk tempoh yang ditentukan.",
+      "Menganalisis pengambilan makanan harian kendiri untuk tempoh yang ditentukan.",
+      "Membandingkan dapatan dari analisis catatan dengan saranan pengambilan diet yang dicadangkan dalam Piramid Makanan.",
+      "Membuat rumusan dan cadangan amalan pemakanan yang lebih menjamin kesihatan untuk diri sendiri."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Peruntukan Diet Harian yang Disarankan dan Indeks Jisim Badan",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menyatakan maksud dan kegunaan Peruntukan Diet Harian yang disarankan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Membandingkan keperluan kalori mengikut kumpulan umur, jantina dan golongan tertentu merujuk kepada Jadual Komposisi Makanan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Mengira nilai tenaga dalam makanan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Menerangkan maksud dan kegunaan Indeks Jisim Badan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Mengukur berat badan unggul menggunakan carta BMI.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.4.6",
+       "teks": "Mengira tahap Indeks Jisim Badan individu dengan betul menggunakan formula BMI.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.4.7",
+       "teks": "Mentafsir berat badan individu berdasarkan maklumat yang disediakan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.4.8",
+       "teks": "Mencadang cara untuk mengatasi masalah berat badan yang berlebihan.",
+       "bbm": "carta piramid makanan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud Peruntukan Diet Harian yang Disarankan dan Indeks Jisim Badan.",
+      "Memahami kegunaan Jadual Peruntukan Diet Harian yang disarankan, Kandungan nilai tenaga dalam makanan dan Indeks Jisim Badan.",
+      "Mengira: i. Nilai tenaga dalam makanan dengan menggunakan Jadual Komposisi Makanan. ii. Mengira Indeks Jisim Badan menggunakan formula BMI.",
+      "Menganalisis maklumat BMI diri sendiri dan rakan.",
+      "Menilai dan merumus berat badan kendiri dan rakan.",
+      "Mencadangkan langkah dan tindakan untuk mencapai berat badan yang unggul."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Label Makanan",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Mengenal pasti maklumat yang terdapat pada label makanan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Menerangkan kepentingan label makanan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Menganalisis maklumat yang terdapat dalam beberapa label produk makanan.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Menilai kesan label makanan terhadap pengguna.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Menghasilkan label makanan yang kreatif berdasarkan produk makanan yang akan dipasarkan.",
+       "bbm": "carta piramid makanan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maklumat yang terdapat pada label makanan.",
+      "Memahami kegunaan dan kepentingan label makanan kepada pengguna.",
+      "Mentafsir maklumat yang terdapat pada label makanan.",
+      "Membandingkan maklumat pada dua label produk makanan yang sama jenis tetapi berlainan jenama.",
+      "Memilih dan memberi justifikasi pilihan produk berdasarkan maklumat pada label makanan.",
+      "Mereka bentuk label makanan menggunakan kemudahan aplikasi komputer (TMK)."
+     ]
+    },
+    {
+     "kod": "4.6",
+     "teks": "Perancangan menu",
+     "sp": [
+      {
+       "kod": "4.6.1",
+       "teks": "Menerangkan maksud menu dan tujuan merancang menu.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.6.2",
+       "teks": "Menjelaskankan faktor yang mempengaruhi perancangan menu.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "4.6.3",
+       "teks": "Merancang menu sajian harian yang seimbang untuk keluarga: (i) Sarapan (ii) Minum Pagi/ Petang (iii) Sajian Makan Tengah hari/ Malam (iv) Sajian Kumpulan Tertentu.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "4.6.4",
+       "teks": "Menyediakan perancangan kerja untuk hidangan keluarga.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "4.6.5",
+       "teks": "Mengira kos menyediakan hidangan keluarga.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "4.6.6",
+       "teks": "Membuat perbandingan antara kos makanan yang disediakan sendiri dengan makanan siap masak yang dibeli.",
+       "bbm": "carta piramid makanan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud dan kepentingan perancangan menu.",
+      "Memahami faktor yang mempengaruhi perancangan menu.",
+      "Menyediakan menu sajian harian yang seimbang untuk keluarga.",
+      "Mengira kos menyediakan hidangan keluarga.",
+      "Membuat perbandingan antara kos makanan yang disediakan sendiri dengan harga makanan yang dibeli.",
+      "Menyediakan senarai hidangan beserta jumlah kalori bagi setiap hidangan yang sesuai berdasarkan umur ahli keluarga."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PERNIAGAAN DAN KEUSAHAWANAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Mengenal perniagaan dan keusahawanan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menerangkan maksud peniaga, perniagaan, usahawan dan keusahawanan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membandingkan ciri-ciri serta kelebihan menjadi seorang peniaga dan usahawan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Mengkaji ciri-ciri usahawan abad ke-21 yang berjaya.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menilai kekuatan dan kelemahan diri untuk menjadi seorang usahawan.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menghuraikan peranan usahawan: (i) Mewujudkan peluang perniagaan dan pekerjaan. (ii) Memenuhi kehendak dan keperluan komuniti. (iii) Menyumbang kepada pembangunan ekonomi. (iv) Meningkatkan taraf hidup. (v) Mengkaji dan menguji penemuan dan ciptaan baharu.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Mengenal pasti agensi-agensi yang membantu pembangunan usahawan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Menghuraikan peranannya agensi-agensi dalam membantu kejayaan pembangunan usahawan. (i) Latihan dan pengurusan (ii) Pembiayaan (iii) Infrastruktur dan ruang niaga (iv) Pemasaran (v) Penyelidikan dan pembangunan.",
+       "bbm": "gambar susun atur rumah"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud peniaga, usahawan dan senarai agensi-agensi yang membantu pembangunan usahawan.",
+      "Memahami perbezaan antara perniagaan dengan keusahawanan.",
+      "Mengkaji kepentingan peranan usahawan terhadap pembangunan ekonomi sesebuah negara.",
+      "Menganalisis peranan agensi-agensi dalam membantu kejayaan pembangunan usahawan.",
+      "Menilai faktor yang mempengaruhi kualiti perniagaan atau perkhidmatan yang diusahakan oleh seorang peniaga atau usahawan.",
+      "Menghasilkan penulisan biodata mengenai seorang usahawan tempatan yang berjaya dalam bidang yang diterokainya."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Prosedur memulakan perniagaan",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menerangkan pelbagai bentuk dan ciri-ciri organisasi perniagaan dari segi milikan, sumber modal dan liabiliti: (i) Perniagaan Milikan Tunggal (ii) Perkongsian (iii) Syarikat Sendirian Berhad (iv) Syarikat Berhad, dan (v) Koperasi.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menerangkan cara memulakan perniagaan: (i) Memulakan perniagaan baharu (ii) Ambil alih perniagaan (iii) Francais.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menyenaraikan prosedur memulakan perniagaan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Mengisi borang pendaftaran perniagaan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Menerangkan prosedur pendaftaran perniagaan atas talian.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Menganalisis dan menilai isu yang perlu dipertimbangkan semasa memulakan perniagaan.",
+       "bbm": "contoh rancangan perniagaan"
+      }
+     ],
+     "tp": [
+      "Mengetahui pelbagai bentuk perniagaan.",
+      "Memahami bentuk dan ciri organisasi perniagaan dari segi milikan, sumber modal dan liabiliti.",
+      "Mengisi borang pendaftaran perniagaan.",
+      "Menganalisis isu yang perlu dipertimbangkan semasa memulakan perniagaan.",
+      "Menilai isu yang perlu dipertimbangkan semasa memulakan perniagaan.",
+      "Melengkapkan borang pendaftaran perniagaan atas talian."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Perancangan perniagaan",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menyatakan maksud dan tujuan penyediaan Rancangan Perniagaan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menulis Ringkasan Eksekutif Rancangan Perniagaan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Menerangkan latar belakang pemilik dan organisasi perniagaan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Melakar carta organisasi perniagaan.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.3.5",
+       "teks": "Menganalisis keperluan dan kepentingan elemen pemasaran: (i) Produk (ii) Harga (iii) Saluran pemasaran (iv) Promosi.",
+       "bbm": "contoh rancangan perniagaan"
+      },
+      {
+       "kod": "5.3.6",
+       "teks": "Merancang dan menetapkan: (i) Objektif Rancangan Perniagaan yang sesuai. (ii) Produk atau perkhidmatan yang akan dikeluarkan. (iii) Strategi pemasaran untuk produk atau perkhidmatan yang akan dikeluarkan. (iv) Perbelanjaan yang wujud dalam organisasi (cth: gaji bulanan, elaun, sewa, caruman KWSP).",
+       "bbm": "borang belanjawan keluarga"
+      },
+      {
+       "kod": "5.3.7",
+       "teks": "Menyediakan Rancangan Perniagaan berasaskan produk atau perkhidmatan.",
+       "bbm": "contoh rancangan perniagaan"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud dan tujuan Rancangan Perniagaan.",
+      "Melakar carta organisasi perniagaan.",
+      "Menulis Ringkasan Eksekutif serta latar belakang pemilik dan organisasi perniagaan.",
+      "Menganalisis keperluan dan kepentingan elemen pemasaran: (i) Produk (ii) Harga (iii) Saluran Pemasaran (iv) Promosi.",
+      "Menilai dan menentukan elemen pemasaran dalam penyediaan Rancangan Perniagaan.",
+      "Menghasilkan Dokumen Rancangan Perniagaan berasaskan produk atau perkhidmatan yang dipilih dengan betul dan kemas."
+     ]
+    }
+   ]
+  }
+ ]
+}

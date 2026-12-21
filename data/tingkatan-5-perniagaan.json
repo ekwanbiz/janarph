@@ -1,0 +1,330 @@
+{
+ "subjek": "PERNIAGAAN",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 5 - Perniagaan - SMK.pdf",
+ "rujukan": "Buku teks Perniagaan Tingkatan 5",
+ "nilai": "Amanah",
+ "bidang": [
+  {
+   "kod": "3.0",
+   "tajuk": "SUMBER PERNIAGAAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pengurusan sumber manusia",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan definisi pengurusan sumber manusia dalam sesebuah perniagaan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelaskan peranan pengurusan sumber manusia dalam sesebuah perniagaan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengaplikasikan peranan pengurusan sumber manusia dalam pembangunan perniagaan yang mampan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menganalisis aspek pengelolaan sumber manusia dalam pembangunan perniagaan yang mampan.",
+       "bbm": "iklan jawatan kosong"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menilai hubungkait antara kemahiran kebolehkerjaan yang perlu dimiliki pekerja dengan kejayaan sesebuah perniagaan.",
+       "bbm": "iklan jawatan kosong"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Mencipta satu struktur organisasi dalam sebuah perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Mencadangkan idea baharu bagi satu sistem penggajian berpandukan struktur organisasi yang dibina.",
+       "bbm": "contoh slip gaji"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi pengurusan sumber manusia dalam sesebuah perniagaan.",
+      "Menghuraikan peranan pengurusan sumber manusia dalam sesebuah perniagaan:",
+      "Mengaplikasikan peranan pengurusan sumber manusia yang berkesan untuk meningkatkan prestasi sesebuah perniagaan.",
+      "Menganalisis keperluan sumber manusia dari segi kepentingan dan kesannya kepada sesebuah perniagaan.",
+      "Menilai kemahiran yang perlu dikuasai oleh individu dengan keperluan pengurusan sumber manusia bagi sesebuah perniagaan.",
+      "Merangka struktur organisasi dan menghuraikan deskripsi tugas setiap jawatan dalam sebuah perniagaan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Pengurusan sumber fizikal dan teknologi",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menjelaskan tujuan mengurus sumber fizikal yang diperlukan dalam operasi sesuatu perniagaan.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menghuraikan prosedur mengurus sumber fizikal yang diperlukan dalam operasi sesuatu perniagaan.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menjelaskan tujuan mengurus sumber teknologi yang diperlukan dalam operasi sesuatu perniagaan.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menghuraikan prosedur mengurus sumber teknologi yang diperlukan dalam operasi sesuatu perniagaan.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Mengaplikasikan pengetahuan pengurusan sumber fizikal dan sumber teknologi dalam satu perniagaan yang mampan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Membandingkan kesan pengurusan sumber fizikal dan teknologi dalam mempertingkatkan kecekapan sesebuah organisasi perniagaan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.2.7",
+       "teks": "Membuat rumusan perkaitan di antara pengurusan sumber fizikal dan teknologi dalam mempertingkatkan kecekapan sesebuah organisasi perniagaan.",
+       "bbm": "carta organisasi syarikat"
+      }
+     ],
+     "tp": [
+      "Menyatakan tujuan pengurusan sumber fizikal dan sumber teknologi sesebuah perniagaan.",
+      "Menjelaskan tujuan pengurusan sumber fizikal dan sumber teknologi sesebuah perniagaan.",
+      "Mengaplikasikan pengetahuan tentang pengurusan sumber fizikal dan sumber teknologi dalam sesebuah perniagaan.",
+      "Menganalisis maklumat sumber fizikal dan sumber teknologi yang ada untuk meningkatkan prestasi sesebuah perniagaan.",
+      "Menghubungkaitkan keupayaan sumber fizikal dan sumber teknologi yang ada untuk meningkatkan kecekapan sesebuah perniagaan.",
+      "Mencadangkan idea baharu/kreatif dalam pengurusan sumber fizikal dan sumber teknologi untuk meningkatkan daya saing sesebuah perniagaan."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Sumber pembiayaan perniagaan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Mengenal pasti sumber pembiayaan untuk sesebuah perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menghuraikan jenis pembiayaan dalaman dan luaran yang sesuai untuk sesebuah perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menyelesaikan keperluan pembiayaan bagi sesebuah perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Membandingkan kekuatan dan kelemahan jenis pembiayaan untuk sesebuah perniagaan.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Menghuraikan prosedur mendapatkan sumber pembiayaan untuk sesebuah perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Membuat justifikasi jenis pembiayaan yang sesuai digunakan untuk memulakan sesebuah perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan sumber pembiayaan dalaman dan luaran untuk sesebuah perniagaan.",
+      "Menerangkan kekuatan dan kelemahan sumber pembiayaan dalaman dan luaran untuk sesebuah perniagaan.",
+      "Mengaplikasikan kaedah untuk mendapatkan sumber pembiayaan dalaman dan luaran untuk sesebuah perniagaan.",
+      "Menganalisis jenis pembiayaan yang sesuai untuk memulakan sesebuah perniagaan.",
+      "Menyediakan kertas cadangan bagi mendapatkan sumber pembiayaan untuk sesebuah perniagaan.",
+      "Menilai pembiayaan yang optimum diperlukan untuk mengoperasikan sesebuah perniagaan."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Penyata kewangan perniagaan (penyata pendapatan dan kunci kira-kira)",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menjelaskan definisi penyata kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Mengenal pasti setiap butiran dalam penyata kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menghuraikan pihak-pihak yang berkepentingan kepada penyata kewangan sesebuah perniagaan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Menganalisis kegunaan penyata kewangan terhadap operasi kewangan sesebuah perniagaan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Mentafsir penyata kewangan menggunakan Nisbah Asas.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "3.4.6",
+       "teks": "Membuat justifikasi terhadap kedudukan kewangan sesebuah organisasi berdasarkan peratus nisbah-nisbah berdasarkan penyata kewangan yang diberi.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi penyata kewangan.",
+      "Menghuraikan tujuan dan kegunaan penyata kewangan dalam sesebuah perniagaan.",
+      "Mengaplikasikan kemahiran mentafsir penyata kewangan dalam menilai prestasi sesebuah perniagaan",
+      "Menganalisis kegunaan tafsiran penyata kewangan kepada pihak yang berkepentingan.",
+      "Menilai prestasi sesebuah perniagaan berpandukan kepada penyata kewangan dan analisis nisbah asas.",
+      "Mencadangkan langkah-langkah penambahbaikan terhadap operasi sesebuah perniagaan berpandukan analisis nisbah asas."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "USAHA NIAGA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Persediaan menjadi usahawan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menjelaskan ciri-ciri keperibadian, kekuatan diri dan kelebihan menjadi seorang usahawan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menghuraikan faktor penyumbang untuk memulakan perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menerangkan kelebihan berniaga sebagai satu peluang kerjaya.",
+       "bbm": "iklan jawatan kosong"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri keperibadian, kekuatan diri, faktor penyumbang dan kelebihan menjadi seorang usahawan.",
+      "Menghuraikan ciri-ciri keperibadian, kekuatan diri, faktor penyumbang dan kelebihan menjadi seorang usahawan dengan keterangan mendalam.",
+      "Menghubungkaitkan ciri-ciri peribadi, kekuatan diri dan kelebihan menjadi usahawan sebagai persediaan yang perlu dilakukan sebelum memulakan perniagaan.",
+      "Menganalisis satu profil usahawan berkaitan aspek persediaan untuk memulakan perniagaan.",
+      "Menilai kejayaan seseorang usahawan melalui aspek persediaannya memulakan perniagaan.",
+      "Memberi justifikasi bagi memulakan perniagaan berdasarkan keadaan semasa."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Persediaan memulakan perniagaan: akta penubuhan perniagaan",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Mengenal pasti akta-akta berkaitan penubuhan perniagaan.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Melaporkan peraturan dan kesan yang mempengaruhi persediaan memulakan perniagaan berdasarkan akta-akta di atas.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menganalisis prosedur penubuhan setiap pemilikan perniagaan sehingga memperoleh sijil pendaftaran perniagaan.",
+       "bbm": "carta bentuk pemilikan"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menganalisis tanggungjawab yang perlu dipatuhi oleh usahawan setelah memperoleh Sijil Pendaftaran Perniagaan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Menyatakan dokumen perniagaan yang perlu disimpan dengan lengkap dalam sesebuah perniagaan.",
+       "bbm": "contoh dokumen perniagaan"
+      },
+      {
+       "kod": "4.2.6",
+       "teks": "Melakukan simulasi penyediaan dan penyimpanan dokumen perniagaan yang dirancang.",
+       "bbm": "contoh dokumen perniagaan"
+      },
+      {
+       "kod": "4.2.7",
+       "teks": "Menyediakan penyata aliran tunai yang mudah berasaskan dokumen perniagaan yang dirancang.",
+       "bbm": "contoh dokumen perniagaan"
+      },
+      {
+       "kod": "4.2.8",
+       "teks": "Menyatakan definisi pemasaran dan jualan.",
+       "bbm": "contoh iklan produk"
+      },
+      {
+       "kod": "4.2.9",
+       "teks": "Menghuraikan persediaan untuk menjalankan aktiviti pemasaran dan jualan bagi produk dan perkhidmatan.",
+       "bbm": "contoh iklan produk"
+      }
+     ],
+     "tp": [
+      "i. Menyatakan akta-akta yang terlibat dalam penubuhan perniagaan. ii. Mengenal pasti dokumen perniagaan dalam sesebuah perniagaan. iii. Menyenaraikan aspek-aspek pemasaran dan jualan.",
+      "i. Menghuraikan tanggungjawab pemilik mendaftarkan perniagaan. ii. Menjelaskan kepentingan setiap dokumen perniagaan. iii. Membuat rumusan mengenai strategi pemasaran dan jualan untuk memulakan sesebuah perniagaan.",
+      "i. Menghasilkan senarai kesalahan yang sering dilakukan di bawah Akta Pendaftaran Perniagaan 1956. ii. Menggunakan semua dokumen perniagaan yang disediakan untuk menghasilkan satu penyata pendapatan dan penyata kunci kira-kira. iii. Mengaplikasikan aspek-aspek pemasaran dan jualan dalam sesebuah perniagaan.",
+      "i. Menganalisis kesalahan berkaitan penubuhan syarikat yang dialami oleh sebuah perniagaan. ii. Menghubungkaitkan dapatan penyata pendapatan dan penyata kunci kira-kira dengan prestasi operasi perniagaan yang disediakan. iii. Mencerakinkan aspek-aspek pemasaran dan jualan dalam sesebuah perniagaan terkenal.",
+      "i. Mereka satu carta alir proses penubuhan syarikat. ii. Mencadangkan penambahbaikan terhadap prestasi operasi perniagaan yang disediakan. iii. Mencadangkan penambahbaikan terhadap aspek-aspek pemasaran dan jualan dalam sesebuah perniagaan terkenal.",
+      "i. Menyediakan laporan kajian berkaitan aspek-aspek perundangan dan peraturan, pendokumentasian serta pemasaran dan jualan sebelum memulakan perniagaan. ii. Menyediakan unjuran penyata aliran tunai untuk 3 tahun ke hadapan."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Merancang pengendalian perniagaan",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menyatakan definisi rancangan perniagaan.",
+       "bbm": "templat rancangan perniagaan"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menjelaskan kepentingan menyediakan rancangan perniagaan.",
+       "bbm": "templat rancangan perniagaan"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menghuraikan format rancangan perniagaan.",
+       "bbm": "templat rancangan perniagaan"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Menyediakan satu rancangan perniagaan.",
+       "bbm": "templat rancangan perniagaan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi rancangan perniagaan.",
+      "Menghuraikan kepentingan rancangan perniagaan.",
+      "Mengaplikasikan format rancangan perniagaan dalam sebuah perniagaan yang dipilih.",
+      "Menganalisis satu dokumen rancangan perniagaan yang lengkap berdasarkan jenis perniagaan yang dipilih.",
+      "Melengkapkan elemen dalam rancangan perniagaan berdasarkan format yang disediakan mengikut situasi tertentu.",
+      "Membuat ramalan kejayaan projek perniagaan berdasarkan rancangan perniagaan yang dihasilkan."
+     ]
+    }
+   ]
+  }
+ ]
+}

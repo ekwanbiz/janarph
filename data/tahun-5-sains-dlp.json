@@ -1,0 +1,811 @@
+{
+ "subjek": "SAINS (DLP)",
+ "label": "TAHUN",
+ "tahun": 5,
+ "sumber": "Tahun 5 - Sains - DLP.pdf",
+ "rujukan": "Textbook Science Year 5",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SCIENTIFIC SKILLS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Science process skills",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Observe by using all the senses involved and tools if necessary to make qualitative observations to explain phenomenon or changes that occur.",
+       "bbm": "magnifying glass, real objects"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Classify by comparing or identifying similarities and differences based on common characteristics.",
+       "bbm": "picture cards, classification chart"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Measure and use numbers by using appropriate tools and standard units with correct techniques.",
+       "bbm": "ruler, balance, thermometer"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Make inferences by stating the initial conclusion or by giving reasonable explanations for the observation made using the information gathered.",
+       "bbm": "situation pictures, worksheet"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Predict by making reasonable assumptions of an event or phenomenon based on observations, prior experiences or data.",
+       "bbm": "data table, worksheet"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Communicate by recording information or ideas in suitable forms and presenting them systematically.",
+       "bbm": "chart, graph, mahjong paper"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Use space-time relationship by arranging occurrences of phenomenon or event in a chronological order based on time.",
+       "bbm": "event sequence cards"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Interpret data by selecting relevant ideas about an object, an event or the trend of the data to make an explanation.",
+       "bbm": "data table, graph"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Define operationally by describing an interpretation of a task carried out and observed in a situation according to determined aspects.",
+       "bbm": "situation worksheet"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Control variables by determining the responding and constant variables after the manipulated variables in an investigation have been determined.",
+       "bbm": "variables table"
+      },
+      {
+       "kod": "1.1.11",
+       "teks": "Make a hypothesis by making a general statement that can be tested based on the relationship between the variables in an investigation.",
+       "bbm": "hypothesis statement cards"
+      },
+      {
+       "kod": "1.1.12",
+       "teks": "Carry out experiments by using the basic science process skills to collect and interpret data, summarise to prove the hypothesis and write a report.",
+       "bbm": "experiment apparatus, report template"
+      }
+     ],
+     "tp": [
+      "Recall the science process skills.",
+      "Describe the science process skills.",
+      "Apply the science process skills to perform a task.",
+      "Analyse the science process skills to solve problems or to perform a task.",
+      "Evaluate the science process skills to solve a problem or to perform a task.",
+      "Design an experiment to solve a problem systematically and be responsible to oneself, peers and environment."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "HUMAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Human skeletal system",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Describe the function of the main human skeletal system.",
+       "bbm": "human skeleton model"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Identify the bones and position of joints in human skeletal system.",
+       "bbm": "skeleton model, bones chart"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "State the function of joints in human skeletal system.",
+       "bbm": "joints chart, skeleton model"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Provide reasoning on the importance of skeletal system to human body.",
+       "bbm": "situation pictures, worksheet"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Explain the observations of human skeletal system through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Label the main human skeleton.",
+      "Describe the function of each main part involved in blood circulatory system.",
+      "Sketch the pathways of human blood circulation.",
+      "Provide reasoning on the importance of skeletal system and blood circulatory system in human body.",
+      "Generate ideas on the importance of taking care of all the systems in human body.",
+      "Communicate creatively and innovatively on the relationship between the systems in the human body."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Human blood circulatory system",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Describe the function of the main parts involved in human blood circulatory system.",
+       "bbm": "heart model, chart"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Sketch the pathways of blood circulation; rich in oxygen and rich in carbon dioxide in human body.",
+       "bbm": "blood circulation chart, colour pencils"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Summarise the importance of blood circulatory system in human body.",
+       "bbm": "blood circulatory system video"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Explain the observations of human blood circulatory system through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Label the main human skeleton.",
+      "Describe the function of each main part involved in blood circulatory system.",
+      "Sketch the pathways of human blood circulation.",
+      "Provide reasoning on the importance of skeletal system and blood circulatory system in human body.",
+      "Generate ideas on the importance of taking care of all the systems in human body.",
+      "Communicate creatively and innovatively on the relationship between the systems in the human body."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Relationship between the systems in human body",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Explain through examples the relationship between the systems in human body.",
+       "bbm": "human body systems chart"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Provide reasoning on the importance of taking care of all the systems in human body to function efficiently.",
+       "bbm": "healthy lifestyle pictures"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Generate ideas ways to protect the systems in human body to ensure a healthy life.",
+       "bbm": "mahjong paper, marker pens"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Explain the observations on the relationship between systems in human body through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Label the main human skeleton.",
+      "Describe the function of each main part involved in blood circulatory system.",
+      "Sketch the pathways of human blood circulation.",
+      "Provide reasoning on the importance of skeletal system and blood circulatory system in human body.",
+      "Generate ideas on the importance of taking care of all the systems in human body.",
+      "Communicate creatively and innovatively on the relationship between the systems in the human body."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "ANIMAL",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Survival of animal species",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "State the meaning of survival of the species.",
+       "bbm": "definition cards, animal pictures"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Explain with examples the characteristics and specific behaviours of animals to protect themselves from enemies.",
+       "bbm": "animal self-defence video"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Explain with examples the specific behaviours of animals to protect themselves from extreme weather.",
+       "bbm": "extreme weather animal pictures"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Identify ways animals protect their eggs.",
+       "bbm": "animal eggs pictures"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Identify ways animals ensure the survival of their youngs.",
+       "bbm": "animal parental care video"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Explain the observations on the survival of animal species through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the characteristics and specific behaviours of animals to ensure the survival of their species.",
+      "Describe the characteristics and specific behaviours of animals to ensure the survival of their species.",
+      "Explain with examples the characteristics and specific behaviours of animals to ensure the survival of their species.",
+      "Build a graphic organiser on the characteristics and specific behaviours of animals to ensure the survival of species.",
+      "Predict the ways other animals protect themselves based on knowledge about characteristics or specific behaviours.",
+      "Design an imaginary model of animal by applying the knowledge of specific characteristics and behaviours and provide reasoning about the characteristics."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Create animal model",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Create an imaginary animal model that can protect itself from enemies and extreme weather.",
+       "bbm": "recycled materials, glue"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Provide reasoning on how specific characteristics of the created imaginary animal model can protect itself from enemies and extreme weather.",
+       "bbm": "imaginary animal model"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Communicate on the specific characteristics of an animal to appreciate God’s creation for ensuring the balance of nature.",
+       "bbm": "animal special features pictures"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Explain the observations of the imaginary animal model through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the characteristics and specific behaviours of animals to ensure the survival of their species.",
+      "Describe the characteristics and specific behaviours of animals to ensure the survival of their species.",
+      "Explain with examples the characteristics and specific behaviours of animals to ensure the survival of their species.",
+      "Build a graphic organiser on the characteristics and specific behaviours of animals to ensure the survival of species.",
+      "Predict the ways other animals protect themselves based on knowledge about characteristics or specific behaviours.",
+      "Design an imaginary model of animal by applying the knowledge of specific characteristics and behaviours and provide reasoning about the characteristics."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Food relationship among living things",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "State the meaning of food chain.",
+       "bbm": "food chain chart"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Identify producer and consumers in a food chain.",
+       "bbm": "living things picture cards"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Summarise food relationship among living things and the photosynthesis process in term of energy transfer in a food chain.",
+       "bbm": "energy flow chart"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "State the meaning of food web.",
+       "bbm": "food web chart"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Build food webs in various habitats.",
+       "bbm": "habitat picture cards, string"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Predict the effect on other living things if there are population changes in the food web of a habitat.",
+       "bbm": "food web worksheet"
+      },
+      {
+       "kod": "3.3.7",
+       "teks": "Explain the observations on food relationship among living things through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the main source of energy in the food relationship.",
+      "Identify producer and consumers in a food chain.",
+      "Build a food web in a habitat.",
+      "Provide reasoning on the importance of food relationship among living things in terms of energy transfer.",
+      "Predict the effect on population changes of living things in a food web.",
+      "Communicate creatively and innovatively on energy transfer in food relationship among living things and present their findings."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PLANTS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Survival of plant species",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain with examples the specific characteristics of plants to protect themselves from enemies.",
+       "bbm": "thorny plant pictures"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Explain with examples the specific characteristics of plants to adapt themselves during climate and seasonal changes.",
+       "bbm": "cactus, deciduous tree pictures"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Explain the observations about survival of plant species through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State ways plants disperse their seeds or fruits.",
+      "Describe the specific characteristics of plants to ensure the survival of their species.",
+      "Explain with examples the specific characteristics of plants to ensure the survival of their species.",
+      "Build a graphic organiser to show the relationship on the characteristics of seeds with the ways of dispersal.",
+      "Support the predictions about the way other plants protect and adapt themselves based on the knowledge of specific characteristics of plants.",
+      "Communicate creatively and innovatively on the importance of the survival of animal and plant species to ensure the balance of nature."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Dispersal of seeds",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "State ways plants disperse their seeds or fruits.",
+       "bbm": "seed and fruit samples"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Relate the ways of dispersal with the characteristics of seeds or fruits.",
+       "bbm": "seed samples, magnifying glass"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Predict the way of a seed dispersal based on its characteristics.",
+       "bbm": "seed picture cards"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Explain the observations on dispersal of seeds through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State ways plants disperse their seeds or fruits.",
+      "Describe the specific characteristics of plants to ensure the survival of their species.",
+      "Explain with examples the specific characteristics of plants to ensure the survival of their species.",
+      "Build a graphic organiser to show the relationship on the characteristics of seeds with the ways of dispersal.",
+      "Support the predictions about the way other plants protect and adapt themselves based on the knowledge of specific characteristics of plants.",
+      "Communicate creatively and innovatively on the importance of the survival of animal and plant species to ensure the balance of nature."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ELECTRIC",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Sources of electrical energy",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Explain with examples the sources of electrical energy.",
+       "bbm": "dry cells, power station pictures"
+      }
+     ],
+     "tp": [
+      "Give examples sources of electrical energy.",
+      "Identify series and parallel circuit based on the circuit diagram given.",
+      "Build series and parallel circuits and sketch the diagrams using symbols.",
+      "Generate ideas on the effects of mishandling electrical appliances.",
+      "Conclude factors that affect the brightness of the bulbs in series and parallel circuits based on the number of bulbs and dry cells.",
+      "Communicate creatively and innovatively on the safety precautions in handling the electrical appliances and the conservation of electricity towards sustainability of life."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Series circuit and parallel circuit",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Identify the arrangement of bulbs in series and parallel in a complete circuit.",
+       "bbm": "bulbs, dry cells, wires"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Sketch the series and parallel circuit diagrams using symbols.",
+       "bbm": "circuit symbols chart"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Compare and contrast the brightness of the bulbs in series and parallel circuits.",
+       "bbm": "bulbs, dry cells, switches"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Carry out experiments to compare the brightness of bulbs in series or parallel circuit by changing the number of bulbs.",
+       "bbm": "bulbs, dry cells, wires"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Carry out experiments to compare the brightness of bulbs in series or parallel circuit by changing the number of dry cells.",
+       "bbm": "bulbs, dry cells, wires"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "State the condition of bulbs when a few switches are opened or closed in a series and parallel circuit by carrying out activities.",
+       "bbm": "complete circuit, several switches"
+      },
+      {
+       "kod": "5.2.7",
+       "teks": "Explain the observations on series and parallel circuits through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Give examples sources of electrical energy.",
+      "Identify series and parallel circuit based on the circuit diagram given.",
+      "Build series and parallel circuits and sketch the diagrams using symbols.",
+      "Generate ideas on the effects of mishandling electrical appliances.",
+      "Conclude factors that affect the brightness of the bulbs in series and parallel circuits based on the number of bulbs and dry cells.",
+      "Communicate creatively and innovatively on the safety precautions in handling the electrical appliances and the conservation of electricity towards sustainability of life."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Safety precautions in handling electrical appliances and the conservation of electricity",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Generate ideas on the factors that affect the usage of electrical energy by carrying out activities.",
+       "bbm": "electricity bill, electrical appliances"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Explain with examples the effects of mishandling electrical appliances.",
+       "bbm": "electrical accident news clippings"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Describe the safety precautions in handling electrical appliances.",
+       "bbm": "electrical safety poster"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Explain the observations on safety precautions in handling electrical appliances and the conservation of electricity through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Give examples sources of electrical energy.",
+      "Identify series and parallel circuit based on the circuit diagram given.",
+      "Build series and parallel circuits and sketch the diagrams using symbols.",
+      "Generate ideas on the effects of mishandling electrical appliances.",
+      "Conclude factors that affect the brightness of the bulbs in series and parallel circuits based on the number of bulbs and dry cells.",
+      "Communicate creatively and innovatively on the safety precautions in handling the electrical appliances and the conservation of electricity towards sustainability of life."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "HEAT",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Heat and temperature",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "State the meaning of heat and temperature.",
+       "bbm": "thermometer, beaker of water"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Measure temperature using the standard tool and unit with the correct techniques.",
+       "bbm": "thermometer, beaker of water"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Use space-time relationship to observe the changes of temperature when ice is heated and determine the freezing point and boiling point of water by carrying out activities.",
+       "bbm": "ice, beaker, thermometer, heater"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Describe the changes of water temperature when hot water is cooled down to room temperature.",
+       "bbm": "hot water, thermometer, stopwatch"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Conclude effects on materials when they gain and lose heat by carrying out activities.",
+       "bbm": "metal ball and ring"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Provide reasoning on the importance of application of expansion and contraction principle of materials in daily life.",
+       "bbm": "railway track pictures"
+      },
+      {
+       "kod": "6.1.7",
+       "teks": "Explain the observations about heat and water temperature through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State the meaning of heat and temperature.",
+      "Measure the boiling point and freezing point of water.",
+      "Make generalisation that materials become warmer when they gain heat and become cooler when they lose heat.",
+      "Explain through examples the expansion and contraction of materials in terms of gaining and losing heat.",
+      "Interpret data from water temperature against time graph to determine the freezing point and boiling point.",
+      "Communicate creatively and innovatively to solve problem by applying knowledge on the effects of gaining and losing heat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "RUSTING",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Rusting material",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "State the characteristics of rusty object.",
+       "bbm": "rusty nails, daily objects"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Make generalisation that objects made from iron can rust.",
+       "bbm": "iron and non-iron objects"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Carry out experiments to determine the factors that cause rusting.",
+       "bbm": "iron nails, test tubes, water"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Describe ways to prevent rusting.",
+       "bbm": "paint, oil, grease"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Provide reasoning on the importance to prevent rusting.",
+       "bbm": "rusty structure pictures"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Explain the observations on rusting material through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Identify rusty and non-rusty objects.",
+      "Describe rusty objects.",
+      "Make generalisation that objects made from iron can rust.",
+      "Conclude the factors that cause rusting.",
+      "Justify the suitable ways to prevent rusting on objects.",
+      "Carry out projects to prevent rusting of objects in the surrounding and provide reasoning on the method used."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "MATTER",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "States of matter",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "State that matter exists in the form of solid, liquid and gas.",
+       "bbm": "solid, liquid, gas samples"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Classify materials or objects based on the states of matter.",
+       "bbm": "material sorting boxes"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Characterise properties of solid, liquid and gas by carrying out activities.",
+       "bbm": "balloon, beaker, wooden block"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Make generalisation that water can exist in three states of matter by carrying out activities.",
+       "bbm": "ice, water, kettle"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Explain the observations on states of matter through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that matter exists in the form of solid, liquid and gas.",
+      "List the process of changes in states of matter for water.",
+      "Classify materials or objects based on the states of matter.",
+      "Conclude the changes in states of matter for water in terms of gaining or losing heat.",
+      "Summarise the relationship between the changes in states of matter in the formation of cloud and rain.",
+      "Communicate creatively and innovatively by making an analogy to explain the arrangements of particles in solid, liquid and gas when gaining or losing heat."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Changes in states of matter for water",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Describe the changes in states of matter for water by carrying out activities.",
+       "bbm": "ice, beaker, burner"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Explain with examples the changes in states of matter when it gains or loses heat by carrying out activities.",
+       "bbm": "candle, ice, hot water"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Relate the changes in states of matter for water in the formation of cloud and rain.",
+       "bbm": "water cycle chart"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Explain the observations on changes in states of matter for water through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that matter exists in the form of solid, liquid and gas.",
+      "List the process of changes in states of matter for water.",
+      "Classify materials or objects based on the states of matter.",
+      "Conclude the changes in states of matter for water in terms of gaining or losing heat.",
+      "Summarise the relationship between the changes in states of matter in the formation of cloud and rain.",
+      "Communicate creatively and innovatively by making an analogy to explain the arrangements of particles in solid, liquid and gas when gaining or losing heat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "PHASES OF THE MOON AND CONSTELLATION",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Phases of the Moon",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "State that the Moon does not emit light but reflects light from the Sun.",
+       "bbm": "ball, torchlight"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Describe the rotation of the Moon on its axis and at the same time it revolves around the Earth in terms of direction and duration by carrying out a simulation.",
+       "bbm": "Earth and Moon model"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Use space- time relationship to describe phases of the Moon in a complete cycle according to the Lunar calendar.",
+       "bbm": "Moon phases calendar"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Explain the observations on phases of the Moon through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that the Moon does not emit light.",
+      "Identify the patterns and the uses of the constellations.",
+      "Explain the movement of the Moon in terms of direction and duration.",
+      "Sequence the phases of the Moon correctly by sketching.",
+      "Summarise the relation of phases of the Moon with events of life.",
+      "Communicate creatively and innovatively on the existence of other constellations by seeking information from various media."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Constellation",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Identify the constellations and their shapes.",
+       "bbm": "constellation chart, pattern cards"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "State the uses of the constellations.",
+       "bbm": "constellation pictures, compass"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Explain the observations of the constellations through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "State that the Moon does not emit light.",
+      "Identify the patterns and the uses of the constellations.",
+      "Explain the movement of the Moon in terms of direction and duration.",
+      "Sequence the phases of the Moon correctly by sketching.",
+      "Summarise the relation of phases of the Moon with events of life.",
+      "Communicate creatively and innovatively on the existence of other constellations by seeking information from various media."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "MACHINE",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Uses of tools in life",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "State the uses of a tool in surrounding.",
+       "bbm": "daily tools at school"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Explain the simple machines’ functions that combine, which enables a tool to function through observations on an actual tool.",
+       "bbm": "scissors, can opener"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Provide reasoning on the importance of combination of simple machines to ensure the tool functions well.",
+       "bbm": "simple machine tools"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Generate ideas on the importance of features in inventing sustainable tools.",
+       "bbm": "recycled materials, tool pictures"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Explain the observations on the uses of tools in daily life through written or verbal forms, sketches, ICT in a creative way.",
+       "bbm": "drawing paper, computer"
+      }
+     ],
+     "tp": [
+      "Identify simple machines in a tool.",
+      "Describe the uses of a tool in daily life.",
+      "Make generalisation on the importance of combination of simple machines found in a tool.",
+      "Explain with examples the simple machines’ functions that combine to ensure the tool functions well.",
+      "Provide reasoning on the importance of features in inventing a sustainable tool.",
+      "Communicate creatively and innovatively on modifications of a tool to make it more sustainable."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "subjek": "SAINS KOMPUTER",
+ "sumber": "Tingkatan 5 - Sains Komputer - SMK.pdf",
+ "rujukan": "Buku teks Sains Komputer Tingkatan 5",
+ "nilai": "Bertanggungjawab",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGKOMPUTERAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Komputer dan impak",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menganalisis kesan inovasi dalam pengkomputeran.",
+       "bbm": "kajian kes, video"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengenalpasti aktiviti tidak beretika dalam pengkomputeran.",
+       "bbm": "kajian kes, video"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menjelaskan keperluan keselamatan data dalam rangkaian komputer dan langkah keselamatan (encrypted email, double verification, password).",
+       "bbm": "kajian kes, video"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Melaksanakan penyulitan (encryption) dan nyahsulit (decyption) data menggunakan Caesar Cipher.",
+       "bbm": "kajian kes, video"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Membincangkan implikasi sosial berkaitan pengodaman dan cetak rompak perisian.",
+       "bbm": "kajian kes, video"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Mengkaji undang-undang siber antara negara.",
+       "bbm": "kajian kes, video"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Mengkaji kerjaya yang berkaitan dengan bidang pengkomputeran masa hadapan.",
+       "bbm": "kajian kes, video"
+      }
+     ],
+     "tp": [
+      "Memberi contoh aktiviti jenayah siber",
+      "Menerangkan contoh inovasi tidak beretika dalam pengkomputeran",
+      "Melakukan proses penyulitan dan nyahsulit",
+      "Membezakan undang-undang siber antara negara",
+      "Mencadangkan penambahbaikan dalam undang-undang siber negara berserta justifikasi",
+      "Menghasilkan folio digital lengkap mengenai etika kerjaya bidang pengkomputeran masa hadapan berserta rujukan"
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Seni bina komputer",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menjelaskan kitaran Capai – Nyahkod – Laksana (FDE – Fetch, Decode, Execute Cycle).",
+       "bbm": "carta seni bina komputer"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menerangkan konsep asas seni bina komputer (Von Neuman) - unit kawalan, ALU (Arithmetic Logic Unit), register, clock, address bus dan data bus.",
+       "bbm": "carta seni bina komputer"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengkaji perbezaan pemproses (processor) linear dan pemproses semasa.",
+       "bbm": "carta seni bina komputer"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Membincangkan penterjemah pelbagai aras bahasa pengaturcaraan.",
+       "bbm": "carta seni bina komputer"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Merumuskan pelaksanaan atur cara dalam sebuah pemproses.",
+       "bbm": "carta seni bina komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan komponen yang terlibat dalam kitaran FDE dan menyenaraikan penterjemah bagi bahasa pengaturcaraan",
+      "Menerangkan proses yang berlaku dalam kitaran FDE",
+      "Mengaplikasikan konsep asas seni bina komputer Von Neuman bagi menerangkan penyelesaian masalah oleh komputer melalui lakaran",
+      "Menghubungkait antara penterjemah dan proses yang berlaku di dalam pemproses",
+      "Menilai keupayaan komputer melaksanakan sesuatu tugasan berdasarkan komponen pemproses",
+      "Menggabungkan konsep asas seni bina komputer, Kitaran FDE dan pelaksanaan atur cara dalam sebuah pemproses menerusi satu demonstrasi yang jelas dan kreatif"
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Get logik",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menerangkan get logik sebagai binaan asas litar bersepadu.",
+       "bbm": "simulator get logik"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menyenaraikan dan melukis simbol get logik berikut: (i) get logik asas (TAK, DAN, ATAU) (ii) kombinasi get logik (TAK DAN, TAK ATAU, XATAU, XTAKATAU).",
+       "bbm": "simulator get logik"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Membina Jadual Kebenaran dan Ungkapan Boolean bagi menerangkan tindakan get logik berikut: (i) get logik asas (TAK, DAN, ATAU) (ii) kombinasi get logik (TAK DAN, TAK ATAU, XATAU, XTAKATAU).",
+       "bbm": "simulator get logik"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Membina Jadual Kebenaran bagi satu litar get logik gabungan yang mempunyai dua input.",
+       "bbm": "simulator get logik"
+      },
+      {
+       "kod": "1.3.5",
+       "teks": "Membina Ungkapan Boolean bagi satu litar get logik gabungan yang mempunyai dua input.",
+       "bbm": "simulator get logik"
+      },
+      {
+       "kod": "1.3.6",
+       "teks": "Menghasilkan litar get logik dan jadual kebenaran berdasarkan penyataan logik.",
+       "bbm": "simulator get logik"
+      },
+      {
+       "kod": "1.3.7",
+       "teks": "Menghasilkan litar get logik dengan jadual kebenaran dan Ungkapan Boolean yang lengkap dalam menyelesaikan masalah.",
+       "bbm": "simulator get logik"
+      }
+     ],
+     "tp": [
+      "Melukis simbol get logik asas dan kombinasi get logik asas dengan betul",
+      "Menerangkan tindakan setiap get logik asas dan kombinasi get logik asas dengan betul",
+      "Membina jadual kebenaran dan Ungkapan Boolean yang betul bagi litar get logik yang diberi",
+      "Menganalisa masalah untuk membina litar get logik dengan jadual kebenaran dan Ungkapan Boolean yang betul",
+      "Mencadangkan penambahbaikan terhadap litar get logik penyelesaian masalah yang telah dibina",
+      "Menghasilkan litar get logik yang lengkap dengan jadual kebenaran dan Ungkapan Boolean yang betul bagi menyelesaikan masalah berdasarkan situasi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PANGKALAN DATA LANJUTAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Bahasa pertanyaan berstruktur: SQL (Structured Query Language)",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Melakar ERD(Entity Relationship Diagram) bagi permasalahan yang diberi.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menghasilkan skema hubungan yang ternormal (normalize) dari permasalahan yang diberi.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Membina pangkalan data hubungan menggunakan SQL: Table.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menggunakan SQL untuk memanipulasi data: (i) Sisip/Tambah (ii) Padam (iii) Kemaskini.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Menggunakan SQL SELECT untuk mendapatkan semula data menggunakan: (i) GROUP BY (ii) ORDER BY.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.7",
+       "teks": "Menggunakan fungsi AVG, SUM, MAX, MIN dan COUNT.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "2.2.8",
+       "teks": "Membina pangkalan data hubungan menggunakan SQL dalam menyelesaikan masalah.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan menghasilkan skema hubungan pangkalan data yang ternormal",
+      "Menerangkan lakaran ERD dan fungsi sesuatu arahan (command) SQL yang diberi",
+      "Menunjukkan proses normalization dan kemaskini data dalam SQL",
+      "Mengenalpasti skema hubungan yang belum ternormal",
+      "Memberi justifikasi bilangan table yang dibina dalam sistem pangkalan data yang dibangunkan",
+      "Menghasilkan satu sistem pangkalan data yang ternormal menggunakan SQL yang dapat menyelesaikan masalah"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PENGATURCARAAN BERASASKAN WEB",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Bahasa penskripan klien (Client Side Scripting Language)",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menerangkan keperluan Bahasa Penskripan Klien dalam laman web.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menterjemah atur cara mudah yang diberi dari Bahasa Penskripan Klien kepada carta alir (bubble sort, selection sort,binary search, max/min/ mean, count, queue).",
+       "bbm": "carta alir, kad algoritma"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menggunakan pemalar, pemboleh ubah dan jenis data yang berlainan dalam atur cara untuk melaksanakan bubble sort, selection sort,binary search, max/min/ mean, count, queue.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menggunakan struktur kawalan (jujukan, pilihan, ulangan) dalam atur cara.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menerangkan kelebihan standard library kepada pengaturcara.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menggunakan standard library dalam atur cara.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Meringkaskan atur cara dengan menggunakan: (i) procedure (ii) function.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.1.8",
+       "teks": "Membina atur cara yang melibatkan penggunaan tatasusunan (array).",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.1.9",
+       "teks": "Menghasilkan atur cara interaktif yang mengandungi pengistiharan data, struktur kawalan, procedure dan function serta tatasusunan.",
+       "bbm": "perisian prototaip skrin"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengisytihakan pemboleh ubah atau pemalar dalam atur cara",
+      "Melakar carta alir bagi menunjukkan penyelesaian masalah dalam atur cara",
+      "Membina atur cara menggunakan Bahasa Penskripan klien yang dapat memaparkan output yang betul dari input yang diberi",
+      "Mengesan nilai pembolehubah dalam subatur cara",
+      "Mencadangkan penambahbaikan dalam atur cara bagi memperkemaskan susun atur",
+      "Menghasilkan atur cara penyelesaian masalah bebas ralat yang kreatif mengandungi struktur kawalan, standard library, procedur dan function serta tatasusunan"
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Bahasa penskripan pelayan (Server Side Scripting Language)",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menjelaskan fungsi laman web sebagai penghubung antara pengguna dan sistem dalam rangkaian.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menghasil dan menyimpan data dalam fail teks (.txt).",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menggunakan Bahasa Penskripan Pelayan untuk membina laman web yang unik bagi setiap pengguna.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menggunakan data yang diimport dari fail teks untuk menyelesaikan masalah.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Menggunakan data yang diimport dari fail pangkalan data untuk menyelesaikan masalah.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Melakukan pengesahsahihan (validation) pada data input dari pengguna.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.2.7",
+       "teks": "Membina (create), mengemaskini (update), membuat sandaran (backup) dan memulihkan (restore) pangkalan data.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "3.2.8",
+       "teks": "Melaksanakan beberapa bentuk pertanyaan (query) pangkalan data.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "3.2.9",
+       "teks": "Membina daftar (sign up) dan log masuk (login) pada laman web.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.2.10",
+       "teks": "Menghasilkan atur cara yang dapat mengesahkan pengguna dan mengemaskini data di dalam pangkalan data.",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan pelayan dalam urusan data kepada pengguna",
+      "Menerangkan keperluan keselamatan data yang disimpan dalam rangkaian",
+      "Membina atur cara menggunakan Bahasa Penskripan Pelayan yang dapat memberi tindak balas pada pertanyaan (query) yang dibuat untuk pangkalan data",
+      "Menguji dan menentusahkan keselamatan data pada laman web yang dibina",
+      "Mencadangkan penambahbaikan dalam atur cara bagi meningkatkan keselamatan data",
+      "Mencipta atur cara kreatif menggunakan Bahasa Penskripan Pelayan bagi menghasilkan tindak balas yang unik untuk setiap pengguna dan dapat memanipulasi data dalam pangkalan data dengan tepat."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Laman web interaktif",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Mengkaji dan merumus prinsip reka bentuk laman web dari sudut kesesuaian pengguna dan tujuan laman web.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mereka bentuk kerangka aplikasi yang akan dibangunkan.",
+       "bbm": "IDE pengaturcaraan, komputer"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Membina laman web mudah menggunakan Hypertext Markup Language (HTML) yang mengandungi: frame, header, paragraph dan image.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menggunakan Cascading Style Sheets (CSS) untuk menggayakan text, font, background, tables, borders dan position.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Menggunakan Bahasa Penskripan Klien untuk membina laman web pengguna yang interaktif mengandungi fitur berikut: (i) Pengesahan data (ii) Butang pilihan (iii) Kotak Popup.",
+       "bbm": "penyunting kod, pelayar web"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Menggunakan Bahasa Pengskripan Pelayan untuk membina laman web yang boleh mencapai dan mengemaskini data di dalam pangkalan data.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "3.3.7",
+       "teks": "Menghasilkan sebuah laman web interaktif untuk kegunaan pengguna dan pentadbir sistem dalam menyelesaikan masalah.",
+       "bbm": "penyunting kod, pelayar web"
+      }
+     ],
+     "tp": [
+      "Menyatakan fungsi HTML dan CSS dalam membina laman web",
+      "Menjelaskan keperluan reka bentuk yang sesuai dengan tujuan dan pengguna laman web",
+      "Membina tapak web menggunakan frame, header, paragraph dan image dalam HTML dan menggayakan text, font, background, tables, borders dan position melalui CSS",
+      "Membezakan peranan Bahasa Pengskripan Klien dan Bahasa Pengskripan Pelayan dalam laman web",
+      "Mencadangkan penambahbaikan pada laman web yang dibina",
+      "Menghasilkan sebuah laman web interaktif yang kreatif dan menarik untuk kegunaan pengguna dan pentadbir sistem dalam menyelesaikan masalah"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "subjek": "BAHASA INGGERIS",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Bahasa Inggeris - SMK.pdf",
+ "rujukan": "Buku teks Bahasa Inggeris Tingkatan 2",
+ "nilai": "Hormat-menghormati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "LISTENING",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Understand meaning in a variety of familiar contexts",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Understand independently the main ideas in simple longer texts on a range of familiar topics.",
+       "bbm": "audio clips, worksheet"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Understand independently specific information and details in simple longer texts on a range of familiar topics.",
+       "bbm": "audio recordings, gap-fill"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Recognise with support attitudes or opinions in simple longer texts on a range of familiar topics.",
+       "bbm": "recorded dialogues"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Understand with little or no support longer sequences of classroom instructions.",
+       "bbm": "instruction cards"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Understand with little or no support more complex questions.",
+       "bbm": "question cards, audio"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Understand with little or no support longer simple narratives on a wide range of familiar topics.",
+       "bbm": "audio stories"
+      }
+     ],
+     "tp": [
+      "Hardly understands the main ideas and specific details in a text. Hardly shows any understanding of classroom instructions, complex questions and guess the meaning of unfamiliar words even with a lot of support.",
+      "Acquires limited understanding of the listening skills in identifying the main ideas and specific details in a text with a lot of support. Shows limited understanding of classroom instructions, complex questions and guess the meaning of unfamiliar words.",
+      "Acquires adequate understanding of the listening skills in identifying the main ideas and specific details in a text. Shows satisfactory understanding of classroom instructions, complex questions and guess the meaning of unfamiliar words.",
+      "Acquires good understanding of the listening skills in identifying the main ideas and specific details in a text. Shows good understanding of classroom instructions, complex questions, and guess the meaning of unfamiliar words.",
+      "Acquires very good understanding of the listening skills in identifying the main ideas and specific details in a text. Shows very good understanding of classroom instructions, complex questions, and guess the meaning of unfamiliar words.",
+      "Acquires and uses the listening skills in identifying the main ideas and specific details excellently. Shows excellent understanding of longer sequences of classroom instructions, more complex questions and guess the meaning of unfamiliar words independently. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Use appropriate listening strategies in a variety of contexts",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Guess the meaning of unfamiliar words from clues provided by other known words and by context on a range of familiar topics.",
+       "bbm": "audio clips, word cards"
+      }
+     ],
+     "tp": [
+      "Hardly understands the main ideas and specific details in a text. Hardly shows any understanding of classroom instructions, complex questions and guess the meaning of unfamiliar words even with a lot of support.",
+      "Acquires limited understanding of the listening skills in identifying the main ideas and specific details in a text with a lot of support. Shows limited understanding of classroom instructions, complex questions and guess the meaning of unfamiliar words.",
+      "Acquires adequate understanding of the listening skills in identifying the main ideas and specific details in a text. Shows satisfactory understanding of classroom instructions, complex questions and guess the meaning of unfamiliar words.",
+      "Acquires good understanding of the listening skills in identifying the main ideas and specific details in a text. Shows good understanding of classroom instructions, complex questions, and guess the meaning of unfamiliar words.",
+      "Acquires very good understanding of the listening skills in identifying the main ideas and specific details in a text. Shows very good understanding of classroom instructions, complex questions, and guess the meaning of unfamiliar words.",
+      "Acquires and uses the listening skills in identifying the main ideas and specific details excellently. Shows excellent understanding of longer sequences of classroom instructions, more complex questions and guess the meaning of unfamiliar words independently. Displays exemplary model of language use to others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SPEAKING",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Communicate information, ideas, opinions and feelings intelligibly on familiar topics",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Ask about and explain key information from simple texts.",
+       "bbm": "short texts, prompt cards"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Ask for and respond appropriately to simple suggestions.",
+       "bbm": "suggestion role-play cards"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Express opinion about future plans or events.",
+       "bbm": "future plans prompts"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Express opinions about simple spoken or written advice given to themselves or others.",
+       "bbm": "advice column texts"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Express opinions or feelings about character and personality.",
+       "bbm": "character picture cards"
+      }
+     ],
+     "tp": [
+      "Hardly shows any ability to find out about and communicate information, opinions and feelings clearly. Hardly manages interaction in communicating a point of view appropriately even with a lot of support. Hardly shows any ability to narrate short stories and events to an audience even with a lot of support.",
+      "Displays limited ability to find out about and communicate information, opinions and feelings clearly. Shows limited response in managing interaction by communicating a point of view appropriately. Provides limited response in narrating short stories and events to an audience.",
+      "Displays adequate ability to find out about and communicate information, opinions and feelings clearly. Shows satisfactory response in managing interaction in communicating a point of view appropriately. Provides satisfactory response in narrating short stories and events to an audience.",
+      "Displays good response in finding out about and communicating information, opinions and feelings clearly. Shows good response in managing interaction in communicating a point of view appropriately. Provides good response in narrating short stories and events to an audience.",
+      "Displays very good response in finding out about and communicating information, opinions and feelings clearly. Shows very good response in managing interaction in communicating a point of view appropriately. Provides very good response in narrating short stories and events to an audience.",
+      "Displays excellent response in finding out about and communicating information, opinions and feelings clearly. Shows excellent response in managing interaction in communicating a point of view appropriately. Provides excellent response in communicating opinions about a story and events to an audience. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Use appropriate communication strategies",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Keep interaction going in short exchanges by checking understanding of what a speaker is saying.",
+       "bbm": "conversation phrase cards"
+      }
+     ],
+     "tp": [
+      "Hardly shows any ability to find out about and communicate information, opinions and feelings clearly. Hardly manages interaction in communicating a point of view appropriately even with a lot of support. Hardly shows any ability to narrate short stories and events to an audience even with a lot of support.",
+      "Displays limited ability to find out about and communicate information, opinions and feelings clearly. Shows limited response in managing interaction by communicating a point of view appropriately. Provides limited response in narrating short stories and events to an audience.",
+      "Displays adequate ability to find out about and communicate information, opinions and feelings clearly. Shows satisfactory response in managing interaction in communicating a point of view appropriately. Provides satisfactory response in narrating short stories and events to an audience.",
+      "Displays good response in finding out about and communicating information, opinions and feelings clearly. Shows good response in managing interaction in communicating a point of view appropriately. Provides good response in narrating short stories and events to an audience.",
+      "Displays very good response in finding out about and communicating information, opinions and feelings clearly. Shows very good response in managing interaction in communicating a point of view appropriately. Provides very good response in narrating short stories and events to an audience.",
+      "Displays excellent response in finding out about and communicating information, opinions and feelings clearly. Shows excellent response in managing interaction in communicating a point of view appropriately. Provides excellent response in communicating opinions about a story and events to an audience. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Communicate appropriately to a small or large group on familiar topics",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Communicate opinions or feelings about a story, event or experience.",
+       "bbm": "story cards, pictures"
+      }
+     ],
+     "tp": [
+      "Hardly shows any ability to find out about and communicate information, opinions and feelings clearly. Hardly manages interaction in communicating a point of view appropriately even with a lot of support. Hardly shows any ability to narrate short stories and events to an audience even with a lot of support.",
+      "Displays limited ability to find out about and communicate information, opinions and feelings clearly. Shows limited response in managing interaction by communicating a point of view appropriately. Provides limited response in narrating short stories and events to an audience.",
+      "Displays adequate ability to find out about and communicate information, opinions and feelings clearly. Shows satisfactory response in managing interaction in communicating a point of view appropriately. Provides satisfactory response in narrating short stories and events to an audience.",
+      "Displays good response in finding out about and communicating information, opinions and feelings clearly. Shows good response in managing interaction in communicating a point of view appropriately. Provides good response in narrating short stories and events to an audience.",
+      "Displays very good response in finding out about and communicating information, opinions and feelings clearly. Shows very good response in managing interaction in communicating a point of view appropriately. Provides very good response in narrating short stories and events to an audience.",
+      "Displays excellent response in finding out about and communicating information, opinions and feelings clearly. Shows excellent response in managing interaction in communicating a point of view appropriately. Provides excellent response in communicating opinions about a story and events to an audience. Displays exemplary model of language use to others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "READING",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Understand a variety of texts by using a range of appropriate reading strategies to construct meaning",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Understand the main points in simple longer texts on a range of familiar topics.",
+       "bbm": "graded reading texts"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Understand specific details and information in simple longer texts on a range of familiar topics.",
+       "bbm": "texts, highlighters"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Guess the meaning of unfamiliar words from clues provided by other known words and by context on a range of familiar topics.",
+       "bbm": "short texts, highlighters"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Use independently familiar print and digital resources to check meaning.",
+       "bbm": "dictionary, online dictionary"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Recognise with support the attitude or opinion of the writer in simple longer texts.",
+       "bbm": "opinion articles"
+      }
+     ],
+     "tp": [
+      "Hardly understands in identifying the main ideas and specific details in a text. Hardly shows any ability to use dictionary skills to check meaning and guess the meaning of unfamiliar words even with a lot of guidance. Hardly shows any ability to read and understand a variety of fiction or non-fiction texts.",
+      "Displays limited understanding in identifying the main ideas and specific details in a text with a lot of support. Shows limited ability to use dictionary skills to check meaning and guess the meaning of unfamiliar words. Displays limited ability to read and understand a variety of fiction or non-fiction texts.",
+      "Displays adequate understanding of the reading skills in identifying the main ideas and specific details in a text. Shows satisfactory ability to use dictionary skills to check meaning and guess the meaning of unfamiliar words. Displays satisfactory interest to read and understand a variety of fiction or non-fiction texts.",
+      "Displays good understanding of the reading skills in identifying the main ideas and specific details in a text. Shows positive attitude in using dictionary skills to check meaning and guess the meaning of unfamiliar words correctly. Displays interest to read and understand clearly a variety of fiction or non-fiction texts.",
+      "Displays very good understanding of the reading skills in identifying the main ideas and specific details in a text. Uses dictionary skills to check meaning and guess the meaning of unfamiliar words precisely. Shows a lot of interest to read and give personal response to fiction or non-fiction texts with some guidance.",
+      "Acquires and uses the reading skills in identifying the main ideas and specific details excellently. Uses dictionary skills to check meaning and guess the meaning of unfamiliar words precisely and independently. Reads and gives personal response to a variety of fiction or non-fiction texts independently. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Explore and expand ideas for personal development by reading independently and widely",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Read and enjoy fiction / non-fiction and other suitable print and digital texts of interest.",
+       "bbm": "graded readers, e-books"
+      }
+     ],
+     "tp": [
+      "Hardly understands in identifying the main ideas and specific details in a text. Hardly shows any ability to use dictionary skills to check meaning and guess the meaning of unfamiliar words even with a lot of guidance. Hardly shows any ability to read and understand a variety of fiction or non-fiction texts.",
+      "Displays limited understanding in identifying the main ideas and specific details in a text with a lot of support. Shows limited ability to use dictionary skills to check meaning and guess the meaning of unfamiliar words. Displays limited ability to read and understand a variety of fiction or non-fiction texts.",
+      "Displays adequate understanding of the reading skills in identifying the main ideas and specific details in a text. Shows satisfactory ability to use dictionary skills to check meaning and guess the meaning of unfamiliar words. Displays satisfactory interest to read and understand a variety of fiction or non-fiction texts.",
+      "Displays good understanding of the reading skills in identifying the main ideas and specific details in a text. Shows positive attitude in using dictionary skills to check meaning and guess the meaning of unfamiliar words correctly. Displays interest to read and understand clearly a variety of fiction or non-fiction texts.",
+      "Displays very good understanding of the reading skills in identifying the main ideas and specific details in a text. Uses dictionary skills to check meaning and guess the meaning of unfamiliar words precisely. Shows a lot of interest to read and give personal response to fiction or non-fiction texts with some guidance.",
+      "Acquires and uses the reading skills in identifying the main ideas and specific details excellently. Uses dictionary skills to check meaning and guess the meaning of unfamiliar words precisely and independently. Reads and gives personal response to a variety of fiction or non-fiction texts independently. Displays exemplary model of language use to others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "WRITING",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Communicate intelligibly through print and digital media on familiar topics",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain simple content from what they have read.",
+       "bbm": "reading texts, notebook"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Make and respond to simple requests and suggestions.",
+       "bbm": "sample requests, emails"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Summarise the main points of a simple story, text or plot.",
+       "bbm": "story map template"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Express opinions and common feelings such as happiness sadness, surprise, and interest.",
+       "bbm": "emotion word bank"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Organise, and sequence ideas within short texts on familiar topics.",
+       "bbm": "sequencing cards, organiser"
+      }
+     ],
+     "tp": [
+      "Hardly shows any ability to express and organise information, ideas, opinions and feelings in written work coherently. Hardly punctuates appropriately and spells accurately even with a lot of guidance. Hardly plans, drafts and edits written work even with a lot of guidance.",
+      "Displays limited ability to express and organise information, ideas, opinions and feelings in written work coherently. Shows limited ability to punctuate appropriately and spell accurately. Shows limited ability to plan, draft and edit written work.",
+      "Displays adequate ability to express and organise information, ideas, opinions and feelings in written work coherently. Shows adequate ability to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work adequately.",
+      "Displays a commendable level to express and organise information, ideas, opinions and feelings in written work coherently. Shows a commendable level to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work in response to feedback with little support.",
+      "Displays a high level of ability to express and organise information, ideas, opinions and feelings in written work coherently. Shows a high level of ability to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work in response to feedback.",
+      "Acquires the writing skills in expressing and organising information, ideas, opinions and feelings independently. Shows excellent ability to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work independently. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Communicate with appropriate language, form and style",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Punctuate written work with moderate accuracy.",
+       "bbm": "punctuation worksheet"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Spell written work with moderate accuracy.",
+       "bbm": "spelling list, dictionary"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Produce a plan or draft of two paragraphs or more and modify this appropriately either in response to feedback or independently.",
+       "bbm": "planning template, checklist"
+      }
+     ],
+     "tp": [
+      "Hardly shows any ability to express and organise information, ideas, opinions and feelings in written work coherently. Hardly punctuates appropriately and spells accurately even with a lot of guidance. Hardly plans, drafts and edits written work even with a lot of guidance.",
+      "Displays limited ability to express and organise information, ideas, opinions and feelings in written work coherently. Shows limited ability to punctuate appropriately and spell accurately. Shows limited ability to plan, draft and edit written work.",
+      "Displays adequate ability to express and organise information, ideas, opinions and feelings in written work coherently. Shows adequate ability to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work adequately.",
+      "Displays a commendable level to express and organise information, ideas, opinions and feelings in written work coherently. Shows a commendable level to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work in response to feedback with little support.",
+      "Displays a high level of ability to express and organise information, ideas, opinions and feelings in written work coherently. Shows a high level of ability to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work in response to feedback.",
+      "Acquires the writing skills in expressing and organising information, ideas, opinions and feelings independently. Shows excellent ability to punctuate appropriately and spell accurately. Shows the ability to plan, draft and edit written work independently. Displays exemplary model of language use to others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "LITERATURE IN ACTION",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Engage with, respond to and interpret a variety of literary text types",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Explain in simple language connections between characters, places or events in texts and their own lives.",
+       "bbm": "literary text, graphic organiser"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Identify and describe in simple language the key characters and themes in a text.",
+       "bbm": "character map"
+      }
+     ],
+     "tp": [
+      "Pupil hardly achieves the curriculum target even with a lot of support.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations for the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Express an imaginative response to literary texts",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Respond imaginatively and intelligibly through creating board games, puzzles and quizzes. Other imaginative responses as appropriate.",
+       "bbm": "board game templates"
+      }
+     ],
+     "tp": [
+      "Pupil hardly achieves the curriculum target even with a lot of support.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations for the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    }
+   ]
+  }
+ ]
+}

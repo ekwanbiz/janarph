@@ -1,0 +1,867 @@
+{
+ "subjek": "SAINS (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Sains - DLP.pdf",
+ "rujukan": "Textbook Science Form 5",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "MICROORGANISMS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "World of microorganisms",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Communicate about microorganisms.",
+       "bbm": "multimedia presentation world of microorganisms"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Conduct an experiment to show the presence of microorganisms.",
+       "bbm": "apparatus for world of microorganisms"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Conduct an experiment to investigate factors that affect the growth of microorganisms.",
+       "bbm": "apparatus for world of microorganisms"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on microorganisms.",
+      "Understand and explain microorganisms.",
+      "Apply knowledge about microorganisms and able to carry out simple tasks.",
+      "Analyse knowledge about microorganisms in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about microorganisms in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on microorganisms in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Useful microorganisms",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Justify the application of useful microorganisms in life.",
+       "bbm": "discussion cards useful microorganisms"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Generate ideas on the potential use of microorganisms in biotechnology and sustainability of the environment.",
+       "bbm": "discussion cards useful microorganisms"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on microorganisms.",
+      "Understand and explain microorganisms.",
+      "Apply knowledge about microorganisms and able to carry out simple tasks.",
+      "Analyse knowledge about microorganisms in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about microorganisms in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on microorganisms in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Prevention and treatment of diseases caused by microorganisms",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Explain the concept of the statement ‘prevention is better than cure’ for diseases caused by microorganisms.",
+       "bbm": "info cards prevention and treatment"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Explain the aseptic techniques to control the spreading of microorganisms.",
+       "bbm": "chart prevention and treatment"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Conduct an experiment to study the effect of antibiotic on bacterial growth.",
+       "bbm": "apparatus for prevention and treatment"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Communicate about methods of treatment of infectious diseases.",
+       "bbm": "multimedia presentation prevention and treatment"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on microorganisms.",
+      "Understand and explain microorganisms.",
+      "Apply knowledge about microorganisms and able to carry out simple tasks.",
+      "Analyse knowledge about microorganisms in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about microorganisms in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on microorganisms in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "NUTRITION AND FOOD TECHNOLOGY",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Balanced diet and calorific value",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Describe balanced diet.",
+       "bbm": "chart balanced diet"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Conduct an experiment to estimate the energy value in food samples.",
+       "bbm": "apparatus for balanced diet"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Justify the effects of consuming calories that do not meet individual requirements.",
+       "bbm": "discussion cards balanced diet"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on nutrition and food technology.",
+      "Understand and explain nutrition and food technology.",
+      "Apply knowledge about nutrition and food technology and able to carry out simple tasks.",
+      "Analyse knowledge about nutrition and food technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about nutrition and food technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on nutrition and food technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Nutrient requirements in plants",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Explain with examples the functions of macronutrients and micronutrients to plants.",
+       "bbm": "chart nutrient requirements"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Conduct an experiment to study the effect of macronutrients deficiency on plants.",
+       "bbm": "apparatus for nutrient requirements"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on nutrition and food technology.",
+      "Understand and explain nutrition and food technology.",
+      "Apply knowledge about nutrition and food technology and able to carry out simple tasks.",
+      "Analyse knowledge about nutrition and food technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about nutrition and food technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on nutrition and food technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Nitrogen Cycle",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Communicate about the nitrogen cycle and its importance.",
+       "bbm": "multimedia presentation nitrogen cycle"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on nutrition and food technology.",
+      "Understand and explain nutrition and food technology.",
+      "Apply knowledge about nutrition and food technology and able to carry out simple tasks.",
+      "Analyse knowledge about nutrition and food technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about nutrition and food technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on nutrition and food technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Food Production Technology",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Communicate about how to improve resources, quality and quantity of food production.",
+       "bbm": "multimedia presentation food production technology"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Evaluate the use of pesticides and biological controls to increase the quality and quantity of food production.",
+       "bbm": "discussion cards food production technology"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on nutrition and food technology.",
+      "Understand and explain nutrition and food technology.",
+      "Apply knowledge about nutrition and food technology and able to carry out simple tasks.",
+      "Analyse knowledge about nutrition and food technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about nutrition and food technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on nutrition and food technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Food processing technology",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Communicate about food processing technology.",
+       "bbm": "multimedia presentation food processing technology"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on nutrition and food technology.",
+      "Understand and explain nutrition and food technology.",
+      "Apply knowledge about nutrition and food technology and able to carry out simple tasks.",
+      "Analyse knowledge about nutrition and food technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about nutrition and food technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on nutrition and food technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "2.6",
+     "teks": "Food and supplements",
+     "sp": [
+      {
+       "kod": "2.6.1",
+       "teks": "Communicate about issues related to health foods and health supplements.",
+       "bbm": "multimedia presentation food and supplements"
+      },
+      {
+       "kod": "2.6.2",
+       "teks": "Communicate about issues related to Halal Food Status.",
+       "bbm": "multimedia presentation food and supplements"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on nutrition and food technology.",
+      "Understand and explain nutrition and food technology.",
+      "Apply knowledge about nutrition and food technology and able to carry out simple tasks.",
+      "Analyse knowledge about nutrition and food technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about nutrition and food technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on nutrition and food technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "SUSTAINABILITY OF THE ENVIRONMENT",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Product Life Cycle",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Explain the meaning of carbon footprint.",
+       "bbm": "chart product life cycle"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Break down the product used by individual in a day.",
+       "bbm": "chart product life cycle"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Justify the action that needs to be taken that is carbon handprint to reduce the emission of greenhouse gases in one day of one’s life.",
+       "bbm": "discussion cards product life cycle"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Communicate about the life cycle of a product.",
+       "bbm": "multimedia presentation product life cycle"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Generate ideas about efficient management of plastic waste towards environmental sustainability.",
+       "bbm": "discussion cards product life cycle"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on sustainability of the environment.",
+      "Understand and explain on sustainability of the environment.",
+      "Apply knowledge about on sustainability of the environment and able to carry out simple tasks.",
+      "Analyse knowledge about on sustainability of the environment in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about on sustainability of the environment in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on on sustainability of the environment in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Environmental Pollution",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Explain the types and sources of environmental pollution.",
+       "bbm": "chart environmental pollution"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Study the water pollution level from domestic waste.",
+       "bbm": "chart environmental pollution"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Create and design a purification method for contaminated water using green technology.",
+       "bbm": "project materials environmental pollution"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on sustainability of the environment.",
+      "Understand and explain on sustainability of the environment.",
+      "Apply knowledge about on sustainability of the environment and able to carry out simple tasks.",
+      "Analyse knowledge about on sustainability of the environment in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about on sustainability of the environment in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on on sustainability of the environment in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Preservation and Conservation of the Environment",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Justify the role of individuals in managing natural resources to maintain the balance in the environment.",
+       "bbm": "discussion cards preservation and conservation"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Debate on the role of United Nations in addressing environmental issues globally.",
+       "bbm": "discussion cards preservation and conservation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on sustainability of the environment.",
+      "Understand and explain on sustainability of the environment.",
+      "Apply knowledge about on sustainability of the environment and able to carry out simple tasks.",
+      "Analyse knowledge about on sustainability of the environment in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about on sustainability of the environment in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on on sustainability of the environment in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "RATE OF REACTION",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Introduction to rate of reaction",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain with examples of fast reactions and slow reactions in daily life.",
+       "bbm": "chart introduction to rate"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Define the rate of reaction.",
+       "bbm": "info cards introduction to rate"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Determine the rate of reaction.",
+       "bbm": "worksheet introduction to rate"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on rate of reaction.",
+      "Understand and explain rate of reaction.",
+      "Apply knowledge about rate of reaction and able to carry out simple tasks.",
+      "Analyse knowledge about rate of reaction in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about rate of reaction in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on rate of reaction in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Factors affecting rate of reaction",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Carry out experiments to study factors affecting rate of reaction.",
+       "bbm": "apparatus for factors affecting rate"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on rate of reaction.",
+      "Understand and explain rate of reaction.",
+      "Apply knowledge about rate of reaction and able to carry out simple tasks.",
+      "Analyse knowledge about rate of reaction in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about rate of reaction in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on rate of reaction in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Aplication of rate of reaction",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Communicate about the application of rate of reaction in daily life and industries.",
+       "bbm": "multimedia presentation aplication of rate"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on rate of reaction.",
+      "Understand and explain rate of reaction.",
+      "Apply knowledge about rate of reaction and able to carry out simple tasks.",
+      "Analyse knowledge about rate of reaction in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about rate of reaction in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on rate of reaction in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "CARBON COMPOUNDS",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Introduction to carbon compounds",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Identify carbon compounds in nature.",
+       "bbm": "info cards introduction to carbon"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Explain the importance of Carbon Cycle.",
+       "bbm": "chart introduction to carbon"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on carbon compounds.",
+      "Understand and explain carbon compounds.",
+      "Apply knowledge about carbon compounds and able to carry out simple tasks.",
+      "Analyse knowledge about carbon compounds in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about carbon compounds in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on carbon compounds in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Hydrocarbons",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Describe hydrocarbon compounds and explain how carbon compounds are obtained from natural sources.",
+       "bbm": "chart hydrocarbons"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Name members of the homologous group of alkanes and alkenes from carbon 1 to carbon 6.",
+       "bbm": "info cards hydrocarbons"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Communicate about alternative energy sources and renewable energy in daily life.",
+       "bbm": "multimedia presentation hydrocarbons"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on carbon compounds.",
+      "Understand and explain carbon compounds.",
+      "Apply knowledge about carbon compounds and able to carry out simple tasks.",
+      "Analyse knowledge about carbon compounds in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about carbon compounds in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on carbon compounds in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Alcohol",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Describe the preparation of alcohol.",
+       "bbm": "chart alcohol"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Identify the physical properties and chemical properties of alcohol.",
+       "bbm": "info cards alcohol"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Communicate about the uses of alcohol in daily life.",
+       "bbm": "multimedia presentation alcohol"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Communicate about the effects of excessive alcohol consumption.",
+       "bbm": "multimedia presentation alcohol"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on carbon compounds.",
+      "Understand and explain carbon compounds.",
+      "Apply knowledge about carbon compounds and able to carry out simple tasks.",
+      "Analyse knowledge about carbon compounds in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about carbon compounds in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on carbon compounds in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Fats",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "State the content of fats and its sources.",
+       "bbm": "info cards fats"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Compare and contrast between saturated and unsaturated fats.",
+       "bbm": "comparison table fats"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Explain with examples, the effects of eating food containing excess fat on health.",
+       "bbm": "chart fats"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on carbon compounds.",
+      "Understand and explain carbon compounds.",
+      "Apply knowledge about carbon compounds and able to carry out simple tasks.",
+      "Analyse knowledge about carbon compounds in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about carbon compounds in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on carbon compounds in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Palm oil",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Describe the structure of palm oil fruit.",
+       "bbm": "chart palm oil"
+      },
+      {
+       "kod": "5.5.2",
+       "teks": "Identify the quantity of oil from pulp and kernel.",
+       "bbm": "info cards palm oil"
+      },
+      {
+       "kod": "5.5.3",
+       "teks": "Explain in order the process of palm oil extraction in industry.",
+       "bbm": "chart palm oil"
+      },
+      {
+       "kod": "5.5.4",
+       "teks": "Describes components of palm oil.",
+       "bbm": "chart palm oil"
+      },
+      {
+       "kod": "5.5.5",
+       "teks": "Compare and contrast the composition of palm oil with other vegetable oils.",
+       "bbm": "comparison table palm oil"
+      },
+      {
+       "kod": "5.5.6",
+       "teks": "State the chemical properties of palm oil.",
+       "bbm": "info cards palm oil"
+      },
+      {
+       "kod": "5.5.7",
+       "teks": "Explain the emulsification process of palm oil.",
+       "bbm": "chart palm oil"
+      },
+      {
+       "kod": "5.5.8",
+       "teks": "List the nutritional content of palm oil.",
+       "bbm": "info cards palm oil"
+      },
+      {
+       "kod": "5.5.9",
+       "teks": "Justify the use of palm oil in healthcare and food.",
+       "bbm": "discussion cards palm oil"
+      },
+      {
+       "kod": "5.5.10",
+       "teks": "Carry out an experiment to produce soap through saponification process.",
+       "bbm": "apparatus for palm oil"
+      },
+      {
+       "kod": "5.5.11",
+       "teks": "Communicate about the cleansing action of soap.",
+       "bbm": "multimedia presentation palm oil"
+      },
+      {
+       "kod": "5.5.12",
+       "teks": "Generate ideas on sustainable management and their importance in the palm oil industry.",
+       "bbm": "discussion cards palm oil"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on carbon compounds.",
+      "Understand and explain carbon compounds.",
+      "Apply knowledge about carbon compounds and able to carry out simple tasks.",
+      "Analyse knowledge about carbon compounds in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about carbon compounds in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on carbon compounds in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "ELECTROCHEMISTRY",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Electrolytic Cell",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Understand electrolysis.",
+       "bbm": "chart electrolytic cell"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Carry out an experiment to study electrolysis of ionic compounds in various conditions.",
+       "bbm": "apparatus for electrolytic cell"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Carry out an experiment to study the factors affecting the products in electrolysis.",
+       "bbm": "apparatus for electrolytic cell"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Comunicate about application of electrolysis in the industries.",
+       "bbm": "chart electrolytic cell"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on electrochemistry.",
+      "Understand and explain electrochemistry.",
+      "Apply knowledge about electrochemistry and able to carry out simple tasks.",
+      "Analyse knowledge about electrochemistry in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electrochemistry in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on electrochemistry in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Chemical cell",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Explain the energy change in a simple chemical cell.",
+       "bbm": "chart chemical cell"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Generate ideas on application of chemical cell concepts in generating electricity from a variety of sources.",
+       "bbm": "discussion cards chemical cell"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on electrochemistry.",
+      "Understand and explain electrochemistry.",
+      "Apply knowledge about electrochemistry and able to carry out simple tasks.",
+      "Analyse knowledge about electrochemistry in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about electrochemistry in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on electrochemistry in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "ELECTROCHEMISTRY",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Formation of image by lenses",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Describe convex lenses as a converging lenses and concave lenses as a diverging lenses.",
+       "bbm": "chart formation of image"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Determine the focal length of a convex lens using a distant object.",
+       "bbm": "worksheet formation of image"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Determine the characteristics of images formed by convex and concave lenses using ray diagrams.",
+       "bbm": "worksheet formation of image"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on light and optics.",
+      "Understand and explain light and optics.",
+      "Apply knowledge about light and optics and able to carry out simple tasks.",
+      "Analyse knowledge about light and optics in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about light and optics in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on light and optics in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Optical instruments",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Describes the formation of the final image formed by telescopes and microscopes. 1.",
+       "bbm": "chart optical instruments"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Design and build a simple telescope.",
+       "bbm": "project materials optical instruments"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Communicate about the application of lenses in optical instruments.",
+       "bbm": "multimedia presentation optical instruments"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on light and optics.",
+      "Understand and explain light and optics.",
+      "Apply knowledge about light and optics and able to carry out simple tasks.",
+      "Analyse knowledge about light and optics in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about light and optics in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on light and optics in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "FORCE AND PRESSURE",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Pressure in fluids",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Explain the concept of pressure in fluids in an enclosed system.",
+       "bbm": "chart pressure in fluids"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Communicate about the application of Pascal’s principle in daily life.",
+       "bbm": "multimedia presentation pressure in fluids"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Explain the relationship between fluid velocity and pressure.",
+       "bbm": "chart pressure in fluids"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Communicate about the application of Bernoulli’s principle in daily life.",
+       "bbm": "multimedia presentation pressure in fluids"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Design a tool using the principle of pressure in fluids.",
+       "bbm": "project materials pressure in fluids"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on force and pressure.",
+      "Understand and explain force and pressure.",
+      "Apply knowledge about force and pressure and able to carry out simple tasks.",
+      "Analyse knowledge about force and pressure in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about force and pressure in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on force and pressure in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "SPACE TECHNOLOGY",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Satellite",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Explain the types of satellite orbits.",
+       "bbm": "chart satellite"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Explain with diagrams the apogee and perigee positions of a satellite in an elliptical orbit.",
+       "bbm": "chart satellite"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Relate the height of an orbit and the velocity of a satellite.",
+       "bbm": "chart satellite"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Explain how a satellite is launched and placed in orbit.",
+       "bbm": "chart satellite"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Explain the function of the space station.",
+       "bbm": "chart satellite"
+      },
+      {
+       "kod": "9.1.6",
+       "teks": "Communicate about the methods for tracking space stations.",
+       "bbm": "multimedia presentation satellite"
+      },
+      {
+       "kod": "9.1.7",
+       "teks": "Elaborate the impact of rapid development in space technology.",
+       "bbm": "chart satellite"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on space technology.",
+      "Understand and explain space technology.",
+      "Apply knowledge about space technology and able to carry out simple tasks.",
+      "Analyse knowledge about space technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about space technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on space technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Global Positioning System (GPS)",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Explain Global Positioning Systems (GPS).",
+       "bbm": "chart global positioning system"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Apply GPS coordinate system for navigation purposes.",
+       "bbm": "chart global positioning system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and science skills on space technology.",
+      "Understand and explain space technology.",
+      "Apply knowledge about space technology and able to carry out simple tasks.",
+      "Analyse knowledge about space technology in context of problem solving on events or natural phenomena.",
+      "Evaluate knowledge about space technology in context of problem solving and decision making to carry out a task.",
+      "Design a task using knowledge and science skills on space technology in a creative and innovative ways to solve problems and making decision or carry out a task in a new situation taking into account the social/economic/cultural values of the community."
+     ]
+    }
+   ]
+  }
+ ]
+}

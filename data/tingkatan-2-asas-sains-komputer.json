@@ -1,0 +1,193 @@
+{
+ "subjek": "ASAS SAINS KOMPUTER",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Asas Sains Komputer - SMK.pdf",
+ "rujukan": "Buku teks Asas Sains Komputer Tingkatan 2",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PERWAKILAN DATA",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Sistem Nombor Perlapanan",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Membezakan nombor perlapanan dan nombor perpuluhan.",
+       "bbm": "carta sistem nombor"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menukar nombor: (i) perpuluhan kepada nombor perlapanan; (ii) perlapanan kepada nombor perpuluhan; (iii) perlapanan kepada nombor perduaan; (iv) perduaan kepada nombor perlapanan.",
+       "bbm": "lembaran penukaran nombor"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menukar pengekodan ASCII kepada nombor perlapanan berdasarkan aksara yang diberi.",
+       "bbm": "jadual kod ASCII"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menghubungkaitkan nombor perlapanan dengan pengekodan ASCII yang digunakan dalam bahasa mesin.",
+       "bbm": "jadual kod ASCII"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti nombor perlapanan.",
+      "Menukar nombor perpuluhan kepada nombor perlapanan dan sebaliknya.",
+      "Menukar nombor perlapanan kepada nombor perduaan dan sebaliknya.",
+      "Menukar pengekodan ASCII kepada nombor perlapanan melalui kaedah pengiraan.",
+      "Membuat hubungkait sistem nombor yang telah dipelajari dengan perwakilan ASCII melalui contoh yang sesuai.",
+      "Menyediakan folio digital lengkap mengenai sistem nombor yang berkaitan perwakilan ASCII dan perwakilan lain dalam sistem komputer secara sistematik."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Sistem Nombor Perenambelasan",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Membezakan nombor perenambelasan dan nombor perpuluhan.",
+       "bbm": "carta sistem nombor"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menukar nombor: (i) perpuluhan kepada nombor perenambelasan; (ii) perenambelasan kepada nombor perpuluhan; (iii) perenambelasan kepada nombor perduaan; (iv) perduaan kepada nombor perenambelasan.",
+       "bbm": "lembaran penukaran nombor"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menukar pengekodan ASCII kepada nombor perenambelasan berdasarkan aksara yang diberi.",
+       "bbm": "jadual kod ASCII"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menghubungkaitkan nombor perenambelasan dengan pengekodan ASCII yang digunakan dalam bahasa mesin.",
+       "bbm": "jadual kod ASCII"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti nombor perenambelasan.",
+      "Menukar nombor perpuluhan kepada nombor perenambelasan dan sebaliknya.",
+      "Menukar nombor perenambelasan kepada nombor perduaan dan sebaliknya.",
+      "Menukar pengekodan ASCII kepada nombor perenambelasan melalui kaedah pengiraan.",
+      "Membuat hubung kait sistem nombor yang telah dipelajari dengan perwakilan ASCII melalui contoh yang sesuai.",
+      "Menghasilkan sebaris ayat menggunakan sistem nombor perenambelasan secara sistematik."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "ALGORITMA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pembangunan Algoritma",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menulis pseudokod dan melukis carta alir menggunakan: (i) struktur kawalan pilihan bersarang dalam penyelesaian masalah; (ii) struktur kawalan ulangan (for, while-do) dalam penyelesaian masalah.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengesan dan membaiki ralat daripada pseudokod dan carta alir dalam penyelesaian masalah.",
+       "bbm": "contoh pseudokod berralat"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menyelesaikan masalah menggunakan pseudokod dan carta alir dengan menggabungkan pelbagai struktur kawalan.",
+       "bbm": "kad masalah"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan jenis-jenis struktur kawalan.",
+      "Menjelaskan jenis struktur kawalan dengan menggunakan contoh yang sesuai.",
+      "Menghasilkan pseudokod dan carta alir untuk menyelesaikan masalah yang melibatkan struktur kawalan.",
+      "Menunjukkan keupayaan mengesan ralat dalam pseudokod dan carta alir yang diberi.",
+      "Menunjukkan keupayaan membaiki ralat dalam pseudokod dan carta alir yang diberi.",
+      "Menggabungkan pelbagai struktur kawalan untuk menyelesaikan masalah dengan menggunakan pseudokod dan carta alir secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KOD ARAHAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Persekitaran Kod Arahan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menggunakan jenis data (integer, boolean, double, char dan string) dalam kod segmen.",
+       "bbm": "komputer dan IDE"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Membezakan antara pemboleh ubah dan pemalar dalam kod segmen.",
+       "bbm": "contoh kod segmen"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menghasilkan kod segmen menggunakan: (i) fungsi input dan output; (ii) operator perbandingan; (iii) operator logik.",
+       "bbm": "komputer dan IDE"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mengesan dan membaiki ralat pada kod segmen yang dihasilkan dalam penyelesaian masalah.",
+       "bbm": "kod berralat"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menyelesaikan masalah yang melibatkan gabungan jenis data, pemboleh ubah, pemalar dan operator dalam kod segmen.",
+       "bbm": "kad masalah"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti jenis data, pemalar atau operator.",
+      "Menjelaskan jenis data, pemalar dan operator.",
+      "Menulis kod segmen yang melibatkan penggunaan pelbagai jenis data, pemboleh ubah, pemalar dan operator.",
+      "Menunjukkan keupayaan mengesan ralat dalam kod segmen.",
+      "Menunjukkan keupayaan membaiki ralat dalam kod segmen.",
+      "Menggabungkan jenis data, pemboleh ubah, pemalar dan operator dalam kod segmen untuk menyelesaikan masalah secara sistematik dan kreatif."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Struktur Kod Arahan",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menghasilkan atur cara yang melibatkan: (i) struktur kawalan jujukan dalam penyelesaian masalah; (ii) struktur kawalan pilihan dalam penyelesaian masalah; (iii) struktur kawalan pilihan bersarang dalam penyelesaian masalah; (iv) struktur kawalan ulangan dalam penyelesaian masalah.",
+       "bbm": "komputer dan IDE"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menguji atur cara dan membaiki ralat pada kod arahan yang dihasilkan.",
+       "bbm": "kod berralat"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menghasilkan atur cara yang melibatkan gabungan pelbagai struktur kawalan.",
+       "bbm": "komputer dan IDE"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti struktur kawalan dalam atur cara.",
+      "Memberi dua contoh struktur kawalan dalam menyelesaikan masalah.",
+      "Membina atur cara yang melibatkan struktur kawalan untuk menyelesaikan masalah.",
+      "Menunjukkan keupayaan mengesan ralat dalam atur cara.",
+      "Menunjukkan keupayaan membaiki ralat dalam atur cara.",
+      "Mencipta atur cara melibatkan gabungan pelbagai struktur kawalan untuk menyelesaikan masalah secara sistematik dan kreatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

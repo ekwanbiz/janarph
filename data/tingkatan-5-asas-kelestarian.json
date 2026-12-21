@@ -1,0 +1,427 @@
+{
+ "subjek": "ASAS KELESTARIAN",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 5 - Asas Kelestarian - SMK.pdf",
+ "rujukan": "Buku teks Asas Kelestarian Tingkatan 5",
+ "nilai": "Kasih sayang",
+ "bidang": [
+  {
+   "kod": "5.0",
+   "tajuk": "PEMBINAAN LESTARI",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Bangunan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan kriteria sebuah bangunan.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Mengenal pasti dan menerangkan keperluan asas sebuah bangunan: (i) Sistem elektrik (ii) Sistem perpaipan (iii) Sistem pengudaraan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan kriteria dan keperluan asas sebuah bangunan.",
+      "Menerangkan proses pembinaan, kaedah pembinaan dan kaedah penyenggaraan.",
+      "Mengaplikasi proses dalam peringkat pra pembinaan dengan menjalankan kerja ukur tanah, ujian tanah dan ujian konkrit.",
+      "Menganalisis proses pembinaan iaitu peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Menentukan proses pembinaan pada peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Mencadangkan kaedah penyenggaraan dalam peringkat pasca pembinaan."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Proses pembinaan",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Mengelaskan aktiviti yang terlibat dalam tiga peringkat utama proses pembinaan: (i) Pra pembinaan (ii) Pembinaan (iii) Pasca pembinaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menerangkan kaedah pembinaan: (i) Konvensional (ii) Top-down (iii) Dinding tanggung beban (iv) Sistem Binaan Berindustri (Industrialised Building System - IBS) (v) Pembinaan Hijau.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan kriteria dan keperluan asas sebuah bangunan.",
+      "Menerangkan proses pembinaan, kaedah pembinaan dan kaedah penyenggaraan.",
+      "Mengaplikasi proses dalam peringkat pra pembinaan dengan menjalankan kerja ukur tanah, ujian tanah dan ujian konkrit.",
+      "Menganalisis proses pembinaan iaitu peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Menentukan proses pembinaan pada peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Mencadangkan kaedah penyenggaraan dalam peringkat pasca pembinaan."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Peringkat pra pembinaan",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Memerihalkan peringkat pra pembinaan: (i) Perolehan tapak. (ii) Ukur tanah dan uji tanah (iii) Lukisan dan perincian (iv) Membuat taksiran (v) Pekerja (vi) Bahan dan jentera.",
+       "bbm": "iklan jawatan kosong"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menjelaskan peranan pihak yang terlibat dalam peringkat perancangan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Melaksanakan kerja ukur tanah dan uji tanah: (i) Ukur Aras (ii) Ayakan Tanah (sieve analysis).",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Menentukan jenis bahan binaan yang lazim digunakan dalam pembinaan bangunan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.3.5",
+       "teks": "Membuat kesimpulan ke atas Ujian Penurunan Konkrit yang telah dilaksanakan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.3.6",
+       "teks": "Mentaksir anggaran kos.",
+       "bbm": "lembaran kerja kos"
+      }
+     ],
+     "tp": [
+      "Menyatakan kriteria dan keperluan asas sebuah bangunan.",
+      "Menerangkan proses pembinaan, kaedah pembinaan dan kaedah penyenggaraan.",
+      "Mengaplikasi proses dalam peringkat pra pembinaan dengan menjalankan kerja ukur tanah, ujian tanah dan ujian konkrit.",
+      "Menganalisis proses pembinaan iaitu peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Menentukan proses pembinaan pada peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Mencadangkan kaedah penyenggaraan dalam peringkat pasca pembinaan."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Peringkat pembinaan",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Menerangkan pembinaan struktur: (i) Kerja tanah (ii) Pembinaan substruktur (iii) Pembinaan superstruktur.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Mengkategorikan kelengkapan kemudahan sebuah bangunan berdasarkan: (i) Sistem perpaipan (ii) Sistem elektrik (iii) Sistem perhubungan (iv) Sistem pengudaraan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Mempertimbangkan dan menjustifikasi kerja tanah berdasarkan situasi yang sesuai.",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "5.4.4",
+       "teks": "Menentukan substruktur yang sesuai berdasarkan jenis bangunan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan kriteria dan keperluan asas sebuah bangunan.",
+      "Menerangkan proses pembinaan, kaedah pembinaan dan kaedah penyenggaraan.",
+      "Mengaplikasi proses dalam peringkat pra pembinaan dengan menjalankan kerja ukur tanah, ujian tanah dan ujian konkrit.",
+      "Menganalisis proses pembinaan iaitu peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Menentukan proses pembinaan pada peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Mencadangkan kaedah penyenggaraan dalam peringkat pasca pembinaan."
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Peringkat pasca pembinaan",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Mencerakin aktiviti bagi peringkat pasca pembinaan: (i) Sijil kebenaran menduduki (ii) Jaminan (iii) Penyenggaraan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.5.2",
+       "teks": "Menjustifikasikan kaedah penyenggaraan yang sesuai untuk sebuah bangunan: (i) Berkala (ii) Pencegahan (iii) Baik pulih.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan kriteria dan keperluan asas sebuah bangunan.",
+      "Menerangkan proses pembinaan, kaedah pembinaan dan kaedah penyenggaraan.",
+      "Mengaplikasi proses dalam peringkat pra pembinaan dengan menjalankan kerja ukur tanah, ujian tanah dan ujian konkrit.",
+      "Menganalisis proses pembinaan iaitu peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Menentukan proses pembinaan pada peringkat pra pembinaan, pembinaan dan pasca pembinaan.",
+      "Mencadangkan kaedah penyenggaraan dalam peringkat pasca pembinaan."
+     ]
+    },
+    {
+     "kod": "5.6",
+     "teks": "Bangunan hijau",
+     "sp": [
+      {
+       "kod": "5.6.1",
+       "teks": "Menerangkan definisi dan tujuan bangunan hijau.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.6.2",
+       "teks": "Mengenal pasti implikasi proses pembinaan ke atas elemen kelestarian.",
+       "bbm": "poster SDG"
+      },
+      {
+       "kod": "5.6.3",
+       "teks": "Menerangkan kriteria utama bangunan hijau iaitu: (i) Penggunaan tenaga yang cekap (ii) Kualiti persekitaran dalaman yang kondusif (iii) Tapak bangunan yang lestari (iv) Sumber dan bahan binaan lestari (v) Penggunaan air yang cekap (vi) Reka bentuk bangunan hijau yang inovatif.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "5.6.4",
+       "teks": "Membezakan bahan binaan berdasarkan kriteria lestari dan tidak lestari.",
+       "bbm": "poster SDG"
+      },
+      {
+       "kod": "5.6.5",
+       "teks": "Membandingkan pelbagai reka bentuk pembinaan yang menepati kriteria binaan bangunan hijau.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "5.6.6",
+       "teks": "Memilih bahan binaan lestari dan kelengkapan cekap tenaga untuk pembinaan bangunan hijau.",
+       "bbm": "bil elektrik, meter"
+      },
+      {
+       "kod": "5.6.7",
+       "teks": "Membuat justifikasi tentang kebaikan binaan bangunan hijau terhadap elemen kelestarian.",
+       "bbm": "poster SDG"
+      },
+      {
+       "kod": "5.6.8",
+       "teks": "Menjana idea berkaitan pembinaan yang memenuhi kriteria reka bentuk bangunan hijau dalam bentuk pelbagai media persembahan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi, tujuan bangunan hijau dan implikasi pembinaan ke atas elemen kelestarian.",
+      "Menjelaskan kriteria utama bangunan hijau ke arah kelestarian.",
+      "Mengelaskan bahan binaan lestari dan tidak lestari berdasarkan kriteria kelestarian.",
+      "Menganalisis reka bentuk pembinaan yang menepati kriteria binaan bangunan hijau",
+      "Membuat justifikasi tentang kebaikan binaan bangunan hijau terhadap elemen kelestarian.",
+      "Menjana idea berkaitan pembinaan yang memenuhi kriteria reka bentuk bangunan hijau dalam bentuk pelbagai media persembahan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "RAWATAN AIR",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sumber dan bekalan air",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menerangkan kitaran air.",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menghuraikan proses rawatan air iaitu: (i) Penyaringan (ii) Pengudaraan (iii) Pembauran kimia (iv) Pengentalan danPenggumpalan (v) Pengenapan (vi) Penapisan (vii) Penfloridaan (viii) Pembasmian Kuman (ix) Penyesuaian pH.",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Mereka bentuk model penapis air mudah.",
+       "bbm": "kit uji kualiti air"
+      }
+     ],
+     "tp": [
+      "Menyatakan kitaran air dalam sumber dan bekalan air.",
+      "Menjelaskan proses rawatan air.",
+      "Menggambarkan proses rawatan air dari sumber bekalan air dengan model penapis air mudah.",
+      "Menganalisis kesan air sisa kumbahan yang dirawat dan tidak dirawat terhadap sistem ekologi semula jadi dan manusia.",
+      "Membuat justifikasi pemilihan kaedah rawatan air sisa kumbahan berdasarkan keperluan persekitaran.",
+      "Mencadangkan aplikasi teknologi hijau hasil daripada rawatan air sisa kumbahan yang sesuai digunakan untuk persekitaran yang lestari."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Sistem pembentungan air sisa",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menyatakan definisi air sisa kumbahan.",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Mengelaskan jenis air sisa kumbahan iaitu: (i) Air sisa kumbahan domestik (ii) Air sisa kumbahan industri.",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menyiasat kesan air sisa kumbahan yang dirawat dan tidak dirawat terhadap sistem ekologi semula jadi dan manusia.",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Memerihalkan perkembangan sistem pembentungan di Malaysia.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Membandingkan sistem pembentungan awam diantara kaedah berasingan dengan kaedah bergabung.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "6.2.6",
+       "teks": "Menjustifikasikan kaedah sistem pembentungan awam di kawasan kediaman.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan kitaran air dalam sumber dan bekalan air.",
+      "Menjelaskan proses rawatan air.",
+      "Menggambarkan proses rawatan air dari sumber bekalan air dengan model penapis air mudah.",
+      "Menganalisis kesan air sisa kumbahan yang dirawat dan tidak dirawat terhadap sistem ekologi semula jadi dan manusia.",
+      "Membuat justifikasi pemilihan kaedah rawatan air sisa kumbahan berdasarkan keperluan persekitaran.",
+      "Mencadangkan aplikasi teknologi hijau hasil daripada rawatan air sisa kumbahan yang sesuai digunakan untuk persekitaran yang lestari."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Rawatan air sisa kumbahan",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menerangkan jenis rawatan air sisa kumbahan iaitu: (i) Tangki septik (ii) Kolam penstabil sisa (iii) Lagun berudara (iv) Enap cemar teraktif (v) Turus cucur (vi) Penyentuh biologi berputar - Rotating Biological Contactor (RBC).",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menjustifikasikan pemilihan kaedah rawatan air sisa kumbahan berdasarkan keperluan persekitaran.",
+       "bbm": "kit uji kualiti air"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Meneroka penggunaan aplikasi teknologi hijau terhadap sisa enap cemar daripada rawatan air sisa kumbahan di Malaysia seperti biopepejal, biogas dan bioefluen.",
+       "bbm": "komputer, laman e-dagang"
+      }
+     ],
+     "tp": [
+      "Menyatakan kitaran air dalam sumber dan bekalan air.",
+      "Menjelaskan proses rawatan air.",
+      "Menggambarkan proses rawatan air dari sumber bekalan air dengan model penapis air mudah.",
+      "Menganalisis kesan air sisa kumbahan yang dirawat dan tidak dirawat terhadap sistem ekologi semula jadi dan manusia.",
+      "Membuat justifikasi pemilihan kaedah rawatan air sisa kumbahan berdasarkan keperluan persekitaran.",
+      "Mencadangkan aplikasi teknologi hijau hasil daripada rawatan air sisa kumbahan yang sesuai digunakan untuk persekitaran yang lestari."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "RAWATAN SISA PEPEJAL",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Pengurusan sisa pepejal",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyatakan definisi sisa pepejal mengikut Akta 672.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Mengkategorikan sisa pepejal terkawal mengikut Akta 672.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menerangkan pengurusan sisa pepejal iaitu: (i) Pengurangan (ii) Guna semula (iii) Kitar semula (iv) Rawatan perantaraan (v) Pelupusan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menjustifikasikan keutamaan hirarki pengurusan sisa pepejal bagi menjamin kehidupan yang berkualiti, bersih, sihat dan selamat di Malaysia.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Menerangkan konsep pembangunan lestari dalam pengurusan sisa pepejal.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Menghuraikan elemen pengurusan sisa pepejal berikut mengikut konsep pembangunan lestari iaitu: (i) Penjanaan (ii) Pengasingan (iii) Penyimpanan (iv) Kutipan dan pengangkutan (v) Pemindahan dan rawatan (vi) Pemerolehan semula bahan dan tenaga (vii) Pelupusan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "7.1.7",
+       "teks": "Membuat justifikasi tentang keperluan pengurusan sisa pepejal yang sistematik.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "7.1.8",
+       "teks": "Menerangkan teknologi dalam rawatan sisa pepejal dalam kehidupan: (i) Pengkomposan (ii) Tapak pelupusan sanitari (iii) Insinerator (iv) Pusat perolehan semula sumber sisa pepejal-(Refuse Derived Fuel RDF).",
+       "bbm": "komputer, laman e-dagang"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi dan kategori sisa pepejal terkawal mengikut Akta 672.",
+      "Menjelaskan pengurusan sisa pepejal.",
+      "Menentukan hirarki pengurusan sisa pepejal mengikut keutamaan bagi menjamin kehidupan yang berkualiti, bersih, sihat dan selamat di Malaysia.",
+      "Menganalisis elemen pengurusan sisa pepejal berdasarkan konsep pembangunan lestari.",
+      "Membuat justifikasi tentang keperluan pengurusan sisa pepejal yang sistematik.",
+      "Mencadangkan teknologi rawatan sisa pepejal dan pengaplikasiannya dalam kehidupan."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Amalan 3R (reduce, reuse, recycle)",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menyatakan definisi amalan 3R iaitu pengurangan, penggunaan semula dan kitar semula.",
+       "bbm": "tong kitar semula"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Melaksanakan kaedah pengasingan sisa pepejal mengikut Kategori iaitu: (i) Bahan boleh dikitar semula (ii) Bahan tidak boleh dikitar semula.",
+       "bbm": "tong kitar semula"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menjelaskan kesan pelaksanaan 3R terhadap elemen kelestarian.",
+       "bbm": "tong kitar semula"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Merancang kaedah pelaksanaan 3Ryang sesuai dalam kehidupan seharian.",
+       "bbm": "tong kitar semula"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Menghasilkan satu produk daripada sisa pepejal yang boleh digunakan semula.",
+       "bbm": "tong kitar semula"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi amalan 3R iaitu pengurangan, penggunaan semula dan kitar semula.",
+      "Menerangkan kaedah pengasingan sisa pepejal.",
+      "Mengaplikasi kaedah pengasingan sisa pepejal.",
+      "Membuat inferens kesan pelaksanaan 3R terhadap elemen kelestarian.",
+      "Mencadangkan cara-cara pelaksanaan 3R dalam kehidupan seharian.",
+      "Mencipta produk daripada sisa pepejal yang boleh digunakan semula."
+     ]
+    }
+   ]
+  }
+ ]
+}

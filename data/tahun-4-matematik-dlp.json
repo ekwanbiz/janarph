@@ -1,0 +1,1057 @@
+{
+ "subjek": "MATEMATIK (DLP)",
+ "label": "TAHUN",
+ "tahun": 4,
+ "sumber": "Tahun 4 - Matematik - DLP.pdf",
+ "rujukan": "Textbook Mathematics Year 4",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "WHOLE NUMBERS AND BASIC OPERATIONS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Number value",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "State numbers up to 100 000: (i) Read any number given in words. (ii) Say any number given in numerals. (iii) Write numbers in numerals and words.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Determine the value of numbers up to 100 000: (i) State the place value and digit value of any number. (ii) Write numbers in extended notation based on place value and digit value. (iii) Compare the value of two numbers. (iv) Arrange numbers in ascending and descending order. (v) Complete any number sequence in ascending and descending order.",
+       "bbm": "carta nilai tempat"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Odd numbers and even numbers",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Characterise odd numbers and even numbers.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Classify odd numbers and even numbers.",
+       "bbm": "kad nombor"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Estimate",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Give reasonable estimates for the quantity based on the given reference set and justify the answers.",
+       "bbm": "balang guli"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Round off numbers",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Round off whole numbers to the nearest ten thousands.",
+       "bbm": "garis nombor"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Number patterns",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Identify patterns of number series in ascending and descending order by ones up to tens, hundreds, thousands and ten thousands.",
+       "bbm": "kad pola nombor"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Complete various number patterns of number series in ascending and descending order by ones up to tens, hundreds, thousands and ten thousands.",
+       "bbm": "kad pola nombor"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.6",
+     "teks": "Basic operations within 100 000",
+     "sp": [
+      {
+       "kod": "1.6.1",
+       "teks": "Solve addition number sentences involving up to four numbers with the sum within 100 000.",
+       "bbm": "abakus 4:1"
+      },
+      {
+       "kod": "1.6.2",
+       "teks": "Solve subtraction number sentences involving two numbers within 100 000.",
+       "bbm": "batang aiskrim"
+      },
+      {
+       "kod": "1.6.3",
+       "teks": "Solve subtraction number sentences involving two numbers from any one number within 100 000.",
+       "bbm": "batang aiskrim"
+      },
+      {
+       "kod": "1.6.4",
+       "teks": "Solve multiplication number sentences involving any number up to five digits by up to two-digit numbers, 100 and 1000 with the product up to 100 000.",
+       "bbm": "kad fakta darab"
+      },
+      {
+       "kod": "1.6.5",
+       "teks": "Solve division number sentences involving any number within 100 000 by up to two-digit numbers, 100 and 1000.",
+       "bbm": "biji guli"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.7",
+     "teks": "Mixed operations",
+     "sp": [
+      {
+       "kod": "1.7.1",
+       "teks": "Solve mixed operations number sentences involving addition and subtraction within 100 000.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "1.7.2",
+       "teks": "Solve mixed operations number sentences involving multiplication and division within 100 000.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.8",
+     "teks": "Usage of unknown",
+     "sp": [
+      {
+       "kod": "1.8.1",
+       "teks": "Determine the value of unknown in addition number sentences involving two numbers up to two digits with one unknown.",
+       "bbm": "kad ayat matematik"
+      },
+      {
+       "kod": "1.8.2",
+       "teks": "Determine the value of unknown in subtraction number sentences involving two numbers up to two digits with one unknown.",
+       "bbm": "kad ayat matematik"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.9",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "1.9.1",
+       "teks": "Solve problems of whole numbers, mixed operations involving addition and subtraction, and mixed operations involving multiplication and division within 100 000 in daily situations.",
+       "bbm": "kad masalah harian"
+      },
+      {
+       "kod": "1.9.2",
+       "teks": "Solve problems involving addition and subtraction with one unknown in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State any number up to 100 000. Read number sentences involving basic operations and mixed operations.",
+      "Explain the value of numbers up to 100 000. Explain the steps of solving basic operations and mixed operations.",
+      "Determine the value of numbers including estimating and rounding off numbers up to 100 000. Justify answers and solve number sentences involving basic operations and mixed operations. Justify answers and solve number sentences involving value of unknown in addition and subtraction.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 with one unknown.",
+      "Solve daily routine problems involving whole numbers, addition and subtraction up to 100 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, addition and subtraction up to 100 000 creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "FRACTIONS, DECIMALS AND PERCENTAGES",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Fractions",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Convert improper fractions to mixed numbers and vice versa.",
+       "bbm": "kad pecahan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Add up to three numbers involving proper fractions, whole numbers and mixed numbers.",
+       "bbm": "kad pecahan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Subtraction of fractions: (i) Subtract any two numbers involving whole numbers, proper fractions and mixed numbers. (ii) Subtract any two numbers from one number involving whole numbers, proper fractions and mixed numbers.",
+       "bbm": "kad pecahan"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Solve mixed operations of addition and subtraction involving whole numbers, proper fractions and mixed numbers.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Determine the value of proper fractions and mixed numbers of a quantity.",
+       "bbm": "kad pecahan"
+      }
+     ],
+     "tp": [
+      "State improper fractions and mixed numbers.",
+      "Convert improper fractions to mixed numbers and vice versa.",
+      "Solve number sentences of mixed operations of addition and subtraction involving whole numbers, proper fractions and mixed numbers.",
+      "Solve routine problems involving fractions, decimals and percentages.",
+      "Solve routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Decimals",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Add up to three decimals up to three decimal places.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Subtract up to two decimals from one decimal up to three decimal places.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Multiply decimals by one-digit number, 10, 100 and 1000 with the product up to three decimal places.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Divide decimals by one-digit number, 10, 100 and 1000, and the quotient up to three decimal places.",
+       "bbm": "petak seratus"
+      }
+     ],
+     "tp": [
+      "State improper fractions and mixed numbers.",
+      "Convert improper fractions to mixed numbers and vice versa.",
+      "Solve number sentences of mixed operations of addition and subtraction involving whole numbers, proper fractions and mixed numbers.",
+      "Solve routine problems involving fractions, decimals and percentages.",
+      "Solve routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Percentages",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Convert fractions to percentages and vice versa.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Calculate percentages of quantity of objects.",
+       "bbm": "petak seratus"
+      }
+     ],
+     "tp": [
+      "State improper fractions and mixed numbers.",
+      "Convert improper fractions to mixed numbers and vice versa.",
+      "Solve number sentences of mixed operations of addition and subtraction involving whole numbers, proper fractions and mixed numbers.",
+      "Solve routine problems involving fractions, decimals and percentages.",
+      "Solve routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Solve problems involving fractions, decimals and percentages.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State improper fractions and mixed numbers.",
+      "Convert improper fractions to mixed numbers and vice versa.",
+      "Solve number sentences of mixed operations of addition and subtraction involving whole numbers, proper fractions and mixed numbers.",
+      "Solve routine problems involving fractions, decimals and percentages.",
+      "Solve routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MONEY",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Basic operations involving money",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Solve addition number sentences involving up to three values of money with the sum up to RM100 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Solve subtraction number sentences involving up to two values of money from one value of money within RM100 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Solve multiplication number sentences involving value of money multiplied by up to two-digit numbers with the product up to RM100 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Solve division number sentences involving value of money within RM100 000 divided by up to two-digit numbers.",
+       "bbm": "wang mainan"
+      }
+     ],
+     "tp": [
+      "Recognise currency of major countries in the world. State the value of RM1 in the current rate currency of other countries.",
+      "Explain the need to record savings and expenditure.",
+      "Justify answers and solve number sentences of basic operations and mixed operations involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Mixed operations involving money",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Solve number sentences of mixed operations involving addition and subtraction of money within RM100 000.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Solve number sentences of mixed operations involving multiplication and division of money within RM100 000.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "Recognise currency of major countries in the world. State the value of RM1 in the current rate currency of other countries.",
+      "Explain the need to record savings and expenditure.",
+      "Justify answers and solve number sentences of basic operations and mixed operations involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Financial management",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Plan daily, weekly and monthly budget to achieve short-term financial target.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Record savings and expenses to achieve financial target.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Explain the need for keeping records on savings and expenses.",
+       "bbm": "tabung simpanan"
+      }
+     ],
+     "tp": [
+      "Recognise currency of major countries in the world. State the value of RM1 in the current rate currency of other countries.",
+      "Explain the need to record savings and expenditure.",
+      "Justify answers and solve number sentences of basic operations and mixed operations involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Responsibility in making financial decisions",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Explain effect of making financial decisions.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Make financial decisions based on priority of needs and wants.",
+       "bbm": "tabung simpanan"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Make financial decisions by analysing financial information obtained from various sources.",
+       "bbm": "tabung simpanan"
+      }
+     ],
+     "tp": [
+      "Recognise currency of major countries in the world. State the value of RM1 in the current rate currency of other countries.",
+      "Explain the need to record savings and expenditure.",
+      "Justify answers and solve number sentences of basic operations and mixed operations involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Foreign currency",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Recognise currency of main countries in the world.",
+       "bbm": "contoh mata wang asing"
+      },
+      {
+       "kod": "3.5.2",
+       "teks": "State the value of RM1 in the current rate currency of other countries.",
+       "bbm": "contoh mata wang asing"
+      }
+     ],
+     "tp": [
+      "Recognise currency of major countries in the world. State the value of RM1 in the current rate currency of other countries.",
+      "Explain the need to record savings and expenditure.",
+      "Justify answers and solve number sentences of basic operations and mixed operations involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.6",
+     "teks": "Payment instruments",
+     "sp": [
+      {
+       "kod": "3.6.1",
+       "teks": "Recognise various payment instruments.",
+       "bbm": "contoh kad dan cek"
+      },
+      {
+       "kod": "3.6.2",
+       "teks": "Explain the usage of various payment instruments in goods and service transactions.",
+       "bbm": "contoh kad dan cek"
+      }
+     ],
+     "tp": [
+      "Recognise currency of major countries in the world. State the value of RM1 in the current rate currency of other countries.",
+      "Explain the need to record savings and expenditure.",
+      "Justify answers and solve number sentences of basic operations and mixed operations involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.7",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "3.7.1",
+       "teks": "Solve problems of basic operations and mixed operations within RM100 000 in daily life situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Recognise currency of major countries in the world. State the value of RM1 in the current rate currency of other countries.",
+      "Explain the need to record savings and expenditure.",
+      "Justify answers and solve number sentences of basic operations and mixed operations involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "TIME",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "12-hour system and 24-hour system",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Know the relationship between 12-hour system and 24-hour system.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State the relationship between units of time.",
+      "Explain the steps of solving number sentences involving units of time.",
+      "Justify answer and solve the number sentences involving time.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Duration",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Determine duration involving hours and minutes within 24 hours.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State the relationship between units of time.",
+      "Explain the steps of solving number sentences involving units of time.",
+      "Justify answer and solve the number sentences involving time.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Estimation of time",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Give an estimation of time in hours and minutes based on the given reference set related to daily situation.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State the relationship between units of time.",
+      "Explain the steps of solving number sentences involving units of time.",
+      "Justify answer and solve the number sentences involving time.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Relationship involving units of time",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "State the relationship between millennium, centuries, decades and years.",
+       "bbm": "model muka jam"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Convert units of time involving: (i) hours and days, (ii) days and weeks, (iii) months and years, (iv) years, decades and centuries.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State the relationship between units of time.",
+      "Explain the steps of solving number sentences involving units of time.",
+      "Justify answer and solve the number sentences involving time.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Basic operations involving time",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Solve addition and subtraction number sentences up to three units of time: (i) hours and days, (ii) days and weeks, (iii) months and years, (iv) years, decades and centuries.",
+       "bbm": "model muka jam"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Solve multiplication and division number sentences involving units of time: (i) hours and days, (ii) days and weeks, (iii) months and years, (iv) years and decades, (v) years and centuries up to two-digit number.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State the relationship between units of time.",
+      "Explain the steps of solving number sentences involving units of time.",
+      "Justify answer and solve the number sentences involving time.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.6",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "4.6.1",
+       "teks": "Solve problems involving time in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State the relationship between units of time.",
+      "Explain the steps of solving number sentences involving units of time.",
+      "Justify answer and solve the number sentences involving time.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "MEASUREMENT",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Length",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Recognise units of length involving millimetre and kilometre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "State the relationship between units of length involving millimetre and centimetre, and metre and kilometre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Convert units of length involving millimetre and centimetre, and metre and kilometre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Measure objects in millimetre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Estimate distance in kilometre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Solve addition number sentences up to three units of length involving millimetre and centimetre, and metre and kilometre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Solve subtraction number sentences up to two units of length from one unit of length involving millimetre and centimetre, and metre and kilometre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.8",
+       "teks": "Solve multiplication number sentences involving unit of length and one-digit number involving millimetre, centimetre, metre and kilometre.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.9",
+       "teks": "Solve division number sentences involving unit of length and one-digit number involving millimetre, centimetre, metre and kilometre.",
+       "bbm": "pembaris meter"
+      }
+     ],
+     "tp": [
+      "State the relationship between millilitre and centimetre, centimetre and metre, metre and kilometre, gram and kilogram, and millilitre and litre.",
+      "Explain units for length, mass and volume of liquid in measurement.",
+      "Justify answer and solve the number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Mass",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Solve mixed operations number sentences of addition and subtraction of mass involving gram and kilogram.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Solve mixed operations number sentences of multiplication and division of mass involving gram and kilogram.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "State the relationship between millilitre and centimetre, centimetre and metre, metre and kilometre, gram and kilogram, and millilitre and litre.",
+      "Explain units for length, mass and volume of liquid in measurement.",
+      "Justify answer and solve the number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Volume of liquid",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Solve mixed operations number sentences of addition and subtraction of volume of liquid involving millilitre and litre.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Solve mixed operations number sentences of multiplication and division of volume of liquid involving millilitre and litre.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "State the relationship between millilitre and centimetre, centimetre and metre, metre and kilometre, gram and kilogram, and millilitre and litre.",
+      "Explain units for length, mass and volume of liquid in measurement.",
+      "Justify answer and solve the number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Solve problems involving measurement in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State the relationship between millilitre and centimetre, centimetre and metre, metre and kilometre, gram and kilogram, and millilitre and litre.",
+      "Explain units for length, mass and volume of liquid in measurement.",
+      "Justify answer and solve the number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "SPACE",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Angles",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Recognise and name right angle, acute angle and obtuse angle in rectangle, square and triangle.",
+       "bbm": "protraktor dan kepingan bentuk"
+      }
+     ],
+     "tp": [
+      "Recognise and name angles for rectangle, square and triangle. Identify parallel lines and perpendicular lines.",
+      "State the characteristics of parallel lines and perpendicular lines. State the meaning of perimeter, area and volume using formula.",
+      "Draw parallel lines and perpendicular lines. Calculate perimeter of polygons, area and volume.",
+      "Solve daily routine problems involving space.",
+      "Solve daily routine problems involving space using various strategies.",
+      "Solve daily non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Parallel lines and perpendicular lines",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Recognize and name the parallel lines and perpendicular lines.",
+       "bbm": "pembaris dan sesiku"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Draw parallel lines and perpendicular lines.",
+       "bbm": "pembaris dan sesiku"
+      }
+     ],
+     "tp": [
+      "Recognise and name angles for rectangle, square and triangle. Identify parallel lines and perpendicular lines.",
+      "State the characteristics of parallel lines and perpendicular lines. State the meaning of perimeter, area and volume using formula.",
+      "Draw parallel lines and perpendicular lines. Calculate perimeter of polygons, area and volume.",
+      "Solve daily routine problems involving space.",
+      "Solve daily routine problems involving space using various strategies.",
+      "Solve daily non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Perimeter and area",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Determine the perimeter of polygon up to eight sides.",
+       "bbm": "kertas grid sentimeter"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Determine the area of square, rectangle, right angle triangle, equilateral triangle and isosceles triangle using square grids of 1 square unit and formula.",
+       "bbm": "kertas grid sentimeter"
+      }
+     ],
+     "tp": [
+      "Recognise and name angles for rectangle, square and triangle. Identify parallel lines and perpendicular lines.",
+      "State the characteristics of parallel lines and perpendicular lines. State the meaning of perimeter, area and volume using formula.",
+      "Draw parallel lines and perpendicular lines. Calculate perimeter of polygons, area and volume.",
+      "Solve daily routine problems involving space.",
+      "Solve daily routine problems involving space using various strategies.",
+      "Solve daily non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Volume of a solid",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Determine the volume of cube and cuboid using 1 cubic unit cube and formula.",
+       "bbm": "kubus unit"
+      }
+     ],
+     "tp": [
+      "Recognise and name angles for rectangle, square and triangle. Identify parallel lines and perpendicular lines.",
+      "State the characteristics of parallel lines and perpendicular lines. State the meaning of perimeter, area and volume using formula.",
+      "Draw parallel lines and perpendicular lines. Calculate perimeter of polygons, area and volume.",
+      "Solve daily routine problems involving space.",
+      "Solve daily routine problems involving space using various strategies.",
+      "Solve daily non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.5",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "6.5.1",
+       "teks": "Solve problems involving space.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Recognise and name angles for rectangle, square and triangle. Identify parallel lines and perpendicular lines.",
+      "State the characteristics of parallel lines and perpendicular lines. State the meaning of perimeter, area and volume using formula.",
+      "Draw parallel lines and perpendicular lines. Calculate perimeter of polygons, area and volume.",
+      "Solve daily routine problems involving space.",
+      "Solve daily routine problems involving space using various strategies.",
+      "Solve daily non-routine problems involving space creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "COORDINATES, RATIO AND PROPORTION",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Coordinates in the first quadrant",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Recognise x-axis, y-axis and origin (O).",
+       "bbm": "grid koordinat"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Determine the coordinates of a point in the first quadrant and vice versa.",
+       "bbm": "grid koordinat"
+      }
+     ],
+     "tp": [
+      "State: x-axis, y-axis and origin. Notation and meaning of unitary.",
+      "Explain the steps to: Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine the value based on the ratio given. Compare the value of one unit.",
+      "Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine a value based on the ratio given. Find the value using unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods using various strategies.",
+      "Solve daily non-routine problems involving coordinates, ratio and unitary methods creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Ratio",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Represent the relationship between two quantities based on the ratio 1:1 up to 1:10, 1:100 and 1:1000.",
+       "bbm": "kad nisbah"
+      }
+     ],
+     "tp": [
+      "State: x-axis, y-axis and origin. Notation and meaning of unitary.",
+      "Explain the steps to: Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine the value based on the ratio given. Compare the value of one unit.",
+      "Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine a value based on the ratio given. Find the value using unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods using various strategies.",
+      "Solve daily non-routine problems involving coordinates, ratio and unitary methods creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Proportion",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Determine an unknown value using unitary method.",
+       "bbm": "kad nisbah"
+      }
+     ],
+     "tp": [
+      "State: x-axis, y-axis and origin. Notation and meaning of unitary.",
+      "Explain the steps to: Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine the value based on the ratio given. Compare the value of one unit.",
+      "Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine a value based on the ratio given. Find the value using unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods using various strategies.",
+      "Solve daily non-routine problems involving coordinates, ratio and unitary methods creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Solve problems involving coordinate, ratio and proportions in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State: x-axis, y-axis and origin. Notation and meaning of unitary.",
+      "Explain the steps to: Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine the value based on the ratio given. Compare the value of one unit.",
+      "Read the coordinates of a point and mark the point of the coordinates in the first quadrant. Determine a value based on the ratio given. Find the value using unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods.",
+      "Solve daily routine problems involving coordinates, ratio and unitary methods using various strategies.",
+      "Solve daily non-routine problems involving coordinates, ratio and unitary methods creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "DATA HANDLING",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Pictographs and bar charts",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Construct pictographs and bar charts of ungrouped data.",
+       "bbm": "carta piktograf"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Interpret the pictographs and bar charts constructed.",
+       "bbm": "carta piktograf"
+      }
+     ],
+     "tp": [
+      "Read information from pictographs and bar charts.",
+      "Explain the steps to construct pictographs and bar charts.",
+      "Construct pictographs and bar charts. Interpret data from pictographs and bar charts.",
+      "Solve daily routine problems involving pictographs and bar charts.",
+      "Solve daily routine problems involving pictographs and bar charts using various strategies.",
+      "Solve daily non-routine problems involving pictographs and bar charts creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Solve problems involving data handling in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Read information from pictographs and bar charts.",
+      "Explain the steps to construct pictographs and bar charts.",
+      "Construct pictographs and bar charts. Interpret data from pictographs and bar charts.",
+      "Solve daily routine problems involving pictographs and bar charts.",
+      "Solve daily routine problems involving pictographs and bar charts using various strategies.",
+      "Solve daily non-routine problems involving pictographs and bar charts creatively and innovatively."
+     ]
+    }
+   ]
+  }
+ ]
+}

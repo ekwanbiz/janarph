@@ -1,0 +1,454 @@
+{
+ "subjek": "SEJARAH",
+ "label": "TINGKATAN",
+ "tahun": 3,
+ "sumber": "Tingkatan 3 - Sejarah - SMK.pdf",
+ "rujukan": "Buku teks Sejarah Tingkatan 3",
+ "nilai": "Patriotisme",
+ "bidang": [
+  {
+   "kod": "7.0",
+   "tajuk": "CAMPUR TANGAN DAN PENJAJAHAN KUASA BARAT",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Kedatangan kuasa Barat",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menerangkan kestabilan dan kemakmuran negara kita.",
+       "bbm": "peta negeri Melayu"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menghuraikan faktor kedatangan kuasa Barat ke negara kita.",
+       "bbm": "peta minda faktor"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menganalisis persaingan antara kuasa Barat untuk mendapatkan tanah jajahan.",
+       "bbm": "peta laluan kuasa Barat"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menunjukkan perbezaan strategi kuasa Barat untuk menguasai negara kita.",
+       "bbm": "jadual perbandingan strategi"
+      },
+      {
+       "kod": "K7.1.5",
+       "teks": "Menjelaskan kepentingan memanfaatkan sumber kekayaan negara.",
+       "bbm": "gambar hasil bumi"
+      },
+      {
+       "kod": "K7.1.6",
+       "teks": "Menghuraikan kepentingan bekerjasama dalam menjamin kemakmuran negara.",
+       "bbm": "kad situasi kerjasama"
+      },
+      {
+       "kod": "K7.1.7",
+       "teks": "Membincangkan kepentingan berwaspada terhadap unsur luar yang boleh menggugat kedaulatan negara.",
+       "bbm": "keratan akhbar semasa"
+      },
+      {
+       "kod": "K7.1.8",
+       "teks": "Merumuskan kebijaksanaan berfikiran strategik untuk berjaya dalam kehidupan.",
+       "bbm": "kajian kes ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan secara ringkas kedatangan kuasa Barat.",
+      "Menjelaskan dengan contoh tentang kedatangan kuasa Barat ke negara kita.",
+      "Membina kronologi tentang kedatangan kuasa Barat.",
+      "Mencerakinkan maklumat tentang kedatangan kuasa Barat secara sistematik.",
+      "Membuat penilaian tentang kedatangan kuasa Barat ke negara kita.",
+      "Menjana idea untuk mengekalkan kedaulatan negara dari ancaman luar."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Pentadbiran Negeri-negeri Selat",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menjelaskan peluasan kuasa British di Pulau Pinang, Singapura dan Melaka.",
+       "bbm": "peta Negeri-negeri Selat"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menghubungkait Perjanjian London 1824 dengan kesannya terhadap Alam Melayu.",
+       "bbm": "petikan Perjanjian London"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Membincangkan pembentukan Negeri-negeri Selat.",
+       "bbm": "garis masa pembentukan"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Memperincikan corak pentadbiran Negeri-negeri Selat.",
+       "bbm": "carta pentadbiran NNS"
+      },
+      {
+       "kod": "K7.2.5",
+       "teks": "Menjelaskan kepentingan sifat berwaspada dalam membuat keputusan.",
+       "bbm": "kad situasi keputusan"
+      },
+      {
+       "kod": "K7.2.6",
+       "teks": "Menghuraikan kepentingan pentadbiran yang sistematik dalam memajukan negara.",
+       "bbm": "carta organisasi"
+      },
+      {
+       "kod": "K7.2.7",
+       "teks": "Menilai kepentingan mempertahankan kedaulatan negara.",
+       "bbm": "video kedaulatan negara"
+      },
+      {
+       "kod": "K7.2.8",
+       "teks": "Membahaskan iktibar yang diperolehi daripada peristiwa campur tangan dan penjajahan.",
+       "bbm": "peta pemikiran iktibar"
+      }
+     ],
+     "tp": [
+      "Memerihalkan maklumat berkaitan Negeri-negeri Selat.",
+      "Menjelaskan dengan contoh yang sesuai tentang peluasan pengaruh Barat di Negeri-negeri Selat.",
+      "Membina kronologi tentang pentadbiran Negeri-negeri Selat.",
+      "Menghuraikan maklumat tentang peluasan pengaruh British di Negeri-negeri Selat.",
+      "Membahaskan iktibar daripada peluasan pengaruh British di Negeri-negeri Selat.",
+      "Menjana idea bagi menangani ancaman penjajahan bentuk baru untuk mempertahankan kedaulatan negara."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Pentadbiran Negeri-negeri Melayu Bersekutu",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menjelaskan kekayaan hasil bumi di Perak, Selangor, Negeri Sembilan dan Pahang.",
+       "bbm": "peta hasil bumi"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Mengklasifikasikan peluasan kuasa British di Perak, Selangor, Negeri Sembilan dan Pahang.",
+       "bbm": "jadual campur tangan British"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menghuraikan pembentukan Negeri-negeri Melayu Bersekutu.",
+       "bbm": "garis masa NNMB"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Membahaskan pentadbiran Negeri-negeri Melayu Bersekutu.",
+       "bbm": "carta pentadbiran NNMB"
+      },
+      {
+       "kod": "K7.3.5",
+       "teks": "Menerangkan sikap kesediaan menerima perubahan yang membawa kebaikan.",
+       "bbm": "kad situasi perubahan"
+      },
+      {
+       "kod": "K7.3.6",
+       "teks": "Menjelaskan kepentingan sikap berwaspada terhadap anasir luar.",
+       "bbm": "keratan akhbar semasa"
+      },
+      {
+       "kod": "K7.3.7",
+       "teks": "Menilai keberkesanan pentadbiran yang sistematik untuk kemajuan negara.",
+       "bbm": "carta organisasi"
+      },
+      {
+       "kod": "K7.3.8",
+       "teks": "Mewajarkan kepentingan berilmu dalam membangunkan negara.",
+       "bbm": "petikan tokoh berilmu"
+      }
+     ],
+     "tp": [
+      "Menyatakan Negeri-negeri Melayu Bersekutu.",
+      "Menjelaskan tentang pentadbiran British di Negeri-negeri Melayu Bersekutu.",
+      "Menyusun maklumat tentang pembentukan Negeri-negeri Melayu Bersekutu di negara kita.",
+      "Menganalisis keberkesanan pentadbiran Barat di Negeri-negeri Melayu Bersekutu.",
+      "Membuat justifikasi penguasaan British terhadap kemakmuran ekonomi di Negeri-negeri Melayu Bersekutu.",
+      "Melahirkan idea bagi mewujudkan pentadbiran yang kompetitif dalam menjamin kemakmuran negara."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Pentadbiran Negeri-negeri Melayu Tidak Bersekutu",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Menyatakan pemerintahan Kesultanan Melayu di Perlis, Kedah, Kelantan, Terengganu dan Johor.",
+       "bbm": "peta NNMTB"
+      },
+      {
+       "kod": "7.4.2",
+       "teks": "Menghuraikan peluasan kuasa British di Perlis, Kedah, Kelantan dan Terengganu.",
+       "bbm": "petikan Perjanjian Bangkok"
+      },
+      {
+       "kod": "7.4.3",
+       "teks": "Menilai peluasan kuasa British di Johor.",
+       "bbm": "garis masa Johor"
+      },
+      {
+       "kod": "7.4.4",
+       "teks": "Merumuskan sistem pentadbiran Negeri-negeri Melayu Tidak Bersekutu.",
+       "bbm": "carta pentadbiran NNMTB"
+      },
+      {
+       "kod": "K7.4.5",
+       "teks": "Menjelaskan kepentingan bersikap jujur dalam melaksanakan tanggungjawab.",
+       "bbm": "kad situasi kejujuran"
+      },
+      {
+       "kod": "K7.4.6",
+       "teks": "Menghuraikan kepentingan kestabilan politik dalam mewujudkan keamanan negara.",
+       "bbm": "keratan akhbar semasa"
+      },
+      {
+       "kod": "K7.4.7",
+       "teks": "Menilai kepentingan pentadbiran yang sistematik untuk kemajuan negara.",
+       "bbm": "carta organisasi"
+      },
+      {
+       "kod": "K7.4.8",
+       "teks": "Merumuskan kepentingan kewibawaan pemimpin dalam memperjuangkan maruah bangsa.",
+       "bbm": "kad tokoh pemimpin"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pentadbiran British di Negeri-negeri Melayu Tidak Bersekutu secara ringkas.",
+      "Menjelaskan dengan contoh tentang pentadbiran British di Negeri-negeri Melayu Tidak Bersekutu.",
+      "Mengelaskan maklumat tentang Negeri-negeri Melayu Tidak Bersekutu.",
+      "Mencerakinkan maklumat tentang peluasan pentadbiran British di Negeri-negeri Melayu Tidak Bersekutu.",
+      "Membuat justifikasi tentang pembentukan Negeri-negeri Melayu Tidak Bersekutu dalam menjamin kestabilan negara.",
+      "Menjana idea bagi mewujudkan pentadbiran yang berkesan dalam memajukan negara."
+     ]
+    },
+    {
+     "kod": "7.5",
+     "teks": "Pentadbiran Barat di Sarawak dan Sabah",
+     "sp": [
+      {
+       "kod": "7.5.1",
+       "teks": "Menyatakan latar belakang pemerintahan tempatan di Sarawak dan Sabah.",
+       "bbm": "peta Sarawak dan Sabah"
+      },
+      {
+       "kod": "7.5.2",
+       "teks": "Menerangkan peluasan kuasa rejim Brooke di Sarawak.",
+       "bbm": "garis masa rejim Brooke"
+      },
+      {
+       "kod": "7.5.3",
+       "teks": "Menghuraikan peluasan kuasa Syarikat Borneo Utara British di Sabah.",
+       "bbm": "garis masa SBUB"
+      },
+      {
+       "kod": "7.5.4",
+       "teks": "Merumuskan pentadbiran Barat di Sarawak dan Sabah.",
+       "bbm": "jadual perbandingan pentadbiran"
+      },
+      {
+       "kod": "K7.5.5",
+       "teks": "Menerangkan sikap kesediaan menerima perubahan yang membawa kebaikan.",
+       "bbm": "kad situasi perubahan"
+      },
+      {
+       "kod": "K7.5.6",
+       "teks": "Menjelaskan kepentingan sikap berwaspada terhadap anasir luar.",
+       "bbm": "keratan akhbar semasa"
+      },
+      {
+       "kod": "K7.5.7",
+       "teks": "Menjelaskan kepentingan kewibawaan pemimpin dalam pembangunan negara.",
+       "bbm": "kad tokoh pemimpin"
+      },
+      {
+       "kod": "K7.5.8",
+       "teks": "Menilai keberkesanan pentadbiran yang sistematik untuk kemajuan negara.",
+       "bbm": "carta organisasi"
+      }
+     ],
+     "tp": [
+      "Memerihalkan pentadbiran Barat di Sarawak dan Sabah.",
+      "Menjelaskan dengan contoh tentang pentadbiran Barat di Sarawak dan di Sabah.",
+      "Membina kronologi maklumat tentang pentadbiran rejim Brooke di Sarawak dan Syarikat Borneo Utara British di Sabah.",
+      "Membanding beza peluasan pengaruh kuasa Barat di Sarawak dan Sabah.",
+      "Membuat justifikasi tentang perluasan pengaruh Barat di Sarawak dan Sabah dalam membentuk pentadbiran yang sistematik.",
+      "Menjana idea bagi mewujudkan sistem pentadbiran yang berdaya saing di masa hadapan."
+     ]
+    },
+    {
+     "kod": "7.6",
+     "teks": "Kesan pentadbiran Barat terhadap ekonomi dan sosial",
+     "sp": [
+      {
+       "kod": "7.6.1",
+       "teks": "Menyatakan pengenalan ekonomi moden oleh kuasa Barat di negara kita.",
+       "bbm": "gambar lombong dan ladang"
+      },
+      {
+       "kod": "7.6.2",
+       "teks": "Menghuraikan pentadbiran Barat berkaitan dengan ekonomi.",
+       "bbm": "carta dasar ekonomi"
+      },
+      {
+       "kod": "7.6.3",
+       "teks": "Mewajarkan kesan ekonomi akibat pentadbiran Barat di negara kita.",
+       "bbm": "peta minda kesan ekonomi"
+      },
+      {
+       "kod": "7.6.4",
+       "teks": "Menilai kesan sosial akibat perkembangan ekonomi di negara kita.",
+       "bbm": "gambar masyarakat majmuk"
+      },
+      {
+       "kod": "K7.6.5",
+       "teks": "Menjelaskan kepentingan sikap gigih dalam memajukan diri.",
+       "bbm": "kad tokoh gigih"
+      },
+      {
+       "kod": "K7.6.6",
+       "teks": "Menerangkan kepentingan perpaduan dalam masyarakat berbilang kaum.",
+       "bbm": "video perpaduan kaum"
+      },
+      {
+       "kod": "K7.6.7",
+       "teks": "Menghuraikan kepentingan sikap bermuafakat dalam memajukan negara.",
+       "bbm": "kad situasi muafakat"
+      },
+      {
+       "kod": "K7.6.8",
+       "teks": "Merumuskan kepentingan memanfaatkan kekayaan negara.",
+       "bbm": "gambar sumber negara"
+      }
+     ],
+     "tp": [
+      "Mengetahui kesan pentadbiran Barat terhadap ekonomi dan sosial.",
+      "Menjelaskan dengan contoh kesan pentadbiran Barat terhadap ekonomi dan sosial.",
+      "Mengklasifikasikan maklumat kesan pentadbiran Barat terhadap ekonomi dan sosial.",
+      "Membanding beza kesan pentadbiran Barat terhadap ekonomi dan sosial.",
+      "Membuat penilaian kesan pentadbiran Barat terhadap ekonomi dan sosial yang mempengaruhi kehidupan hari ini.",
+      "Melahirkan idea untuk pembangunan negara demi keharmonian rakyat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "TINDAK BALAS MASYARAKAT TEMPATAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Penentangan masyarakat tempatan",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menerangkan matlamat dan bentuk penentangan masyarakat tempatan.",
+       "bbm": "peta lokasi penentangan"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menghuraikan sistem pentadbiran Barat memberi kesan terhadap kuasa pemerintah dan kehidupan masyarakat tempatan.",
+       "bbm": "carta sebab penentangan"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menilai penentangan masyarakat tempatan terhadap kuasa Barat.",
+       "bbm": "kad tokoh pejuang"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Merumus kesan penentangan masyarakat tempatan.",
+       "bbm": "peta minda kesan"
+      },
+      {
+       "kod": "K8.1.5",
+       "teks": "Menjelaskan kepentingan mempertahankan kedaulatan negara.",
+       "bbm": "video kedaulatan negara"
+      },
+      {
+       "kod": "K8.1.6",
+       "teks": "Menghuraikan kepentingan sifat bijaksana dalam mengatur strategi dalam perjuangan.",
+       "bbm": "kajian kes strategi"
+      },
+      {
+       "kod": "K8.1.7",
+       "teks": "Menghubungkaitkan kepentingan bermuafakat dengan kejayaan dalam perjuangan.",
+       "bbm": "kad situasi muafakat"
+      },
+      {
+       "kod": "K8.1.8",
+       "teks": "Menilai kepentingan menghargai perjuangan tokoh-tokoh tempatan sebagai wira.",
+       "bbm": "gambar tugu wira"
+      }
+     ],
+     "tp": [
+      "Menyatakan penentangan masyarakat tempatan.",
+      "Menjelaskan dengan contoh penentangan masyarakat tempatan.",
+      "Membina urutan peristiwa penentangan masyarakat tempatan.",
+      "Mencerakinkan maklumat tentang penentangan masyarakat tempatan.",
+      "Menjustifikasikan penentangan masyarakat tempatan dalam mempertahankan hak dan maruah bangsa.",
+      "Menjana idea tentang kepimpinan berwibawa dalam memperjuangkan kedaulatan negara."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Kebijaksanaan raja dan pembesar Melayu menangani cabaran Barat",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Menerangkan reaksi pemerintah Negeri-negeri Melayu Utara dan Johor terhadap tindakan Barat.",
+       "bbm": "peta negeri utara Johor"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Menghuraikan tindakan raja Melayu dalam menangani cabaran Barat.",
+       "bbm": "kad tokoh raja Melayu"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Menilai usaha pembesar Melayu dalam pemodenan negeri.",
+       "bbm": "kad tokoh pembesar"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Merumus keberkesanan peranan pemerintah tempatan dalam menangani cabaran Barat.",
+       "bbm": "peta pemikiran rumusan"
+      },
+      {
+       "kod": "K8.2.5",
+       "teks": "Menerangkan kepentingan sikap bijaksana dalam mempertahankan kedaulatan tanah air.",
+       "bbm": "petikan sumber sejarah"
+      },
+      {
+       "kod": "K8.2.6",
+       "teks": "Menghuraikan kepentingan sikap taat setia kepada pemerintah.",
+       "bbm": "gambar istiadat diraja"
+      },
+      {
+       "kod": "K8.2.7",
+       "teks": "Membahaskan kepentingan sikap bermuafakat untuk kemajuan negara.",
+       "bbm": "kad situasi muafakat"
+      },
+      {
+       "kod": "K8.2.8",
+       "teks": "Merumuskan kepentingan menghargai sumbangan pemimpin terdahulu.",
+       "bbm": "gambar tokoh pemimpin"
+      }
+     ],
+     "tp": [
+      "Menyatakan tindakan raja dan pembesar Melayu dalam menangani cabaran Barat.",
+      "Mengemukakan dengan contoh tindakan raja dan pembesar Melayu dalam menangani cabaran Barat.",
+      "Mengkategorikan tindakan pemerintah dalam menangani cabaran Barat.",
+      "Menganalisis tindakan raja dan pembesar Melayu dalam menangani cabaran Barat.",
+      "Menilai usaha raja dan pembesar Melayu dalam menangani cabaran Barat untuk pembangunan negara.",
+      "Menjana idea dalam menangani cabaran untuk mempertahankan kedaulatan negara."
+     ]
+    }
+   ]
+  }
+ ]
+}

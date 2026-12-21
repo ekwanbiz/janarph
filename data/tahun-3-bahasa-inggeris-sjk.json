@@ -1,0 +1,401 @@
+{
+ "subjek": "BAHASA INGGERIS (SJK)",
+ "label": "TAHUN",
+ "tahun": 3,
+ "sumber": "Tahun 3 - Bahasa Inggeris - SJK.pdf",
+ "rujukan": "Buku teks Bahasa Inggeris Tahun 3",
+ "nilai": "Hormat-menghormati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "LISTENING",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Recognise and reproduce target language sounds",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Recognise and reproduce with support a range of target language phonemes.",
+       "bbm": "phonics cards"
+      }
+     ],
+     "tp": [
+      "Hardly recognises and reproduces target language phonemes even with a lot of support from the teacher. Hardly displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions even with a lot of support from the teacher. Hardly guesses meaning of unfamiliar words using visual clues even with a lot of support from the teacher.",
+      "Recognises and reproduces some target language phonemes with a lot of support from the teacher. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with a lot of support from the teacher. Guesses meaning of unfamiliar words using visual clues with a lot of support from the teacher.",
+      "Recognises and reproduces a range of target language phonemes with support from the teacher. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with support from the teacher. Guesses meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with minimal support from the teacher. Shows good ability in guessing meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with confidence. Shows very good ability in guessing meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions confidently and independently. Shows excellent ability in guessing meaning of unfamiliar words using visual clues."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Understand meaning in a variety of familiar contexts",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Understand with support the main idea of short simple texts.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Understand with support specific information and details of short simple texts.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Understand with support short simple narratives.",
+       "bbm": "picture storybook"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Understand a wide range of short basic supported classroom instructions.",
+       "bbm": "instruction cards"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Understand a wide range of short supported questions.",
+       "bbm": "question cards"
+      }
+     ],
+     "tp": [
+      "Hardly recognises and reproduces target language phonemes even with a lot of support from the teacher. Hardly displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions even with a lot of support from the teacher. Hardly guesses meaning of unfamiliar words using visual clues even with a lot of support from the teacher.",
+      "Recognises and reproduces some target language phonemes with a lot of support from the teacher. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with a lot of support from the teacher. Guesses meaning of unfamiliar words using visual clues with a lot of support from the teacher.",
+      "Recognises and reproduces a range of target language phonemes with support from the teacher. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with support from the teacher. Guesses meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with minimal support from the teacher. Shows good ability in guessing meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with confidence. Shows very good ability in guessing meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions confidently and independently. Shows excellent ability in guessing meaning of unfamiliar words using visual clues."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Use appropriate listening strategies in a variety of contexts",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Guess the meaning of unfamiliar words by using visual clues when a teacher or classmate is speaking.",
+       "bbm": "picture cards"
+      }
+     ],
+     "tp": [
+      "Hardly recognises and reproduces target language phonemes even with a lot of support from the teacher. Hardly displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions even with a lot of support from the teacher. Hardly guesses meaning of unfamiliar words using visual clues even with a lot of support from the teacher.",
+      "Recognises and reproduces some target language phonemes with a lot of support from the teacher. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with a lot of support from the teacher. Guesses meaning of unfamiliar words using visual clues with a lot of support from the teacher.",
+      "Recognises and reproduces a range of target language phonemes with support from the teacher. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with support from the teacher. Guesses meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with minimal support from the teacher. Shows good ability in guessing meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions with confidence. Shows very good ability in guessing meaning of unfamiliar words using visual clues.",
+      "Recognises and reproduces a range of target language phonemes. Displays understanding of main idea, specific information and details of short simple texts, narratives, a wide range of short questions and classroom instructions confidently and independently. Shows excellent ability in guessing meaning of unfamiliar words using visual clues."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SPEAKING",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Communicate simple information intelligibly",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Ask about and express basic opinions.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Find out about and describe basic everyday routines.",
+       "bbm": "daily routine pictures"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Give a short sequence of basic directions.",
+       "bbm": "simple map"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Ask about, make and respond to simple predictions.",
+       "bbm": "picture sequence cards"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Describe people and objects using suitable words and phrases.",
+       "bbm": "picture cards"
+      }
+     ],
+     "tp": [
+      "Hardly able to communicate simple information about basic opinions, everyday routines, directions and simple predictions even with a lot of support from the teacher. Hardly able to describe people and objects using suitable words and phrases even with a lot of support from the teacher. Hardly able to keep interaction going in short exchanges and asks for attention or help even with a lot of support from the teacher. Hardly able to narrate very short basic stories and events even with a lot of support from the teacher.",
+      "Communicates simple information about basic opinions, everyday routines, directions and simple predictions with a lot of support from the teacher. Describes people and objects using suitable words and phrases with a lot of support from the teacher. Keeps interaction going in short exchanges and asks for attention or help with a lot of support from the teacher. Narrates very short basic stories and events with a lot of support from the teacher.",
+      "Displays adequate ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows adequate ability to describe people and objects using suitable words and phrases. Shows adequate ability to keep interaction going in short exchanges and asks for attention or help. Shows adequate ability to narrate very short basic stories and events.",
+      "Displays good ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows good ability to describe people and objects using suitable words and phrases. Shows good ability to keep interaction going in short exchanges and asks for attention or help. Shows good ability to narrate very short basic stories and events.",
+      "Displays very good ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows very good ability to describe people and objects using suitable words and phrases confidently. Shows very good ability to keep interaction going in short exchanges and asks for attention or help from a teacher or classmate confidently. Shows very good ability to narrate very short basic stories and events with ease and confidence.",
+      "Displays excellent ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows excellent ability to describe people and objects using suitable words and phrases. Shows excellent ability to keep interaction going in short exchanges and asks for attention or help. Shows good ability to narrate very short basic stories and events. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Use appropriate communication strategies",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Keep interaction going in short exchanges by repeating key words from the other speaker.",
+       "bbm": "role-play cards"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Ask for attention or help from a teacher or classmate by using suitable questions.",
+       "bbm": "question cards"
+      }
+     ],
+     "tp": [
+      "Hardly able to communicate simple information about basic opinions, everyday routines, directions and simple predictions even with a lot of support from the teacher. Hardly able to describe people and objects using suitable words and phrases even with a lot of support from the teacher. Hardly able to keep interaction going in short exchanges and asks for attention or help even with a lot of support from the teacher. Hardly able to narrate very short basic stories and events even with a lot of support from the teacher.",
+      "Communicates simple information about basic opinions, everyday routines, directions and simple predictions with a lot of support from the teacher. Describes people and objects using suitable words and phrases with a lot of support from the teacher. Keeps interaction going in short exchanges and asks for attention or help with a lot of support from the teacher. Narrates very short basic stories and events with a lot of support from the teacher.",
+      "Displays adequate ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows adequate ability to describe people and objects using suitable words and phrases. Shows adequate ability to keep interaction going in short exchanges and asks for attention or help. Shows adequate ability to narrate very short basic stories and events.",
+      "Displays good ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows good ability to describe people and objects using suitable words and phrases. Shows good ability to keep interaction going in short exchanges and asks for attention or help. Shows good ability to narrate very short basic stories and events.",
+      "Displays very good ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows very good ability to describe people and objects using suitable words and phrases confidently. Shows very good ability to keep interaction going in short exchanges and asks for attention or help from a teacher or classmate confidently. Shows very good ability to narrate very short basic stories and events with ease and confidence.",
+      "Displays excellent ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows excellent ability to describe people and objects using suitable words and phrases. Shows excellent ability to keep interaction going in short exchanges and asks for attention or help. Shows good ability to narrate very short basic stories and events. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Communicate appropriately to a small or large group",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Narrate very short basic stories and events.",
+       "bbm": "picture storybook"
+      }
+     ],
+     "tp": [
+      "Hardly able to communicate simple information about basic opinions, everyday routines, directions and simple predictions even with a lot of support from the teacher. Hardly able to describe people and objects using suitable words and phrases even with a lot of support from the teacher. Hardly able to keep interaction going in short exchanges and asks for attention or help even with a lot of support from the teacher. Hardly able to narrate very short basic stories and events even with a lot of support from the teacher.",
+      "Communicates simple information about basic opinions, everyday routines, directions and simple predictions with a lot of support from the teacher. Describes people and objects using suitable words and phrases with a lot of support from the teacher. Keeps interaction going in short exchanges and asks for attention or help with a lot of support from the teacher. Narrates very short basic stories and events with a lot of support from the teacher.",
+      "Displays adequate ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows adequate ability to describe people and objects using suitable words and phrases. Shows adequate ability to keep interaction going in short exchanges and asks for attention or help. Shows adequate ability to narrate very short basic stories and events.",
+      "Displays good ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows good ability to describe people and objects using suitable words and phrases. Shows good ability to keep interaction going in short exchanges and asks for attention or help. Shows good ability to narrate very short basic stories and events.",
+      "Displays very good ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows very good ability to describe people and objects using suitable words and phrases confidently. Shows very good ability to keep interaction going in short exchanges and asks for attention or help from a teacher or classmate confidently. Shows very good ability to narrate very short basic stories and events with ease and confidence.",
+      "Displays excellent ability to communicate simple information about basic opinions, everyday routines, directions and simple predictions. Shows excellent ability to describe people and objects using suitable words and phrases. Shows excellent ability to keep interaction going in short exchanges and asks for attention or help. Shows good ability to narrate very short basic stories and events. Displays exemplary model of language use to others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "READING",
+   "sk": [
+    {
+     "kod": "3.2",
+     "teks": "Understand a variety of linear and non-linear print and digital texts by using appropriate reading strategies",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Understand the main idea of short simple texts.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Understand specific information and details of short simple texts.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Guess the meaning of unfamiliar words from clues provided by visuals and the topic.",
+       "bbm": "picture cards"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Recognise and use with support key features of a simple monolingual dictionary.",
+       "bbm": "picture dictionary"
+      }
+     ],
+     "tp": [
+      "Hardly able to understand the main idea, specific information and details of short simple texts even with a lot of support from the teacher. Hardly shows ability to guess the meaning of unfamiliar words and use dictionary skills even with a lot of support from the teacher. Hardly shows ability to read A1 short simple fiction or non-fiction print and digital texts of interest even with a lot of support from the teacher.",
+      "Understands the main idea, specific information and details of short simple texts with a lot of support from the teacher. Able to guess the meaning of unfamiliar words and use dictionary skills with a lot of support from the teacher. Able to read A1 short simple fiction or non-fiction print and digital texts of interest with a lot of support from the teacher.",
+      "Understands the main idea, specific information and details of short simple texts adequately. Able to guess the meaning of unfamiliar words and use dictionary skills adequately. Reads A1 short simple fiction or non-fiction print and digital texts of interest adequately.",
+      "Displays good understanding of the main idea, specific information and details of short simple texts. Shows good ability to guess the meaning of unfamiliar words and use dictionary skills. Shows good ability to read A1 short simple fiction or non-fiction print and digital texts of interest.",
+      "Displays very good understanding of the main idea, specific information and details of short simple texts. Shows very good ability to guess the meaning of unfamiliar words and use dictionary skills. Shows very good ability to read A1 short simple fiction or non-fiction print and digital texts of interest.",
+      "Displays excellent understanding of the main idea, specific information and details of short simple texts. Shows excellent ability to guess the meaning of unfamiliar words and use dictionary skills. Shows excellent ability to read A1 short simple fiction or non-fiction print and digital texts of interest."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Read independently for information and enjoyment",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Read and enjoy A1 fiction or non-fiction print and digital texts of interest.",
+       "bbm": "graded readers"
+      }
+     ],
+     "tp": [
+      "Hardly able to understand the main idea, specific information and details of short simple texts even with a lot of support from the teacher. Hardly shows ability to guess the meaning of unfamiliar words and use dictionary skills even with a lot of support from the teacher. Hardly shows ability to read A1 short simple fiction or non-fiction print and digital texts of interest even with a lot of support from the teacher.",
+      "Understands the main idea, specific information and details of short simple texts with a lot of support from the teacher. Able to guess the meaning of unfamiliar words and use dictionary skills with a lot of support from the teacher. Able to read A1 short simple fiction or non-fiction print and digital texts of interest with a lot of support from the teacher.",
+      "Understands the main idea, specific information and details of short simple texts adequately. Able to guess the meaning of unfamiliar words and use dictionary skills adequately. Reads A1 short simple fiction or non-fiction print and digital texts of interest adequately.",
+      "Displays good understanding of the main idea, specific information and details of short simple texts. Shows good ability to guess the meaning of unfamiliar words and use dictionary skills. Shows good ability to read A1 short simple fiction or non-fiction print and digital texts of interest.",
+      "Displays very good understanding of the main idea, specific information and details of short simple texts. Shows very good ability to guess the meaning of unfamiliar words and use dictionary skills. Shows very good ability to read A1 short simple fiction or non-fiction print and digital texts of interest.",
+      "Displays excellent understanding of the main idea, specific information and details of short simple texts. Shows excellent ability to guess the meaning of unfamiliar words and use dictionary skills. Shows excellent ability to read A1 short simple fiction or non-fiction print and digital texts of interest."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "WRITING",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Form letters and words in neat legible print using cursive writing",
+     "sp": [
+      {
+       "kod": "4.1.2",
+       "teks": "Begin to use cursive handwriting in a limited range of written work.",
+       "bbm": "cursive writing worksheet"
+      }
+     ],
+     "tp": [
+      "Hardly uses cursive handwriting in a limited range of written work even with a lot of support from the teacher. Hardly able to communicate basic information and give descriptions of people and objects even with a lot of support from the teacher. Hardly shows ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions even with a lot of support from the teacher. Hardly able to plan, draft and write an increased range of simple sentences even with a lot of support from the teacher.",
+      "Uses cursive handwriting in a limited range of written work with a lot of support from the teacher. Communicates basic information and gives descriptions of people and objects with a lot of support from the teacher. Shows ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions with a lot of support from the teacher. Plans, drafts and writes an increased range of simple sentences with a lot of support from the teacher.",
+      "Uses cursive handwriting in a limited range of written work adequately. Communicates basic information and gives descriptions of people and objects adequately. Shows adequate ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Plans, drafts and writes an increased range of simple sentences adequately.",
+      "Produces good cursive handwriting in a limited range of written work. Displays good ability to communicate basic information and give descriptions of people and objects. Shows good ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows good ability to plan, draft and write an increased range of simple sentences.",
+      "Produces very good cursive handwriting in a limited range of written work. Displays very good ability to communicate basic information and give descriptions of people and objects. Shows very good ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows very good ability to plan, draft and write an increased range of simple sentences.",
+      "Produces excellent cursive handwriting in a limited range of written work. Displays excellent ability to communicate basic information and give descriptions of people and objects. Shows excellent ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows excellent ability to plan, draft and write an increased range of simple sentences. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Communicate basic information intelligibly for a range of purposes in print and digital media",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Express simple opinions.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Make and give reasons for simple predictions.",
+       "bbm": "picture sequence cards"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Give simple directions.",
+       "bbm": "simple map"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Describe people and objects using suitable words and phrases.",
+       "bbm": "picture cards"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Connect sentences using basic coordinating conjunctions.",
+       "bbm": "sentence strips"
+      }
+     ],
+     "tp": [
+      "Hardly uses cursive handwriting in a limited range of written work even with a lot of support from the teacher. Hardly able to communicate basic information and give descriptions of people and objects even with a lot of support from the teacher. Hardly shows ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions even with a lot of support from the teacher. Hardly able to plan, draft and write an increased range of simple sentences even with a lot of support from the teacher.",
+      "Uses cursive handwriting in a limited range of written work with a lot of support from the teacher. Communicates basic information and gives descriptions of people and objects with a lot of support from the teacher. Shows ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions with a lot of support from the teacher. Plans, drafts and writes an increased range of simple sentences with a lot of support from the teacher.",
+      "Uses cursive handwriting in a limited range of written work adequately. Communicates basic information and gives descriptions of people and objects adequately. Shows adequate ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Plans, drafts and writes an increased range of simple sentences adequately.",
+      "Produces good cursive handwriting in a limited range of written work. Displays good ability to communicate basic information and give descriptions of people and objects. Shows good ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows good ability to plan, draft and write an increased range of simple sentences.",
+      "Produces very good cursive handwriting in a limited range of written work. Displays very good ability to communicate basic information and give descriptions of people and objects. Shows very good ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows very good ability to plan, draft and write an increased range of simple sentences.",
+      "Produces excellent cursive handwriting in a limited range of written work. Displays excellent ability to communicate basic information and give descriptions of people and objects. Shows excellent ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows excellent ability to plan, draft and write an increased range of simple sentences. Displays exemplary model of language use to others."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Communicate with appropriate language form and style for a range of purposes in print and digital media",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Use capital letters, full stops and question marks appropriately in guided writing at sentence level.",
+       "bbm": "punctuation worksheet"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Spell an increased range of familiar high frequency words accurately in guided writing.",
+       "bbm": "spelling word cards"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Plan, draft and write an increased range of simple sentences.",
+       "bbm": "writing frame"
+      }
+     ],
+     "tp": [
+      "Hardly uses cursive handwriting in a limited range of written work even with a lot of support from the teacher. Hardly able to communicate basic information and give descriptions of people and objects even with a lot of support from the teacher. Hardly shows ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions even with a lot of support from the teacher. Hardly able to plan, draft and write an increased range of simple sentences even with a lot of support from the teacher.",
+      "Uses cursive handwriting in a limited range of written work with a lot of support from the teacher. Communicates basic information and gives descriptions of people and objects with a lot of support from the teacher. Shows ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions with a lot of support from the teacher. Plans, drafts and writes an increased range of simple sentences with a lot of support from the teacher.",
+      "Uses cursive handwriting in a limited range of written work adequately. Communicates basic information and gives descriptions of people and objects adequately. Shows adequate ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Plans, drafts and writes an increased range of simple sentences adequately.",
+      "Produces good cursive handwriting in a limited range of written work. Displays good ability to communicate basic information and give descriptions of people and objects. Shows good ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows good ability to plan, draft and write an increased range of simple sentences.",
+      "Produces very good cursive handwriting in a limited range of written work. Displays very good ability to communicate basic information and give descriptions of people and objects. Shows very good ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows very good ability to plan, draft and write an increased range of simple sentences.",
+      "Produces excellent cursive handwriting in a limited range of written work. Displays excellent ability to communicate basic information and give descriptions of people and objects. Shows excellent ability to punctuate, spell an increased range of familiar high frequency words and connect sentences using basic conjunctions. Shows excellent ability to plan, draft and write an increased range of simple sentences. Displays exemplary model of language use to others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "LANGUAGE ARTS",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Enjoy and appreciate rhymes, poems and songs",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Demonstrate appreciation through non-verbal responses to: (i) simple chants and raps; (ii) simple rhymes; (iii) simple action songs; (iv) simple songs; (v) simple poems.",
+       "bbm": "chant and rap audio"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Say the words in simple texts, and sing simple songs with intelligible pronunciation, rhythm and intonation: (i) simple chants and raps; (ii) simple rhymes; (iii) simple action songs; (iv) simple songs; (v) simple poems.",
+       "bbm": "chant and rap audio"
+      }
+     ],
+     "tp": [
+      "Pupil hardly achieves the curriculum target even with a lot of support.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations of the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Express personal responses to literary texts",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Ask and answer simple questions about characters, actions and events of interest in a text.",
+       "bbm": "picture storybook"
+      }
+     ],
+     "tp": [
+      "Pupil hardly achieves the curriculum target even with a lot of support.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations of the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Express an imaginative response to literary texts",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Respond imaginatively and intelligibly through creating simple action songs on familiar topics; Other imaginative responses as appropriate.",
+       "bbm": "action song video"
+      }
+     ],
+     "tp": [
+      "Pupil hardly achieves the curriculum target even with a lot of support.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations of the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    }
+   ]
+  }
+ ]
+}

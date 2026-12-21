@@ -1,0 +1,914 @@
+{
+ "subjek": "PRINSIP PERAKAUNAN",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 5 - Prinsip Perakaunan - SMK.pdf",
+ "rujukan": "Buku teks Prinsip Perakaunan Tingkatan 5",
+ "nilai": "Jujur",
+ "bidang": [
+  {
+   "kod": "10.0",
+   "tajuk": "ANALISIS DAN TAFSIRAN PENYATA KEWANGAN UNTUK MEMBUAT KEPUTUSAN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Analisis penyata kewangan dan perbandingan prestasi",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menerangkan: (i) tujuan Analisis Penyata Kewangan (ii) jenis nisbah dalam Analisis Penyata Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Mengira dan mentafsir Nisbah Keberuntungan: (i) Peratus Untung Kasar atas Kos Jualan (Tokokan) (ii) Peratus Untung Kasar atas Jualan / Margin Untung Kasar (iii) Peratus Untung Bersih atas Jualan / Margin Untung Bersih (iv) Pulangan atas Modal.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Mengira dan mentafsir Nisbah KecDaRAFT iran: (i) Nisbah Semasa (ii) Nisbah Ujian Asid.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Mengira dan mentafsir Nisbah Kecekapan: (i) Kadar Pusing Ganti Stok (ii) Tempoh Kutipan Hutang (iii) Tempoh Pembayaran Hutang.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Mengira dan mentafsir setiap nisbah dengan menghubung kait prestasi yang hendak diukur berdasarkan kes.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "10.1.6",
+       "teks": "Membanding prestasi: (i) perniagaan bagi tahun perakaunan semasa dan antara tempoh perakaunan. (ii) antara perniagaan dalam industri yang sama.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "10.1.7",
+       "teks": "Merumuskan dapatan analisis dan mencadangkan cara meningkatkan prestasi perniagaan berdasarkan pencapaian tahun perakaunan semasa dan antara tempoh perakaunan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "10.1.8",
+       "teks": "Merumuskan dapatan analisis dan memilih perniagaan berdasarkan prestasi DRAFT.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyenarai jenis nisbah.",
+      "Menerangkan tujuan Analisis Penyata Kewangan.",
+      "Mengira semua nisbah berdasarkan maklumat yang diberikan.",
+      "Mentafsir semua nisbah berdasarkan dapatan hitungan",
+      "Menilai prestasi perniagaan mengikut jangka masa atau antara perniagaan dalam industri yang sama dengan menghubung kait prestasi yang hendak diukur berdasarkan kes",
+      "Merumus dapatan analisis prestasi perniaga an untuk mencadangkan peningkatan prestasi dan memilih perniagaan untuk tujuan pelaburan. DRAFT"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "REKOD TAK LENGKAP",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Pengenalan rekod tak lengkap",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Menerangkan: (i) maksud Rekod Tak Lengkap (ii) sebab rekod perniagaan tidak lengkap (iii) kaedah yang boleh digunakan untuk menentukan untung atau rugi perniagaan.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Menjelaskan implikasi Rekod Tak Lengkap terhadap maklumat perakaunan perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menerangkan sebab rekod perniagaan tidak lengkap",
+      "Menjelaskan implikasi Rekod Tak Lengkap ke atas Penyata Kewangan.",
+      "Mengklasifikasi maklumat untuk menentukan untung atau rugi perniagaan bagi Kaedah Perbandingan dan Kaedah Analisis.",
+      "Menganalisis aset dan liabiliti dan menyediakan Penyata Mengira Modal Awal dan Modal Akhir..",
+      "Mentaksir Modal Tambahan dan jumlah Ambilan untuk menyediakan Penyata Mengira Untung atau Rugi dan Penyata Kedudukan Kewangan. Mentaksir jumlah sebenar jualan, belian, beDRAFT lanja, hasil, peruntukan hutang ragu, susut nilai.",
+      "Menghasilkan Penyata Kewangan menggunakan Kaedah Analisis."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Kaedah perbandingan",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Menerangkan Kaedah Perbandingan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Mengklasifikasi maklumat yang perDRAFTlu untuk menentukan untung atau rugi perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "11.2.3",
+       "teks": "Menganalisis aset dan liabiliti pada awal tahun dan akhir tahun.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "11.2.4",
+       "teks": "Menghasilkan Penyata Mengira Modal Awal dan Modal Akhir.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "11.2.5",
+       "teks": "Menghasilkan Penyata Mengira Untung atau Rugi dan Penyata Kedudukan Kewangan.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menerangkan sebab rekod perniagaan tidak lengkap",
+      "Menjelaskan implikasi Rekod Tak Lengkap ke atas Penyata Kewangan.",
+      "Mengklasifikasi maklumat untuk menentukan untung atau rugi perniagaan bagi Kaedah Perbandingan dan Kaedah Analisis.",
+      "Menganalisis aset dan liabiliti dan menyediakan Penyata Mengira Modal Awal dan Modal Akhir..",
+      "Mentaksir Modal Tambahan dan jumlah Ambilan untuk menyediakan Penyata Mengira Untung atau Rugi dan Penyata Kedudukan Kewangan. Mentaksir jumlah sebenar jualan, belian, beDRAFT lanja, hasil, peruntukan hutang ragu, susut nilai.",
+      "Menghasilkan Penyata Kewangan menggunakan Kaedah Analisis."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Kaedah analisis",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Menerangkan Kaedah Analisis.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Mengklasifikasi maklumat yang perlu untuk menentukan untung atau rugi perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Menganalisis maklumat Buku Tunai berkaitan item Penyata Pendapatan dan Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "11.3.4",
+       "teks": "Mentaksir: (i) jumlah jualan dan jumlah belian. (ii) belanja dan hasil dengan mengambil kira pelarasan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "11.3.5",
+       "teks": "Menghasilkan Penyata Pendapatan dan Penyata Kedudukan Kewangan. DRAFT.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menerangkan sebab rekod perniagaan tidak lengkap",
+      "Menjelaskan implikasi Rekod Tak Lengkap ke atas Penyata Kewangan.",
+      "Mengklasifikasi maklumat untuk menentukan untung atau rugi perniagaan bagi Kaedah Perbandingan dan Kaedah Analisis.",
+      "Menganalisis aset dan liabiliti dan menyediakan Penyata Mengira Modal Awal dan Modal Akhir..",
+      "Mentaksir Modal Tambahan dan jumlah Ambilan untuk menyediakan Penyata Mengira Untung atau Rugi dan Penyata Kedudukan Kewangan. Mentaksir jumlah sebenar jualan, belian, beDRAFT lanja, hasil, peruntukan hutang ragu, susut nilai.",
+      "Menghasilkan Penyata Kewangan menggunakan Kaedah Analisis."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "PERAKAUNAN UNTUK KAWALAN DALAMAN",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Kawalan tunai",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Menerangkan: (i) tujuan kawalan tunai. (ii) kaedah kawalan tunai.",
+       "bbm": "templat akaun kawalan"
+      }
+     ],
+     "tp": [
+      "Menerangkan tujuan dan kaedah kawalan tunai",
+      "Memberi contoh butiran penerimaan dan pembayaran.",
+      "Menyediakan Belanjawan Tunai dengan memasukkan baki awal, penerimaan dan pembayaran.",
+      "Menganalisis item yang terdapat dalam Buku Tunai tetapi tidak terdapat dalam Penyata Bank dan sebaliknya. Mengenal pasti Lebihan atau Kurangan dalam Belanjawan Tunai",
+      "Memilih kaedah bermula dengan baki kredit atau debit Penyata Bank atau baki debit atau kredit Buku Tunai dan sediakan Penyata Penyesuaian Bank ta npa mengemaskini Buku Tunai DRAFT Menilai Lebihan atau Kurangan dan Baki akhir dengan menyediakan Belanjawan Tunai secara manual.",
+      "Menghasilkan Buku Tunai yang dikemas kini dan menyediakan Penyata Penyesuaian Bank bermula dengan baki kredit atau debit Penyata Bank atau baki Buku Tunai yang dikemas kini. Menghasilkan Belanjawan Tunai menggunakan aplikasi TMK.."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Penyata penyesuaian Bank",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Menerangkan: (i) fungsi Penyata Bank. (ii) tujuan penyediaan Penyata Penyesuaian Bank.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Menerangkan: (i) sebab perbezaan baki Akaun Bank dalam Buku Tunai dengan baki Penyata Bank. (ii) butiran yang terdapat dalam BDRAFT uku Tunai tetapi tidak terdapat dalam Penyata Bank dan sebaliknya. (iii) Perbezaan antara angka dalam Penyata Bank dengan Buku Tunai pada suatu transaksi yang sama.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Menghasilkan Penyata Penyesuaian Bank dengan mengemas kini Buku Tunai.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "12.2.4",
+       "teks": "Menghasilkan Penyata Penyesuaian Bank tanpa mengemas kini Buku Tunai.",
+       "bbm": "risalah produk bank"
+      }
+     ],
+     "tp": [
+      "Menerangkan tujuan dan kaedah kawalan tunai",
+      "Memberi contoh butiran penerimaan dan pembayaran.",
+      "Menyediakan Belanjawan Tunai dengan memasukkan baki awal, penerimaan dan pembayaran.",
+      "Menganalisis item yang terdapat dalam Buku Tunai tetapi tidak terdapat dalam Penyata Bank dan sebaliknya. Mengenal pasti Lebihan atau Kurangan dalam Belanjawan Tunai",
+      "Memilih kaedah bermula dengan baki kredit atau debit Penyata Bank atau baki debit atau kredit Buku Tunai dan sediakan Penyata Penyesuaian Bank ta npa mengemaskini Buku Tunai DRAFT Menilai Lebihan atau Kurangan dan Baki akhir dengan menyediakan Belanjawan Tunai secara manual.",
+      "Menghasilkan Buku Tunai yang dikemas kini dan menyediakan Penyata Penyesuaian Bank bermula dengan baki kredit atau debit Penyata Bank atau baki Buku Tunai yang dikemas kini. Menghasilkan Belanjawan Tunai menggunakan aplikasi TMK.."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Belanjawan tunai",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Menerangkan kepentingan Belanjawan Tunai.",
+       "bbm": "templat belanjawan peribadi"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Menerangkan maksud: (i) Penerimaan dan Pembayaran (ii) Lebihan dan Kurangan (iii) penerimaan sebenar melebihi penerimaan yang dijangka dan sebaliknya. (iv) pembayaran sebenar melebihi pembayaran yang dijangka dan sebaliknya.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "12.3.3",
+       "teks": "Melakar format Belanjawan Tunai.",
+       "bbm": "templat belanjawan peribadi"
+      },
+      {
+       "kod": "12.3.4",
+       "teks": "Mengenal pasti butiran penerimaan dan pembayaran.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "12.3.5",
+       "teks": "Menghasilkan Belanjawan Tunai seDRAFTcara manual dan menggunakan aplikasi TMK.",
+       "bbm": "templat belanjawan peribadi"
+      }
+     ],
+     "tp": [
+      "Menerangkan tujuan dan kaedah kawalan tunai",
+      "Memberi contoh butiran penerimaan dan pembayaran.",
+      "Menyediakan Belanjawan Tunai dengan memasukkan baki awal, penerimaan dan pembayaran.",
+      "Menganalisis item yang terdapat dalam Buku Tunai tetapi tidak terdapat dalam Penyata Bank dan sebaliknya. Mengenal pasti Lebihan atau Kurangan dalam Belanjawan Tunai",
+      "Memilih kaedah bermula dengan baki kredit atau debit Penyata Bank atau baki debit atau kredit Buku Tunai dan sediakan Penyata Penyesuaian Bank ta npa mengemaskini Buku Tunai DRAFT Menilai Lebihan atau Kurangan dan Baki akhir dengan menyediakan Belanjawan Tunai secara manual.",
+      "Menghasilkan Buku Tunai yang dikemas kini dan menyediakan Penyata Penyesuaian Bank bermula dengan baki kredit atau debit Penyata Bank atau baki Buku Tunai yang dikemas kini. Menghasilkan Belanjawan Tunai menggunakan aplikasi TMK.."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "PERAKAUNAN UNTUK PERKONGSIAN",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Perniagaan perkongsian",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Menyatakan tujuan penubuhan perniagaan perkongsian.",
+       "bbm": "perjanjian perkongsian contoh"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Membandingkan jenis pemilikan perniagaan daripada aspek perakaunan bagi perniagaan perkongsian dan milikan tunggal.",
+       "bbm": "perjanjian perkongsian contoh"
+      },
+      {
+       "kod": "13.1.3",
+       "teks": "Menjelaskan: (i) kelebihan perubahan entiti milikan tunggal kepada perniagaan perkongsian. (ii) kandungan Seksyen 26 Akta Perkongsian 1961 yang berkaitan dengan aspek perakaunan.",
+       "bbm": "perjanjian perkongsian contoh"
+      },
+      {
+       "kod": "13.1.4",
+       "teks": "Menerangkan tujuan memeterai Ikatan Perkongsian. DRAFT.",
+       "bbm": "perjanjian perkongsian contoh"
+      },
+      {
+       "kod": "13.1.5",
+       "teks": "Menerangkan kandungan Ikatan Perkongsian berkaitan aspek perakaunan berikut: (i) Jumlah modal yang disumbangkan oleh pekongsi (ii) Faedah atas modal (iii) Faedah atas ambilan (iv) Faedah atas pinjaman pekongsi (v) Gaji / Elaun / Bonus pekongsi (vi) Kongsi untung atau Kongsi rugi.",
+       "bbm": "contoh slip gaji"
+      },
+      {
+       "kod": "13.1.6",
+       "teks": "Menjelaskan implikasi jika tiada Ikatan Perkongsian.",
+       "bbm": "perjanjian perkongsian contoh"
+      }
+     ],
+     "tp": [
+      "Menerangkan tujuan perniagaan perkongsian ditubuhkan dan sebab berlaku pembubaran perkongsian.",
+      "Menjelaskan kepentingan memeterai Ikatan Perkongsian dan kandungan Seksyen 26 Akta Perkongsian 1961 berkaitan aspek perakaunan.",
+      "Melaksanakan pengiraan faedah atas modal, ambilan, pinjaman pekongsi, gaji/bonus/elaun dan kongsi untung atau kongsi rugi.",
+      "Menyediakan Akaun Pengasingan Untung Rugi dalam bentuk ’T’ dan format penyata Merekod pembubaran perkongsian dalam Jurnal Am.",
+      "DRAFT Menggunakan Kaedah Modal Berubah dan Kaedah Modal Tetap untuk menunjukkan tuntutan perkongsian terhadap pekongsi dan tuntutan pekongsi terhadap perkongsian. Mentaksir untung atau rugi realisasi",
+      "Menghasilkan Penyata Kewangan Perkongsian dalam bentuk ’T’ dan format penyata. Menyediakan Akaun Realisasi, Akaun Bank, Akaun Modal pekongsi dan akaun-akaun berkaitan serta merumuskan penyelesaian bagi akaun modal pekongsi berbaki debit di akhir proses pembubaran."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Akaun pengasingan untung rugi",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Menerangkan tujuan penyediaan Akaun Pengasingan Untung Rugi.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Menerangkan format Akaun Pengasingan Untung Rugi.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Mengira: (i) Faedah atas ambilan (ii) Faedah atas modal (iii) Gaji / Elaun / Bonus pekongsi (iv) Faedah atas pinjaman pekongsi (v) Kongsi Untung atau Kongsi Rugi berdasarkan pembahagian sama rata, nisbah baki modal awal atau nisbah tetap.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "13.2.4",
+       "teks": "Menghasilkan Akaun Pengasingan DRAFUT ntung Rugi dalam bentuk ’T’ dan format penyata.",
+       "bbm": "templat, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menerangkan tujuan perniagaan perkongsian ditubuhkan dan sebab berlaku pembubaran perkongsian.",
+      "Menjelaskan kepentingan memeterai Ikatan Perkongsian dan kandungan Seksyen 26 Akta Perkongsian 1961 berkaitan aspek perakaunan.",
+      "Melaksanakan pengiraan faedah atas modal, ambilan, pinjaman pekongsi, gaji/bonus/elaun dan kongsi untung atau kongsi rugi.",
+      "Menyediakan Akaun Pengasingan Untung Rugi dalam bentuk ’T’ dan format penyata Merekod pembubaran perkongsian dalam Jurnal Am.",
+      "DRAFT Menggunakan Kaedah Modal Berubah dan Kaedah Modal Tetap untuk menunjukkan tuntutan perkongsian terhadap pekongsi dan tuntutan pekongsi terhadap perkongsian. Mentaksir untung atau rugi realisasi",
+      "Menghasilkan Penyata Kewangan Perkongsian dalam bentuk ’T’ dan format penyata. Menyediakan Akaun Realisasi, Akaun Bank, Akaun Modal pekongsi dan akaun-akaun berkaitan serta merumuskan penyelesaian bagi akaun modal pekongsi berbaki debit di akhir proses pembubaran."
+     ]
+    },
+    {
+     "kod": "13.3",
+     "teks": "Ekuiti pemilik dan penyata kewangan perkongsian",
+     "sp": [
+      {
+       "kod": "13.3.1",
+       "teks": "Menyediakan: (i) Akaun Modal menggunakan Kaedah Modal Berubah (ii) Akaun Modal dan Akaun Semasa menggunakan Kaedah Modal Tetap.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "13.3.2",
+       "teks": "Merekod faedah atas pinjaman pekongsi dalam Akaun Semasa.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "13.3.3",
+       "teks": "Menghasilkan Penyata Kewangan Perkongsian berdasarkan maklumat yang berkaitan dalam bentuk ’T’ dan format penyata.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "13.3.4",
+       "teks": "Merumuskan perbezaan Ekuiti Pemilik antara perniagaan perkongsian dan milikan tunggal.",
+       "bbm": "perjanjian perkongsian contoh"
+      }
+     ],
+     "tp": [
+      "Menerangkan tujuan perniagaan perkongsian ditubuhkan dan sebab berlaku pembubaran perkongsian.",
+      "Menjelaskan kepentingan memeterai Ikatan Perkongsian dan kandungan Seksyen 26 Akta Perkongsian 1961 berkaitan aspek perakaunan.",
+      "Melaksanakan pengiraan faedah atas modal, ambilan, pinjaman pekongsi, gaji/bonus/elaun dan kongsi untung atau kongsi rugi.",
+      "Menyediakan Akaun Pengasingan Untung Rugi dalam bentuk ’T’ dan format penyata Merekod pembubaran perkongsian dalam Jurnal Am.",
+      "DRAFT Menggunakan Kaedah Modal Berubah dan Kaedah Modal Tetap untuk menunjukkan tuntutan perkongsian terhadap pekongsi dan tuntutan pekongsi terhadap perkongsian. Mentaksir untung atau rugi realisasi",
+      "Menghasilkan Penyata Kewangan Perkongsian dalam bentuk ’T’ dan format penyata. Menyediakan Akaun Realisasi, Akaun Bank, Akaun Modal pekongsi dan akaun-akaun berkaitan serta merumuskan penyelesaian bagi akaun modal pekongsi berbaki debit di akhir proses pembubaran."
+     ]
+    },
+    {
+     "kod": "13.4",
+     "teks": "Pembubaran perkongsian",
+     "sp": [
+      {
+       "kod": "13.4.1",
+       "teks": "Menerangkan sebab pembubaran perkongsian.",
+       "bbm": "perjanjian perkongsian contoh"
+      },
+      {
+       "kod": "13.4.2",
+       "teks": "Menerangkan tatacara pembubaran perkongsian.",
+       "bbm": "perjanjian perkongsian contoh"
+      },
+      {
+       "kod": "13.4.3",
+       "teks": "Merekod pembubaran perkongsian dalam Jurnal Am.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "13.4.4",
+       "teks": "Menyediakan Akaun Realisasi, Akaun Bank, Akaun Modal pekongsi dan akaun-akaun yang berkaitan.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "13.4.5",
+       "teks": "Membincangkan penyelesaian apabila Akaun Modal pekongsi berbaki debit di akhir proses pembuDRAFTbaran.",
+       "bbm": "risalah pembiayaan bank"
+      }
+     ],
+     "tp": [
+      "Menerangkan tujuan perniagaan perkongsian ditubuhkan dan sebab berlaku pembubaran perkongsian.",
+      "Menjelaskan kepentingan memeterai Ikatan Perkongsian dan kandungan Seksyen 26 Akta Perkongsian 1961 berkaitan aspek perakaunan.",
+      "Melaksanakan pengiraan faedah atas modal, ambilan, pinjaman pekongsi, gaji/bonus/elaun dan kongsi untung atau kongsi rugi.",
+      "Menyediakan Akaun Pengasingan Untung Rugi dalam bentuk ’T’ dan format penyata Merekod pembubaran perkongsian dalam Jurnal Am.",
+      "DRAFT Menggunakan Kaedah Modal Berubah dan Kaedah Modal Tetap untuk menunjukkan tuntutan perkongsian terhadap pekongsi dan tuntutan pekongsi terhadap perkongsian. Mentaksir untung atau rugi realisasi",
+      "Menghasilkan Penyata Kewangan Perkongsian dalam bentuk ’T’ dan format penyata. Menyediakan Akaun Realisasi, Akaun Bank, Akaun Modal pekongsi dan akaun-akaun berkaitan serta merumuskan penyelesaian bagi akaun modal pekongsi berbaki debit di akhir proses pembubaran."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "14.0",
+   "tajuk": "PERAKAUNAN UNTUK SYARIKAT BERHAD MENURUT SYER",
+   "sk": [
+    {
+     "kod": "14.1",
+     "teks": "Pengenalan kepada syarikat berhad menurut syer",
+     "sp": [
+      {
+       "kod": "14.1.1",
+       "teks": "Menerangkan tatacara penubuhan Syarikat Berhad Menurut Syer mengikut Akta Syarikat 2016.",
+       "bbm": "prospektus syarikat"
+      },
+      {
+       "kod": "14.1.2",
+       "teks": "Menyatakan kandungan Perlembangan Syarikat Berhad Menurut Syer.",
+       "bbm": "prospektus syarikat"
+      },
+      {
+       "kod": "14.1.3",
+       "teks": "Membandingkan ciri Syarikat Persendirian dan Syarikat Awam.",
+       "bbm": "prospektus syarikat"
+      },
+      {
+       "kod": "14.1.4",
+       "teks": "Memberikan: (i) contoh Syarikat Persendirian; dan (ii) contoh Syarikat Awam yang tersenarai dalam Bursa Malaysia DRAFT.",
+       "bbm": "prospektus syarikat"
+      }
+     ],
+     "tp": [
+      "Menerangkan jenis modal syer, ciri syer biasa dan syer keutamaan bersifat kumulatif.",
+      "Menjelaskan jenis dividen.",
+      "Melaksanakan pengiraan modal diterbitkan dan berbayar penuh untuk syer biasa atau syer keutamaan. Melaksanakan pengiraan dividen interim dan dividen akhir.",
+      "Merekod terbitan syer dalam Jurnal Am dan Lejar.",
+      "Membincang sebab berlakunya dividen tertunggDRAFaT k dan menilai tunggakan dividen bagi pemegang syer keutamaan bersifat kumulatif",
+      "Menyediakan Penyata Kedudukan Kewangan dengan menunjukkan komponen Ekuiti Pemilik. Mengusulkan tindakan sekiranya modal diterbitkan tidak habis dilanggan atau terlebih langganan dalam tempoh yang ditetapkan."
+     ]
+    },
+    {
+     "kod": "14.2",
+     "teks": "Jenis modal dan terbitan syer",
+     "sp": [
+      {
+       "kod": "14.2.1",
+       "teks": "Menerangkan: (i) jenis modal syer (ii) ciri Syer Biasa dan Syer Keutamaan bersifat kumulatif.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "14.2.2",
+       "teks": "Mengira modal diterbitkan dan berbayar penuh.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "14.2.3",
+       "teks": "Merekod terbitan syer dalam Jurnal Am.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "14.2.4",
+       "teks": "Memindahkan catatan daripada Jurnal Am ke lejar.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "14.2.5",
+       "teks": "Mengusulkan tindakan sekiranya modal diterbitkan tidak habis dilanggan atau terlebih langganan dalam tempoh yang ditetapkan.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menerangkan jenis modal syer, ciri syer biasa dan syer keutamaan bersifat kumulatif.",
+      "Menjelaskan jenis dividen.",
+      "Melaksanakan pengiraan modal diterbitkan dan berbayar penuh untuk syer biasa atau syer keutamaan. Melaksanakan pengiraan dividen interim dan dividen akhir.",
+      "Merekod terbitan syer dalam Jurnal Am dan Lejar.",
+      "Membincang sebab berlakunya dividen tertunggDRAFaT k dan menilai tunggakan dividen bagi pemegang syer keutamaan bersifat kumulatif",
+      "Menyediakan Penyata Kedudukan Kewangan dengan menunjukkan komponen Ekuiti Pemilik. Mengusulkan tindakan sekiranya modal diterbitkan tidak habis dilanggan atau terlebih langganan dalam tempoh yang ditetapkan."
+     ]
+    },
+    {
+     "kod": "14.3",
+     "teks": "Ekuiti pemilik syarikat berhad menurut syer",
+     "sp": [
+      {
+       "kod": "14.3.1",
+       "teks": "Menunjukkan komponen Ekuiti Pemilik dalam Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "14.3.2",
+       "teks": "Membezakan komponen Ekuiti Pemilik bagi Syarikat Berhad Menurut Syer, Pekongsian dan Milikan Tunggal.",
+       "bbm": "prospektus syarikat"
+      }
+     ],
+     "tp": [
+      "Menerangkan jenis modal syer, ciri syer biasa dan syer keutamaan bersifat kumulatif.",
+      "Menjelaskan jenis dividen.",
+      "Melaksanakan pengiraan modal diterbitkan dan berbayar penuh untuk syer biasa atau syer keutamaan. Melaksanakan pengiraan dividen interim dan dividen akhir.",
+      "Merekod terbitan syer dalam Jurnal Am dan Lejar.",
+      "Membincang sebab berlakunya dividen tertunggDRAFaT k dan menilai tunggakan dividen bagi pemegang syer keutamaan bersifat kumulatif",
+      "Menyediakan Penyata Kedudukan Kewangan dengan menunjukkan komponen Ekuiti Pemilik. Mengusulkan tindakan sekiranya modal diterbitkan tidak habis dilanggan atau terlebih langganan dalam tempoh yang ditetapkan."
+     ]
+    },
+    {
+     "kod": "14.4",
+     "teks": "Dividen tunai",
+     "sp": [
+      {
+       "kod": "14.4.1",
+       "teks": "Menerangkan maksud dividen tunai.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "14.4.2",
+       "teks": "Menjelaskan jenis dividen tunai.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "14.4.3",
+       "teks": "Mengira: (i) dividen interim dan dividen akhir (ii) dividen syer keutamaan d an syer biasa bagi beberapa DRAFT tahun kewangan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "14.4.4",
+       "teks": "Membincangkan sebab berlakunya dividen tertunggak.",
+       "bbm": "kertas mahjung, perbincangan"
+      },
+      {
+       "kod": "14.4.5",
+       "teks": "Merumuskan hak pemegang syer keutamaan bersifat kumulatif terhadap dividen tertunggak.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menerangkan jenis modal syer, ciri syer biasa dan syer keutamaan bersifat kumulatif.",
+      "Menjelaskan jenis dividen.",
+      "Melaksanakan pengiraan modal diterbitkan dan berbayar penuh untuk syer biasa atau syer keutamaan. Melaksanakan pengiraan dividen interim dan dividen akhir.",
+      "Merekod terbitan syer dalam Jurnal Am dan Lejar.",
+      "Membincang sebab berlakunya dividen tertunggDRAFaT k dan menilai tunggakan dividen bagi pemegang syer keutamaan bersifat kumulatif",
+      "Menyediakan Penyata Kedudukan Kewangan dengan menunjukkan komponen Ekuiti Pemilik. Mengusulkan tindakan sekiranya modal diterbitkan tidak habis dilanggan atau terlebih langganan dalam tempoh yang ditetapkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "15.0",
+   "tajuk": "PERAKAUNAN UNTUK KELAB DAN PERSATUAN",
+   "sk": [
+    {
+     "kod": "15.1",
+     "teks": "Kelab dan persatuan",
+     "sp": [
+      {
+       "kod": "15.1.1",
+       "teks": "Menerangkan: (i) takrif Kelab dan Persatuan di bawah Akta Pertubuhan 1966 (ii) tatacara dan matlamat penubuhan sesebuah Kelab dan Persatuan berbanding entiti yang berorientasikan keuntungan (iii) sumber utama kewangan Kelab dan Persatuan.",
+       "bbm": "penyata kelab contoh"
+      },
+      {
+       "kod": "15.1.2",
+       "teks": "Membanding akaun-akaun Kelab dan Persatuan dengan akaun-akaun entiti yang berorientasikan keuntungan.",
+       "bbm": "penyata kelab contoh"
+      },
+      {
+       "kod": "15.1.3",
+       "teks": "Menganalisis sama ada aktiviti mencari keuntungan bagi sesebuah Kelab dan Persatuan berDRAFTtentangan dengan motif utama penubuhannya.",
+       "bbm": "penyata kelab contoh"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan item penerimaan dan pembayaran serta item hasil dan belanja bagi Kelab dan Persatuan.",
+      "Menerangkan maksud Pendapatan Hasil dan Pendapatan Modal, Perbelanjaan Hasil dan Perbelanjaan Modal, lebihan dan kurangan pendapatan. Serta Dana Terkumpul.",
+      "Menyediakan Akaun Penerimaan dan Pembayaran dalam bentuk ’T’ dan format penyata dan Akaun Yuran Ahli.",
+      "Menganalisis jumlah jualan dan belian, belanja berkaitan dan menlengkapkan Akaun Perdagangan dalam bentuk ’T’ dan format penyata.",
+      "Mentaksir untung atau rugi aktiviti berkala dan Dana Terkumpul DRAFT Menentukan perbelanjaan hasil dan pendapatan hasil dan melengkapkan Akaun Pendapatan dan Perbelanjaan dalam bentuk ’T’ dan penyata.",
+      "Menghasilkan Penyata Kewangan Kelab dan Persatuan dalam bentuk ’T’ dan format penyata."
+     ]
+    },
+    {
+     "kod": "15.2",
+     "teks": "Akaun penerimaan dan pembayaran",
+     "sp": [
+      {
+       "kod": "15.2.1",
+       "teks": "Menerangkan tujuan penyediaan Akaun Penerimaan dan Pembayaran.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "15.2.2",
+       "teks": "Memberi contoh item penerimaan dan pembayaran.",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "15.2.3",
+       "teks": "Menyediakan Akaun Penerimaan dan Pembayaran dalam bentuk ’T’ dan format penyata.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "15.2.4",
+       "teks": "Membezakan Akaun Penerimaan dan Pembayaran dengan Buku Tunai bagi entiti yang berorientasikan keuntungan.",
+       "bbm": "templat buku tunai"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan item penerimaan dan pembayaran serta item hasil dan belanja bagi Kelab dan Persatuan.",
+      "Menerangkan maksud Pendapatan Hasil dan Pendapatan Modal, Perbelanjaan Hasil dan Perbelanjaan Modal, lebihan dan kurangan pendapatan. Serta Dana Terkumpul.",
+      "Menyediakan Akaun Penerimaan dan Pembayaran dalam bentuk ’T’ dan format penyata dan Akaun Yuran Ahli.",
+      "Menganalisis jumlah jualan dan belian, belanja berkaitan dan menlengkapkan Akaun Perdagangan dalam bentuk ’T’ dan format penyata.",
+      "Mentaksir untung atau rugi aktiviti berkala dan Dana Terkumpul DRAFT Menentukan perbelanjaan hasil dan pendapatan hasil dan melengkapkan Akaun Pendapatan dan Perbelanjaan dalam bentuk ’T’ dan penyata.",
+      "Menghasilkan Penyata Kewangan Kelab dan Persatuan dalam bentuk ’T’ dan format penyata."
+     ]
+    },
+    {
+     "kod": "15.3",
+     "teks": "Akaun yuran ahli",
+     "sp": [
+      {
+       "kod": "15.3.1",
+       "teks": "Menerangkan maksud Yuran.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "15.3.2",
+       "teks": "Menerangkan maksud Yuran Semasa, Yuran Lapuk, Yuran Belum Terperoleh dan Yuran Belum Terima.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "15.3.3",
+       "teks": "Menyediakan Akaun Yuran Ahli.",
+       "bbm": "templat, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan item penerimaan dan pembayaran serta item hasil dan belanja bagi Kelab dan Persatuan.",
+      "Menerangkan maksud Pendapatan Hasil dan Pendapatan Modal, Perbelanjaan Hasil dan Perbelanjaan Modal, lebihan dan kurangan pendapatan. Serta Dana Terkumpul.",
+      "Menyediakan Akaun Penerimaan dan Pembayaran dalam bentuk ’T’ dan format penyata dan Akaun Yuran Ahli.",
+      "Menganalisis jumlah jualan dan belian, belanja berkaitan dan menlengkapkan Akaun Perdagangan dalam bentuk ’T’ dan format penyata.",
+      "Mentaksir untung atau rugi aktiviti berkala dan Dana Terkumpul DRAFT Menentukan perbelanjaan hasil dan pendapatan hasil dan melengkapkan Akaun Pendapatan dan Perbelanjaan dalam bentuk ’T’ dan penyata.",
+      "Menghasilkan Penyata Kewangan Kelab dan Persatuan dalam bentuk ’T’ dan format penyata."
+     ]
+    },
+    {
+     "kod": "15.4",
+     "teks": "Akaun pendapatan dan perbelanjaan",
+     "sp": [
+      {
+       "kod": "15.4.1",
+       "teks": "Menerangkan tujuan penyediaan Akaun Pendapatan dan Perbelanjaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "15.4.2",
+       "teks": "Menerangkan maksud lebihan dan kurangan pendapatan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "15.4.3",
+       "teks": "Memberi contoh hasil dan belanja bagi Kelab dan Persatuan. DRAFT.",
+       "bbm": "penyata kelab contoh"
+      },
+      {
+       "kod": "15.4.4",
+       "teks": "Mentafsir Pendapatan Hasil, Pendapatan Modal, Perbelanjaan Hasil dan Perbelanjaan Modal.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "15.4.5",
+       "teks": "Menyediakan Akaun Perdagangan dalam bentuk ’T’ dan format penyata.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "15.4.6",
+       "teks": "Mentaksir untung atau rugi aktiviti berkala bagi Kelab dan Persatuan.",
+       "bbm": "penyata kelab contoh"
+      },
+      {
+       "kod": "15.4.7",
+       "teks": "Menghasilkan Akaun Pendapatan dan Perbelanjaan dalam bentuk ’T’ dan format penyata.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "15.4.8",
+       "teks": "Memberi alasan item yang terdapat dalam Akaun Penerimaan dan Pembayaran tidak direkodkan dalam Akaun Pendapatan dan Perbelanjaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "15.4.9",
+       "teks": "Membahas sebab nilai item yang direkodkan dalam Akaun Penerimaan dan Pembayaran tidak sama dengan nilai item yang direkodkan dalam Akaun Pendapatan dan Perbelanjaan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan item penerimaan dan pembayaran serta item hasil dan belanja bagi Kelab dan Persatuan.",
+      "Menerangkan maksud Pendapatan Hasil dan Pendapatan Modal, Perbelanjaan Hasil dan Perbelanjaan Modal, lebihan dan kurangan pendapatan. Serta Dana Terkumpul.",
+      "Menyediakan Akaun Penerimaan dan Pembayaran dalam bentuk ’T’ dan format penyata dan Akaun Yuran Ahli.",
+      "Menganalisis jumlah jualan dan belian, belanja berkaitan dan menlengkapkan Akaun Perdagangan dalam bentuk ’T’ dan format penyata.",
+      "Mentaksir untung atau rugi aktiviti berkala dan Dana Terkumpul DRAFT Menentukan perbelanjaan hasil dan pendapatan hasil dan melengkapkan Akaun Pendapatan dan Perbelanjaan dalam bentuk ’T’ dan penyata.",
+      "Menghasilkan Penyata Kewangan Kelab dan Persatuan dalam bentuk ’T’ dan format penyata."
+     ]
+    },
+    {
+     "kod": "15.5",
+     "teks": "Penyata kedudukan kewangan kelab dan persatuan",
+     "sp": [
+      {
+       "kod": "15.5.1",
+       "teks": "Menerangkan maksud Dana Terkumpul.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "15.5.2",
+       "teks": "Mengira Dana Terkumpul.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "15.5.3",
+       "teks": "Menghasilkan Penyata Kedudukan Kewangan dalam bentuk ’T’ dan format penyata. DRAFT.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "15.5.4",
+       "teks": "Merumuskan perbezaan komponen Dana Terkumpul Kelab dan Persatuan dengan komponen Ekuiti Pemilik entiti yang berorientasikan keuntungan dalam Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan item penerimaan dan pembayaran serta item hasil dan belanja bagi Kelab dan Persatuan.",
+      "Menerangkan maksud Pendapatan Hasil dan Pendapatan Modal, Perbelanjaan Hasil dan Perbelanjaan Modal, lebihan dan kurangan pendapatan. Serta Dana Terkumpul.",
+      "Menyediakan Akaun Penerimaan dan Pembayaran dalam bentuk ’T’ dan format penyata dan Akaun Yuran Ahli.",
+      "Menganalisis jumlah jualan dan belian, belanja berkaitan dan menlengkapkan Akaun Perdagangan dalam bentuk ’T’ dan format penyata.",
+      "Mentaksir untung atau rugi aktiviti berkala dan Dana Terkumpul DRAFT Menentukan perbelanjaan hasil dan pendapatan hasil dan melengkapkan Akaun Pendapatan dan Perbelanjaan dalam bentuk ’T’ dan penyata.",
+      "Menghasilkan Penyata Kewangan Kelab dan Persatuan dalam bentuk ’T’ dan format penyata."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "16.0",
+   "tajuk": "PERAKAUNAN KOS",
+   "sk": [
+    {
+     "kod": "16.1",
+     "teks": "Jenis kos dan kerja dalam proses",
+     "sp": [
+      {
+       "kod": "16.1.1",
+       "teks": "Menyatakan konsep kos dan jenis kos.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "16.1.2",
+       "teks": "Menyenaraikan komponen kos pengeluaran.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "16.1.3",
+       "teks": "Mengira: (i) Kos Bahan Langsung. (ii) Kos Buruh Langsung. (iii) Kos Belanja Langsung. (iv) Kos Prima. (v) Kos Overhed.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "16.1.4",
+       "teks": "Menerangkan maksud Kerja Dalam Proses Awal dan Kerja Dalam Proses Akhir. DRAFT.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "16.1.5",
+       "teks": "Mengira setiap komponen kos pengeluaran dengan mengambilkira Kerja Dalam Proses.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep dan jenis kos. Menyenaraikan komponen kos pengeluaran.",
+      "Menerangkan maksud Kerja Dalam Proses Awal, Kerja Dalam Proses Akhir Mentafsir Kos Tetap, Kos Berubah dan Margin Caruman",
+      "Mengklasifikasikan kos kepada Kos Bahan Langsung, Buruh Langsung, Belanja Langsung dan Overhed Menggunakan maklumat Kos Tetap dan Margin Caruman untuk mengira Titik Pulang Modal dan melakar graf Titik Pulang Modal DRAFT",
+      "Mengenal pasti Kerja Dalam Proses Awal dan Akhir bagi setiap komponen kos pengeluaran. Menganalisis graf Titik Pulang Modal yang dilakar dan melorek kawasan untung dan rugi serta menandakan Titik Pulang Modal dalam unit dan ringgit",
+      "Mentaksir Titik Pulang Modal dengan mengambil kira perubahan pada salah satu komponen kos atau harga jualan",
+      "Menghasilkan Akaun Pengeluaran dengan mengambil kira Kerja Dalam Proses dan memindahkan Kos Pengeluaran ke dalam Akaun Perdagangan dalam bentuk ’T’ dan format penyata. Menjana keuntungan berdasarkan kuantiti yang disasarkan dengan menggunakan Kaedah Margin Caruman dan Kaedah Graf."
+     ]
+    },
+    {
+     "kod": "16.2",
+     "teks": "Akaun pengeluaran",
+     "sp": [
+      {
+       "kod": "16.2.1",
+       "teks": "Menyatakan tujuan penyediaan Akaun Pengeluaran.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "16.2.2",
+       "teks": "Menyediakan Akaun Pengeluaran tanpa mengambil kira Kerja Dalam Proses Awal dan Kerja Dalam Proses Akhir dalam bentuk ’T’ dan format penyata.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "16.2.3",
+       "teks": "Menghasilkan Akaun Pengeluaran dengan mengambilkira Kerja Dalam Proses Awal dan Kerja Dalam Proses Akhir dalam bentuk ’T’ dan format penyata.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "16.2.4",
+       "teks": "Memindahkan Kos Pengeluaran daripada Akaun Pengeluaran ke Akaun Perdagangan.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "16.2.5",
+       "teks": "Merumuskan justifikasi pengagihan sebahagian daripada kos ke Penyata Kos Pengeluaran dan Penyata Pendapatan.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep dan jenis kos. Menyenaraikan komponen kos pengeluaran.",
+      "Menerangkan maksud Kerja Dalam Proses Awal, Kerja Dalam Proses Akhir Mentafsir Kos Tetap, Kos Berubah dan Margin Caruman",
+      "Mengklasifikasikan kos kepada Kos Bahan Langsung, Buruh Langsung, Belanja Langsung dan Overhed Menggunakan maklumat Kos Tetap dan Margin Caruman untuk mengira Titik Pulang Modal dan melakar graf Titik Pulang Modal DRAFT",
+      "Mengenal pasti Kerja Dalam Proses Awal dan Akhir bagi setiap komponen kos pengeluaran. Menganalisis graf Titik Pulang Modal yang dilakar dan melorek kawasan untung dan rugi serta menandakan Titik Pulang Modal dalam unit dan ringgit",
+      "Mentaksir Titik Pulang Modal dengan mengambil kira perubahan pada salah satu komponen kos atau harga jualan",
+      "Menghasilkan Akaun Pengeluaran dengan mengambil kira Kerja Dalam Proses dan memindahkan Kos Pengeluaran ke dalam Akaun Perdagangan dalam bentuk ’T’ dan format penyata. Menjana keuntungan berdasarkan kuantiti yang disasarkan dengan menggunakan Kaedah Margin Caruman dan Kaedah Graf."
+     ]
+    },
+    {
+     "kod": "16.3",
+     "teks": "Analisis titik pulang modal",
+     "sp": [
+      {
+       "kod": "16.3.1",
+       "teks": "Menerangkan maksud: (i) Analisis Titik Pulang Modal (ii) Kos Tetap, Kos Berubah dan Margin Caruman.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "16.3.2",
+       "teks": "Mengira: (i) Kos Tetap (ii) Kos Berubah DRAFT (iii) Jumlah kos (iv) Jumlah hasil (v) Margin Caruman Seunit. (vi) Titik Pulang Modal menggunakan Kaedah Margin Caruman.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "16.3.3",
+       "teks": "Menganalisis Titik Pulang Modal dengan mengambil kira perubahan pada salah satu komponen kos dan harga jualan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "16.3.4",
+       "teks": "Menentukan keuntungan berdasarkan kuantiti yang disasarkan dengan menggunakan Kaedah Margin Caruman.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "16.3.5",
+       "teks": "Menjana kuantiti yang perlu dikeluarkan untuk mencapai untung sasaran yang ditetapkan berdasarkan sesuatu situasi.",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "16.3.6",
+       "teks": "Menyelesaikan masalah pulangan modal yang dihadapi oleh sesebuah firma dengan menggunakan analisis Titik Pulang Modal.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "16.3.7",
+       "teks": "Melakar graf Titik Pulang Modal.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "16.3.8",
+       "teks": "Menentukan Titik Pulang Modal dengan menggunakan Kaedah Graf.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "16.3.9",
+       "teks": "Menganalisis Titik Pulang Modal menggunakan kaedah graf.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "16.3.10",
+       "teks": "Menjana keuntungan berdasarkan kuantiti yang disasarkan dengan menggunakan Kaedah Graf DRAFT.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep dan jenis kos. Menyenaraikan komponen kos pengeluaran.",
+      "Menerangkan maksud Kerja Dalam Proses Awal, Kerja Dalam Proses Akhir Mentafsir Kos Tetap, Kos Berubah dan Margin Caruman",
+      "Mengklasifikasikan kos kepada Kos Bahan Langsung, Buruh Langsung, Belanja Langsung dan Overhed Menggunakan maklumat Kos Tetap dan Margin Caruman untuk mengira Titik Pulang Modal dan melakar graf Titik Pulang Modal DRAFT",
+      "Mengenal pasti Kerja Dalam Proses Awal dan Akhir bagi setiap komponen kos pengeluaran. Menganalisis graf Titik Pulang Modal yang dilakar dan melorek kawasan untung dan rugi serta menandakan Titik Pulang Modal dalam unit dan ringgit",
+      "Mentaksir Titik Pulang Modal dengan mengambil kira perubahan pada salah satu komponen kos atau harga jualan",
+      "Menghasilkan Akaun Pengeluaran dengan mengambil kira Kerja Dalam Proses dan memindahkan Kos Pengeluaran ke dalam Akaun Perdagangan dalam bentuk ’T’ dan format penyata. Menjana keuntungan berdasarkan kuantiti yang disasarkan dengan menggunakan Kaedah Margin Caruman dan Kaedah Graf."
+     ]
+    }
+   ]
+  }
+ ]
+}

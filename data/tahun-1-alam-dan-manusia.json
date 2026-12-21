@@ -1,0 +1,549 @@
+{
+ "subjek": "ALAM DAN MANUSIA",
+ "label": "TAHUN",
+ "tahun": 1,
+ "sumber": "Tahun 1 - Alam dan Manusia - SK KP2027.pdf",
+ "rujukan": "Buku teks Alam dan Manusia Tahun 1",
+ "nilai": "Kasih sayang",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SAYA UNIK DAN ISTIMEWA",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Diri saya dan keluarga",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan bahagian tubuh manusia.",
+       "bbm": "model tubuh manusia"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menyanyikan lagu berkaitan bahagian tubuh manusia dengan sebutan yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Memainkan corak irama melodi lagu berkaitan bahagian tubuh manusia menggunakan perkusi badan.",
+       "bbm": "rakaman lagu"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Mengenal pasti bahagian tubuh manusia yang berkaitan dengan deria.",
+       "bbm": "carta deria"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Melukis bahagian tubuh yang berkaitan dengan deria.",
+       "bbm": "kertas lukisan, krayon"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Menggunakan pelbagai deria untuk membezakan objek berdasarkan ciri-ciri tertentu.",
+       "bbm": "objek pelbagai tekstur"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Mengenal pasti perubahan yang berlaku pada diri sejak dilahirkan.",
+       "bbm": "gambar bayi murid"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Membandingkan dan membezakan tumbesaran dengan rakan dari segi saiz dan tinggi.",
+       "bbm": "pita ukur, kertas surih"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Menyanyikan lagu berkaitan keluarga dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Melakukan pergerakan berdasarkan lirik lagu.",
+       "bbm": "rakaman lagu"
+      },
+      {
+       "kod": "1.1.11",
+       "teks": "Menyenaraikan ahli keluarga terdekat.",
+       "bbm": "gambar keluarga"
+      },
+      {
+       "kod": "1.1.12",
+       "teks": "Mengenal pasti ciri-ciri yang diwarisi oleh anak daripada ibu, bapa, nenek dan datuk.",
+       "bbm": "gambar keluarga"
+      },
+      {
+       "kod": "1.1.13",
+       "teks": "Menjelas melalui contoh ciri-ciri yang diwarisi oleh anak daripada ibu, bapa, nenek dan datuk.",
+       "bbm": "gambar keluarga"
+      },
+      {
+       "kod": "1.1.14",
+       "teks": "Menyatakan cara menzahirkan perasaan kasih sayang kepada ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.1.15",
+       "teks": "Menghasilkan karya sebagai tanda penghargaan kepada ahli keluarga.",
+       "bbm": "kad manila, bahan kraf"
+      }
+     ],
+     "tp": [
+      "Menyatakan tentang diri dan keluarga.",
+      "Menerangkan tentang diri dan keluarga.",
+      "Mengaplikasikan pengetahuan dan kemahiran bagi menunjukkan kasih sayang terhadap diri dan keluarga."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SAYA SIHAT, SAYA GEMBIRA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Segar dan ceria",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menyatakan cara menjaga kesihatan diri.",
+       "bbm": "kad gambar amalan sihat"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menghubung kait cara menjaga kebersihan diri dan kepentingannya.",
+       "bbm": "carta kebersihan diri"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menunjuk cara menjaga kebersihan diri.",
+       "bbm": "berus gigi, sabun"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menyanyikan lagu berkaitan penjagaan dan kebersihan diri dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Melakukan pergerakan berdasarkan lirik lagu.",
+       "bbm": "rakaman lagu"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Menghasilkan karya tentang kebersihan diri.",
+       "bbm": "kertas lukisan, krayon"
+      },
+      {
+       "kod": "2.1.7",
+       "teks": "Menyatakan hidangan makan utama dalam kehidupan harian.",
+       "bbm": "gambar hidangan makanan"
+      },
+      {
+       "kod": "2.1.8",
+       "teks": "Menyatakan kepentingan mengambil hidangan makan utama dalam kehidupan harian.",
+       "bbm": "carta hidangan makan"
+      },
+      {
+       "kod": "2.1.9",
+       "teks": "Merancang menu harian berdasarkan hidangan makan utama.",
+       "bbm": "lembaran menu, gambar makanan"
+      },
+      {
+       "kod": "2.1.10",
+       "teks": "Membentuk dan membina model makanan.",
+       "bbm": "plastisin, tanah liat"
+      },
+      {
+       "kod": "2.1.11",
+       "teks": "Menyanyikan lagu berkaitan kepentingan makanan dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "2.1.12",
+       "teks": "Memainkan detik lagu berkaitan kepentingan makanan menggunakan alat perkusi.",
+       "bbm": "alat perkusi, rakaman lagu"
+      },
+      {
+       "kod": "2.1.13",
+       "teks": "Menunjuk cara postur yang betul dalam melakukan aktiviti harian.",
+       "bbm": "gambar postur badan"
+      },
+      {
+       "kod": "2.1.14",
+       "teks": "Menyatakan kepentingan amalan tidur dan rehat yang cukup untuk kesihatan diri.",
+       "bbm": "carta jadual tidur"
+      }
+     ],
+     "tp": [
+      "Menyatakan tentang kesihatan diri.",
+      "Menerangkan tentang kesihatan diri.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang kesihatan diri untuk menjadi sihat dan gembira."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KEKAL SELAMAT",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Jaga diri, jaga kita",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan situasi selamat dan situasi tidak selamat di persekitaran murid.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengenal pasti situasi selamat dan tidak selamat yang boleh berlaku di pelbagai tempat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengenal pasti maklumat diri yang tidak boleh didedahkan kepada orang yang tidak dikenali.",
+       "bbm": "kad maklumat diri"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menyatakan sentuhan tidak selamat dan sentuhan tidak selesa.",
+       "bbm": "carta sentuhan selamat"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menyatakan situasi sentuhan tidak selamat dan sentuhan tidak selesa.",
+       "bbm": "kad situasi sentuhan"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menunjuk cara kemahiran berkata TIDAK kepada sentuhan tidak selamat dan sentuhan tidak selesa.",
+       "bbm": "kad situasi, main peranan"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Menyatakan tindakan yang boleh diambil ketika menghadapi situasi tidak selamat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.1.8",
+       "teks": "Menyanyikan lagu berkaitan keselamatan dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "3.1.9",
+       "teks": "Menghasilkan karya berkaitan dengan situasi tidak selamat.",
+       "bbm": "kertas lukisan, krayon"
+      },
+      {
+       "kod": "3.1.10",
+       "teks": "Mengenal pasti pasukan keselamatan dan tugas mereka.",
+       "bbm": "gambar pasukan keselamatan"
+      },
+      {
+       "kod": "3.1.11",
+       "teks": "Menghasilkan karya berdasarkan gambar pasukan keselamatan.",
+       "bbm": "gambar pasukan keselamatan"
+      },
+      {
+       "kod": "3.1.12",
+       "teks": "Mempamerkan dan menerangkan hasil karya.",
+       "bbm": "papan pameran"
+      }
+     ],
+     "tp": [
+      "Menyatakan tentang keselamatan diri.",
+      "Menerangkan tentang keselamatan diri.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang keselamatan diri untuk kekal selamat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "INDAHNYA ALAM",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Inspirasi alam",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengenal pasti benda hidup dan benda bukan hidup.",
+       "bbm": "kad gambar benda hidup"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Membandingkan dan membezakan ciri benda hidup dan benda bukan hidup.",
+       "bbm": "objek maujud, gambar"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mengenal pasti keperluan asas manusia, haiwan dan tumbuhan.",
+       "bbm": "kad gambar keperluan asas"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menyanyikan lagu berkaitan manusia, tumbuhan dan haiwan dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Menghubung kait keperluan asas manusia, haiwan dan tumbuhan dengan kepentingannya.",
+       "bbm": "carta keperluan asas"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Menerangkan keperluan makanan, air dan udara yang bersih kepada manusia.",
+       "bbm": "gambar makanan, air, udara"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Mengenal pasti kehendak dalam kehidupan.",
+       "bbm": "kad gambar kehendak"
+      },
+      {
+       "kod": "4.1.8",
+       "teks": "Menyatakan perbezaan antara keperluan asas dan kehendak.",
+       "bbm": "kad isih keperluan dan kehendak"
+      },
+      {
+       "kod": "4.1.9",
+       "teks": "Menerangkan bunyi yang didengar di sekeliling.",
+       "bbm": "rakaman bunyi persekitaran"
+      },
+      {
+       "kod": "4.1.10",
+       "teks": "Mengenal pasti cara bunyi dihasilkan.",
+       "bbm": "objek penghasil bunyi"
+      },
+      {
+       "kod": "4.1.11",
+       "teks": "Menghasilkan pelbagai bunyi menggunakan suara.",
+       "bbm": "rakaman suara"
+      },
+      {
+       "kod": "4.1.12",
+       "teks": "Meneroka gabungan bunyi daripada bahan bukan alat muzik.",
+       "bbm": "botol, tin, kayu"
+      },
+      {
+       "kod": "4.1.13",
+       "teks": "Menyatakan bunyi yang berfaedah dan bunyi yang memudaratkan dalam pelbagai situasi.",
+       "bbm": "rakaman bunyi pelbagai"
+      },
+      {
+       "kod": "4.1.14",
+       "teks": "Memerihalkan emosi kendiri yang dialami dalam kehidupan harian.",
+       "bbm": "kad emosi"
+      },
+      {
+       "kod": "4.1.15",
+       "teks": "Mengenal pasti emosi yang dialami berdasarkan situasi.",
+       "bbm": "kad situasi emosi"
+      },
+      {
+       "kod": "4.1.16",
+       "teks": "Menjelaskan cara mengurus emosi dalam pelbagai situasi.",
+       "bbm": "kad situasi emosi"
+      },
+      {
+       "kod": "4.1.17",
+       "teks": "Menghasilkan lakaran bagi menunjukkan emosi yang dialami.",
+       "bbm": "kertas lukisan, krayon"
+      },
+      {
+       "kod": "4.1.18",
+       "teks": "Menyanyikan lagu berkaitan emosi dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      }
+     ],
+     "tp": [
+      "Menyatakan emosi berdasarkan situasi.",
+      "Menerangkan emosi berdasarkan situasi.",
+      "Mengaplikasikan pengetahuan dan kemahiran bagi mengurus emosi dalam pelbagai situasi untuk menghargai keindahan alam."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "JENDELA DUNIA",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Kraf cahaya",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan sumber cahaya yang terdapat di sekeliling.",
+       "bbm": "lampu suluh, lilin, gambar"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menyatakan kepentingan cahaya.",
+       "bbm": "gambar sumber cahaya"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Membanding beza aktiviti yang dijalankan dalam keadaan terang dan gelap.",
+       "bbm": "kotak gelap, lampu suluh"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menyatakan kesan cahaya peranti digital kepada kesihatan mata.",
+       "bbm": "gambar peranti digital"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menyanyikan lagu berkaitan cahaya dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Melakukan pergerakan berdasarkan muzik yang didengar.",
+       "bbm": "rakaman muzik"
+      },
+      {
+       "kod": "5.1.7",
+       "teks": "Meneroka pelbagai kraf yang menggunakan sumber cahaya di Malaysia dan luar negara.",
+       "bbm": "gambar kraf tanglung, pelita"
+      },
+      {
+       "kod": "5.1.8",
+       "teks": "Menghasilkan kraf berkaitan sumber cahaya.",
+       "bbm": "kertas warna, lampu LED"
+      }
+     ],
+     "tp": [
+      "Menyatakan tentang cahaya dan mercu tanda.",
+      "Menerangkan tentang cahaya dan mercu tanda.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang cahaya dan mercu tanda untuk menunjukkan kefahaman tentang kepelbagaian budaya."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Mercu tanda",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Mengenal pasti mercu tanda setempat.",
+       "bbm": "gambar mercu tanda setempat"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Mengenal pasti mercu tanda Malaysia.",
+       "bbm": "gambar mercu tanda Malaysia"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Mengenal pasti mercu tanda di luar negara.",
+       "bbm": "gambar mercu tanda dunia"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Menyanyikan lagu berkaitan mercu tanda di Malaysia dengan sebutan dan pic yang betul mengikut tempo.",
+       "bbm": "rakaman lagu, lirik"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Melukis rupa mercu tanda di Malaysia.",
+       "bbm": "kertas lukisan, pensel warna"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Membina model mercu tanda Malaysia.",
+       "bbm": "kotak terpakai, gam"
+      },
+      {
+       "kod": "5.2.7",
+       "teks": "Menyatakan langkah penghasilan model mercu tanda yang dibina.",
+       "bbm": "lembaran langkah kerja"
+      },
+      {
+       "kod": "5.2.8",
+       "teks": "Mempamerkan dan menerangkan model mercu tanda yang dibina.",
+       "bbm": "papan pameran"
+      }
+     ],
+     "tp": [
+      "Menyatakan tentang cahaya dan mercu tanda.",
+      "Menerangkan tentang cahaya dan mercu tanda.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang cahaya dan mercu tanda untuk menunjukkan kefahaman tentang kepelbagaian budaya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "ADIWIRA CILIK",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Pemikir adiwira",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Mengenal pasti masalah berkaitan diri, keluarga, persekitaran atau alam sekitar.",
+       "bbm": "kad gambar masalah"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menyatakan cara penyelesaian masalah yang dikenal pasti.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Merancang penyelesaian kepada masalah yang dikenal pasti.",
+       "bbm": "lembaran perancangan"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menghasilkan produk untuk masalah yang dikenal pasti.",
+       "bbm": "bahan kitar semula"
+      }
+     ],
+     "tp": [
+      "Menyatakan masalah yang perlu diselesaikan.",
+      "Menerangkan cara menyelesaikan masalah yang dikenal pasti.",
+      "Mengaplikasikan pengetahuan dan kemahiran dengan penghasilan produk dalam penyelesaian masalah sebagai seorang adiwira cilik."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Pentas adiwira",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Mengenal pasti aktiviti untuk pembentangan produk yang dihasilkan.",
+       "bbm": "senarai aktiviti"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Memilih aktiviti yang akan dilaksanakan untuk pembentangan produk yang dihasilkan.",
+       "bbm": "kad pilihan aktiviti"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Merancang aktiviti untuk persiapan pembentangan produk yang dihasilkan.",
+       "bbm": "lembaran perancangan"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Melaksanakan pembentangan yang telah dirancang.",
+       "bbm": "produk murid, pentas"
+      }
+     ],
+     "tp": [
+      "Menyatakan masalah yang perlu diselesaikan.",
+      "Menerangkan cara menyelesaikan masalah yang dikenal pasti.",
+      "Mengaplikasikan pengetahuan dan kemahiran dengan penghasilan produk dalam penyelesaian masalah sebagai seorang adiwira cilik."
+     ]
+    }
+   ]
+  }
+ ]
+}

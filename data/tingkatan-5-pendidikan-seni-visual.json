@@ -1,0 +1,786 @@
+{
+ "subjek": "PENDIDIKAN SENI VISUAL",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Pendidikan Seni Visual - SMK.pdf",
+ "rujukan": "Buku teks Pendidikan Seni Visual Tingkatan 5",
+ "nilai": "Kerajinan",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SENI BINA",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Persepsi Seni dalam Seni Bina",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menjelaskan jenis seni bina di Malaysia: (i) Rumah Tradisional; (ii) Rumah Ibadat; (iii) Istana; (iv) Kompleks Makam.",
+       "bbm": "gambar seni bina"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti jenis seni bina di Malaysia.",
+      "Menjelaskan ciri reka bentuk dan ragam hias seni bina.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model bangunan seni bina di Malaysia.",
+      "Menganalisis hasil penerokaan terhadap ciri reka bentuk dan ragam hias seni bina di Malaysia.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap seni bina di Malaysia dalam penghasilan model bangunan secara sistematik.",
+      "Menghasilkan model bangunan seni bina di Malaysia dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Eksplorasi Seni dalam Seni Bina",
+     "sp": [
+      {
+       "kod": "1.2.2",
+       "teks": "Mencirikan seni bina di Malaysia dari aspek: (i) Reka Bentuk; (ii) Ragam Hias.",
+       "bbm": "gambar seni bina"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti jenis seni bina di Malaysia.",
+      "Menjelaskan ciri reka bentuk dan ragam hias seni bina.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model bangunan seni bina di Malaysia.",
+      "Menganalisis hasil penerokaan terhadap ciri reka bentuk dan ragam hias seni bina di Malaysia.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap seni bina di Malaysia dalam penghasilan model bangunan secara sistematik.",
+      "Menghasilkan model bangunan seni bina di Malaysia dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Ekspresi Seni dalam Seni Bina",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menghasilkan satu model bangunan seni bina di Malaysia.",
+       "bbm": "gambar seni bina"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti jenis seni bina di Malaysia.",
+      "Menjelaskan ciri reka bentuk dan ragam hias seni bina.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model bangunan seni bina di Malaysia.",
+      "Menganalisis hasil penerokaan terhadap ciri reka bentuk dan ragam hias seni bina di Malaysia.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap seni bina di Malaysia dalam penghasilan model bangunan secara sistematik.",
+      "Menghasilkan model bangunan seni bina di Malaysia dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Apresiasi Seni dalam Seni Bina di Malaysia",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Mempamerkan model bangunan seni bina.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Menghayati dan menjelaskan model bangunan seni bina dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan model bangunan seni bina.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti jenis seni bina di Malaysia.",
+      "Menjelaskan ciri reka bentuk dan ragam hias seni bina.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model bangunan seni bina di Malaysia.",
+      "Menganalisis hasil penerokaan terhadap ciri reka bentuk dan ragam hias seni bina di Malaysia.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap seni bina di Malaysia dalam penghasilan model bangunan secara sistematik.",
+      "Menghasilkan model bangunan seni bina di Malaysia dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SENI LUKISAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Persepsi Seni dalam Seni Lukisan",
+     "sp": [
+      {
+       "kod": "2.1.2",
+       "teks": "Menjelaskan seni lukisan Barat mengikut abad pilihan dari aspek: (i) Aliran dan Gaya; (ii) Pelukis dan Karya.",
+       "bbm": "pensel dan kertas lukisan"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni lukisan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni lukisan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni lukisan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni lukisan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni lukisan secara sistematik.",
+      "Menghasilkan karya seni lukisan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Eksplorasi Seni dalam Seni Lukisan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Meneroka hasil karya seni lukisan melalui aktiviti lakaran secara kreatif dengan menumpukan aspek: (i) Tema dan Tajuk; (ii) Pewujudan Idea.",
+       "bbm": "pensel dan kertas lukisan"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni lukisan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni lukisan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni lukisan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni lukisan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni lukisan secara sistematik.",
+      "Menghasilkan karya seni lukisan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Ekspresi Seni dalam Seni Lukisan",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menghasilkan karya seni lukisan berdasarkan aliran dan gaya mengikut abad pilihan.",
+       "bbm": "pensel dan kertas lukisan"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni lukisan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni lukisan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni lukisan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni lukisan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni lukisan secara sistematik.",
+      "Menghasilkan karya seni lukisan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Apresiasi Seni dalam Seni Lukisan",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Mempamerkan hasil karya seni lukisan.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menghayati dan menjelaskan hasil karya seni lukisan dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan karya seni lukisan.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni lukisan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni lukisan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni lukisan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni lukisan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni lukisan secara sistematik.",
+      "Menghasilkan karya seni lukisan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "SENI CATAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Persepsi Seni dalam Seni Catan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menjelaskan seni catan Barat mengikut abad pilihan dari aspek: (i) Aliran dan Gaya; (ii) Pelukis dan Karya.",
+       "bbm": "cat air dan berus"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni catan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni catan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni catan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni catan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni catan secara sistematik.",
+      "Menghasilkan karya seni catan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Eksplorasi Seni dalam Seni Catan",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Meneroka hasil karya seni catan melalui aktiviti lakaran secara kreatif dengan menumpukan aspek: (i) Tema dan Tajuk; (ii) Pewujudan Idea.",
+       "bbm": "cat air dan berus"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni catan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni catan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni catan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni catan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni catan secara sistematik.",
+      "Menghasilkan karya seni catan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Ekspresi Seni dalam Seni Catan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menghasilkan karya seni catan berdasarkan aliran dan gaya mengikut abad pilihan.",
+       "bbm": "cat air dan berus"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni catan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni catan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni catan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni catan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni catan secara sistematik.",
+      "Menghasilkan karya seni catan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Apresiasi Seni dalam Seni Catan",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Mempamerkan hasil karya seni catan.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menghayati dan menjelaskan hasil karya seni catan dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan karya seni catan.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni catan Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pelukis dan karya dalam seni catan Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni catan melalui penggunaan media, teknik dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan media, teknik dan proses dalam penghasilan karya seni catan.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni catan secara sistematik.",
+      "Menghasilkan karya seni catan dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "SENI ARCA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Persepsi Seni dalam Seni Arca",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menjelaskan seni arca Barat mengikut abad pilihan dari aspek: (i) Aliran dan Gaya; (ii) Pengarca dan Karya.",
+       "bbm": "tanah liat"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni arca Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pengarca dan karya dalam seni arca Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni arca melalui penggunaan bahan, kaedah dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan bahan, kaedah dan proses dalam penghasilan karya seni arca.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni arca secara sistematik.",
+      "Menghasilkan karya seni arca dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Eksplorasi Seni dalam Seni Arca",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Meneroka hasil karya seni arca melalui aktiviti lakaran secara kreatif dengan menumpukan aspek: (i) Tema dan Tajuk; (ii) Pewujudan Idea.",
+       "bbm": "tanah liat"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni arca Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pengarca dan karya dalam seni arca Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni arca melalui penggunaan bahan, kaedah dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan bahan, kaedah dan proses dalam penghasilan karya seni arca.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni arca secara sistematik.",
+      "Menghasilkan karya seni arca dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Ekspresi Seni dalam Seni Arca",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menghasilkan karya seni arca berdasarkan aliran dan gaya mengikut abad pilihan.",
+       "bbm": "tanah liat"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni arca Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pengarca dan karya dalam seni arca Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni arca melalui penggunaan bahan, kaedah dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan bahan, kaedah dan proses dalam penghasilan karya seni arca.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni arca secara sistematik.",
+      "Menghasilkan karya seni arca dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Apresiasi Seni dalam Seni Arca",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Mempamerkan hasil karya seni arca.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Menghayati dan menjelaskan hasil karya seni arca dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan karya seni arca.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti seni arca Barat dalam bidang Seni Halus.",
+      "Menjelaskan aliran, gaya, pengarca dan karya dalam seni arca Barat berdasarkan abad pilihan.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni arca melalui penggunaan bahan, kaedah dan proses.",
+      "Menganalisis hasil penerokaan melalui penggunaan bahan, kaedah dan proses dalam penghasilan karya seni arca.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya seni arca secara sistematik.",
+      "Menghasilkan karya seni arca dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "REKA BENTUK INDUSTRI",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Persepsi Seni dalam Reka Bentuk Industri",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan prospek dan hala tuju pereka bentuk industri.",
+       "bbm": "contoh produk industri"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menjelaskan konsep produk dalam reka bentuk industri dan kepelbagaian model produk.",
+       "bbm": "contoh produk industri"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti prospek dan hala tuju pereka bentuk industri dalam bidang Reka Bentuk.",
+      "Menjelaskan kaedah penghasilan produk reka bentuk industri.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model produk reka bentuk industri melalui kaedah, proses, penggunaan alatan dan bahan.",
+      "Menganalisis hasil penerokaan melalui kaedah, proses, penggunaan alatan dan bahan dalam penghasilan model produk reka bentuk industri.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan model produk reka bentuk industri secara sistematik.",
+      "Menghasilkan model produk reka bentuk industri dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Eksplorasi Seni dalam Reka Bentuk Industri",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Meneroka hasil produk reka bentuk dengan menumpukan aspek: (i) Kaedah; (ii) Proses; (iii) Alatan dan bahan.",
+       "bbm": "contoh produk industri"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti prospek dan hala tuju pereka bentuk industri dalam bidang Reka Bentuk.",
+      "Menjelaskan kaedah penghasilan produk reka bentuk industri.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model produk reka bentuk industri melalui kaedah, proses, penggunaan alatan dan bahan.",
+      "Menganalisis hasil penerokaan melalui kaedah, proses, penggunaan alatan dan bahan dalam penghasilan model produk reka bentuk industri.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan model produk reka bentuk industri secara sistematik.",
+      "Menghasilkan model produk reka bentuk industri dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Ekspresi Seni dalam Reka Bentuk Industri",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Mereka bentuk produk reka bentuk industri.",
+       "bbm": "contoh produk industri"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menghasilkan model produk mengikut skala.",
+       "bbm": "contoh produk industri"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti prospek dan hala tuju pereka bentuk industri dalam bidang Reka Bentuk.",
+      "Menjelaskan kaedah penghasilan produk reka bentuk industri.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model produk reka bentuk industri melalui kaedah, proses, penggunaan alatan dan bahan.",
+      "Menganalisis hasil penerokaan melalui kaedah, proses, penggunaan alatan dan bahan dalam penghasilan model produk reka bentuk industri.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan model produk reka bentuk industri secara sistematik.",
+      "Menghasilkan model produk reka bentuk industri dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Apresiasi Seni dalam Reka Bentuk Industri",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Mempamerkan model produk reka bentuk industri yang dihasilkan.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Menghayati dan menjelaskan model produk reka bentuk industri dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan model produk reka bentuk industri.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti prospek dan hala tuju pereka bentuk industri dalam bidang Reka Bentuk.",
+      "Menjelaskan kaedah penghasilan produk reka bentuk industri.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan bagi menghasilkan model produk reka bentuk industri melalui kaedah, proses, penggunaan alatan dan bahan.",
+      "Menganalisis hasil penerokaan melalui kaedah, proses, penggunaan alatan dan bahan dalam penghasilan model produk reka bentuk industri.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan model produk reka bentuk industri secara sistematik.",
+      "Menghasilkan model produk reka bentuk industri dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "SENI BATIK",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Persepsi Seni dalam Seni Batik",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menjelaskan prinsip asas seni batik.",
+       "bbm": "canting dan lilin"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Mencerakinkan jenis seni batik.",
+       "bbm": "canting dan lilin"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Mengenal pasti alatan dan bahan seni batik.",
+       "bbm": "canting dan lilin"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Mengkategorikan motif seni batik.",
+       "bbm": "canting dan lilin"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Menerangkan proses seni batik.",
+       "bbm": "canting dan lilin"
+      }
+     ],
+     "tp": [
+      "Mengenalpasti seni batik dalam bidang Seni Kraf.",
+      "Menjelaskan prinsip asas, jenis, motif, alatan, bahan dan proses seni batik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni batik melalui pelbagai teknik, penggunaan alatan, bahan dan proses.",
+      "Menganalisis hasil penerokaan melalui pelbagai teknik, penggunaan alatan, bahan dan proses dalam penghasilan produk seni batik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan produk seni batik secara sistematik.",
+      "Menghasilkan produk seni batik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Eksplorasi Seni dalam Seni Batik",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Meneroka pelbagai jenis teknik dalam proses penghasilan seni batik.",
+       "bbm": "canting dan lilin"
+      }
+     ],
+     "tp": [
+      "Mengenalpasti seni batik dalam bidang Seni Kraf.",
+      "Menjelaskan prinsip asas, jenis, motif, alatan, bahan dan proses seni batik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni batik melalui pelbagai teknik, penggunaan alatan, bahan dan proses.",
+      "Menganalisis hasil penerokaan melalui pelbagai teknik, penggunaan alatan, bahan dan proses dalam penghasilan produk seni batik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan produk seni batik secara sistematik.",
+      "Menghasilkan produk seni batik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Ekspresi Seni dalam Seni Batik",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menghasilkan produk seni batik secara kreatif dan inovatif.",
+       "bbm": "canting dan lilin"
+      }
+     ],
+     "tp": [
+      "Mengenalpasti seni batik dalam bidang Seni Kraf.",
+      "Menjelaskan prinsip asas, jenis, motif, alatan, bahan dan proses seni batik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni batik melalui pelbagai teknik, penggunaan alatan, bahan dan proses.",
+      "Menganalisis hasil penerokaan melalui pelbagai teknik, penggunaan alatan, bahan dan proses dalam penghasilan produk seni batik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan produk seni batik secara sistematik.",
+      "Menghasilkan produk seni batik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Apresiasi Seni dalam Seni Batik",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Mempamerkan hasil produk seni batik.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Menghayati dan menjelaskan produk seni batik dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan produk seni batik.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenalpasti seni batik dalam bidang Seni Kraf.",
+      "Menjelaskan prinsip asas, jenis, motif, alatan, bahan dan proses seni batik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap seni batik melalui pelbagai teknik, penggunaan alatan, bahan dan proses.",
+      "Menganalisis hasil penerokaan melalui pelbagai teknik, penggunaan alatan, bahan dan proses dalam penghasilan produk seni batik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan produk seni batik secara sistematik.",
+      "Menghasilkan produk seni batik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "INFOGRAFIK",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Persepsi Seni dalam Seni Reka Grafik",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menjelaskan infografik dari aspek: (i) Definisi; (ii) Prinsip dan Elemen; (iii) Fungsi; (iv) Penjanaan Idea.",
+       "bbm": "contoh infografik"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti infografik dalam Seni Reka Grafik.",
+      "Menjelaskan definisi, prinsip, elemen, fungsi dan penjanaan idea infografik dalam Seni Reka Grafik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan dalam penghasilan rekaan infografik melalui penggunaan pelbagai media dan teknik.",
+      "Menganalisis hasil penerokaan melalui penggunaan pelbagai media dan teknik dalam penghasilan rekaan infografik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan rekaan infografik secara sistematik.",
+      "Menghasilkan rekaan infografik dalam Seni Reka Grafik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Eksplorasi Seni dalam Seni Reka Grafik",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Meneroka hasil rekaan infografik melalui pelbagai media dan teknik secara kreatif.",
+       "bbm": "contoh infografik"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti infografik dalam Seni Reka Grafik.",
+      "Menjelaskan definisi, prinsip, elemen, fungsi dan penjanaan idea infografik dalam Seni Reka Grafik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan dalam penghasilan rekaan infografik melalui penggunaan pelbagai media dan teknik.",
+      "Menganalisis hasil penerokaan melalui penggunaan pelbagai media dan teknik dalam penghasilan rekaan infografik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan rekaan infografik secara sistematik.",
+      "Menghasilkan rekaan infografik dalam Seni Reka Grafik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Ekspresi Seni dalam Seni Reka Grafik",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menghasilkan rekaan infografik dengan menggunakan imaginasi dan idea secara kreatif dan inovatif.",
+       "bbm": "contoh infografik"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti infografik dalam Seni Reka Grafik.",
+      "Menjelaskan definisi, prinsip, elemen, fungsi dan penjanaan idea infografik dalam Seni Reka Grafik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan dalam penghasilan rekaan infografik melalui penggunaan pelbagai media dan teknik.",
+      "Menganalisis hasil penerokaan melalui penggunaan pelbagai media dan teknik dalam penghasilan rekaan infografik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan rekaan infografik secara sistematik.",
+      "Menghasilkan rekaan infografik dalam Seni Reka Grafik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Apresiasi Seni dalam Seni Reka Grafik",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Mempamerkan hasil rekaan infografik.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "7.4.2",
+       "teks": "Menghayati dan menjelaskan hasil rekaan infografik dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "7.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan rekaan infografik.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti infografik dalam Seni Reka Grafik.",
+      "Menjelaskan definisi, prinsip, elemen, fungsi dan penjanaan idea infografik dalam Seni Reka Grafik.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan dalam penghasilan rekaan infografik melalui penggunaan pelbagai media dan teknik.",
+      "Menganalisis hasil penerokaan melalui penggunaan pelbagai media dan teknik dalam penghasilan rekaan infografik.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan rekaan infografik secara sistematik.",
+      "Menghasilkan rekaan infografik dalam Seni Reka Grafik dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "MANIPULASI IMEJ DAN e-PORTFOLIO",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Persepsi Seni dalam Seni Foto",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menjelaskan definisi manipulasi imej dan e-portfolio.",
+       "bbm": "perisian suntingan imej"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menerangkan teknik asas manipulasi imej dan fungsi e-portfolio dalam Seni Foto.",
+       "bbm": "perisian suntingan imej"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Membincangkan kepelbagaian: (i) Teknik asas manipulasi imej; (ii) Aplikasi e-portfolio.",
+       "bbm": "perisian suntingan imej"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Menjelaskan definisi dan teknik dan fungsi manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap manipulasi imej dan e-portfolio dalam Seni Foto melalui penggunaan pelbagai teknik, perisian dan aplikasi.",
+      "Menganalisis hasil penerokaan terhadap manipulasi imej dan e-portfolio dalam penghasilan karya Seni Foto.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya Seni Foto secara sistematik.",
+      "Menghasilkan karya Seni Foto dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Eksplorasi Seni dalam Seni Foto",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Meneroka pelbagai jenis teknik asas manipulasi imej dengan menggunakan perisian dan aplikasi secara kreatif.",
+       "bbm": "perisian suntingan imej"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Menjelaskan definisi dan teknik dan fungsi manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap manipulasi imej dan e-portfolio dalam Seni Foto melalui penggunaan pelbagai teknik, perisian dan aplikasi.",
+      "Menganalisis hasil penerokaan terhadap manipulasi imej dan e-portfolio dalam penghasilan karya Seni Foto.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya Seni Foto secara sistematik.",
+      "Menghasilkan karya Seni Foto dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Ekspresi Seni dalam Seni Foto",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Menghasilkan karya seni foto melalui penerokaan manipulasi imej dengan menggunakan imaginasi dan idea secara kreatif dan inovatif.",
+       "bbm": "perisian suntingan imej"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Menjelaskan definisi dan teknik dan fungsi manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap manipulasi imej dan e-portfolio dalam Seni Foto melalui penggunaan pelbagai teknik, perisian dan aplikasi.",
+      "Menganalisis hasil penerokaan terhadap manipulasi imej dan e-portfolio dalam penghasilan karya Seni Foto.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya Seni Foto secara sistematik.",
+      "Menghasilkan karya Seni Foto dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Apresiasi Seni dalam Seni Foto",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Mempamerkan hasil karya seni foto menggunakan aplikasi dan portal e-portfolio yang dipilih.",
+       "bbm": "ruang pameran kelas"
+      },
+      {
+       "kod": "8.4.2",
+       "teks": "Menghayati dan menjelaskan hasil karya seni foto dengan menumpukan aspek Bahasa Seni Visual dan Pemikiran Seni Visual.",
+       "bbm": "borang kritikan seni"
+      },
+      {
+       "kod": "8.4.3",
+       "teks": "Menjelaskan pengalaman sendiri dalam penghasilan karya seni foto.",
+       "bbm": "jurnal refleksi"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Menjelaskan definisi dan teknik dan fungsi manipulasi imej dan e-portfolio dalam Seni Foto.",
+      "Mengaplikasikan kefahaman untuk membuat penerokaan terhadap manipulasi imej dan e-portfolio dalam Seni Foto melalui penggunaan pelbagai teknik, perisian dan aplikasi.",
+      "Menganalisis hasil penerokaan terhadap manipulasi imej dan e-portfolio dalam penghasilan karya Seni Foto.",
+      "Menzahirkan idea secara kreatif dan inovatif hasil daripada penerokaan terhadap penghasilan karya Seni Foto secara sistematik.",
+      "Menghasilkan karya Seni Foto dengan menggunakan idea sendiri secara kreatif dan inovatif serta membuat apresiasi berpandukan Bahasa Seni Visual dan Pemikiran Seni Visual serta boleh menjadi model teladan."
+     ]
+    }
+   ]
+  }
+ ]
+}

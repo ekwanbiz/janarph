@@ -1,0 +1,562 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TAHUN",
+ "tahun": 6,
+ "sumber": "Tahun 6 - Pendidikan Moral - SK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tahun 6",
+ "nilai": "Hormat",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SAYA DAN NEGARA",
+   "sk": [
+    {
+     "kod": "1.0",
+     "teks": "Kepercayaan kepada Tuhan menjamin kesejahteraan negara",
+     "sp": [
+      {
+       "kod": "1.1",
+       "teks": "Menjelaskan maksud Kepercayaan kepada Tuhan dalam prinsip Rukun Negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.2",
+       "teks": "Memerihalkan cara mengamalkan kepercayaan kepada Tuhan demi kesejahteraan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "1.3",
+       "teks": "Menghuraikan kepentingan amalan kepercayaan kepada Tuhan demi kesejahteraan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan kepercayaan kepada Tuhan demi kesejahteraan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "1.5",
+       "teks": "Mengamalkan sikap kepercayaan kepada Tuhan demi kesejahteraan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud Kepercayaan kepada Tuhan dalam prinsip Rukun Negara.",
+      "Menerangkan cara mengamalkan kepercayaan kepada Tuhan demi kesejahteraan negara.",
+      "Menghubungkait amalan kepercayaan kepada Tuhan demi kesejahteraan negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan kepercayaan kepada Tuhan demi kesejahteraan negara.",
+      "Menghayati dan melaksanakan sikap kepercayaan kepada Tuhan demi kesejahteraan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap kepercayaan kepada Tuhan demi kesejahteraan negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.0",
+     "teks": "Bantuan dan sokongan moral kepada negara",
+     "sp": [
+      {
+       "kod": "2.1",
+       "teks": "Menyenaraikan contoh bantuan dan sokongan moral yang boleh disumbangkan kepada negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.2",
+       "teks": "Menghuraikan cara memupuk budaya memberi bantuan dan sokongan moral kepada negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "2.3",
+       "teks": "Menjelaskan kepentingan amalan memberi bantuan dan sokongan moral kepada negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "2.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan memberi bantuan dan sokongan moral kepada negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "2.5",
+       "teks": "Mengamalkan sikap memberi bantuan dan sokongan moral kepada negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh bantuan dan sokongan moral yang boleh disumbangkan kepada negara.",
+      "Menerangkan cara memupuk budaya memberi bantuan dan sokongan moral kepada negara.",
+      "Menghubungkait amalan memberi bantuan dan sokongan moral kepada negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan memberi bantuan dan sokongan moral kepada negara.",
+      "Menghayati dan melaksanakan sikap memberi bantuan dan sokongan moral kepada negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap memberi bantuan dan sokongan moral kepada negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.0",
+     "teks": "Tanggungjawab sebagai warganegara",
+     "sp": [
+      {
+       "kod": "3.1",
+       "teks": "Memberikan definisi warganegara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.2",
+       "teks": "Menghuraikan cara melaksanakan tanggungjawab sebagai warganegara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "3.3",
+       "teks": "Menjana idea kesan pengabaian tanggungjawab sebagai warganegara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan bertanggungjawab sebagai warganegara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "3.5",
+       "teks": "Mengamalkan sikap bertanggungjawab sebagai warganegara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi warganegara.",
+      "Menerangkan cara melaksanakan tanggungjawab sebagai warganegara.",
+      "Menghubungkait pengabaian tanggungjawab sebagai warganegara dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan bertanggungjawab sebagai warganegara.",
+      "Menghayati dan melaksanakan sikap bertanggungjawab sebagai warganegara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bertanggungjawab sebagai warganegara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.0",
+     "teks": "Hargai keunikan negara",
+     "sp": [
+      {
+       "kod": "4.1",
+       "teks": "Menyenaraikan keunikan negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.2",
+       "teks": "Menghuraikan cara menghargai keunikan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "4.3",
+       "teks": "Menjelaskan kepentingan amalan menghargai keunikan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan menghargai keunikan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "4.5",
+       "teks": "Mengamalkan sikap menghargai keunikan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan keunikan negara.",
+      "Menerangkan cara menghargai keunikan negara.",
+      "Menghubungkait amalan menghargai keunikan negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan menghargai keunikan negara.",
+      "Menghayati dan melaksanakan sikap menghargai keunikan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menghargai keunikan negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.0",
+     "teks": "Amalan hemah tinggi meningkatkan imej negara",
+     "sp": [
+      {
+       "kod": "5.1",
+       "teks": "Menjelaskan contoh amalan hemah tinggi demi meningkatkan imej negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.2",
+       "teks": "Memerihalkan cara mengamalkan hemah tinggi demi meningkatkan imej negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "5.3",
+       "teks": "Menghuraikan kepentingan amalan hemah tinggi demi meningkatkan imej negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.4",
+       "teks": "Mengekspresikan perasaan berkaitan amalan hemah tinggi demi meningkatkan imej negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "5.5",
+       "teks": "Mengamalkan sikap hemah tinggi demi meningkatkan imej negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan hemah tinggi demi meningkatkan imej negara.",
+      "Menerangkan cara mengamalkan hemah tinggi demi meningkatkan imej negara.",
+      "Menghubungkait amalan hemah tinggi demi meningkatkan imej negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan amalan hemah tinggi demi meningkatkan imej negara.",
+      "Menghayati dan melaksanakan sikap hemah tinggi demi meningkatkan imej negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap hemah tinggi demi meningkatkan imej negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.0",
+     "teks": "Hormati identiti negara",
+     "sp": [
+      {
+       "kod": "6.1",
+       "teks": "Memberi contoh identiti negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "6.2",
+       "teks": "Menghuraikan cara menghormati identiti negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "6.3",
+       "teks": "Menaakul kepentingan menghormati identiti negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan menghormati identiti negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "6.5",
+       "teks": "Mengamalkan sikap menghormati identiti negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh identiti negara.",
+      "Menerangkan cara menghormati identiti negara.",
+      "Menghubungkait amalan menghormati identiti negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan menghormati identiti negara.",
+      "Menghayati dan melaksanakan sikap menghormati identiti negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menghormati identiti negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.0",
+     "teks": "Cinta akan negara",
+     "sp": [
+      {
+       "kod": "7.1",
+       "teks": "Menyenaraikan contoh amalan cinta akan negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "7.2",
+       "teks": "Menghuraikan cara memupuk amalan cinta akan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "7.3",
+       "teks": "Merumuskan kesan pengabaian amalan cinta akan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "7.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan cinta akan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "7.5",
+       "teks": "Mengamalkan sikap amalan cinta akan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan cinta akan negara.",
+      "Menerangkan cara memupuk amalan cinta akan negara.",
+      "Menghubungkait pengabaian amalan cinta akan negara dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan cinta akan negara.",
+      "Menghayati dan melaksanakan sikap cinta akan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap cinta akan negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "8.0",
+     "teks": "Amalan adil demi kesejahteraan negara",
+     "sp": [
+      {
+       "kod": "8.1",
+       "teks": "Menyenaraikan contoh institusi yang menegakkan keadilan negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "8.2",
+       "teks": "Menghuraikan cara amalan adil demi kesejahteraan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "8.3",
+       "teks": "Menjelaskan kepentingan amalan adil demi kesejahteraan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "8.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan adil demi kesejahteraan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "8.5",
+       "teks": "Mengamalkan sikap adil demi kesejahteraan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh institusi yang menegakkan keadilan negara.",
+      "Menerangkan cara amalan adil demi kesejahteraan negara.",
+      "Menghubungkait amalan adil demi kesejahteraan negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan adil demi kesejahteraan negara.",
+      "Menghayati dan melaksanakan sikap adil demi kesejahteraan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap adil demi kesejahteraan negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "9.0",
+     "teks": "Berani mempertahankan maruah negara",
+     "sp": [
+      {
+       "kod": "9.1",
+       "teks": "Menyenaraikan contoh amalan berani mempertahankan maruah negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "9.2",
+       "teks": "Menghuraikan kepentingan amalan berani mempertahankan maruah negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "9.3",
+       "teks": "Merumuskan kesan pengabaian amalan berani mempertahankan maruah negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "9.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan berani mempertahankan maruah negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "9.5",
+       "teks": "Mengamalkan sikap berani mempertahankan maruah negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan berani mempertahankan maruah negara.",
+      "Menerangkan kepentingan amalan berani mempertahankan maruah negara.",
+      "Menghubungkait pengabaian amalan berani mempertahankan maruah negara dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan berani mempertahankan maruah negara.",
+      "Menghayati dan melaksanakan sikap berani mempertahankan maruah negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap berani mempertahankan maruah negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "10.0",
+     "teks": "Kejujuran demi kesejahteraan negara",
+     "sp": [
+      {
+       "kod": "10.1",
+       "teks": "Menyenaraikan cara bersikap jujur demi kesejahteraan negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "10.2",
+       "teks": "Menghuraikan kepentingan bersikap jujur demi kesejahteraan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "10.3",
+       "teks": "Merumuskan kesan pengabaian sikap jujur demi kesejahteraan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "10.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap jujur demi kesejahteraan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "10.5",
+       "teks": "Mengamalkan sikap jujur demi kesejahteraan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara bersikap jujur demi kesejahteraan negara.",
+      "Menerangkan kepentingan bersikap jujur demi kesejahteraan negara.",
+      "Menghubungkait pengabaian sikap jujur demi kesejahteraan negara dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap jujur demi kesejahteraan negara.",
+      "Menghayati dan melaksanakan sikap jujur demi kesejahteraan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap jujur demi kesejahteraan negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "11.0",
+     "teks": "Rajin demi kemajuan negara",
+     "sp": [
+      {
+       "kod": "11.1",
+       "teks": "Menyenaraikan contoh suri teladan yang mengharumkan nama negara dalam pelbagai bidang.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "11.2",
+       "teks": "Menjelaskan cara amalan rajin demi kemajuan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "11.3",
+       "teks": "Mengenal pasti kepentingan amalan rajin demi kemajuan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "11.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan rajin demi kemajuan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "11.5",
+       "teks": "Mengamalkan sikap rajin demi kemajuan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh suri teladan yang mengharumkan nama negara dalam pelbagai bidang.",
+      "Menerangkan cara amalan rajin demi kemajuan negara.",
+      "Menghubungkait amalan rajin demi kemajuan negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan rajin demi kemajuan negara.",
+      "Menghayati dan melaksanakan sikap rajin demi kemajuan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap rajin demi kemajuan negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "12.0",
+     "teks": "Kerjasama demi keharmonian negara",
+     "sp": [
+      {
+       "kod": "12.1",
+       "teks": "Memerihalkan contoh kerjasama demi keharmonian negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "12.2",
+       "teks": "Menjelaskan cara memupuk amalan kerjasama demi keharmonian negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "12.3",
+       "teks": "Menghuraikan kepentingan amalan kerjasama demi keharmonian negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "12.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan kerjasama demi keharmonian negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "12.5",
+       "teks": "Mengamalkan sikap bekerjasama demi keharmonian negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh kerjasama demi keharmonian negara.",
+      "Menerangkan cara memupuk amalan kerjasama demi keharmonian negara.",
+      "Menghubungkait amalan kerjasama demi keharmonian negara dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan kerjasama demi keharmonian negara.",
+      "Menghayati dan melaksanakan sikap bekerjasama demi keharmonian negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bekerjasama demi keharmonian negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "13.0",
+     "teks": "Amalan kesederhanaan demi kesejahteraan negara",
+     "sp": [
+      {
+       "kod": "13.1",
+       "teks": "Menyenaraikan contoh amalan kesederhanaan demi kesejahteraan negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "13.2",
+       "teks": "Menghuraikan kepentingan amalan kesederhanaan demi kesejahteraan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "13.3",
+       "teks": "Merumuskan kesan pengabaian amalan kesederhanaan demi kesejahteraan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "13.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan kesederhanaan demi kesejahteraan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "13.5",
+       "teks": "Mengamalkan sikap bersederhana demi kesejahteraan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan kesederhanaan demi kesejahteraan negara.",
+      "Menerangkan kepentingan amalan kesederhanaan demi kesejahteraan negara.",
+      "Menghubungkait pengabaian amalan kesederhanaan demi kesejahteraan negara dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan kesederhanaan demi kesejahteraan negara.",
+      "Menghayati dan melaksanakan sikap bersederhana demi kesejahteraan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bersederhana demi kesejahteraan negara secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "14.0",
+     "teks": "Amalan toleransi demi perpaduan negara",
+     "sp": [
+      {
+       "kod": "14.1",
+       "teks": "Memberi contoh amalan toleransi demi perpaduan negara.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "14.2",
+       "teks": "Menghuraikan kepentingan amalan toleransi demi perpaduan negara.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "14.3",
+       "teks": "Merumuskan kesan pengabaian amalan toleransi demi perpaduan negara.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "14.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan toleransi demi perpaduan negara.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "14.5",
+       "teks": "Mengamalkan sikap bertoleransi demi perpaduan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan toleransi demi perpaduan negara.",
+      "Menerangkan kepentingan amalan toleransi demi perpaduan negara.",
+      "Menghubungkait pengabaian amalan toleransi demi perpaduan negara dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan toleransi demi perpaduan negara.",
+      "Menghayati dan melaksanakan sikap bertoleransi demi perpaduan negara dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bertoleransi demi perpaduan negara secara tekal serta boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

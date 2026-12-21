@@ -1,0 +1,650 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TINGKATAN",
+ "tahun": 3,
+ "sumber": "Tingkatan 3 - Pendidikan Moral - SMK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tingkatan 3",
+ "nilai": "Hormat",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN MORAL",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Pilihan bermoral",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyenaraikan ciri pilihan bermoral.",
+       "bbm": "kad ciri pilihan"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengenal pasti keperluan membuat pilihan bermoral.",
+       "bbm": "kad situasi dilema"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menjelaskan dengan contoh tindakan berlandaskan pilihan bermoral.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menghuraikan kepentingan mempertahankan pilihan bermoral.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Mengekspresikan perasaan apabila membuat pilihan bermoral.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Bertindak berlandaskan pilihan bermoral dalam kehidupan bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri pilihan bermoral.",
+      "Menerangkan keperluan membuat pilihan bermoral.",
+      "Menilai tindakan berlandaskan pilihan bermoral.",
+      "Menghubung kait tindakan berdasarkan pilihan bermoral dengan kepentingan mempertahankan pilihan bermoral.",
+      "Menghayati dan mempamerkan tindakan berlandaskan pilihan bermoral dalam kehidupan seharian dan bermasyarakat.",
+      "Menghayati dan mengamalkan tindakan berlandaskan pilihan bermoral dalam kehidupan seharian dan bermasyarakat secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "DIRI, KELUARGA DAN PERSAHABATAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Anugerah alam ciptaan Tuhan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti anugerah alam ciptaan Tuhan.",
+       "bbm": "gambar flora fauna"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menjelaskan kepentingan menghargai setiap anugerah alam ciptaan Tuhan.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Meramalkan kesan pengabaian anugerah alam ciptaan Tuhan.",
+       "bbm": "video pencemaran alam"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menjana idea tentang cara menghargai anugerah ciptaan Tuhan.",
+       "bbm": "kertas mahjung"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Mengekspresikan perasaan apabila menghargai anugerah ciptaan Tuhan.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Mempraktikkan langkah-langkah menghargai ciptaan Tuhan demi kesejahteraan diri, keluarga dan masyarakat majmuk.",
+       "bbm": "projek kebun sekolah"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh anugerah alam ciptaan Tuhan.",
+      "Menerangkan keperluan menghargai setiap anugerah alam ciptaan Tuhan.",
+      "Menilai keperluan anugerah alam ciptaan Tuhan demi kesejahteraan diri, keluarga dan masyarakat.",
+      "Menghubung kait kesan pengabaian anugerah alam ciptaan Tuhan dengan cara menghargainya.",
+      "Menghayati dan mempamerkan cara menghargai alam ciptaan Tuhan dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan langkah-langkah menghargai anugerah alam ciptaan Tuhan dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Kebestarian diri",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti ciri kebestarian diri.",
+       "bbm": "kad ciri kebestarian"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelaskan kepentingan kebestarian diri.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menghuraikan keperluan berilmu pengetahuan dengan budi pekerti mulia dalam membentuk kebestarian diri.",
+       "bbm": "petikan tokoh berilmu"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menjelaskan amalan disiplin diri dalam membentuk kebestarian diri.",
+       "bbm": "jadual disiplin diri"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Mengekspresikan perasaan apabila mempraktikkan kebestarian diri.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Mempraktikkan kebestarian diri dalam kehidupan seharian.",
+       "bbm": "buku log amalan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri kebestarian diri.",
+      "Menerangkan kepentingan memiliki ciri kebestarian diri.",
+      "Menilai keperluan kebestarian diri dalam kehidupan seharian.",
+      "Menghubung kait ilmu pengetahuan dan budi pekerti mulia dengan kebestarian diri.",
+      "Menghayati dan mempamerkan kebestarian diri dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan kebestarian diri dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Mengekalkan amalan tradisi kekeluargaan dalam sesuatu kaum",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menyenaraikan amalan tradisi kekeluargaan dalam sesuatu kaum.",
+       "bbm": "gambar adat keluarga"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menghuraikan kepentingan mengekalkan amalan tradisi kekeluargaan dalam sesuatu kaum.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menjelaskan dengan contoh keistimewaan amalan tradisi kekeluargaan dalam sesuatu kaum.",
+       "bbm": "video tradisi kaum"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Meramalkan kesan sekiranya amalan tradisi kekeluargaan diabaikan dalam sesuatu kaum.",
+       "bbm": "kajian kes keluarga"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Mengekspresikan perasaan apabila dapat mengamalkan tradisi kekeluargaan.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.3.6",
+       "teks": "Mengamalkan tradisi kekeluargaan dalam kehidupan seharian.",
+       "bbm": "buku skrap keluarga"
+      }
+     ],
+     "tp": [
+      "Menyatakan amalan tradisi kekeluargaan dalam sesuatu kaum.",
+      "Menerangkan kepentingan mengekalkan amalan tradisi kekeluargaan dalam sesuatu kaum.",
+      "Menilai keistimewaan amalan tradisi kekeluargaan dalam sesuatu kaum.",
+      "Menghubung kait pengabaian amalan tradisi kekeluargaan dengan kesannya.",
+      "Menghayati dan mempamerkan amalan tradisi kekeluargaan dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan tradisi kekeluargaan dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Konflik dalam adab persahabatan",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menyatakan jenis konflik dalam persahabatan.",
+       "bbm": "kad jenis konflik"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menghuraikan cara menyelesaikan konflik dalam persahabatan.",
+       "bbm": "carta alir penyelesaian"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menjelaskan dengan contoh kepentingan penyelesaian konflik dalam persahabatan.",
+       "bbm": "kad contoh situasi"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Merungkaikan kesan penyelesaian konflik dalam persahabatan.",
+       "bbm": "peta pelbagai alir"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Mengekspresikan perasaan apabila menyelesaikan konflik dalam persahabatan.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "2.4.6",
+       "teks": "Mempraktikkan cara menyelesaikan konflik dalam persahabatan.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis konflik persahabatan.",
+      "Menerangkan cara menyelesaikan konflik dalam persahabatan.",
+      "Menilai keperluan penyelesaian konflik dalam persahabatan.",
+      "Menghubung kait cara penyelesaian konflik dalam persahabatan dengan kesannya.",
+      "Menghayati dan mempamerkan cara menyelesaikan konflik persahabatan dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan cara menyelesaikan konflik persahabatan dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "HUBUNGAN ANTARA DIRI, KOMUNITI DAN MASYARAKAT",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Memberikan contoh amalan hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+       "bbm": "gambar perayaan kaum"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelaskan cara hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+       "bbm": "peta minda cara"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Merumuskan kepentingan amalan hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menghuraikan cabaran hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Mengekpresikan perasaan apabila hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Mengamalkan budaya hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+       "bbm": "projek lawatan muhibah"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+      "Menerangkan cara hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+      "Menilai keperluan amalan hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+      "Menghubung kait cabaran dengan cara hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+      "Menghayati dan mempamerkan amalan hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa.",
+      "Menghayati dan mengamalkan hidup bersatu padu dalam kepelbagaian agama, bangsa, budaya dan bahasa."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Perkhidmatan awam kebaikan bersama",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mengenal pasti idea baharu bagi meningkatkan kualiti perkhidmatan awam untuk kebaikan bersama.",
+       "bbm": "logo agensi kerajaan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Merangka contoh piagam pelanggan perkhidmatan awam demi kebaikan bersama.",
+       "bbm": "contoh piagam pelanggan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menghuraikan cara menyuarakan pendapat tentang mutu perkhidmatan awam yang diterima.",
+       "bbm": "borang maklum balas"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Meramalkan kesan pengabaian sumbangan perkhidmatan awam kepada pembangunan negara.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Mengekspresikan perasaan apabila menerima perkhidmatan awam yang berkualiti.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Menggunakan perkhidmatan awam secara berhemah demi kebaikan bersama.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan idea bagi meningkatkan kualiti perkhidmatan awam untuk kebaikan bersama.",
+      "Menerangkan contoh piagam pelanggan perkhidmatan awam demi kebaikan bersama.",
+      "Menilai cara menyuarakan pendapat tentang mutu perkhidmatan awam yang diterima.",
+      "Menghubungkait kesan pengabaian sumbangan perkhidmatan awam dengan pembangunan negara.",
+      "Menghayati dan mempamerkan cara menggunakan perkhidmatan awam secara berhemah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan cara menggunakan perkhidmatan awam secara berhemah dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "5R (recycle, reuse, reduce, rethink and repair) untuk Bumi Hijau",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menyenaraikan contoh amalan 5R bagi pengekalan Bumi Hijau.",
+       "bbm": "gambar amalan 5R"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menghuraikan kepentingan amalan 5R bagi pengekalan Bumi Hijau.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menjana idea yang inovatif bagi meningkatkan amalan 5R bagi pengekalan Bumi Hijau.",
+       "bbm": "bahan terbuang kitar semula"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menilai kesan amalan 5R bagi pengekalan Bumi Hijau.",
+       "bbm": "video alam sekitar"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Mengekspresikan perasaan amalan 5R bagi pengekalan Bumi Hijau.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Mempraktikkan amalan 5R bagi pengekalan Bumi Hijau dalam kehidupan seharian.",
+       "bbm": "tong kitar semula"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan 5R bagi pengekalan Bumi Hijau.",
+      "Menerangkan kepentingan amalan 5R bagi pengekalan Bumi Hijau.",
+      "Mengaplikasi dengan menunjuk cara amalan 5R yang inovatif bagi pengekalan Bumi Hijau dalam kalangan masyarakat.",
+      "Menghubung kait amalan 5R dengan pengekalan Bumi Hijau.",
+      "Menghayati dan mempamerkan amalan 5R bagi pengekalan Bumi Hijau dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan 5R bagi pengekalan Bumi Hijau dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Tanggungjawab sosial",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Memberi contoh tanggungjawab sosial dalam konteks hidup bermasyarakat.",
+       "bbm": "gambar aktiviti sosial"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Memerihalkan kepentingan menunaikan tanggungjawab sosial dalam kehidupan bermasyarakat.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Mengenal pasti peranan individu sebagai anggota masyarakat dalam melaksanakan tanggungjawab sosial.",
+       "bbm": "kad peranan individu"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Mencadangkan idea baharu untuk menggalakkan generasi muda melaksanakan tanggungjawab sosial.",
+       "bbm": "kertas mahjung"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Mengekspresikan perasaan apabila menyertai sesuatu kegiatan sosial dalam kehidupan bermasyarakat.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "3.4.6",
+       "teks": "Melaksanakan tanggungjawab sosial menerusi penglibatan dalam masyarakat majmuk.",
+       "bbm": "projek khidmat komuniti"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh tanggungjawab sosial dalam kehidupan bermasyarakat.",
+      "Menerangkan kepentingan melaksanakan tanggungjawab sosial dalam kehidupan bermasyarakat.",
+      "Mengaplikasi dengan menunjuk cara idea baru untuk menggalakkan generasi muda melaksanakan tanggungjawab sosial.",
+      "Menghubung kait peranan diri individu dengan tanggungjawab sosial.",
+      "Menghayati dan mempamerkan tanggungjawab sosial menerusi aktiviti kemasyarakatan dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan tanggungjawab sosial menerusi penglibatan aktiviti kemasyarakatan dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "MORAL, PERATURAN DAN UNDANG-UNDANG",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Adab dalam majlis rasmi dan tidak rasmi",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menyenaraikan adab dalam majlis rasmi dan tidak rasmi.",
+       "bbm": "gambar majlis rasmi"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Membanding beza adab dalam pelbagai majlis rasmi dan tidak rasmi.",
+       "bbm": "carta T banding"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Memerihalkan kepentingan adab dalam majlis rasmi dan tidak rasmi.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Mengenal pasti kesan sekiranya tidak beradab dalam majlis rasmi dan tidak rasmi.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Mengekspresikan perasaan apabila adab dalam majlis rasmi dan tidak rasmi dipatuhi.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Mempraktikkan amalan beradab dalam majlis rasmi dan tidak rasmi.",
+       "bbm": "simulasi majlis"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh adab dalam majlis rasmi dan tidak rasmi.",
+      "Menerangkan kepentingan beradab dalam majlis rasmi dan tidak rasmi.",
+      "Menilai kesan sekiranya tidak beradab dalam majlis rasmi dan tidak rasmi.",
+      "Menghubung kait kesan beradab dengan tidak beradab dalam majlis rasmi dan tidak rasmi.",
+      "Menghayati dan mempamerkan adab majlis rasmi dan tidak rasmi dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan adab majlis rasmi dan tidak rasmi dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Hindari jenayah juvana",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Mengenal pasti contoh jenayah juvana.",
+       "bbm": "keratan akhbar jenayah"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menghuraikan faktor yang menyumbang kepada jenayah juvana.",
+       "bbm": "peta minda faktor"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menjelaskan kesan jenayah juvana ke atas diri, keluarga dan masyarakat.",
+       "bbm": "peta pelbagai alir"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menghuraikan cara menghindari jenayah juvana.",
+       "bbm": "poster kempen"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Mengekspresikan perasaan apabila tidak terlibat dalam jenayah juvana.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.2.6",
+       "teks": "Mempraktikkan sikap anti jenayah juvana.",
+       "bbm": "ikrar anti jenayah"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh jenayah juvana.",
+      "Menerangkan sebab berlakunya jenayah juvana.",
+      "Menilai kesan jenayah juvana ke atas diri, keluarga, masyarakat dan negara.",
+      "Menghubung kait kehidupan tanpa jenayah juvana dengan kesejahteraan diri, keluarga dan masyarakat.",
+      "Menghayati dan mempamerkan cara hidup tanpa jenayah juvana dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap anti jenayah juvana dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Kebebasan bersuara",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Mentakrifkan kebebasan bersuara.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Memerihalkan keperluan kebebasan bersuara dengan batasan.",
+       "bbm": "petikan Perlembagaan Persekutuan"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Mengenal pasti cara menyuarakan pendapat mengikut saluran yang betul.",
+       "bbm": "carta saluran rasmi"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Menjelaskan kesan penyalahgunaan hak kebebasan bersuara terhadap keharmonian hidup bermasyarakat.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Mengekspresikan perasaan apabila menyuarakan pendapat melalui saluran yang betul.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.3.6",
+       "teks": "Mempraktikkan hak kebebasan bersuara mengikut landasan undang-undang.",
+       "bbm": "simulasi forum"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh kebebasan bersuara.",
+      "Menerangkan keperluan kebebasan bersuara dengan batasan.",
+      "Menilai cara bagi menyuarakan pendapat melalui saluran yang betul.",
+      "Menghubung kait kesan penyalahgunaan hak kebebasan bersuara dengan keharmonian hidup bermasyarakat.",
+      "Menghayati dan mempamerkan kebebasan bersuara mengikut landasan undang-undang dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan kebebasan bersuara mengikut landasan undang-undang dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Pelihara tradisi dalam masyarakat majmuk",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Memberikan contoh tradisi yang diamalkan dalam masyarakat majmuk.",
+       "bbm": "gambar tradisi kaum"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Menjelaskan kepentingan mengekalkan tradisi dalam masyarakat majmuk.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Menjelaskan dengan contoh tanggungjawab individu bagi mengekalkan tradisi dalam masyarakat majmuk.",
+       "bbm": "kad tanggungjawab"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Mengenal pasti kesan pengabaian tradisi dalam masyarakat majmuk.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Mengekspresikan perasaan apabila dapat mengekalkan tradisi dalam masyarakat majmuk.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.4.6",
+       "teks": "Mengamalkan tradisi dalam masyarakat majmuk demi menjamin perpaduan negara.",
+       "bbm": "pameran budaya"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh tradisi dalam masyarakat majmuk.",
+      "Menerangkan kepentingan tradisi dalam masyarakat majmuk.",
+      "Menilai tanggungjawab individu bagi mengekalkan tradisi dalam masyarakat majmuk.",
+      "Menghubung kait amalan tradisi masyarakat majmuk dengan perpaduan kaum.",
+      "Menghayati dan mempamerkan tradisi masyarakat majmuk dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan tradisi masyarakat majmuk dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Undang-undang kemanusiaan antarabangsa",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Menyenaraikan peraturan-peraturan asas dalam undang-undang kemanusiaan antarabangsa.",
+       "bbm": "risalah Konvensyen Geneva"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Menghuraikan kepentingan pengekalan undang-undang kemanusiaan antarabangsa bagi keamanan dan keharmonian sesebuah negara.",
+       "bbm": "peta minda kepentingan"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Menjelaskan contoh pencabulan undang-undang kemanusiaan antarabangsa di negara yang berkonflik.",
+       "bbm": "keratan akhbar konflik"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Mengenal pasti kesan pengabaian undang-undang kemanusiaan antarabangsa.",
+       "bbm": "video kemanusiaan"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Mengekspresikan perasaan apabila undang-undang kemanusiaan antarabangsa diguna pakai untuk penyelesaian konflik.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "4.5.6",
+       "teks": "Menyuarakan pendapat berkaitan konflik kemanusiaan antarabangsa melalui saluran yang betul.",
+       "bbm": "poster kempen keamanan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh peraturan-peraturan asas dalam undang-undang kemanusiaan antarabangsa.",
+      "Menerangkan kepentingan pengekalan undang-undang kemanusiaan antarabangsa.",
+      "Menilai contoh pencabulan undang-undang kemanusiaan antarabangsa di negara yang berkonflik.",
+      "Menghubungkait kesan pengabaian undang-undang kemanusiaan antarabangsa dengan keamanan dan keharmonian sesebuah negara.",
+      "Menghayati dan mempamerkan aktiviti bagi menyuarakan pendapat berkaitan konflik kemanusiaan antarabangsa melalui saluran yang betul dalam kehidupan seharian.",
+      "Menghayati dan mempamerkan aktiviti bagi menyuarakan pendapat berkaitan konflik kemanusiaan antarabangsa melalui saluran yang betul dalam kehidupan seharian secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

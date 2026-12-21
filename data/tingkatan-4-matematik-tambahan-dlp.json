@@ -1,0 +1,960 @@
+{
+ "subjek": "MATEMATIK TAMBAHAN (DLP)",
+ "sumber": "Tingkatan 4-5 - Matematik Tambahan - DLP.pdf",
+ "rujukan": "Textbook Additional Mathematics Form 4",
+ "nilai": "Bekerjasama",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "FUNCTIONS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Functions",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Explain function using graphical representations and notations.",
+       "bbm": "scientific calculator"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Determine domain and range of a function.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Determine the image of a function when the object is given and vice versa.",
+       "bbm": "arrow diagram cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of functions.",
+      "Demonstrate the understanding of functions.",
+      "Apply the understanding of functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of functions in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Composite functions",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Describe the outcome of composition of two functions.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Determine the composite functions.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Determine the image of composite functions given the object and vice versa.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Determine a related function given composite function and another function.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Solve problems involving composite functions.",
+       "bbm": "arrow diagram cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of functions.",
+      "Demonstrate the understanding of functions.",
+      "Apply the understanding of functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of functions in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Inverse functions",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Describe inverse of a function.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Make and verify conjectures related to properties of inverse functions.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Determine the inverse functions.",
+       "bbm": "arrow diagram cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of functions.",
+      "Demonstrate the understanding of functions.",
+      "Apply the understanding of functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of functions in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "QUADRATIC FUNCTIONS",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Quadratic equations and inequalities",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Solve quadratic equations using the method of completing the square and formula.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Form quadratic equations from given roots.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Solve quadratic inequalities.",
+       "bbm": "GeoGebra software"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of quadratic functions.",
+      "Demonstrate the understanding of quadratic functions.",
+      "Apply the understanding of quadratic functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Types of roots of quadratic equations",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Relate types of roots of quadratic equations to the discriminant value.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Solve problems involving types of roots of quadratic equations.",
+       "bbm": "GeoGebra software"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of quadratic functions.",
+      "Demonstrate the understanding of quadratic functions.",
+      "Apply the understanding of quadratic functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Quadratic functions",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Analyse and make generalisation about the effects of changes of a, b and c in f(x) = ax² + bx + c towards the shape and position of the graph.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Relate the position of the graph of quadratic functions with type of roots.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Relate the vertex form of quadratic functions, f(x) = a(x − h)² + k with other forms of quadratic functions.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Analyse and make generalisation about the effects of changes of a, h dan k in quadratic functions f(x) = a(x − h)² + k towards the shape and position of the graphs.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Sketch graphs of quadratic functions.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "2.3.6",
+       "teks": "Solve problems involving quadratic functions.",
+       "bbm": "GeoGebra software"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of quadratic functions.",
+      "Demonstrate the understanding of quadratic functions.",
+      "Apply the understanding of quadratic functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of quadratic functions in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "SYSTEMS OF EQUATIONS",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Systems of linear equations in three variables",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Describe systems of linear equations in three variables.",
+       "bbm": "equation cards"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Solve systems of linear equations in three variables.",
+       "bbm": "equation cards"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Solve problems involving systems of linear equations in three variables.",
+       "bbm": "equation cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of systems of equations.",
+      "Demonstrate the understanding of systems of equations.",
+      "Apply the understanding of systems of equations to perform simple tasks.",
+      "Apply appropriate knowledge and skills of systems of equations in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of systems of equations in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of systems of equations in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Simultaneous equations involving one linear equation and one non-linear equation",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Solve simultaneous equations involving one linear equation and one non-linear equation.",
+       "bbm": "equation cards"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Solve problems involving simultaneous equations; one linear equation and one non-linear equation.",
+       "bbm": "equation cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of systems of equations.",
+      "Demonstrate the understanding of systems of equations.",
+      "Apply the understanding of systems of equations to perform simple tasks.",
+      "Apply appropriate knowledge and skills of systems of equations in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of systems of equations in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of systems of equations in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "INDICES, SURDS AND LOGARITHMS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Laws of indices",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Simplify algebraic expressions involving indices using the laws of indices.",
+       "bbm": "index law cards"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Solve problems involving indices.",
+       "bbm": "index law cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of indices, surds and logarithms.",
+      "Demonstrate the understanding of indices, surds and logarithms.",
+      "Apply the understanding of indices, surds and logarithms to perform simple tasks.",
+      "Apply appropriate knowledge and skills of indices, surds and logarithms in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Laws of surds",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Compare rational numbers and irrational numbers, and hence relate surds to irrational numbers.",
+       "bbm": "surd cards"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Make and verify conjectures on (i) √a × √b (ii) √a ÷ √b and hence make generalisation.",
+       "bbm": "surd cards"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Simplify expressions involving surds.",
+       "bbm": "surd cards"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Simplify expressions involving surds by rationalising the denominators.",
+       "bbm": "surd cards"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Solve problems involving surds.",
+       "bbm": "surd cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of indices, surds and logarithms.",
+      "Demonstrate the understanding of indices, surds and logarithms.",
+      "Apply the understanding of indices, surds and logarithms to perform simple tasks.",
+      "Apply appropriate knowledge and skills of indices, surds and logarithms in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Laws of logarithms",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Relate equations in the form of indices and logarithms, and hence determine the logarithm of a number.",
+       "bbm": "scientific calculator"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Prove laws of logarithms.",
+       "bbm": "scientific calculator"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Simplify algebraic expressions using the laws of logarithms.",
+       "bbm": "scientific calculator"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Prove log_b a = (log_c a)/(log_c b) and use the relationship to determine the logarithm of a number.",
+       "bbm": "scientific calculator"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Solve problems involving the laws of logarithms.",
+       "bbm": "scientific calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of indices, surds and logarithms.",
+      "Demonstrate the understanding of indices, surds and logarithms.",
+      "Apply the understanding of indices, surds and logarithms to perform simple tasks.",
+      "Apply appropriate knowledge and skills of indices, surds and logarithms in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Applications of indices, surds and logarithms",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Solve problems involving indices, surds and logarithms.",
+       "bbm": "surd cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of indices, surds and logarithms.",
+      "Demonstrate the understanding of indices, surds and logarithms.",
+      "Apply the understanding of indices, surds and logarithms to perform simple tasks.",
+      "Apply appropriate knowledge and skills of indices, surds and logarithms in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of indices and logarithms in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PROGRESSIONS",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Arithmetic progressions",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Identify a sequence as an arithmetic progression and provide justification.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Derive the formula of the nth term, Tₙ, of arithmetic progressions, and hence use the formula in various situations.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Derive the formula of sum of the first n terms, Sₙ, of arithmetic progressions, and hence use the formula in various situations.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Solve problems involving arithmetic progressions.",
+       "bbm": "number sequence cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of progressions.",
+      "Demonstrate the understanding of arithmetic progressions and geometric progressions.",
+      "Apply the understanding of arithmetic progressions and geometric progressions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of arithmetic progressions and geometric progressions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of arithmetic progressions and geometric progressions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of arithmetic progressions and geometric progressions in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Geometric progressions",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Identify a sequence as a geometric progression and provide justification.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Derive the formula of the nth term, Tₙ, of geometric progressions, and hence use the formula in various situations.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Derive the formula of sum of the first n terms, Sₙ, of geometric progressions, and hence use the formula in various situations.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Determine the sum to infinity of geometric progressions, S∞ and hence use the formula in various situations.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Solve problems involving geometric progressions.",
+       "bbm": "number sequence cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of progressions.",
+      "Demonstrate the understanding of arithmetic progressions and geometric progressions.",
+      "Apply the understanding of arithmetic progressions and geometric progressions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of arithmetic progressions and geometric progressions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of arithmetic progressions and geometric progressions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of arithmetic progressions and geometric progressions in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "LINEAR LAW",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Linear and non-linear relations",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Differentiate between linear and non-linear relations based on tables of data and graphs.",
+       "bbm": "graph paper, Excel"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Draw lines of best fit for graph of linear relations with and without the use of digital technology.",
+       "bbm": "graph paper, Excel"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Form equations of lines of best fit.",
+       "bbm": "graph paper, Excel"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Interpret information based on lines of best fit.",
+       "bbm": "graph paper, Excel"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of lines of best fit.",
+      "Demonstrate the understanding of lines of best fit.",
+      "Apply the understanding of linear law to perform simple tasks.",
+      "Apply appropriate knowledge and skills of linear law in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of linear law in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of linear law in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Linear law and non-linear relations",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Apply linear law to non-linear relations.",
+       "bbm": "graph paper, Excel"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of lines of best fit.",
+      "Demonstrate the understanding of lines of best fit.",
+      "Apply the understanding of linear law to perform simple tasks.",
+      "Apply appropriate knowledge and skills of linear law in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of linear law in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of linear law in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Application of linear law",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Solve problems involving linear law.",
+       "bbm": "graph paper, Excel"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of lines of best fit.",
+      "Demonstrate the understanding of lines of best fit.",
+      "Apply the understanding of linear law to perform simple tasks.",
+      "Apply appropriate knowledge and skills of linear law in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of linear law in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of linear law in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "COORDINATE GEOMETRY",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Divisor of a line segment",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Relate the position of a point that divides a line segment with the related ratio.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Derive the formula for divisor of a line segment on a Cartesian plane, and hence use the formula in various situations.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Solve problems involving divisor of a line segment.",
+       "bbm": "graph paper, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of divisor of line segments.",
+      "Demonstrate the understanding of divisor of line segments.",
+      "Apply the understanding of coordinate geometry to perform simple tasks.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Parallel lines and perpendicular lines",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Make and verify conjectures about gradient of: (i) parallel lines, (ii) perpendicular lines and hence, make generalisations.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Solve problems involving equations of parallel and perpendicular lines.",
+       "bbm": "graph paper, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of divisor of line segments.",
+      "Demonstrate the understanding of divisor of line segments.",
+      "Apply the understanding of coordinate geometry to perform simple tasks.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Areas of polygons",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Derive the formula of area of triangles when the coordinates of each vertex are known.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Determine the area of triangles by using the formula.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Determine the area of quadrilaterals by using the formula.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Make generalisation about the formula of area of polygons when the coordinates of each vertex are known, and hence use the formula to determine the area of polygons.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Solve problems involving areas of polygons.",
+       "bbm": "graph paper, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of divisor of line segments.",
+      "Demonstrate the understanding of divisor of line segments.",
+      "Apply the understanding of coordinate geometry to perform simple tasks.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Equations of loci",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Represent graphically, the locus that satisfies these conditions: (i) the distance of a moving point from a fixed point is constant, (ii) the ratio of a moving point from two fixed points is constant, and hence determine the equation of the locus.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "7.4.2",
+       "teks": "Solve problems involving equations of loci.",
+       "bbm": "graph paper, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of divisor of line segments.",
+      "Demonstrate the understanding of divisor of line segments.",
+      "Apply the understanding of coordinate geometry to perform simple tasks.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of coordinate geometry in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "VECTORS",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Vectors",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Compare and contrast between vectors and scalars, and hence identify whether a quantity is a vector or a scalar by providing justifications.",
+       "bbm": "grid paper, arrow cards"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Represent vectors by using directed line segments and vector notations, and hence determine the magnitude and direction of vectors.",
+       "bbm": "graph paper, GeoGebra"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Make and verify conjectures about the properties of scalar multiplication on vectors.",
+       "bbm": "grid paper, arrow cards"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Make and verify conjectures about parallel vectors.",
+       "bbm": "grid paper, arrow cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of vectors.",
+      "Demonstrate the understanding of vectors.",
+      "Apply the understanding of vectors to perform simple tasks.",
+      "Apply appropriate knowledge and skills of vectors in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of vectors in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of vectors in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Addition and subtraction of vectors",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Perform addition and substraction involving two or more vectors to obtain a resultant vector.",
+       "bbm": "grid paper, arrow cards"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Solve problems involving vectors.",
+       "bbm": "grid paper, arrow cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of vectors.",
+      "Demonstrate the understanding of vectors.",
+      "Apply the understanding of vectors to perform simple tasks.",
+      "Apply appropriate knowledge and skills of vectors in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of vectors in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of vectors in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Vectors in a cartesian plane",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Represent vectors and determine the magnitude of the vectors in the Cartesian plane.",
+       "bbm": "grid paper, arrow cards"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Describe and determine the unit vector in the direction of a vector.",
+       "bbm": "grid paper, arrow cards"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Perform arithmetic operations onto two or more vectors.",
+       "bbm": "grid paper, arrow cards"
+      },
+      {
+       "kod": "8.3.4",
+       "teks": "Solve problems involving vectors.",
+       "bbm": "grid paper, arrow cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of vectors.",
+      "Demonstrate the understanding of vectors.",
+      "Apply the understanding of vectors to perform simple tasks.",
+      "Apply appropriate knowledge and skills of vectors in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of vectors in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of vectors in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "SOLUTION OF TRIANGLES",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Sine rule",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Make and verify conjectures on the relationship between the ratio of length of sides of a triangle with the sine of the opposite angles, and hence define the sine rule.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Solve triangles involving sine rule.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Determine the existence of ambiguous case of a triangle, and hence identify the conditions for such cases.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Solve triangles involving ambiguous cases.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Solve problems related to triangles using the sine rule.",
+       "bbm": "triangle models, calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sine rule and cosine rule.",
+      "Demonstrate the understanding of sine rule and cosine rule.",
+      "Apply the understanding of sine rule, cosine rule and area of a triangle to perform simple tasks.",
+      "Apply appropriate knowledge and skills of of solution of triangles in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Cosine rule",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Verify the cosine rule.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Solve triangles involving the cosine rule.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Solve problems involving the cosine rule.",
+       "bbm": "triangle models, calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sine rule and cosine rule.",
+      "Demonstrate the understanding of sine rule and cosine rule.",
+      "Apply the understanding of sine rule, cosine rule and area of a triangle to perform simple tasks.",
+      "Apply appropriate knowledge and skills of of solution of triangles in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Area of a triangle",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Derive the formula for area of triangles, and hence determine the area of a triangle.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Determine the area of a triangle using the Heron’s formula.",
+       "bbm": "triangle models, calculator"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Solve problems involving areas of triangles.",
+       "bbm": "triangle models, calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sine rule and cosine rule.",
+      "Demonstrate the understanding of sine rule and cosine rule.",
+      "Apply the understanding of sine rule, cosine rule and area of a triangle to perform simple tasks.",
+      "Apply appropriate knowledge and skills of of solution of triangles in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Application of sine rule, cosine rule and area of a triangle",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Solve problems involving triangles.",
+       "bbm": "triangle models, calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sine rule and cosine rule.",
+      "Demonstrate the understanding of sine rule and cosine rule.",
+      "Apply the understanding of sine rule, cosine rule and area of a triangle to perform simple tasks.",
+      "Apply appropriate knowledge and skills of of solution of triangles in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of solution of triangles in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "INDEX NUMBERS",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Index numbers",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Define index numbers and describe the use of it.",
+       "bbm": "price index tables"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Determine and interpret index numbers.",
+       "bbm": "price index tables"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Solve problems involving index numbers.",
+       "bbm": "price index tables"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of index numbers.",
+      "Demonstrate the understanding of index numbers.",
+      "Apply the understanding of index numbers to perform simple tasks.",
+      "Apply appropriate knowledge and skills of index numbers in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of index numbers in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of index numbers in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Composite index",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Determine and interpret composite index with and without the weightage.",
+       "bbm": "arrow diagram cards"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Solve problems involving index numbers and composite index.",
+       "bbm": "arrow diagram cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of index numbers.",
+      "Demonstrate the understanding of index numbers.",
+      "Apply the understanding of index numbers to perform simple tasks.",
+      "Apply appropriate knowledge and skills of index numbers in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of index numbers in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of index numbers in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  }
+ ]
+}

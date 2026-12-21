@@ -1,0 +1,240 @@
+{
+ "subjek": "PENDIDIKAN SENI VISUAL",
+ "label": "TAHUN",
+ "tahun": 3,
+ "sumber": "Tahun 3 - Pendidikan Seni Visual - SK.pdf",
+ "rujukan": "Buku teks Pendidikan Seni Visual Tahun 3",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "MODUL BAHASA SENI VISUAL",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Bahasa seni visual",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti dan menghubungkait penggunaan garisan, ruang, kepelbagaian serta ritma dan pergerakan melalui karya lukisan dalam Bidang Menggambar.",
+       "bbm": "pensel dan kertas lukisan"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengenal pasti dan menyatakan penggunaan bentuk, ruang, imbangan dan kesatuan melalui karya montaj dalam Bidang Menggambar.",
+       "bbm": "gambar majalah dan gam"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menghuraikan dan menghubungkaitkan penggunaan jalinan, warna, kontra dan kepelbagaian melalui karya kolaj dalam Bidang Menggambar.",
+       "bbm": "kain perca dan gam"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Mengecam dan menjelaskan penggunaan garisan, rupa, kepelbagaian serta harmoni. melalui karya gurisan dalam Bidang Menggambar.",
+       "bbm": "krayon minyak dan pencungkil"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Mengenal pasti dan mengkelaskan penggunaan rupa, jalinan, kontra dan kepelbagaian melalui karya capan dalam Bidang Membuat Corak dan Rekaan.",
+       "bbm": "blok capan dan cat poster"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Menyatakan dan menjelaskan penggunaan jalinan, warna, harmoni dan kontra melalui karya renjisan dan percikan dalam Bidang Membuat Corak dan Rekaan.",
+       "bbm": "berus gigi dan cat air"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Menghuraikan dan membezakan penggunaan bentuk, warna, kepelbagaian serta ritma dan pergerakan melalui karya mobail dalam Bidang Membentuk dan Membuat Binaan.",
+       "bbm": "dawai dan benang"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Menunjukkan dan menjelaskan penggunaan bentuk, jalinan, imbangan dan penegasan melalui karya boneka dalam Bidang Membentuk dan Membuat Binaan.",
+       "bbm": "stokin dan kain perca"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Menyenaraikan dan menghubungkait penggunaan garisan, jalinan, kontra dan harmoni melalui karya anyaman dalam Mengenal Kraf Tradisional.",
+       "bbm": "jalur kertas warna"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Mengecam dan menjelaskan penggunaan jalinan, bentuk, imbangan dan kepelbagaian melalui karya alat pertahanan diri dalam Bidang Mengenal Kraf Tradisional.",
+       "bbm": "kadbod dan gam"
+      }
+     ],
+     "tp": [
+      "Mengenal bahasa seni visual pada karya.",
+      "Menerangkan penggunaan bahasa seni visual yang terdapat pada karya.",
+      "Mengaplikasi kemahiran dan pengetahuan bahasa seni dalam aktiviti penerokaan.",
+      "Menganalisis karya seni menggunakan pengetahuan dan kemahiran seni dalam aktiviti penerokaan.",
+      "Menentukan penggunaan bahasa seni visual, media, teknik dan proses yang sesuai dalam aktiviti penerokaan.",
+      "Menjana idea kreatif dalam aktiviti penerokaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "MODUL KEMAHIRAN SENI VISUAL",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Kemahiran seni visual",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengaplikasikan pengetahuan bahasa seni visual melalui penerokaan media, teknik dan proses dalam penghasilan karya Bidang Menggambar menggunakan: (i) teknik garisan silang pangkah dalam penghasilan karya lukisan. (ii) teknik guntingan dan tampalan dalam penghasilan karya montaj. (iii) teknik tampalan dalam penghasilan karya kolaj. (iv) teknik gurisan dalam penghasilan karya gurisan.",
+       "bbm": "pensel dan kertas lukisan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengaplikasikan pengetahuan bahasa seni visual melalui penerokaan media, teknik dan proses dalam penghasilan karya Bidang Membuat Corak dan Rekaan menggunakan: (i) teknik capan dalam merancang penghasilan reka corak bagi rekaan produk berfungsi. (ii) teknik renjisan dan percikan dalam merancang penghasilan reka corak bagi rekaan produk berfungsi.",
+       "bbm": "blok capan dan cat poster"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mengaplikasikan pengetahuan bahasa seni visual melalui penerokaan media, teknik dan proses dalam penghasilan karya Bidang Membentuk dan Membuat Binaan menggunakan: (i) teknik ikatan dan teknik asemblaj dalam merancang karya mobail. (ii) teknik potongan dan teknik asemblaj dalam merancang karya boneka.",
+       "bbm": "dawai dan benang"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Mengaplikasikan pengetahuan bahasa seni visual melalui penerokaan media, teknik dan proses dalam penghasilan karya Bidang Mengenal Kraf Tradisional menggunakan: (i) teknik anyaman dalam merancang penghasilan produk berfungsi. (ii) teknik binaan dalam penghasilan model alat pertahanan diri.",
+       "bbm": "jalur kertas warna"
+      }
+     ],
+     "tp": [
+      "Mengenal bahasa seni visual pada karya.",
+      "Menerangkan penggunaan bahasa seni visual yang terdapat pada karya.",
+      "Mengaplikasi kemahiran dan pengetahuan bahasa seni dalam aktiviti penerokaan.",
+      "Menganalisis karya seni menggunakan pengetahuan dan kemahiran seni dalam aktiviti penerokaan.",
+      "Menentukan penggunaan bahasa seni visual, media, teknik dan proses yang sesuai dalam aktiviti penerokaan.",
+      "Menjana idea kreatif dalam aktiviti penerokaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MODUL KREATIVITI DAN INOVASI SENI VISUAL",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Penghasilan karya kreatif",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menghasilkan karya kreatif dalam Bidang Menggambar berdasarkan: (i) penentuan tema dan tajuk. (ii) penjanaan idea. (iii) pelaksanaan proses. (iv) kemasan akhir.",
+       "bbm": "kertas lukisan dan krayon"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menghasilkan corak rekaan kreatif dalam Bidang Membuat Corak dan Rekaan berdasarkan: (i) penentuan tema dan tajuk. (ii) penjanaan idea. (iii) pelaksanaan proses. (iv) kemasan akhir.",
+       "bbm": "blok capan dan cat poster"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menghasilkan rekaan produk yang berfungsi secara kreatif dan inovatif dalam Bidang Membuat Corak dan Rekaan berdasarkan: (i) penentuan tema dan tajuk. (ii) penjanaan idea. (iii) pelaksanaan proses. (iv) kemasan akhir.",
+       "bbm": "bahan kitar semula"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menghasilkan karya kreatif dalam Bidang Membentuk dan Membuat Binaan berdasarkan: (i) penentuan tema dan tajuk. (ii) penjanaan idea. (iii) pelaksanaan proses. (iv) kemasan akhir.",
+       "bbm": "bahan kitar semula"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menghasilkan kraf kreatif dalam Bidang Mengenal Kraf Tradisional berdasarkan: (i) penentuan tema dan tajuk. (ii) penjanaan idea. (iii) pelaksanaan proses. (iv) kemasan akhir.",
+       "bbm": "jalur mengkuang atau kertas"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti idea dalam aktiviti penghasilan karya.",
+      "Memahami idea dalam aktiviti penghasilan karya.",
+      "Mengaplikasikan idea dalam aktiviti penghasilan karya.",
+      "Menganalisis idea dalam aktiviti penghasilan karya.",
+      "Menilai idea kreatif dan inovatif dalam aktiviti penghasilan karya.",
+      "Menzahirkan idea kreatif dan inovatif dalam aktiviti penghasilan karya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "MODUL APRESIASI SENI VISUAL",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Penghayatan karya seni visual",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mempamerkan karya yang dihasilkan.",
+       "bbm": "papan pameran"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Membuat ulasan karya sendiri dan rakan berpandukan bahasa seni visual, teknik dan proses serta menghubungkaitkan seni dengan diri sendiri, alam sekitar dan disiplin ilmu yang lain.",
+       "bbm": "papan pameran"
+      }
+     ],
+     "tp": [
+      "Menerangkan hasil karya sendiri.",
+      "Menjelaskan hasil karya sendiri dan rakan.",
+      "Menghuraikan hasil karya dengan menggunakan bahasa seni visual.",
+      "Menganalisis hasil karya dengan bahasa seni visual dan teknik serta proses.",
+      "Menilai karya dengan menggunakan pengetahuan dan kemahiran seni visual.",
+      "Membuat ulasan terhadap penggunaan bahasa seni visual, media, teknik dan proses pada karya yang dipamerkan serta menghubungkaitkan seni dengan diri sendiri, alam sekitar dan disiplin ilmu yang lain."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PROJEK SENI VISUAL",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Persembahan hasil karya",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Merancang persediaan pameran seni visual dalam kumpulan dengan: (i) menentukan lokasi pameran. (ii) mengumpul dan memilih karya. (iii) membuat kapsyen. (iv) melabel kapsyen. (v) menyusun atur karya.",
+       "bbm": "kad kapsyen dan pelekat"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menjalankan proses persediaan pameran seni visual berdasarkan perancangan.",
+       "bbm": "papan pameran"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menceritakan karya sendiri dan memberi pandangan karya rakan semasa pameran.",
+       "bbm": "papan pameran"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Memastikan karya dan alat pameran selamat dan terpelihara semasa pameran dijalankan.",
+       "bbm": "papan pameran"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menyusun bahan dan alatan pameran seni serta memastikan ruang pameran bersih selepas pameran dilaksanakan.",
+       "bbm": "papan pameran"
+      }
+     ],
+     "tp": [
+      "Mengetahui pengetahuan asas dan kemahiran asas seni visual.",
+      "Memahami pengetahuan asas dan kemahiran asas seni visual.",
+      "Mengaplikasikan pengetahuan dan kemahiran kesenian dalam aktivtiti penerokaan dan amali seni visual.",
+      "Menganalisis karya menggunakan pengetahuan dan kemahiran seni visual.",
+      "Menilai karya menggunakan pengetahuan dan kemahiran seni visual.",
+      "Menjana idea kreatif dalam pengkaryaan seni visual yang inovatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

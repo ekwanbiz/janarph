@@ -1,0 +1,556 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Pendidikan Moral - SMK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tingkatan 4",
+ "nilai": "Hormat",
+ "bidang": [
+  {
+   "kod": "5.0",
+   "tajuk": "INSAN BERMORAL",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Norma Masyarakat",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mentakrifkan maksud norma masyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Memberikan contoh norma masyarakat.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menghuraikan kepentingan amalan norma masyarakat.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Meramalkan kesan pengabaian norma masyarakat.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Mengekspresikan perasaan apabila mematuhi norma masyarakat.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Mengamalkan norma masyarakat dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud norma masyarakat.",
+      "Menerangkan contoh norma masyarakat.",
+      "Menilai kepentingan amalan norma masyarakat.",
+      "Menganalisis kesan pengabaian norma masyarakat.",
+      "Menghayati dan mempamerkan norma masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan norma masyarakat dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Individu Berkeperibadian Mulia",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menyenaraikan ciri individu yang berkeperibadian mulia.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menghuraikan dengan contoh cara mempraktikkan keperibadian mulia.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Memerihalkan kepentingan mempunyai keperibadian mulia.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Membanding beza keperibadian mulia dan bukan keperibadian mulia.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Mengekspresikan perasaan apabila mengamalkan keperibadian mulia dalam kehidupan harian.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Mengamalkan keperibadian mulia dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri individu yang berkeperibadian mulia.",
+      "Menerangkan cara mempraktikkan keperibadian mulia.",
+      "Menilai kepentingan mempunyai keperibadian mulia.",
+      "Menganalisis keperibadian mulia dan bukan keperibadian mulia.",
+      "Menghayati dan mempamerkan keperibadian mulia dalam kehidupan harian.",
+      "Menghayati dan mengamalkan keperibadian mulia dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Prinsip Keadilan dan Keprihatinan dalam Membuat Keputusan",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menyenaraikan contoh prinsip keadilan dan keprihatinan dalam membuat keputusan.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Memerihalkan prinsip keadilan dan keprihatinan dalam membuat keputusan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Menghuraikan kepentingan membuat keputusan antara prinsip keadilan dan keprihatinan berdasarkan situasi.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Menaakul keutamaan antara prinsip keadilan dan prinsip keprihatinan dalam membuat pertimbangan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.3.5",
+       "teks": "Mengekspresikan perasaan apabila membuat keputusan berasaskan prinsip keadilan dan keprihatinan.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "5.3.6",
+       "teks": "Mengambil tindakan yang wajar berdasarkan prinsip keadilan dan keprihatinan dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh prinsip keadilan dan keprihatinan dalam membuat keputusan.",
+      "Menerangkan prinsip keadilan dan keprihatinan dalam membuat keputusan.",
+      "Menilai kepentingan membuat keputusan antara prinsip keadilan dan keprihatinan.",
+      "Menganalisis keutamaan antara prinsip keadilan dan prinsip keprihatinan dalam membuat pertimbangan berdasarkan situasi.",
+      "Menghayati dan mempamerkan tindakan yang wajar berdasarkan prinsip keadilan dan keprihatinan dalam kehidupan harian.",
+      "Menghayati dan mengamalkan tindakan yang wajar berdasarkan prinsip keadilan dan keprihatinan dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Penggunaan Teknologi Maklumat dan Komunikasi Secara Beretika",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Menyenaraikan etika penggunaan teknologi maklumat dan komunikasi.",
+       "bbm": "klip video"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Menjelaskan kepentingan penggunaan teknologi maklumat dan komunikasi secara beretika.",
+       "bbm": "klip video"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Menghuraikan dengan contoh cara penggunaan teknologi maklumat dan komunikasi secara beretika.",
+       "bbm": "klip video"
+      },
+      {
+       "kod": "5.4.4",
+       "teks": "Meramalkan kesan pengabaian penggunaan teknologi maklumat dan komunikasi secara beretika.",
+       "bbm": "klip video"
+      },
+      {
+       "kod": "5.4.5",
+       "teks": "Mengekspresikan perasaan apabila menggunakan teknologi maklumat dan komunikasi secara beretika.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "5.4.6",
+       "teks": "Menggunakan teknologi maklumat dan komunikasi secara beretika dalam kehidupan harian.",
+       "bbm": "klip video"
+      }
+     ],
+     "tp": [
+      "Menyatakan etika penggunaan teknologi maklumat dan komunikasi.",
+      "Menerangkan kepentingan penggunaan teknologi maklumat dan komunikasi secara beretika.",
+      "Menilai cara penggunaan teknologi maklumat dan komunikasi secara beretika.",
+      "Menganalisis kesan pengabaian penggunaan teknologi maklumat dan komunikasi secara beretika.",
+      "Menghayati dan menggunakan teknologi maklumat dan komunikasi secara beretika dalam kehidupan harian.",
+      "Menghayati dan menggunakan teknologi maklumat dan komunikasi secara beretika dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "JATI DIRI MORAL",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Integriti Individu",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Mentakrifkan maksud integriti individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Memerihalkan kepentingan integriti individu dalam setiap perlakuan.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Merumuskan implikasi perbuatan individu yang tidak berintegriti.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Membahaskan cara individu melaksanakan tanggungjawab yang berintegriti seperti dituntut oleh agama atau kepercayaan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Mengekspresikan perasaan apabila mengamalkan integriti individu.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Mengamalkan integriti individu dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud integriti individu.",
+      "Menerangkan kepentingan integriti individu dalam setiap perlakuan.",
+      "Menilai implikasi perbuatan yang tidak berintegriti individu.",
+      "Menganalisis cara melaksanakan tanggungjawab dengan berintegriti individu seperti yang dituntut oleh agama atau kepercayaan.",
+      "Menghayati dan mempamerkan amalan integriti individu dalam kehidupan harian.",
+      "Menghayati dan mengamalkan integriti individu dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Integriti Keluarga",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menyenaraikan ciri integriti keluarga.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menjelaskan dengan contoh integriti keluarga.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Mencerakinkan cara memupuk integriti keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Meramalkan implikasi perbuatan yang tidak berintegriti terhadap keluarga.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Mengekspresikan perasaan apabila mengamalkan integriti keluarga.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "6.2.6",
+       "teks": "Mengamalkan integriti keluarga demi keharmonian hidup.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri integriti keluarga.",
+      "Menerangkan contoh integriti keluarga.",
+      "Menilai cara memupuk integriti keluarga.",
+      "Menganalisis implikasi perbuatan yang tidak berintegriti terhadap keluarga.",
+      "Menghayati dan mempamerkan amalan integriti keluarga dalam kehidupan harian.",
+      "Menghayati dan mengamalkan integriti keluarga dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Berperikemanusiaan untuk Kesejahteraan Masyarakat",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Mentakrifkan maksud perikemanusiaan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Mengenal pasti perlakuan berperikemanusiaan untuk kesejahteraan masyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menghuraikan kepentingan berperikemanusiaan untuk kesejahteraan masyarakat.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Meramalkan kesan pengabaian sikap berperikemanusiaan untuk kesejahteraan masyarakat.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "6.3.5",
+       "teks": "Mengekspresikan perasaan apabila mengamalkan sikap berperikemanusiaan untuk kesejahteraan masyarakat.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "6.3.6",
+       "teks": "Mengamalkan sikap berperikemanusiaan untuk kesejahteraan masyarakat dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud perikemanusiaan.",
+      "Menerangkan perlakuan berperikemanusiaan untuk kesejahteraan masyarakat.",
+      "Menilai kepentingan berperikemanusiaan untuk kesejahteraan masyarakat.",
+      "Menganalisis kesan pengabaian sikap berperikemanusiaan untuk kesejahteraan masyarakat.",
+      "Menghayati dan mempamerkan sikap berperikemanusiaan untuk kesejahteraan masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap berperikemanusiaan untuk kesejahteraan masyarakat dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "MORAL DAN KENEGARAAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Hak dan Tanggungjawab Sebagai Warganegara Berlandaskan Perlembagaan Malaysia",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyenaraikan hak dan tanggungjawab sebagai warganegara berlandaskan Perlembagaan Malaysia.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menghuraikan kepentingan hak dan tanggungjawab sebagai warganegara.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Mencerakinkan kesan pengabaian hak dan tanggungjawab sebagai warganegara.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Merumuskan batasan hak dan tanggungjawab sebagai warganegara.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Mengekspresikan perasaan apabila mempunyai hak dan tanggungjawab sebagai warganegara.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Mengamalkan hak dan tanggungjawab sebagai warganegara dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan hak dan tanggungjawab sebagai warganegara berlandaskan Perlembagaan Malaysia.",
+      "Menerangkan kepentingan hak dan tanggungjawab sebagai warganegara.",
+      "Menilai kesan mempraktikkan atau mengabaikan hak dan tanggungjawab sebagai warganegara.",
+      "Menganalisis batasan hak dan tanggungjawab sebagai warganegara.",
+      "Menghayati dan mempamerkan amalan yang melibatkan hak dan tanggungjawab sebagai warganegara.",
+      "Menghayati dan mengamalkan hak dan tanggungjawab sebagai warganegara dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Perpaduan dalam Masyarakat",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Memberikan contoh amalan perpaduan dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Mengenal pasti peranan agensi yang memupuk semangat perpaduan dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menjelaskan kepentingan amalan perpaduan dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Menghuraikan cabaran dalam membentuk amalan perpaduan masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "7.2.5",
+       "teks": "Mengekspresikan perasaan apabila mengamalkan perpaduan dalam masyarakat yang Berbeza agama, bangsa, budaya dan bahasa.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "7.2.6",
+       "teks": "Mengamalkan hidup bersatu padu dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan perpaduan dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+      "Menerangkan peranan agensi yang memupuk semangat perpaduan dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+      "Menilai kepentingan amalan perpaduan dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+      "Menganalisis cabaran dalam memupuk perpaduan masyarakat yang berbeza agama, bangsa, budaya dan bahasa.",
+      "Menghayati dan mempamerkan amalan hidup bersatu padu dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa dalam kehidupan harian.",
+      "Menghayati dan mengamalkan hidup bersatu padu dalam masyarakat yang berbeza agama, bangsa, budaya dan bahasa dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Pengurusan Perbelanjaan Secara Beretika",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Memberi maksud perbelanjaan beretika.",
+       "bbm": "contoh bajet"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Menjelaskan cara menguruskan perbelanjaan secara beretika.",
+       "bbm": "contoh bajet"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menghuraikan kepentingan pengurusan perbelanjaan secara beretika untuk kesejahteraan hidup.",
+       "bbm": "contoh bajet"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Meramalkan kesan perbelanjaan tidak beretika kepada diri, keluarga, masyarakat dan negara.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Mengekspresikan perasaan apabila menguruskan perbelanjaan secara beretika.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "7.3.6",
+       "teks": "Mengamalkan pengurusan perbelanjaan secara beretika dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud perbelanjaan beretika.",
+      "Menerangkan cara menguruskan perbelanjaan secara beretika.",
+      "Menilai kepentingan pengurusan perbelanjaan secara beretika kepada kesejahteraan hidup.",
+      "Menganalisis kesan perbelanjaan tidak beretika kepada diri, keluarga, masyarakat dan negara.",
+      "Menghayati dan mempamerkan amalan menguruskan perbelanjaan diri secara beretika dalam kehidupan harian.",
+      "Menghayati dan mengamalkan perbelanjaan diri secara beretika dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Keunikan Rakyat Malaysia",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Menyenaraikan keunikan rakyat Malaysia dari segi agama, bangsa, budaya dan bahasa.",
+       "bbm": "kad imbasan"
+      },
+      {
+       "kod": "7.4.2",
+       "teks": "Menjelaskan kepentingan keunikan rakyat Malaysia.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "7.4.3",
+       "teks": "Menghuraikan cabaran keunikan rakyat Malaysia.",
+       "bbm": "peta pemikiran"
+      },
+      {
+       "kod": "7.4.4",
+       "teks": "Merancang strategi untuk mengekalkan keunikan rakyat Malaysia.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "7.4.5",
+       "teks": "Mengekspresikan perasaan apabila dapat mengekalkan keunikan rakyat Malaysia.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "7.4.6",
+       "teks": "Mempraktikkan amalan mengekalkan keunikan rakyat Malaysia dalam kehidupan harian.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan keunikan rakyat Malaysia dari segi agama, bangsa, budaya dan bahasa.",
+      "Menerangkan kepentingan menerima, menghormati, dan mengurus keunikan rakyat Malaysia.",
+      "Menilai cabaran menerima, menghormati, dan mengurus keunikan rakyat Malaysia.",
+      "Menganalisis strategi untuk mengekalkan keunikan rakyat Malaysia.",
+      "Menghayati dan mempamerkan amalan mengekalkan keunikan rakyat Malaysia dalam kehidupan harian.",
+      "Menghayati dan mempraktikkan amalan mengekalkan keunikan rakyat Malaysia dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.5",
+     "teks": "Kedaulatan Negara Tanggungjawab Bersama",
+     "sp": [
+      {
+       "kod": "7.5.1",
+       "teks": "Menyenaraikan ciri negara berdaulat.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "7.5.2",
+       "teks": "Menghuraikan kepentingan mempertahankan kedaulatan negara.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "7.5.3",
+       "teks": "Meramalkan cabaran dalam mengekalkan kedaulatan negara.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "7.5.4",
+       "teks": "Menaakul kesan pengabaian tanggungjawab mempertahankan kedaulatan negara.",
+       "bbm": "kajian kes"
+      },
+      {
+       "kod": "7.5.5",
+       "teks": "Mengekspresikan perasaan apabila menjalankan tanggungjawab untuk mempertahankan kedaulatan negara.",
+       "bbm": "jurnal refleksi"
+      },
+      {
+       "kod": "7.5.6",
+       "teks": "Melibatkan diri dalam aktiviti bagi mengekalkan kedaulatan negara.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri negara berdaulat.",
+      "Menerangkan kepentingan mempertahankan kedaulatan negara.",
+      "Menilai cabaran dalam mengekalkan kedaulatan negara.",
+      "Menganalisis kesan pengabaian tanggungjawab mempertahankan kedaulatan negara.",
+      "Menghayati dan mempamerkan amalan menjalankan tanggungjawab untuk mempertahankan kedaulatan negara.",
+      "Menghayati dan melibatkan diri dalam aktiviti bagi mengekalkan kedaulatan negara dalam kehidupan harian secara tekal serta boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

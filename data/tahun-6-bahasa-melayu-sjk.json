@@ -1,0 +1,459 @@
+{
+ "subjek": "BAHASA MELAYU (SJK)",
+ "label": "TAHUN",
+ "tahun": 6,
+ "sumber": "Tahun 6 - Bahasa Melayu - SJK.pdf",
+ "rujukan": "Buku teks Bahasa Melayu Tahun 6",
+ "nilai": "Kesopanan",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN MENDENGAR DAN BERTUTUR",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan tidak formal.",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mendengar, mengecam sebutan dan menyebut semula ujaran yang terdapat dalam pelbagai situasi.",
+       "bbm": "rakaman audio"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mendengar, memahami dan memberikan respons terhadap maklumat yang diujarkan dalam pelbagai situasi.",
+       "bbm": "petikan teks ringkas"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mendengar, mentafsir dan memberikan respons terhadap penyataan secara kritis dan kreatif.",
+       "bbm": "rakaman audio"
+      }
+     ],
+     "tp": [
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat ringkas, pandangan dan ramalan di samping bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap sangat terhad.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat ringkas, pandangan dan ramalan di samping bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap terhad.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap memuaskan.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah dengan kritis untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap kukuh.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah dengan kritis untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap terperinci.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan rumusan, ramalan di samping berhujah dengan kritis dan kreatif untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Bertutur untuk membuat rumusan dan ramalan tentang sesuatu perkara secara bertatasusila mengikut konteks.",
+       "bbm": "kad gambar"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Bertutur untuk menghujahkan sesuatu perkara menggunakan idea yang kritis dan kreatif berdasarkan maklumat yang tersurat dan tersirat.",
+       "bbm": "petikan teks ringkas"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Bersoal jawab untuk membuat rumusan dan keputusan tentang sesuatu perkara.",
+       "bbm": "kad soalan"
+      }
+     ],
+     "tp": [
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat ringkas, pandangan dan ramalan di samping bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap sangat terhad.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat ringkas, pandangan dan ramalan di samping bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap terhad.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap memuaskan.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah dengan kritis untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap kukuh.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah dengan kritis untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap terperinci.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan rumusan, ramalan di samping berhujah dengan kritis dan kreatif untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Bercerita dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai.",
+       "bbm": "buku cerita bergambar"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menceritakan sesuatu perkara yang didengar, ditonton, dan dibaca dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai.",
+       "bbm": "buku cerita bergambar"
+      }
+     ],
+     "tp": [
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat ringkas, pandangan dan ramalan di samping bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap sangat terhad.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat ringkas, pandangan dan ramalan di samping bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap terhad.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap memuaskan.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah dengan kritis untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap kukuh.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan maklumat, rumusan dan ramalan di samping berhujah dengan kritis untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap terperinci.",
+      "Mendengar, menyebut dan memberikan respons melalui pertuturan untuk menyatakan rumusan, ramalan di samping berhujah dengan kritis dan kreatif untuk bersoal jawab dan bercerita tentang sesuatu perkara secara bertatasusila pada tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KEMAHIRAN MEMBACA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Asas membaca dan memahami.",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Membaca, memahami, dan mentafsir bahan sastera dan bahan bukan sastera.",
+       "bbm": "kad bacaan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Membaca dan merujuk kamus serta media elektronik untuk mencari makna perkataan, sebutan yang betul, ejaan dan penggunaan perkataan yang tepat.",
+       "bbm": "kamus dan media elektronik"
+      }
+     ],
+     "tp": [
+      "Membaca, memahami dan menaakul maklumat daripada bahan multimedia dan bahan sastera untuk menyatakan pandangan dan ramalan dalam pelbagai bentuk persembahan pada tahap sangat terhad.",
+      "Membaca, memahami dan menaakul maklumat daripada bahan multimedia dan bahan sastera untuk menyatakan pandangan dan ramalan serta menyatakan ilmu dan nilai secara berpandu dalam pelbagai bentuk persembahan pada tahap terhad.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap memuaskan.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap kukuh.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap terperinci.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Membaca, memahami, dan menaakul bahan multimedia.",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Membaca, memahami, dan menaakul bahan multimedia untuk membuat rumusan, dan ramalan.",
+       "bbm": "kad bacaan"
+      }
+     ],
+     "tp": [
+      "Membaca, memahami dan menaakul maklumat daripada bahan multimedia dan bahan sastera untuk menyatakan pandangan dan ramalan dalam pelbagai bentuk persembahan pada tahap sangat terhad.",
+      "Membaca, memahami dan menaakul maklumat daripada bahan multimedia dan bahan sastera untuk menyatakan pandangan dan ramalan serta menyatakan ilmu dan nilai secara berpandu dalam pelbagai bentuk persembahan pada tahap terhad.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap memuaskan.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap kukuh.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap terperinci.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Membaca dan menganalisis kandungan teks karya sastera dan karya bukan sastera untuk membuat ramalan.",
+       "bbm": "kad bacaan"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Membaca dan menghargai ilmu dan nilai daripada pelbagai bahan sastera dan bahan bukan sastera, serta dipersembahkan dalam pelbagai bentuk.",
+       "bbm": "kad bacaan"
+      }
+     ],
+     "tp": [
+      "Membaca, memahami dan menaakul maklumat daripada bahan multimedia dan bahan sastera untuk menyatakan pandangan dan ramalan dalam pelbagai bentuk persembahan pada tahap sangat terhad.",
+      "Membaca, memahami dan menaakul maklumat daripada bahan multimedia dan bahan sastera untuk menyatakan pandangan dan ramalan serta menyatakan ilmu dan nilai secara berpandu dalam pelbagai bentuk persembahan pada tahap terhad.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap memuaskan.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap kukuh.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap terperinci.",
+      "Membaca, memahami dan menaakul dan mentafsir maklumat daripada bahan multimedia dan bahan sastera untuk membuat rumusan dan ramalan serta menyatakan ilmu dan nilai dalam pelbagai bentuk persembahan pada tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KEMAHIRAN MENULIS",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Asas menulis.",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menulis puisi secara mekanis dalam bentuk tulisan berangkai.",
+       "bbm": "teks puisi"
+      }
+     ],
+     "tp": [
+      "Mencatat maklumat, membina dan menulis ayat bagi menghasilkan penulisan berformat dan tidak berformat secara berpandu di samping mengedit dan memurnikan hasil penulisan pada tahap sangat terhad.",
+      "Mencatat maklumat, membina dan menulis ayat bagi menghasilkan penulisan berformat dan tidak berformat secara separa berpandu di samping mengedit dan memurnikan hasil penulisan pada tahap terhad.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap memuaskan.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap kukuh.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap terperinci.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Menulis perkataan, frasa, dan ayat yang bermakna.",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Membina dan menulis perenggan untuk menyatakan pendapat yang kritis dan kreatif daripada sesuatu bahan multimedia.",
+       "bbm": "bahan multimedia"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menghasilkan jawapan dengan memberikan cadangan secara kritis dan kreatif.",
+       "bbm": "lembaran kerja"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mencatat maklumat dan menjana idea berdasarkan bahan.",
+       "bbm": "petikan teks ringkas"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menulis teks prosa, dan teks puisi yang diimlakkan.",
+       "bbm": "teks puisi"
+      }
+     ],
+     "tp": [
+      "Mencatat maklumat, membina dan menulis ayat bagi menghasilkan penulisan berformat dan tidak berformat secara berpandu di samping mengedit dan memurnikan hasil penulisan pada tahap sangat terhad.",
+      "Mencatat maklumat, membina dan menulis ayat bagi menghasilkan penulisan berformat dan tidak berformat secara separa berpandu di samping mengedit dan memurnikan hasil penulisan pada tahap terhad.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap memuaskan.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap kukuh.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap terperinci.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Menghasilkan penulisan.",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menghasilkan penulisan berformat, dan tidak berformat secara koheren dan kohesi.",
+       "bbm": "contoh karangan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengedit dan memurnikan teks.",
+       "bbm": "contoh karangan murid"
+      }
+     ],
+     "tp": [
+      "Mencatat maklumat, membina dan menulis ayat bagi menghasilkan penulisan berformat dan tidak berformat secara berpandu di samping mengedit dan memurnikan hasil penulisan pada tahap sangat terhad.",
+      "Mencatat maklumat, membina dan menulis ayat bagi menghasilkan penulisan berformat dan tidak berformat secara separa berpandu di samping mengedit dan memurnikan hasil penulisan pada tahap terhad.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap memuaskan.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap kukuh.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap terperinci.",
+      "Mencatat maklumat, membina dan menulis ayat untuk menyatakan pendapat dan cadangan bagi menghasilkan penulisan berformat dan tidak berformat di samping mengedit dan memurnikan hasil penulisan pada tahap tahap sangat terperinci, konsisten, dan menjadi model teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "ASPEK SENI BAHASA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Bercerita dan mengujarkan dialog yang mengandungi peribahasa dan bahasa yang santun dalam bentuk persembahan.",
+       "bbm": "buku cerita bergambar"
+      }
+     ],
+     "tp": [
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan, dan latihan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Menghayati keindahan dan kesantunan bahasa dalam bahan sastera.",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Melafazkan dan melagukan seloka dengan nada yang sesuai serta menyatakan pengajaran.",
+       "bbm": "teks seloka"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Mempersembahkan puisi dengan penuh penghayatan dan keindahan bahasa.",
+       "bbm": "teks puisi"
+      }
+     ],
+     "tp": [
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan, dan latihan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menghasilkan puisi dengan bahasa yang indah dan santun berdasarkan bahan rangsangan dan mempersembahkannya secara kreatif.",
+       "bbm": "teks puisi"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menghasilkan cerita dengan bahasa yang indah dan santun berdasarkan bahan rangsangan dan mempersembahkannya secara kreatif.",
+       "bbm": "buku cerita bergambar"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menghasilkan seni kata lagu berdasarkan bahan rangsangan dan mempersembahkannya dengan gaya yang kreatif.",
+       "bbm": "lirik dan audio lagu"
+      }
+     ],
+     "tp": [
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan, dan latihan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Mengenal dan menghayati tulisan jawi sebagai seni warisan bangsa.",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Mengenal tulisan jawi yang terdapat dalam sesuatu objek kehidupan harian. (slogan, nama bangunan, pintu gerbang dan lain-lain).",
+       "bbm": "kad tulisan jawi"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Mempamerkan tulisan jawi melalui perkataan yang terdapat dalam sesuatu objek kehidupan harian. (slogan, nama bangunan, pintu gerbang dan lain-lain).",
+       "bbm": "kad tulisan jawi"
+      }
+     ],
+     "tp": [
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan, dan latihan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ASPEK TATABAHASA",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Memahami dan menggunakan golongan kata mengikut konteks.",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Memahami dan menggunakan kata nama mengikut konteks; (i) kata nama am; (ii) kata nama khas; (iii) kata ganti nama; (iv) penjodoh bilangan.",
+       "bbm": "kad kata nama"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Memahami dan menggunakan kata kerja transitif dan kata kerja tak transitif mengikut konteks.",
+       "bbm": "kad kata kerja"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Memahami dan menggunakan pelbagai kata adjektif mengikut konteks.",
+       "bbm": "kad kata adjektif"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Memahami dan menggunakan pelbagai kata tugas mengikut konteks.",
+       "bbm": "kad kata tugas"
+      }
+     ],
+     "tp": [
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan, dan latihan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Memahami dan menggunakan bentuk kata mengikut konteks.",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Memahami dan menggunakan pelbagai kata berimbuhan mengikut konteks.",
+       "bbm": "lembaran kerja"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Memahami dan menggunakan pelbagai kata majmuk mengikut konteks.",
+       "bbm": "kad kata majmuk"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Memahami dan menggunakan pelbagai kata ganda mengikut konteks.",
+       "bbm": "kad kata ganda"
+      }
+     ],
+     "tp": [
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan, dan latihan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Memahami dan membina ayat mengikut konteks.",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Memahami dan membina ayat tunggal, dan ayat majmuk dengan peluasan subjek dan predikat mengikut konteks.",
+       "bbm": "kad jalur ayat"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Memahami dan membina pelbagai jenis ayat mengikut konteks.",
+       "bbm": "kad jalur ayat"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks.",
+       "bbm": "kad jalur ayat"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Memahami dan membina ayat susunan biasa dan susunan songsang mengikut konteks.",
+       "bbm": "kad jalur ayat"
+      }
+     ],
+     "tp": [
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sangat lemah, sangat terhad dan memerlukan banyak bimbingan, panduan dan latihan dalam kemahiran bahasa.",
+      "Murid mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang lemah, terhad dan memerlukan sedikit bimbingan, panduan, dan latihan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang sederhana dan berupaya mengungkapkan idea serta menguasai kemahiran berfikir yang asas tanpa bimbingan dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang baik, dapat mengaplikasikan pengetahuan bahasa dengan berkesan, berupaya mengungkapkan idea, menguasai kemahiran berfikir yang kritis, dan mengamalkan pembelajaran kendiri secara minimum dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang tinggi, berupaya mengungkapkan idea dengan jelas dan terperinci, berkomunikasi secara efektif, mengaplikasikan pengetahuan bahasa yang lebih kompleks, menguasai kemahiran berfikir yang kritis dan kreatif, serta mengamalkan pembelajaran secara kendiri dalam kemahiran bahasa.",
+      "Murid berupaya mempamerkan tahap pengetahuan bahasa dan kecekapan berbahasa yang cemerlang dan konsisten, berupaya mengungkapkan idea dengan jelas, terperinci dan tersusun, menguasai kemahiran berfikir yang kritis, kreatif dan inovatif, berkomunikasi secara efektif dan penuh keyakinan, mengamalkan pembelajaran secara kendiri serta menjadi model teladan kepada murid yang lain dalam kemahiran bahasa."
+     ]
+    }
+   ]
+  }
+ ]
+}

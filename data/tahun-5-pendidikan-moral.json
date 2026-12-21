@@ -1,0 +1,562 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TAHUN",
+ "tahun": 5,
+ "sumber": "Tahun 5 - Pendidikan Moral - SK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tahun 5",
+ "nilai": "Hormat",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SAYA DAN MASYARAKAT",
+   "sk": [
+    {
+     "kod": "1.0",
+     "teks": "Amalan ajaran agama atau kepercayaan membentuk masyarakat harmoni",
+     "sp": [
+      {
+       "kod": "1.1",
+       "teks": "Menjelaskan ciri masyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.2",
+       "teks": "Mengenal pasti amalan ajaran agama atau kepercayaan dalam membentuk masyarakat harmoni.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "1.3",
+       "teks": "Menghuraikan kepentingan amalan ajaran agama atau kepercayaan dalam membentuk masyarakat harmoni.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan ajaran agama atau kepercayaan dalam membentuk masyarakat harmoni.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "1.5",
+       "teks": "Mengamalkan sikap menerima, menghormati dan mengurus kepelbagaian agama atau kepercayaan dalam membentuk masyarakat harmoni.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri masyarakat.",
+      "Menerangkan amalan ajaran agama atau kepercayaan dalam membentuk masyarakat harmoni.",
+      "Menghubungkait amalan ajaran agama atau kepercayaan dalam membentuk masyarakat harmoni dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan ajaran agama atau kepercayaan dalam membentuk masyarakat harmoni.",
+      "Menghayati dan melaksanakan sikap menerima, menghormati dan mengurus kepelbagaian agama atau kepercayaan bagi membentuk masyarakat harmoni dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menerima, menghormati dan mengurus kepelbagaian agama atau kepercayaan dalam membentuk masyarakat harmoni secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.0",
+     "teks": "Peka terhadap keperluan dan kebajikan masyarakat",
+     "sp": [
+      {
+       "kod": "2.1",
+       "teks": "Menyenaraikan contoh keperluan dan kebajikan yang boleh diberikan kepada masyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.2",
+       "teks": "Menjelaskan kepentingan bersikap peka terhadap keperluan dan kebajikan masyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "2.3",
+       "teks": "Menjana idea tentang kesan pengabaian sikap peka terhadap keperluan dan kebajikan masyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "2.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan peka terhadap keperluan dan kebajikan masyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "2.5",
+       "teks": "Mengamalkan sikap peka terhadap keperluan dan kebajikan masyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh keperluan dan kebajikan yang boleh diberikan kepada masyarakat.",
+      "Menerangkan kepentingan bersikap peka terhadap keperluan dan kebajikan masyarakat.",
+      "Menghubungkait pengabaian sikap peka terhadap keperluan dan kebajikan masyarakat dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan peka terhadap keperluan dan kebajikan masyarakat.",
+      "Menghayati dan melaksanakan sikap peka terhadap keperluan dan kebajikan masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap peka terhadap keperluan dan kebajikan masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.0",
+     "teks": "Tanggungjawab sebagai anggota masyarakat",
+     "sp": [
+      {
+       "kod": "3.1",
+       "teks": "Menyenaraikan contoh tanggungjawab sebagai anggota masyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.2",
+       "teks": "Menghuraikan cara melaksanakan tanggungjawab sebagai anggota masyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "3.3",
+       "teks": "Membuat justifikasi kepentingan melaksanakan tanggungjawab sebagai anggota masyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan tanggungjawab sebagai anggota masyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "3.5",
+       "teks": "Mengamalkan sikap bertanggungjawab sebagai anggota masyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh tanggungjawab sebagai anggota masyarakat.",
+      "Menerangkan cara melaksanakan tanggungjawab sebagai anggota masyarakat.",
+      "Menghubungkait melaksanakan tanggungjawab sebagai anggota masyarakat dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan tanggungjawab sebagai anggota masyarakat.",
+      "Menghayati dan melaksanakan sikap bertanggungjawab sebagai anggota masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bertanggungjawab sebagai anggota masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.0",
+     "teks": "Penghargaan terhadap jasa dan sumbangan anggota masyarakat",
+     "sp": [
+      {
+       "kod": "4.1",
+       "teks": "Menyenaraikan contoh jasa dan sumbangan anggota masyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.2",
+       "teks": "Menghuraikan bentuk penghargaan terhadap jasa dan sumbangan anggota masyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "4.3",
+       "teks": "Mengkaji kepentingan amalan menghargai jasa dan sumbangan anggota masyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan menghargai jasa dan sumbangan anggota masyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "4.5",
+       "teks": "Mengamalkan sikap menghargai jasa dan sumbangan anggota masyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh jasa dan sumbangan anggota masyarakat.",
+      "Menerangkan bentuk penghargaan terhadap jasa dan sumbangan anggota masyarakat.",
+      "Menghubungkait amalan menghargai jasa dan sumbangan anggota masyarakat dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan menghargai jasa dan sumbangan anggota masyarakat.",
+      "Menghayati dan melaksanakan sikap menghargai jasa dan sumbangan anggota masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menghargai jasa dan sumbangan anggota masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.0",
+     "teks": "Beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "5.1",
+       "teks": "Menyenaraikan contoh amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.2",
+       "teks": "Menjelaskan kepentingan amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "5.3",
+       "teks": "Menaakul kesan pengabaian amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "5.5",
+       "teks": "Mengamalkan sikap beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+      "Menerangkan kepentingan amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+      "Menghubungkait pengabaian amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap beradab sopan dan berbudi pekerti mulia terhadap masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap beradab sopan dan berbudi pekerti mulia dalam hidup bermasyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.0",
+     "teks": "Amalan hormat terhadap kepelbagaian budaya dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "6.1",
+       "teks": "Memberi contoh kepelbagaian budaya dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "6.2",
+       "teks": "Menghuraikan cara menghormati kepelbagaian budaya dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "6.3",
+       "teks": "Membuat justifikasi kepentingan menghormati kepelbagaian budaya dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan menghormati kepelbagaian budaya dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "6.5",
+       "teks": "Mengamalkan sikap menghormati kepelbagaian budaya dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh kepelbagaian budaya dalam hidup bermasyarakat.",
+      "Menerangkan cara menghormati kepelbagaian budaya dalam hidup bermasyarakat.",
+      "Menghubungkait amalan menghormati kepelbagaian budaya dalam hidup bermasyarakat dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan hormat terhadap kepelbagaian budaya dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap menghormati kepelbagaian budaya masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap hormat terhadap kepelbagaian budaya masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.0",
+     "teks": "Sayangi masyarakat demi kesejahteraan bersama",
+     "sp": [
+      {
+       "kod": "7.1",
+       "teks": "Menyenaraikan contoh amalan menyayangi masyarakat demi kesejahteraan bersama.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "7.2",
+       "teks": "Menghuraikan cara memupuk amalan kasih sayang dalam masyarakat demi kesejahteraan bersama.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "7.3",
+       "teks": "Merumuskan kepentingan amalan menyayangi masyarakat demi kesejahteraan bersama.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "7.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan menyayangi masyarakat demi kesejahteraan bersama.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "7.5",
+       "teks": "Mengamalkan sikap menyayangi masyarakat demi kesejahteraan bersama.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan menyayangi masyarakat demi kesejahteraan bersama.",
+      "Menerangkan cara memupuk amalan kasih sayang dalam masyarakat demi kesejahteraan bersama.",
+      "Menghubungkait amalan menyayangi masyarakat demi kesejahteraan bersama dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan menyayangi masyarakat demi kesejahteraan bersama.",
+      "Menghayati dan melaksanakan sikap menyayangi masyarakat demi kesejahteraan bersama dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menyayangi masyarakat demi kesejahteraan bersama secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "8.0",
+     "teks": "Amalan adil dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "8.1",
+       "teks": "Menyenaraikan contoh amalan adil dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "8.2",
+       "teks": "Menjelaskan kepentingan amalan adil dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "8.3",
+       "teks": "Menghuraikan kesan pengabaian amalan adil dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "8.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan adil dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "8.5",
+       "teks": "Mengamalkan sikap adil dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan adil dalam hidup bermasyarakat.",
+      "Menerangkan kepentingan amalan adil dalam hidup bermasyarakat.",
+      "Menghubungkait pengabaian amalan adil dalam hidup bermasyarakat dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan adil dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap adil terhadap masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap adil terhadap masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "9.0",
+     "teks": "Amalan berani dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "9.1",
+       "teks": "Memberikan contoh amalan berani dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "9.2",
+       "teks": "Menghuraikan cabaran amalan berani dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "9.3",
+       "teks": "Menaakul kepentingan amalan berani dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "9.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan berani dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "9.5",
+       "teks": "Mengamalkan sikap berani dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh bersikap berani dalam hidup bermasyarakat.",
+      "Menerangkan cabaran amalan berani dalam hidup bermasyarakat.",
+      "Menghubungkait amalan berani dalam hidup bermasyarakat dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan berani dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap berani demi kesejahteraan masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap berani demi kesejahteraan masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "10.0",
+     "teks": "Amalan jujur dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "10.1",
+       "teks": "Menyenaraikan contoh amalan jujur dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "10.2",
+       "teks": "Mengenal pasti cara memupuk amalan jujur dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "10.3",
+       "teks": "Menghuraikan kepentingan amalan jujur dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "10.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan jujur dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "10.5",
+       "teks": "Mengamalkan sikap jujur dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan jujur dalam hidup bermasyarakat.",
+      "Menerangkan cara memupuk amalan jujur dalam hidup bermasyarakat.",
+      "Menghubungkait amalan jujur dalam hidup bermasyarakat dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan jujur dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap jujur terhadap masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap jujur dalam hidup bermasyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "11.0",
+     "teks": "Amalan rajin dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "11.1",
+       "teks": "Menyenaraikan contoh amalan rajin dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "11.2",
+       "teks": "Mengenal pasti kepentingan amalan rajin dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "11.3",
+       "teks": "Menjelaskan kesan pengabaian amalan rajin dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "11.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan rajin dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "11.5",
+       "teks": "Mengamalkan sikap rajin dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan rajin dalam hidup bermasyarakat.",
+      "Menerangkan kepentingan amalan rajin dalam hidup bermasyarakat.",
+      "Menghubungkait pengabaian amalan rajin dalam hidup bermasyarakat dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan rajin dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap rajin terhadap masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap rajin terhadap masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "12.0",
+     "teks": "Amalan kerjasama dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "12.1",
+       "teks": "Menyenaraikan contoh amalan kerjasama dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "12.2",
+       "teks": "Menghuraikan kepentingan amalan kerjasama dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "12.3",
+       "teks": "Menjelaskan kesan pengabaian amalan kerjasama dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "12.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan kerjasama dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "12.5",
+       "teks": "Mengamalkan sikap bekerjasama dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan kerjasama dalam hidup bermasyarakat.",
+      "Menerangkan kepentingan amalan kerjasama dalam hidup bermasyarakat.",
+      "Menghubungkait pengabaian amalan kerjasama dalam hidup bermasyarakat dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan kerjasama dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap bekerjasama terhadap masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bekerjasama terhadap masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "13.0",
+     "teks": "Amalan kesederhanaan dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "13.1",
+       "teks": "Menyenaraikan bentuk amalan kesederhanaan dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "13.2",
+       "teks": "Menjelaskan cara amalan kesederhanaan dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "13.3",
+       "teks": "Menghuraikan kepentingan amalan kesederhanaan dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "13.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan kesederhanaan dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "13.5",
+       "teks": "Mengamalkan sikap sederhana dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh bentuk amalan kesederhanaan dalam hidup bermasyarakat.",
+      "Menerangkan cara amalan kesederhanaan dalam hidup bermasyarakat.",
+      "Menghubungkait amalan kesederhanaan dalam hidup bermasyarakat dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan kesederhanaan dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap sederhana terhadap masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bersederhana terhadap masyarakat secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "14.0",
+     "teks": "Amalan toleransi dalam hidup bermasyarakat",
+     "sp": [
+      {
+       "kod": "14.1",
+       "teks": "Mengenal pasti contoh amalan toleransi dalam hidup bermasyarakat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "14.2",
+       "teks": "Menghuraikan kepentingan amalan toleransi dalam hidup bermasyarakat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "14.3",
+       "teks": "Membuat justifikasi kesan pengabaian amalan toleransi dalam hidup bermasyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "14.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan toleransi dalam hidup bermasyarakat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "14.5",
+       "teks": "Mengamalkan sikap bertoleransi dalam hidup bermasyarakat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan toleransi dalam hidup bermasyarakat.",
+      "Menerangkan kepentingan amalan toleransi dalam hidup bermasyarakat.",
+      "Menghubungkait pengabaian amalan toleransi dalam hidup bermasyarakat dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan toleransi dalam hidup bermasyarakat.",
+      "Menghayati dan melaksanakan sikap bertoleransi terhadap masyarakat dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bertoleransi terhadap masyarakat secara tekal serta boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

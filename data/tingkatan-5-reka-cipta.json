@@ -1,0 +1,632 @@
+{
+ "subjek": "REKA CIPTA",
+ "sumber": "Tingkatan 5 - Reka Cipta - SMK.pdf",
+ "rujukan": "Buku teks Reka Cipta Tingkatan 5",
+ "nilai": "Kreatif",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "bidang": [
+  {
+   "kod": "9.0",
+   "tajuk": "LUKISAN TERBANTU KOMPUTER",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Lukisan terbantu komputer (LTK) dalam reka cipta",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Mengenal pasti pelbagai perisian LTK yang terdapat di pasaran.",
+       "bbm": "komputer, perisian CAD 3D"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Mengenal pasti perintah asas perisian LTK Model 3D bagi tujuan : (i) melukis (ii) mendimensi (iii) mengubah suai (iv) memapar.",
+       "bbm": "komputer, perisian CAD 3D"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menentukan perintah asas perisian LTK Model 3D untuk menghasilkan lukisan.",
+       "bbm": "komputer, perisian CAD 3D"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menghasilkan Lukisan Isometrik, Lukisan Ortografik dan Lukisan Pemasangan daripada arahan perisian yang terdapat di dalam perisian LTK Model 3D.",
+       "bbm": "komputer, perisian CAD 3D"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Menjana reka bentuk produk ciptaan dalam bentuk Lukisan Isometri, Lukisan Ortografik dan Lukisan Pemasangan.",
+       "bbm": "set peralatan lukisan teknikal"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan perintah asas perisian LTK Model 3D mengikut tujuan kerja dengan tepat.",
+      "Mengenal pasti perintah asas perisian LTK Model 3D semasa menghasilkan lukisan.",
+      "Menggunakan perintah asas perisian LTK Model 3D untuk membina lukisan terperinci 3D.",
+      "Menganalisis dan menterjemahkan lukisan terperinci 3D kepada lukisan isometri, lukisan ortografik dan lukisan pemasangan menggunakan arahan perisian LTK.",
+      "Menilai muka taip yang bersesuaian dan pendimensian yang tepat pada lukisan terperinci 3D, lukisan isometri, lukisan ortografik dan lukisan pemasangan.",
+      "Menghasilkan reka bentuk produk ciptaan dalam bentuk lukisan terperinci 3D, lukisan isometri, lukisan ortografik dan lukisan pemasangan dalam bentangan A3 mengikut piawai lukisan teknik."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "BAHAN, PERALATAN DAN MESIN PEMBINAAN PRODUK",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Bahan pembinaan produk",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Mengenal pasti pelbagai jenis serta sifat bahan dalam pembinaan produk iaitu: (i) bahan logam a) logam ferus b) logam bukan ferus (ii) bahan bukan logam a) plastik b) kayu c) getah d) gentian.",
+       "bbm": "sampel bahan, peralatan bengkel"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Menerang sifat mekanikal pelbagai jenis bahan pembinaan dalam pembinaan produk.",
+       "bbm": "sampel bahan, peralatan bengkel"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menganalisis sifat mekanikal bahan untuk tujuan pembinaan produk.",
+       "bbm": "borang soal selidik"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Mencadang pelbagai jenis bahan dalam pembinaan produk.",
+       "bbm": "sampel bahan, peralatan bengkel"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan pelbagai jenis bahan dalam pembinaan produk.",
+      "Menerangkan sifat bahan logam dan bukan logam dalam pembinaan produk",
+      "Mengklasifikasikan jenis bahan logam dan bukan logam dalam pembinaan produk",
+      "Membanding sifat mekanikal antara bahan logam dan bukan logam dalam pembinaan produk.",
+      "Mempertimbangkan sifat mekanikal bahan bagi setiap komponen dalam pembinaan produk.",
+      "Mencadangkan bahan yang sesuai dalam pembinaan sesuatu produk."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Peralatan dan mesin dalam pembinaan produk",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Mengenal pasti peralatan dan mesin dalam pembinaan produk untuk memotong, membentuk dan membuat kemasan dalam pembinaan produk.",
+       "bbm": "kertas lakaran, pensel warna"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Memilih peralatan dan mesin yang sesuai dengan penggunaan teknik yang betul untuk memotong, membentuk dan membuat kemasan dalam pembinaan produk.",
+       "bbm": "kertas lakaran, pensel warna"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Mengamalkan langkah - langkah keselamatan dalam penggunaan peralatan dan mesin.",
+       "bbm": "sampel bahan, peralatan bengkel"
+      }
+     ],
+     "tp": [
+      "Menyatakan peralatan dan mesin untuk dalam pembinaan produk.",
+      "Menerangkan prosedur penggunaan peralatan dan mesin yang sistematik dalam pembinaan produk.",
+      "Menunjuk cara penggunaan peralatan dan mesin dengan prosedur yang betul dalam pembinaan produk.",
+      "Menentukan peralatan dan mesin yang sesuai berdasarkan bahan yang digunakan dalam pembinaan produk.",
+      "Mempertimbangkan langkah - langkah keselamatan yang diambil semasa menggunakan peralatan dan mesin yang sesuai berdasarkan bahan yang digunakan.",
+      "Mencadangkan peralatan, mesin dan langkah keselamatan yang sesuai dalam pembinaan sesuatu produk."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "SISTEM",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Sistem mekanikal",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Mengenal pasti jenis sistem mekanikal iaitu : (i) gear (ii) takal dan tali sawat (iii) tuas (iv) pneumatik (v) hidraulik.",
+       "bbm": "set model mekanikal"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Menerangkan komponen asas yang terdapat dalam setiap jenis sistem mekanikal.",
+       "bbm": "set model mekanikal"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Menghuraikan mekanisme kendalian asas pada semua jenis sistem mekanikal.",
+       "bbm": "set model mekanikal"
+      },
+      {
+       "kod": "11.1.4",
+       "teks": "Mereka bentuk aplikasi penyelesaian masalah menggunakan sistem mekanikal dalam pembinaan produk.",
+       "bbm": "set model mekanikal"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti lima jenis sistem mekanikal.",
+      "Menerangkan komponen dalam lima jenis sistem mekanikal.",
+      "Mengaplikasi jenis sistem mekanikal dalam binaan mudah.",
+      "Mengesan mekanisma kendalian asas sistem mekanikal yang terdapat pada produk sedia ada.",
+      "Mempertimbangkan jenis sistem mekanikal yang paling sesuai berdasarkan masalah yang diberi.",
+      "Mereka bentuk aplikasi penyelesaian masalah menggunakan aplikasi sistem mekanikal pada produk dalam pelbagai media."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Sistem elektrik",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Menyatakan nama dan maksud simbol komponen elektrik berikut: (i) Geganti (ii) Transformer Injak Naik dan Injak Turun (iii) Motor elektrik Arus Ulang Alik (AU) dan Arus Terus (AT) (iv) Solenoid.",
+       "bbm": "kit komponen elektronik"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Menerangkan fungsi komponen yang terdapat dalam sistem elektrik.",
+       "bbm": "kit komponen elektronik"
+      },
+      {
+       "kod": "11.2.3",
+       "teks": "Mereka bentuk aplikasi penyelesaian masalah menggunakan sistem elektrik dalam pembinaan produk.",
+       "bbm": "kit komponen elektronik"
+      }
+     ],
+     "tp": [
+      "Menyatakan empat komponen sistem elektrik yang telah dipelajari.",
+      "Menjelaskan fungsi empat komponen sistem elektrik yang telah dipelajari.",
+      "Mengaplikasi sistem elektrik dalam binaan mudah.",
+      "Mengesan operasi sistem elektrik yang terdapat pada produk sedia ada.",
+      "Mempertimbangkan sistem elektrik yang paling sesuai berdasarkan masalah yang diberi.",
+      "Mereka bentuk aplikasi penyelesaian masalah menggunakan aplikasi sistem elektrik pada produk dalam pelbagai media."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Sistem elektronik",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Menyatakan nama dan maksud simbol komponen elektronik berikut: (i) Suis (ii) Perintang (iii) Diod (iv) Transistor (v) Pemuat (Capasitor) (vi) Pembaz (Buzzer).",
+       "bbm": "kit komponen elektronik"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Menerangkan fungsi komponen yang terdapat dalam sistem elektronik.",
+       "bbm": "kit komponen elektronik"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Mereka bentuk aplikasi penyelesaian masalah menggunakan sistem elektronik dalam pembinaan produk.",
+       "bbm": "kit komponen elektronik"
+      }
+     ],
+     "tp": [
+      "Menyatakan enam komponen sistem elektronik yang telah dipelajari.",
+      "Menjelaskan fungsi enam komponen sistem elektronik yang telah dipelajari.",
+      "Mengaplikasi sistem elektronik dalam binaan mudah.",
+      "Mengesan operasi sistem elektronik yang terdapat pada produk sedia ada.",
+      "Mempertimbangkan sistem elektronik yang paling sesuai berdasarkan masalah yang diberi.",
+      "Mereka bentuk aplikasi penyelesaian masalah menggunakan aplikasi sistem elektronik pada produk dalam pelbagai media."
+     ]
+    },
+    {
+     "kod": "11.4",
+     "teks": "Sistem kawalan",
+     "sp": [
+      {
+       "kod": "11.4.1",
+       "teks": "Menerangkan prinsip sistem kawalan : (i) Input-Process-Output (ii) sistem kawalan terbuka (iii) sistem kawalan tertutup.",
+       "bbm": "kit komponen elektronik"
+      },
+      {
+       "kod": "11.4.2",
+       "teks": "Mengenal pasti operasi sistem kawalan iaitu : (i) manual (ii) automatik (iii) semi-automatik.",
+       "bbm": "kit komponen elektronik"
+      },
+      {
+       "kod": "11.4.3",
+       "teks": "Mengenal pasti komponen sistem kawalan iaitu : (i) Litar Bersepadu (Integrated Circuit) a) Pemasa (Timer) b) Pengira (Counter) (ii) Penderia (Sensor) a) Penderia Sentuh (Touch Sensor) b) Penderia Infra Merah (InfraRed Sensor) c) Penderia warna (Colour Sensor) d) Penderia pergerakan (Motion Sensor).",
+       "bbm": "kit komponen elektronik"
+      },
+      {
+       "kod": "11.4.4",
+       "teks": "Mengenal pasti jenis sistem kawalan iaitu : (i) sistem kawalan gabungan (mekanikal, elektrik dan elektronik) (ii) Pengawal Logik Aturcara (Programmable Logic Controller).",
+       "bbm": "set model mekanikal"
+      },
+      {
+       "kod": "11.4.5",
+       "teks": "Mengaplikasi sistem kawalan pada produk.",
+       "bbm": "kit komponen elektronik"
+      }
+     ],
+     "tp": [
+      "Menyatakan prinsip sistem kawalan yang telah dipelajari.",
+      "Menerangkan operasi sistem kawalan yang telah dipelajari.",
+      "Mengaplikasi sistem kawalan dalam binaan mudah.",
+      "Mengesan operasi sistem kawalan yang terdapat di dalam produk yang dipilih.",
+      "Mempertimbangkan sistem kawalan yang paling sesuai berdasarkan situasi yang diberi.",
+      "Mereka bentuk aplikasi penyelesaian masalah menggunakan aplikasi sistem kawalan pada produk dalam pelbagai media."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "PEMBINAAN DAN PENGUJIAN MODEL BERFUNGSI DAN PROTOTAIP",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Perancangan dan pembinaan model berfungsi dan prototaip",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Menyatakan definisi model berfungsi dan prototaip.",
+       "bbm": "prototaip, carta alir kerja"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Menerangkan ciri-ciri model berfungsi dan prototaip dari aspek: (i) Bahan (ii) Skala (iii) Kefungsian.",
+       "bbm": "sampel bahan, peralatan bengkel"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Menerangkan kepentingan merancang pembinaan model berfungsi dan prototaip.",
+       "bbm": "prototaip, carta alir kerja"
+      },
+      {
+       "kod": "12.1.4",
+       "teks": "Menghasilkan jadual kerja dalam pembinaan model berfungsi dan prototaip.",
+       "bbm": "borang soal selidik"
+      },
+      {
+       "kod": "12.1.5",
+       "teks": "Mengenal pasti penggunaan simbol-simbol dalam carta alir kerja.",
+       "bbm": "prototaip, carta alir kerja"
+      },
+      {
+       "kod": "12.1.6",
+       "teks": "Menganalisis carta alir kerja pembinaan model berfungsi atau prototaip yang dirancang.",
+       "bbm": "borang soal selidik"
+      },
+      {
+       "kod": "12.1.7",
+       "teks": "Menghasilkan carta alir kerja untuk pembinaan model berfungsi dan prototaip berdasarkan idea yang telah dijana.",
+       "bbm": "peta minda, kertas sebak"
+      },
+      {
+       "kod": "12.1.8",
+       "teks": "Merancang dan menyediakan bahan atau komponen sebenar berdasarkan idea yang telah dijana.",
+       "bbm": "peta minda, kertas sebak"
+      },
+      {
+       "kod": "12.1.9",
+       "teks": "Membina model berfungsi atau prototaip berdasarkan idea yang telah dijana.",
+       "bbm": "peta minda, kertas sebak"
+      },
+      {
+       "kod": "12.1.10",
+       "teks": "Menghasilkan kemasan model berfungsi atau prototaip dengan baik.",
+       "bbm": "prototaip, carta alir kerja"
+      }
+     ],
+     "tp": [
+      "Menerangkan kepentingan merancang pembinaan model berfungsi dan prototaip dalam proses reka cipta.",
+      "Merancang pembinaan jadual kerja dan carta alir kerja model berfungsi atau prototaip pembinaan model berfungsi dan prototaip berdasarkan idea yang telah dijana.",
+      "Mengaplikasi simbol yang tepat dalam menyediakan carta alir kerja pembinaan model berfungsi dan prototaip berdasarkan idea yang telah dijana.",
+      "Menganalisis kefungsian untuk model berfungsi atau prototaip berdasarkan idea yang telah dijana.",
+      "Menentukan penggunaan bahan, peralatan dan mesin serta kefungsian terbaik model berfungsi atau prototaip berdasarkan idea yang telah dijana.",
+      "Membina model berfungsi atau prototaip yang kreatif serta menepati lukisan terperinci dan jadual kerja yang telah dirancang."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Pengujian model berfungsi atau prototaip",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Menerangkan kaedah pengujian iaitu: (i) ujian makmal (ii) ujian parameter.",
+       "bbm": "prototaip, carta alir kerja"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Menguji model berfungsi atau prototaip berdasarkan faktor berikut: (i) kefungsian (ii) ketahanan (iii) had kemampuan.",
+       "bbm": "prototaip, carta alir kerja"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Menentukan kekuatan dan kelemahan model berfungsi atau prototaip berdasarkan: (i) kefungsian (ii) ketahanan (iii) had kemampuan.",
+       "bbm": "prototaip, carta alir kerja"
+      },
+      {
+       "kod": "12.2.4",
+       "teks": "Menilai tahap keselamatan model berfungsi atau prototaip yang dibina.",
+       "bbm": "sampel bahan, peralatan bengkel"
+      },
+      {
+       "kod": "12.2.5",
+       "teks": "Mencadangkan penambahbaikan berdasarkan pengujian dan penilaian model berfungsi atau prototaip.",
+       "bbm": "prototaip, carta alir kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan kaedah pengujian model berfungsi dan prototaip.",
+      "Menerangkan kaedah pengujian model berfungsi dan prototaip.",
+      "Mengaplikasikan kaedah pengujian pada model berfungsi atau prototaip.",
+      "Menganalisis kekuatan dan kelemahan model berfungsi atau prototaip berdasarkan pengujian produk.",
+      "Menilai tahap keselamatan model berfungsi atau prototaip yang dibina.",
+      "Mencadangkan penambahbaikan berdasarkan analisis fungsi dan penilaian keselamatan model berfungsi atau prototaip."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "PENJENAMAAN PRODUK",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Klasifikasi produk",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Menerangkan dua klasfikasi produk iaitu: (i) produk pengguna (ii) produk keluaran industri.",
+       "bbm": "produk sedia ada"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Mengkategori produk pengguna dan produk industri.",
+       "bbm": "produk sedia ada"
+      }
+     ],
+     "tp": [
+      "Menerangkan produk pengguna dan produk keluaran industri.",
+      "Menerangkan jenis-jenis jenama,logo dan slogan bagi produk.",
+      "Menjana idea dalam mereka bentuk jenama, logo dan slogan berdasarkan produk yang telah dibina.",
+      "Manilai reka bentuk ciri-ciri jenama, logo dan slogan produk berdasarkan penjanaan idea yang telah dihasilkan.",
+      "Memilih reka bentuk jenama, logo dan slogan produk yang terbaik berdasarkan analisis penjanaan idea.",
+      "Menghasilkan jenama, logo dan slogan produk secara berkesan serta kreatif."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Jenama produk",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Mengenal pasti jenis reka bentuk jenama iaitu: (i) Bentuk nama (brand name) (ii) Bentuk cap (brand mark) (iii) Bentuk cap dagangan berciri perseorangan (trade character) (iv) Bentuk cap dagangan ®.",
+       "bbm": "contoh logo dan jenama"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Menilai ciri - ciri pemilihan jenama yang baik bagi produk.",
+       "bbm": "contoh logo dan jenama"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Menghasilkan jenama produk yang baik.",
+       "bbm": "contoh logo dan jenama"
+      }
+     ],
+     "tp": [
+      "Menerangkan produk pengguna dan produk keluaran industri.",
+      "Menerangkan jenis-jenis jenama,logo dan slogan bagi produk.",
+      "Menjana idea dalam mereka bentuk jenama, logo dan slogan berdasarkan produk yang telah dibina.",
+      "Manilai reka bentuk ciri-ciri jenama, logo dan slogan produk berdasarkan penjanaan idea yang telah dihasilkan.",
+      "Memilih reka bentuk jenama, logo dan slogan produk yang terbaik berdasarkan analisis penjanaan idea.",
+      "Menghasilkan jenama, logo dan slogan produk secara berkesan serta kreatif."
+     ]
+    },
+    {
+     "kod": "13.3",
+     "teks": "Logo produk",
+     "sp": [
+      {
+       "kod": "13.3.1",
+       "teks": "Menentukan jenis - jenis logo produk iaitu: (i) Logo huruf (ii) Logo simbol (iii) Logo representasi atau kombinasi.",
+       "bbm": "contoh logo dan jenama"
+      },
+      {
+       "kod": "13.3.2",
+       "teks": "Menilai ciri-ciri logo yang baik seperti.",
+       "bbm": "contoh logo dan jenama"
+      },
+      {
+       "kod": "13.3.3",
+       "teks": "Menghasilkan logo yang sesuai untuk produk yang dibina.",
+       "bbm": "contoh logo dan jenama"
+      }
+     ],
+     "tp": [
+      "Menerangkan produk pengguna dan produk keluaran industri.",
+      "Menerangkan jenis-jenis jenama,logo dan slogan bagi produk.",
+      "Menjana idea dalam mereka bentuk jenama, logo dan slogan berdasarkan produk yang telah dibina.",
+      "Manilai reka bentuk ciri-ciri jenama, logo dan slogan produk berdasarkan penjanaan idea yang telah dihasilkan.",
+      "Memilih reka bentuk jenama, logo dan slogan produk yang terbaik berdasarkan analisis penjanaan idea.",
+      "Menghasilkan jenama, logo dan slogan produk secara berkesan serta kreatif."
+     ]
+    },
+    {
+     "kod": "13.4",
+     "teks": "Slogan produk",
+     "sp": [
+      {
+       "kod": "13.4.1",
+       "teks": "Menerangkan jenis dan ciri slogan dalam menghasilkan slogan sesuai untuk sesuatu produk.",
+       "bbm": "contoh logo dan jenama"
+      },
+      {
+       "kod": "13.4.2",
+       "teks": "Menghasilkan slogan yang sesuai untuk produk yang dibina berdasarkan kepada jenis slogan dan ciri.",
+       "bbm": "contoh logo dan jenama"
+      }
+     ],
+     "tp": [
+      "Menerangkan produk pengguna dan produk keluaran industri.",
+      "Menerangkan jenis-jenis jenama,logo dan slogan bagi produk.",
+      "Menjana idea dalam mereka bentuk jenama, logo dan slogan berdasarkan produk yang telah dibina.",
+      "Manilai reka bentuk ciri-ciri jenama, logo dan slogan produk berdasarkan penjanaan idea yang telah dihasilkan.",
+      "Memilih reka bentuk jenama, logo dan slogan produk yang terbaik berdasarkan analisis penjanaan idea.",
+      "Menghasilkan jenama, logo dan slogan produk secara berkesan serta kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "14.0",
+   "tajuk": "PEMASARAN PRODUK",
+   "sk": [
+    {
+     "kod": "14.1",
+     "teks": "Pemasaran produk",
+     "sp": [
+      {
+       "kod": "14.1.1",
+       "teks": "Menerangkan objektif penentuan harga produk.",
+       "bbm": "contoh brosur produk"
+      },
+      {
+       "kod": "14.1.2",
+       "teks": "Menentukan kos pengeluaran bagi sesuatu produk.",
+       "bbm": "contoh brosur produk"
+      },
+      {
+       "kod": "14.1.3",
+       "teks": "Menentukan harga jualan produk berdasarkan: (i) Peratus margin keuntungan (ii) Harga jualan lebih tinggi daripada kos pembinaan (mark – up price).",
+       "bbm": "contoh brosur produk"
+      },
+      {
+       "kod": "14.1.4",
+       "teks": "Menilai faktor pemilihan tempat pemasaran. (i) Jenis perniagaan (ii) Golongan pengguna (iii) Modal (iv) Infrastruktur (v) Pesaing (vi) Potensi untuk berkembang (vii) Undang-undang yang melindungi perniagaan.",
+       "bbm": "contoh brosur produk"
+      },
+      {
+       "kod": "14.1.5",
+       "teks": "Menerangkan tujuan membuat promosi.",
+       "bbm": "contoh brosur produk"
+      },
+      {
+       "kod": "14.1.6",
+       "teks": "Menerangkan kaedah promosi iaitu : (i) pengiklanan (ii) publisiti (iii) promosi jualan (iv) jualan langsung.",
+       "bbm": "contoh brosur produk"
+      },
+      {
+       "kod": "14.1.7",
+       "teks": "Menghasilkan brosur secara grafik berdasarkan ciri-ciri brosur yang baik iaitu: (i) nama produk (ii) gambar produk (iii) harga (iv) logo dan slogan (v) maklumat pengeluar (vi) speksifikasi produk (vii) penerangan produk.",
+       "bbm": "borang soal selidik"
+      },
+      {
+       "kod": "14.1.8",
+       "teks": "Menghasilkan manual pengguna berdasarkan produk yang dihasilkan iaitu : (i) arahan pemasangan (ii) cara penggunaan (iii) penyelenggaraan produk (iv) tips keselamatan.",
+       "bbm": "set peralatan lukisan teknikal"
+      }
+     ],
+     "tp": [
+      "Menyatakan objektif penentuan harga pada produk.",
+      "Menjelaskan kaedah menentukan kos pengeluaran dan harga jualan produk.",
+      "Menyediakan kos pengeluaran dan harga jualan produk yang telah dibina murid.",
+      "Mengesan tempat pemasaran produk yang telah dibina murid berdasarkan faktor pemilhan tempat.",
+      "Mencadangkan kaedah promosi yang sesuai dengan produk yang telah dibina murid.",
+      "Menghasilkan brosur dan manual pengguna dalam bentuk grafik berdasarkan berfungsi atau prototaip yang telah dibina murid."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "15.0",
+   "tajuk": "HARTA INTELEK",
+   "sk": [
+    {
+     "kod": "15.1",
+     "teks": "Harta intelek dalam reka cipta",
+     "sp": [
+      {
+       "kod": "15.1.1",
+       "teks": "Menerangkan definisi harta intelek.",
+       "bbm": "tayangan video, kajian kes"
+      },
+      {
+       "kod": "15.1.2",
+       "teks": "Menerangkan kepentingan harta intelek.",
+       "bbm": "tayangan video, kajian kes"
+      },
+      {
+       "kod": "15.1.3",
+       "teks": "Menjelaskan jenis harta intelek berikut : (i) hak cipta (ii) harta industri a) Paten b) Cap Dagangan c) Reka Bentuk Industri d) Petunjuk Geografi e) Reka bentuk Susun Atur Litar Bersepadu.",
+       "bbm": "tayangan video, kajian kes"
+      },
+      {
+       "kod": "15.1.4",
+       "teks": "Menghuraikan proses mendaftarkan harta intelek mengikut jenis produk.",
+       "bbm": "tayangan video, kajian kes"
+      },
+      {
+       "kod": "15.1.5",
+       "teks": "Membuat justifikasi keperluan pendaftaran bagi sesuatu harta intelek.",
+       "bbm": "tayangan video, kajian kes"
+      },
+      {
+       "kod": "15.1.6",
+       "teks": "Mengkaji isu-isu berkaitan kepentingan harta intelek.",
+       "bbm": "tayangan video, kajian kes"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi harta intelek.",
+      "Menjelaskan jenis harta intelek.",
+      "Mengelaskan produk sedia ada mengikut jenis harta intelek.",
+      "Menganalisis proses mendaftarkan harta intelek mengikut jenis produk.",
+      "Membuat justifikasi kepentingan jenis harta intelek berdasarkan produk yang telah dikesan.",
+      "Menghasilkan laporan isu-isu berkaitan harta intelek yang telah dikesan dalam bentuk pelbagai media."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "16.0",
+   "tajuk": "PENDOKUMENTASIAN",
+   "sk": [
+    {
+     "kod": "16.1",
+     "teks": "Dokumentasi dan persembahan reka ciptaan",
+     "sp": [
+      {
+       "kod": "16.1.1",
+       "teks": "Menerangkan kepentingan pendokumentasian dalam proses reka cipta.",
+       "bbm": "folio, slaid persembahan"
+      },
+      {
+       "kod": "16.1.2",
+       "teks": "Menghasilkan dokumentasi reka ciptaan mengikut format yang ditetapkan.",
+       "bbm": "folio, slaid persembahan"
+      },
+      {
+       "kod": "16.1.3",
+       "teks": "Menghasilkan persembahan /reka ciptaan menggunakan pelbagai media.",
+       "bbm": "sampel bahan, peralatan bengkel"
+      },
+      {
+       "kod": "16.1.4",
+       "teks": "Mempersembahkan produk yang terbaik dalam bentuk secara berkesan dan kreatif.",
+       "bbm": "produk sedia ada"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan pendokumentasian dalam proses reka cipta.",
+      "Menerangkan proses penghasilan reka cipta dalam bentuk dokumentasi.",
+      "Menyediakan pendokumentasi produk reka ciptaan dengan mengikut format yang ditetapkan.",
+      "Memaparkan hasil dokumentasi berdasarkan projek reka ciptaan dengan lengkap dan sistematik",
+      "Mencadangkan reka bentuk dokumentasi projek reka ciptaan sebenar menggunakan pelbagai media",
+      "Membuat pendokumentasian dan persembahan secara kreatif dan berkesan projek reka ciptaan menggunakan pelbagai media."
+     ]
+    }
+   ]
+  }
+ ]
+}

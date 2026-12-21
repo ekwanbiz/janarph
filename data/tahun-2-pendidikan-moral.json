@@ -1,0 +1,562 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TAHUN",
+ "tahun": 2,
+ "sumber": "Tahun 2 - Pendidikan Moral - SK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tahun 2",
+ "nilai": "Kasih sayang",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SAYA DAN KELUARGA",
+   "sk": [
+    {
+     "kod": "1.0",
+     "teks": "Kepatuhan kepada ajaran agama",
+     "sp": [
+      {
+       "kod": "1.1",
+       "teks": "Memberi contoh perlakuan patuh kepada ajaran agama dalam keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.2",
+       "teks": "Menghuraikan tujuan patuh kepada ajaran agama dalam keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "1.3",
+       "teks": "Menjelaskan kaitan antara patuh dalam ajaran agama dan taat kepada keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.4",
+       "teks": "Melahirkan perasaan apabila patuh kepada ajaran agama.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "1.5",
+       "teks": "Melaksanakan sikap patuh kepada ajaran agama dalam keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh perlakuan patuh kepada ajaran agama dalam keluarga.",
+      "Menerangkan tujuan patuh kepada ajaran agama dalam kepada keluarga.",
+      "Menghubungkait perlakuan patuh kepada ajaran agama dan taat kepada keluarga.",
+      "Mengenal pasti dan mempamerkan perasaan apabila patuh kepada ajaran agama.",
+      "Menghayati dan melaksanakan perlakuan patuh kepada ajaran agama dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan perlakuan patuh kepada ajaran agama secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.0",
+     "teks": "Bantuan kepada keluarga",
+     "sp": [
+      {
+       "kod": "2.1",
+       "teks": "Menyenaraikan jenis bantuan yang boleh diberikan kepada keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.2",
+       "teks": "Menjelaskan cara memberi bantuan kepada keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "2.3",
+       "teks": "Menganalisis kesan memberi bantuan kepada keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "2.4",
+       "teks": "Menzahirkan perasaan apabila memberi bantuan kepada keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "2.5",
+       "teks": "Mengamalkan sikap memberi bantuan kepada keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis bantuan dalam keluarga.",
+      "Menerangkan cara memberi bantuan kepada keluarga.",
+      "Menghubungkait perlakuan memberi bantuan kepada keluarga dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila memberi bantuan kepada keluarga.",
+      "Menghayati dan melaksanakan sikap memberi bantuan kepada keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap memberi bantuan kepada keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.0",
+     "teks": "Tanggungjawab terhadap keluarga",
+     "sp": [
+      {
+       "kod": "3.1",
+       "teks": "Menyenaraikan contoh tanggungjawab terhadap keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.2",
+       "teks": "Menjelaskan cara melaksanakan tanggungjawab terhadap keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "3.3",
+       "teks": "Menghuraikan kepentingan melaksanakan tanggungjawab terhadap keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.4",
+       "teks": "Menzahirkan perasaan apabila melaksanakan tanggungjawab terhadap keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "3.5",
+       "teks": "Mengamalkan sikap bertanggungjawab terhadap keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh tanggungjawab terhadap keluarga.",
+      "Menerangkan cara melaksanakan tanggungjawab terhadap keluarga.",
+      "Menghubungkait perlakuan bertangggungjawab terhadap keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bertanggungjawab terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap bertanggungjawab terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap bertanggungjawab terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.0",
+     "teks": "Berterima kasih terhadap keluarga",
+     "sp": [
+      {
+       "kod": "4.1",
+       "teks": "Menyenaraikan cara berterima kasih terhadap keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.2",
+       "teks": "Menjelaskan kepentingan berterima kasih terhadap keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "4.3",
+       "teks": "Menghuraikan kesan mengabaikan sikap berterima kasih terhadap keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.4",
+       "teks": "Melahirkan perasaan apabila berterima kasih terhadap keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "4.5",
+       "teks": "Mengamalkan sikap berterima kasih terhadap keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara berterima kasih terhadap keluarga.",
+      "Menerangkan kepentingan berterima kasih terhadap keluarga.",
+      "Menghubungkait perlakuan berterima kasih terhadap keluarga dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila berterima kasih terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap berterima kasih terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap berterima kasih terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.0",
+     "teks": "Hemah tinggi dalam keluarga",
+     "sp": [
+      {
+       "kod": "5.1",
+       "teks": "Menyenaraikan amalan hemah tinggi dalam keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.2",
+       "teks": "Menjelaskan kepentingan hemah tinggi dalam keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "5.3",
+       "teks": "Menganalisis kesan tidak bersikap hemah tinggi dalam keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.4",
+       "teks": "Melahirkan perasaan apabila berhemah tinggi dalam keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "5.5",
+       "teks": "Mengamalkan sikap hemah tinggi dalam keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan amalan hemah tinggi dalam keluarga.",
+      "Menerangkan kepentingan hemah tinggi dalam keluarga.",
+      "Menghubungkait perlakuan hemah tinggi dalam keluarga dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap hemah tinggi terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap hemah tinggi terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap hemah tinggi terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.0",
+     "teks": "Hormati ahli keluarga",
+     "sp": [
+      {
+       "kod": "6.1",
+       "teks": "Mengenal pasti hubungan antara ahli keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "6.2",
+       "teks": "Menjelaskan cara menghormati ahli keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "6.3",
+       "teks": "Menghuraikan kepentingan menghormati ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.4",
+       "teks": "Menceritakan perasaan apabila menghormati ahli keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "6.5",
+       "teks": "Mengamalkan perlakuan menghormati ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan hubungan antara ahli keluarga.",
+      "Menerangkan cara menghormati ahli keluarga.",
+      "Menghubungkait perlakuan hormat dalam keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap hormat terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap hormat terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap hormat terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.0",
+     "teks": "Sayangi ahli keluarga",
+     "sp": [
+      {
+       "kod": "7.1",
+       "teks": "Menjelaskan ciri-ciri keluarga yang bahagia.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "7.2",
+       "teks": "Memerihalkan cara mengeratkan kasih sayang sesama ahli keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "7.3",
+       "teks": "Membuat kesimpulan kepentingan menyayangi ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "7.4",
+       "teks": "Menzahirkan perasaan apabila dapat menyayangi sesama ahli keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "7.5",
+       "teks": "Mengamalkan sikap kasih sayang terhadap ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri-ciri keluarga bahagia.",
+      "Menerangkan cara mengeratkan kasih sayang sesama ahli keluarga.",
+      "Menghubungkait perlakuan sayang terhadap ahli keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila menyayangi ahli keluarga.",
+      "Menghayati dan melaksanakan sikap sayang terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap sayang terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "8.0",
+     "teks": "Bersikap adil terhadap keluarga",
+     "sp": [
+      {
+       "kod": "8.1",
+       "teks": "Menyenaraikan sikap adil terhadap keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "8.2",
+       "teks": "Menghuraikan cara bersikap adil terhadap keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "8.3",
+       "teks": "Menjelaskan kepentingan bersikap adil terhadap keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "8.4",
+       "teks": "Menceritakan perasaan bersikap adil terhadap keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "8.5",
+       "teks": "Mengamalkan sikap adil terhadap keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan sikap adil terhadap keluarga.",
+      "Menerangkan cara bersikap adil terhadap keluarga.",
+      "Menghubungkait perlakuan adil dalam keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap adil terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap adil terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap adil terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "9.0",
+     "teks": "Berani menjaga nama baik keluarga",
+     "sp": [
+      {
+       "kod": "9.1",
+       "teks": "Menyenaraikan contoh menjaga nama baik keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "9.2",
+       "teks": "Menjelaskan cara menjaga nama baik keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "9.3",
+       "teks": "Menerangkan kepentingan menjaga nama baik keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "9.4",
+       "teks": "Menceritakan perasaan dalam mempertahankan nama baik keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "9.5",
+       "teks": "Mengamalkan sikap berani menjaga nama baik keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh menjaga nama baik keluarga.",
+      "Menerangkan cara menjaga nama baik keluarga.",
+      "Menghubungkait perlakuan berani menjaga nama baik keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila berani menjaga nama baik keluarga.",
+      "Menghayati dan melaksanakan sikap berani menjaga nama baik keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap berani menjaga nama baik keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "10.0",
+     "teks": "Jujur terhadap ahli keluarga",
+     "sp": [
+      {
+       "kod": "10.1",
+       "teks": "Menyenaraikan contoh sikap jujur.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "10.2",
+       "teks": "Menjelaskan cara bersikap jujur terhadap ahli keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "10.3",
+       "teks": "Mengkaji kesan bersikap jujur terhadap ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "10.4",
+       "teks": "Menzahirkan perasaan bersikap jujur terhadap ahli keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "10.5",
+       "teks": "Mengamalkan sikap jujur terhadap ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh sikap jujur terhadap keluarga.",
+      "Menerangkan cara bersikap jujur terhadap keluarga.",
+      "Menghubungkait perlakuan jujur dalam keluarga dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap jujur terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap jujur terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap jujur terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "11.0",
+     "teks": "Rajin terhadap ahli keluarga",
+     "sp": [
+      {
+       "kod": "11.1",
+       "teks": "Menyenaraikan contoh sikap rajin yang boleh dilakukan terhadap ahli keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "11.2",
+       "teks": "Menjelaskan cara bersikap rajin terhadap ahli keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "11.3",
+       "teks": "Menghuraikan kepentingan bersikap rajin terhadap ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "11.4",
+       "teks": "Menzahirkan perasaan apabila bersikap rajin terhadap ahli keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "11.5",
+       "teks": "Mengamalkan sikap rajin terhadap ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh sikap rajin yang boleh dilakukan terhadap ahli keluarga.",
+      "Menerangkan cara bersikap rajin terhadap ahli keluarga.",
+      "Menghubungkait perlakuan rajin dalam keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap rajin terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap rajin terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap rajin terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "12.0",
+     "teks": "Kerjasama dalam keluarga",
+     "sp": [
+      {
+       "kod": "12.1",
+       "teks": "Menyenaraikan tugasan yang boleh dilakukan bersama-sama keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "12.2",
+       "teks": "Menghuraikan cara melaksanakan tugasan bersama-sama keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "12.3",
+       "teks": "Menjelaskan kesan bekerjasama dan tidak bekerjasama dengan ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "12.4",
+       "teks": "Menzahirkan perasaan apabila melaksanakan tugasan bersama-sama keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "12.5",
+       "teks": "Mengamalkan sikap bekerjasama dengan ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan tugasan yang boleh dilakukan bersama-sama keluarga.",
+      "Menerangkan cara melaksanakan tugasan bersama-sama keluarga.",
+      "Menghubungkait perlakuan kerjasama dalam keluarga dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bekerjasama bersama-sama keluarga.",
+      "Menghayati dan melaksanakan sikap bekerjasama bersama-sama keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap bekerjasama bersama-sama keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "13.0",
+     "teks": "Kesederhanaan dalam keluarga",
+     "sp": [
+      {
+       "kod": "13.1",
+       "teks": "Memberi contoh bersikap sederhana dalam keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "13.2",
+       "teks": "Menghuraikan cara bersikap sederhana dalam keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "13.3",
+       "teks": "Menjelaskan kebaikan bersikap sederhana dalam keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "13.4",
+       "teks": "Menzahirkan perasaan apabila bersikap sederhana dalam keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "13.5",
+       "teks": "Mengamalkan sikap bersederhana dalam keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh bersikap sederhana dalam keluarga.",
+      "Menerangkan cara bersikap sederhana dalam keluarga.",
+      "Menghubungkait perlakuan bersikap sederhana dalam keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap sederhana terhadap keluarga.",
+      "Menghayati dan melaksanakan sikap sederhana terhadap keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap sederhana terhadap keluarga secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "14.0",
+     "teks": "Toleransi terhadap ahli keluarga",
+     "sp": [
+      {
+       "kod": "14.1",
+       "teks": "Memberi contoh sikap bertoleransi terhadap ahli keluarga.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "14.2",
+       "teks": "Menjelaskan cara bertoleransi terhadap ahli keluarga.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "14.3",
+       "teks": "Menghuraikan manfaat bertoleransi terhadap ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "14.4",
+       "teks": "Melahirkan perasaan apabila dapat bertoleransi terhadap ahli keluarga.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "14.5",
+       "teks": "Mengamalkan sikap bertoleransi terhadap ahli keluarga.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh sikap bertoleransi terhadap ahli keluarga.",
+      "Menerangkan cara bertoleransi terhadap ahli keluarga.",
+      "Menghubungkait perlakuan bertoleransi terhadap ahli keluarga dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bertoleransi terhadap ahli keluarga.",
+      "Menghayati dan melaksanakan sikap toleransi terhadap ahli keluarga dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap toleransi terhadap ahli keluarga secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

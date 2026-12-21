@@ -1,0 +1,811 @@
+{
+ "subjek": "SAINS",
+ "label": "TAHUN",
+ "tahun": 5,
+ "sumber": "Tahun 5 - Sains - SK.pdf",
+ "rujukan": "Buku teks Sains Tahun 5",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN SAINTIFIK",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Kemahiran proses sains",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Memerhati dengan menggunakan semua deria yang terlibat dan alat jika perlu untuk membuat pemerhatian secara kualitatif bagi menerangkan fenomena atau perubahan yang berlaku.",
+       "bbm": "kanta pembesar, objek maujud"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengelas dengan membandingkan atau mengenal pasti persamaan dan perbezaan berdasarkan ciri sepunya.",
+       "bbm": "kad gambar, carta pengelasan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengukur dan menggunakan nombor dengan menggunakan alat dan unit piawai dengan teknik yang betul.",
+       "bbm": "pembaris, neraca, termometer"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membuat inferens dengan menyatakan kesimpulan awal atau penerangan yang munasabah bagi sesuatu pemerhatian dengan menggunakan maklumat yang diperoleh.",
+       "bbm": "gambar situasi, lembaran kerja"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Meramal dengan membuat jangkaan tentang sesuatu peristiwa atau fenomena berdasarkan pemerhatian, pengalaman lalu atau data.",
+       "bbm": "jadual data, lembaran kerja"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Berkomunikasi dengan merekod maklumat atau idea dalam bentuk yang sesuai dan mempersembahkan maklumat atau idea tersebut secara sistematik.",
+       "bbm": "carta, graf, kertas mahjung"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Menggunakan perhubungan ruang dan masa dengan menyusun kejadian sesuatu fenomena atau peristiwa mengikut kronologi berdasarkan masa.",
+       "bbm": "kad urutan peristiwa"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Mentafsir data dengan memilih idea yang relevan tentang objek, peristiwa atau pola yang terdapat pada data untuk membuat penerangan.",
+       "bbm": "jadual data, graf"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Mendefinisi secara operasi dengan memerihalkan satu tafsiran tentang perkara yang dilakukan dan diperhatikan bagi sesuatu situasi mengikut aspek yang ditentukan.",
+       "bbm": "lembaran kerja situasi"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Mengawal pemboleh ubah dengan menentukan pemboleh ubah bergerak balas dan dimalarkan setelah pemboleh ubah dimanipulasi ditentukan dalam sesuatu penyiasatan.",
+       "bbm": "jadual pemboleh ubah"
+      },
+      {
+       "kod": "1.1.11",
+       "teks": "Membuat hipotesis dengan membuat pernyataan umum yang boleh diuji tentang hubungan antara pemboleh ubah dalam sesuatu penyiasatan.",
+       "bbm": "kad pernyataan hipotesis"
+      },
+      {
+       "kod": "1.1.12",
+       "teks": "Mengeksperimen dengan menggunakan kemahiran proses sains asas bagi mengumpul dan mentafsir data serta membuat rumusan untuk membuktikan hipotesis dan membuat laporan.",
+       "bbm": "radas eksperimen, templat laporan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali kemahiran proses sains.",
+      "Memerihalkan kemahiran proses sains.",
+      "Mengaplikasikan kemahiran proses sains untuk melaksanakan sesuatu tugasan.",
+      "Menganalisis kemahiran proses sains untuk menyelesaikan masalah atau melaksanakan sesuatu tugasan.",
+      "Menilai kemahiran proses sains untuk menyelesaikan masalah atau melaksanakan sesuatu tugasan.",
+      "Mereka bentuk eksperimen bagi menyelesaikan masalah secara sistematik, dan bertanggungjawab ke atas diri, rakan dan alam sekitar."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "MANUSIA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Sistem rangka manusia",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Memerihalkan fungsi rangka utama manusia.",
+       "bbm": "model rangka manusia"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengenal pasti tulang dan kedudukan sendi dalam sistem rangka manusia.",
+       "bbm": "model rangka, carta tulang"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menyatakan fungsi sendi dalam sistem rangka manusia.",
+       "bbm": "carta sendi, model rangka"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menaakul kepentingan sistem rangka kepada tubuh manusia.",
+       "bbm": "gambar situasi, lembaran kerja"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menjelaskan pemerhatian tentang sistem rangka manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Melabel rangka utama manusia.",
+      "Memerihalkan fungsi setiap bahagian utama yang terlibat dalam sistem peredaran darah.",
+      "Melakar laluan peredaran darah manusia.",
+      "Menaakul kepentingan sistem rangka dan sistem peredaran darah kepada tubuh manusia.",
+      "Menjana idea kepentingan penjagaan semua sistem dalam tubuh manusia.",
+      "Berkomunikasi secara kreatif dan inovatif tentang perkaitan antara sistem dalam tubuh manusia."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Sistem peredaran darah manusia",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Memerihalkan fungsi bahagian utama yang terlibat dalam sistem peredaran darah manusia.",
+       "bbm": "model jantung, carta"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Melakar laluan peredaran darah yang lebih oksigen dan laluan peredaran darah yang lebih karbon dioksida dalam tubuh manusia.",
+       "bbm": "carta peredaran darah, pensel warna"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Merumuskan kepentingan sistem peredaran darah kepada tubuh manusia.",
+       "bbm": "video sistem peredaran darah"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menjelaskan pemerhatian tentang sistem peredaran darah manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Melabel rangka utama manusia.",
+      "Memerihalkan fungsi setiap bahagian utama yang terlibat dalam sistem peredaran darah.",
+      "Melakar laluan peredaran darah manusia.",
+      "Menaakul kepentingan sistem rangka dan sistem peredaran darah kepada tubuh manusia.",
+      "Menjana idea kepentingan penjagaan semua sistem dalam tubuh manusia.",
+      "Berkomunikasi secara kreatif dan inovatif tentang perkaitan antara sistem dalam tubuh manusia."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Perkaitan antara sistem dalam tubuh manusia",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menjelaskan melalui contoh perkaitan antara sistem dalam tubuh manusia.",
+       "bbm": "carta sistem tubuh manusia"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menaakul kepentingan penjagaan semua sistem dalam tubuh manusia supaya berfungsi dengan sempurna.",
+       "bbm": "gambar gaya hidup sihat"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menjana idea cara memelihara sistem dalam tubuh manusia bagi menjamin kehidupan yang sihat.",
+       "bbm": "kertas mahjung, pen penanda"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menjelaskan pemerhatian tentang perkaitan antara sistem dalam tubuh manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Melabel rangka utama manusia.",
+      "Memerihalkan fungsi setiap bahagian utama yang terlibat dalam sistem peredaran darah.",
+      "Melakar laluan peredaran darah manusia.",
+      "Menaakul kepentingan sistem rangka dan sistem peredaran darah kepada tubuh manusia.",
+      "Menjana idea kepentingan penjagaan semua sistem dalam tubuh manusia.",
+      "Berkomunikasi secara kreatif dan inovatif tentang perkaitan antara sistem dalam tubuh manusia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "HAIWAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Kemandirian spesies haiwan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan maksud kemandirian spesies.",
+       "bbm": "kad definisi, gambar haiwan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelas dengan contoh ciri dan tingkah laku khas haiwan untuk melindungi diri daripada musuh.",
+       "bbm": "video haiwan melindungi diri"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menjelas dengan contoh ciri dan tingkah laku khas haiwan untuk melindungi diri daripada cuaca melampau.",
+       "bbm": "gambar haiwan cuaca melampau"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mengenal pasti cara haiwan melindungi telurnya.",
+       "bbm": "gambar telur haiwan"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Mengenal pasti cara haiwan memastikan anaknya terus hidup.",
+       "bbm": "video penjagaan anak haiwan"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menjelaskan pemerhatian tentang kemandirian spesies haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Memerihalkan ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Menjelas dengan contoh ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Membina pengurusan grafik tentang ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Meramal tentang cara haiwan lain melindungi diri berdasarkan pengetahuan tentang ciri atau tingkah laku khas haiwan tersebut.",
+      "Mereka bentuk model haiwan imaginasi dengan mengaplikasikan pengetahuan tentang ciri dan tingkah laku khas haiwan serta membuat penaakulan tentang ciri tersebut."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Mereka cipta model haiwan",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mencipta model haiwan imaginasi yang boleh melindungi diri daripada musuh dan cuaca melampau.",
+       "bbm": "bahan kitar semula, gam"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menaakul ciri khas pada model haiwan imaginasi bagi melindungi diri daripada musuh dan cuaca melampau.",
+       "bbm": "model haiwan imaginasi"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Berkomunikasi tentang ciri khas haiwan bagi mengagumi ciptaan Tuhan dalam memastikan keseimbangan alam semula jadi.",
+       "bbm": "gambar ciri khas haiwan"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menjelaskan pemerhatian tentang model haiwan imaginasi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Memerihalkan ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Menjelas dengan contoh ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Membina pengurusan grafik tentang ciri dan tingkah laku khas haiwan bagi memastikan kemandirian spesiesnya.",
+      "Meramal tentang cara haiwan lain melindungi diri berdasarkan pengetahuan tentang ciri atau tingkah laku khas haiwan tersebut.",
+      "Mereka bentuk model haiwan imaginasi dengan mengaplikasikan pengetahuan tentang ciri dan tingkah laku khas haiwan serta membuat penaakulan tentang ciri tersebut."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Hubungan makanan antara hidupan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menyatakan maksud rantai makanan.",
+       "bbm": "carta rantai makanan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengenal pasti pengeluar dan pengguna dalam rantai makanan.",
+       "bbm": "kad gambar hidupan"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Merumus tentang hubungan makanan antara hidupan dengan proses fotosintesis dari aspek perpindahan tenaga berdasarkan rantai makanan.",
+       "bbm": "carta aliran tenaga"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menyatakan maksud siratan makanan.",
+       "bbm": "carta siratan makanan"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Membina siratan makanan di pelbagai habitat.",
+       "bbm": "kad gambar habitat, benang"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Meramalkan kesan terhadap hidupan lain jika berlaku perubahan populasi dalam siratan makanan suatu habitat.",
+       "bbm": "lembaran kerja siratan makanan"
+      },
+      {
+       "kod": "3.3.7",
+       "teks": "Menjelaskan pemerhatian tentang hubungan makanan antara hidupan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan sumber tenaga utama dalam hubungan makanan.",
+      "Mengenal pasti pengeluar dan pengguna dalam rantai makanan.",
+      "Membina siratan makanan suatu habitat.",
+      "Menaakul kepentingan hubungan makanan antara hidupan dari aspek perpindahan tenaga.",
+      "Meramal kesan perubahan populasi hidupan dalam siratan makanan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang perpindahan tenaga dalam hubungan makanan antara hidupan dan mempersembahkannya."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "TUMBUHAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Kemandirian spesies tumbuhan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menjelas dengan contoh ciri khas tumbuhan untuk melindungi diri daripada musuh.",
+       "bbm": "gambar tumbuhan berduri"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menjelas dengan contoh ciri khas tumbuhan untuk menyesuaikan diri dengan iklim dan perubahan musim.",
+       "bbm": "kaktus, gambar pokok gugur"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menjelaskan pemerhatian tentang kemandirian spesies tumbuhan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara tumbuhan memencarkan biji benih atau buah.",
+      "Memerihalkan ciri khas tumbuhan bagi memastikan kemandirian spesiesnya.",
+      "Menjelas dengan contoh ciri khas tumbuhan bagi memastikan kemandirian spesiesnya.",
+      "Membina pengurusan grafik untuk menunjukkan hubung kait ciri biji benih dengan cara pencaran.",
+      "Menyokong ramalan tentang cara tumbuhan lain melindungi diri dan menyesuaikan diri berdasarkan pengetahuan ciri khas tumbuhan tersebut.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kepentingan kemandirian spesies haiwan dan tumbuhan dalam memastikan keseimbangan alam."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Pencaran biji benih",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menyatakan cara tumbuhan memencarkan biji benih atau buah.",
+       "bbm": "sampel biji benih dan buah"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menghubungkait cara pencaran dengan ciri biji benih atau buah.",
+       "bbm": "sampel biji benih, kanta"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Meramal cara pencaran bagi suatu biji benih berdasarkan ciri biji benih tersebut.",
+       "bbm": "kad gambar biji benih"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menjelaskan pemerhatian tentang pencaran biji benih melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara tumbuhan memencarkan biji benih atau buah.",
+      "Memerihalkan ciri khas tumbuhan bagi memastikan kemandirian spesiesnya.",
+      "Menjelas dengan contoh ciri khas tumbuhan bagi memastikan kemandirian spesiesnya.",
+      "Membina pengurusan grafik untuk menunjukkan hubung kait ciri biji benih dengan cara pencaran.",
+      "Menyokong ramalan tentang cara tumbuhan lain melindungi diri dan menyesuaikan diri berdasarkan pengetahuan ciri khas tumbuhan tersebut.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kepentingan kemandirian spesies haiwan dan tumbuhan dalam memastikan keseimbangan alam."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ELEKTRIK",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Sumber tenaga elektrik",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menjelas dengan contoh sumber yang menghasilkan tenaga elektrik.",
+       "bbm": "sel kering, gambar janakuasa"
+      }
+     ],
+     "tp": [
+      "Memberi contoh sumber yang menghasilkan tenaga elektrik.",
+      "Mengenal pasti litar bersiri dan litar selari berdasarkan rajah litar yang diberi.",
+      "Membina litar bersiri dan litar selari dan melakar rajah menggunakan simbol.",
+      "Menjana idea kesan kecuaian pengendalian peralatan elektrik.",
+      "Membuat kesimpulan faktor yang mempengaruhi kecerahan mentol dalam litar bersiri dan litar selari dari aspek bilangan mentol dan bilangan sel kering.",
+      "Berkomunikasi secara kreatif dan inovatif tentang keselamatan pengendalian peralatan dan penjimatan elektrik ke arah kehidupan yang lestari."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Litar bersiri dan litar selari",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Mengenal pasti susunan mentol secara bersiri dan selari dalam litar elektrik lengkap.",
+       "bbm": "mentol, sel kering, wayar"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Melakar rajah litar bersiri dan litar selari menggunakan simbol.",
+       "bbm": "carta simbol litar"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Membanding dan membezakan kecerahan mentol dalam litar bersiri dan litar selari.",
+       "bbm": "mentol, sel kering, suis"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Mengeksperimen untuk membezakan kecerahan mentol dalam litar bersiri atau selari dengan mengubah bilangan mentol.",
+       "bbm": "mentol, sel kering, wayar"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Mengeksperimen untuk membezakan kecerahan mentol dalam litar bersiri atau selari dengan mengubah bilangan sel kering.",
+       "bbm": "mentol, sel kering, wayar"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Menyatakan keadaan mentol apabila beberapa suis ditutup atau dibuka dalam litar bersiri dan litar selari dengan menjalankan aktiviti.",
+       "bbm": "litar lengkap, beberapa suis"
+      },
+      {
+       "kod": "5.2.7",
+       "teks": "Menjelaskan pemerhatian tentang litar bersiri dan litar selari melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memberi contoh sumber yang menghasilkan tenaga elektrik.",
+      "Mengenal pasti litar bersiri dan litar selari berdasarkan rajah litar yang diberi.",
+      "Membina litar bersiri dan litar selari dan melakar rajah menggunakan simbol.",
+      "Menjana idea kesan kecuaian pengendalian peralatan elektrik.",
+      "Membuat kesimpulan faktor yang mempengaruhi kecerahan mentol dalam litar bersiri dan litar selari dari aspek bilangan mentol dan bilangan sel kering.",
+      "Berkomunikasi secara kreatif dan inovatif tentang keselamatan pengendalian peralatan dan penjimatan elektrik ke arah kehidupan yang lestari."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Keselamatan pengendalian peralatan dan penjimatan elektrik",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menjana idea faktor yang mempengaruhi penggunaan tenaga elektrik dengan menjalankan aktiviti.",
+       "bbm": "bil elektrik, peralatan elektrik"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menjelas dengan contoh kesan kecuaian pengendalian peralatan elektrik.",
+       "bbm": "keratan akhbar kemalangan elektrik"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Memerihalkan langkah keselamatan ketika mengendalikan peralatan elektrik.",
+       "bbm": "poster keselamatan elektrik"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Menjelaskan pemerhatian tentang keselamatan pengendalian peralatan dan penjimatan elektrik melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Memberi contoh sumber yang menghasilkan tenaga elektrik.",
+      "Mengenal pasti litar bersiri dan litar selari berdasarkan rajah litar yang diberi.",
+      "Membina litar bersiri dan litar selari dan melakar rajah menggunakan simbol.",
+      "Menjana idea kesan kecuaian pengendalian peralatan elektrik.",
+      "Membuat kesimpulan faktor yang mempengaruhi kecerahan mentol dalam litar bersiri dan litar selari dari aspek bilangan mentol dan bilangan sel kering.",
+      "Berkomunikasi secara kreatif dan inovatif tentang keselamatan pengendalian peralatan dan penjimatan elektrik ke arah kehidupan yang lestari."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "HABA",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Haba dan suhu",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan maksud haba dan suhu.",
+       "bbm": "termometer, bikar air"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menyukat suhu dengan menggunakan alat dan unit piawai dengan teknik yang betul.",
+       "bbm": "termometer, bikar air"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menggunakan perhubungan ruang dan masa untuk melihat perubahan suhu apabila ais dipanaskan dan menentukan takat beku dan takat didih air dengan menjalankan aktiviti.",
+       "bbm": "ais, bikar, termometer, pemanas"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Memerihalkan perubahan suhu air apabila air panas disejukkan ke suhu bilik.",
+       "bbm": "air panas, termometer, jam randik"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Membuat kesimpulan tentang kesan ke atas bahan apabila menerima haba dan apabila kehilangan haba dengan menjalankan aktiviti.",
+       "bbm": "bola dan gelang logam"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Menaakul kepentingan aplikasi prinsip pengembangan dan pengecutan bahan dalam kehidupan harian.",
+       "bbm": "gambar landasan kereta api"
+      },
+      {
+       "kod": "6.1.7",
+       "teks": "Menjelaskan pemerhatian tentang haba dan suhu air melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud haba dan suhu.",
+      "Menyukat takat didih dan takat beku air.",
+      "Mengitlak bahawa bahan menjadi panas apabila menerima haba dan menjadi sejuk apabila kehilangan haba.",
+      "Menjelaskan melalui contoh tentang pengembangan dan pengecutan bahan dari segi penerimaan dan kehilangan haba.",
+      "Mentafsir data daripada graf suhu air lawan masa untuk menentukan takat beku dan takat didih.",
+      "Berkomunikasi secara kreatif dan inovatif bagi menyelesaikan masalah dengan mengaplikasikan pengetahuan tentang kesan penerimaan dan kehilangan haba."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "PENGARATAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Pengaratan bahan",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyatakan ciri objek yang berkarat.",
+       "bbm": "paku berkarat, objek harian"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Mengitlak bahawa objek yang diperbuat daripada besi boleh berkarat.",
+       "bbm": "objek besi dan bukan besi"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Mengeksperimen untuk menentukan faktor yang menyebabkan pengaratan.",
+       "bbm": "paku besi, tabung uji, air"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Memerihalkan cara mencegah pengaratan.",
+       "bbm": "cat, minyak, gris"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Menaakul kepentingan mencegah pengaratan.",
+       "bbm": "gambar struktur berkarat"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Menjelaskan pemerhatian tentang pengaratan bahan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti objek yang berkarat dan tidak berkarat.",
+      "Memerihalkan objek yang berkarat.",
+      "Mengitlak bahawa pengaratan berlaku kepada objek yang diperbuat daripada besi.",
+      "Membuat kesimpulan faktor yang menyebabkan pengaratan.",
+      "Mewajarkan cara mencegah pengaratan yang sesuai berdasarkan objek.",
+      "Menjalankan projek mencegah pengaratan pada objek persekitaran dan membuat penaakulan terhadap kaedah yang digunakan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "JIRIM",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Keadaan jirim",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menyatakan jirim wujud dalam keadaan pepejal, cecair dan gas.",
+       "bbm": "sampel pepejal, cecair, gas"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mengelas bahan atau objek berdasarkan keadaan jirim.",
+       "bbm": "kotak pengelasan bahan"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Mencirikan sifat pepejal, cecair dan gas dengan menjalankan aktiviti.",
+       "bbm": "belon, bikar, blok kayu"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Mengitlak bahawa air boleh wujud dalam tiga keadaan jirim dengan menjalankan aktiviti.",
+       "bbm": "ais, air, cerek"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Menjelaskan pemerhatian tentang keadaan jirim melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan jirim wujud dalam keadaan pepejal, cecair dan gas.",
+      "Menyenaraikan proses perubahan keadaan jirim bagi air.",
+      "Mengelaskan bahan atau objek berdasarkan keadaan jirim.",
+      "Membuat kesimpulan proses perubahan keadaan jirim bagi air dari segi menerima atau kehilangan haba",
+      "Merumuskan perkaitan proses perubahan keadaan jirim dengan pembentukan awan dan hujan.",
+      "Berkomunikasi secara kreatif dan inovatif dengan membuat analogi untuk menerangkan susunan zarah bagi sifat pepejal, cecair dan gas apabila menerima atau kehilangan haba."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Perubahan keadaan jirim bagi air",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Memerihalkan perubahan keadaan jirim bagi air dengan menjalankan aktiviti.",
+       "bbm": "ais, bikar, penunu"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Menjelas dengan contoh perubahan keadaan jirim berlaku apabila jirim menerima atau kehilangan haba dengan menjalankan aktiviti.",
+       "bbm": "lilin, ais, air panas"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Menghubung kait perubahan keadaan jirim bagi air dengan pembentukan awan dan hujan.",
+       "bbm": "carta kitar air"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Menjelaskan pemerhatian tentang perubahan keadaan jirim bagi air melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan jirim wujud dalam keadaan pepejal, cecair dan gas.",
+      "Menyenaraikan proses perubahan keadaan jirim bagi air.",
+      "Mengelaskan bahan atau objek berdasarkan keadaan jirim.",
+      "Membuat kesimpulan proses perubahan keadaan jirim bagi air dari segi menerima atau kehilangan haba",
+      "Merumuskan perkaitan proses perubahan keadaan jirim dengan pembentukan awan dan hujan.",
+      "Berkomunikasi secara kreatif dan inovatif dengan membuat analogi untuk menerangkan susunan zarah bagi sifat pepejal, cecair dan gas apabila menerima atau kehilangan haba."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "FASA BULAN DAN BURUJ",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Fasa Bulan",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menyatakan Bulan tidak mengeluarkan cahaya tetapi memantulkan cahaya Matahari.",
+       "bbm": "bola, lampu suluh"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Memerihalkan Bulan berputar pada paksinya dan pada masa yang sama beredar mengelilingi Bumi dari aspek arah dan tempoh dengan menjalankan simulasi.",
+       "bbm": "model Bumi dan Bulan"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menggunakan perhubungan ruang dan masa untuk menggambarkan fasa Bulan dalam satu edaran lengkap mengikut takwim Qamari.",
+       "bbm": "kalendar fasa Bulan"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menjelaskan pemerhatian tentang fasa bulan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan Bulan tidak mengeluarkan cahaya.",
+      "Mengenal pasti corak dan kegunaan buruj.",
+      "Menerangkan tentang pergerakan Bulan dari aspek arah dan tempoh pergerakan.",
+      "Membuat urutan yang betul tentang fasa Bulan melalui lakaran.",
+      "Merumuskan perkaitan tentang fasa Bulan dengan peristiwa yang berlaku dalam kehidupan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kewujudan buruj lain dengan mencari maklumat daripada pelbagai media."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Buruj",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Mengenal pasti buruj dan corak buruj.",
+       "bbm": "carta buruj, kad corak"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menyatakan kegunaan buruj.",
+       "bbm": "gambar buruj, kompas"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menjelaskan pemerhatian tentang buruj melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Menyatakan Bulan tidak mengeluarkan cahaya.",
+      "Mengenal pasti corak dan kegunaan buruj.",
+      "Menerangkan tentang pergerakan Bulan dari aspek arah dan tempoh pergerakan.",
+      "Membuat urutan yang betul tentang fasa Bulan melalui lakaran.",
+      "Merumuskan perkaitan tentang fasa Bulan dengan peristiwa yang berlaku dalam kehidupan.",
+      "Berkomunikasi secara kreatif dan inovatif tentang kewujudan buruj lain dengan mencari maklumat daripada pelbagai media."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "MESIN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Penggunaan alat dalam kehidupan",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menyatakan kegunaan suatu alat yang terdapat di persekitaran murid.",
+       "bbm": "alat harian di sekolah"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Menerangkan kombinasi fungsi mesin ringkas pada suatu alat yang membolehkan alat tersebut berfungsi melalui pemerhatian alat sebenar.",
+       "bbm": "gunting, pembuka tin"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menaakul kepentingan kombinasi mesin ringkas untuk memastikan alat itu berfungsi dengan sempurna.",
+       "bbm": "alat mesin ringkas"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Menjana idea tentang kepentingan ciri penciptaan alat yang lestari.",
+       "bbm": "bahan kitar semula, gambar alat"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Menjelaskan pemerhatian tentang penggunaan alat dalam kehidupan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+       "bbm": "kertas lukisan, komputer"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti mesin ringkas dalam suatu alat.",
+      "Memerihalkan kegunaan suatu alat dalam kehidupan harian.",
+      "Mengitlak kepentingan kombinasi mesin ringkas yang terdapat pada suatu alat.",
+      "Menjelas dengan contoh kombinasi fungsi mesin ringkas pada suatu alat untuk memastikan alat itu berfungsi dengan sempurna.",
+      "Menaakul kepentingan ciri penciptaan suatu alat yang lestari.",
+      "Berkomunikasi secara kreatif dan inovatif tentang pengubahsuaian suatu alat bagi menjadikan alat yang lebih lestari."
+     ]
+    }
+   ]
+  }
+ ]
+}

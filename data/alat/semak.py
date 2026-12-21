@@ -2,7 +2,9 @@ import json,sys,re
 p=sys.argv[1];d=json.load(open(p,encoding='utf-8'));err=[]
 for k in ["subjek","label","tahun","sumber","rujukan","nilai","bidang"]:
   if k not in d: err.append("tiada medan "+k)
-if d.get("label")!="TINGKATAN" or d.get("tahun")!=1: err.append("label/tahun salah")
+import os
+m=re.match(r"(tingkatan|tahun)-(\d)-",os.path.basename(p))
+if not m or d.get("label")!=m.group(1).upper() or d.get("tahun")!=int(m.group(2)): err.append("label/tahun salah (ikut nama fail)")
 nb=nsk=nsp=0;kods=set();tpn=set()
 for b in d.get("bidang",[]):
   nb+=1

@@ -1,0 +1,1585 @@
+{
+ "subjek": "PENDIDIKAN JASMANI DAN KESIHATAN",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Pendidikan Jasmani dan Kesihatan - SMK.pdf",
+ "rujukan": "Buku teks Pendidikan Jasmani dan Pendidikan Kesihatan Tingkatan 4",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Pergerakan berirama",
+     "sp": [
+      {
+       "kod": "P1.1.1",
+       "teks": "Melakukan langkah tarian Sewang dan tarian Singa mengikut muzik yang didengar.",
+       "bbm": "pemain muzik, prop"
+      },
+      {
+       "kod": "P1.1.2",
+       "teks": "Mereka cipta dan mempersembahkan pergerakan menggunakan langkah tarian Sewang mengikut muzik yang didengar.",
+       "bbm": "pemain muzik, prop"
+      },
+      {
+       "kod": "P1.1.3",
+       "teks": "Mereka cipta dan mempersembahkan pergerakan menggunakan langkah tarian Singa mengikut muzik yang didengar.",
+       "bbm": "pemain muzik, prop"
+      },
+      {
+       "kod": "K1.1.1",
+       "teks": "Memilih dan menentukan pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang digunakan dalam tarian Sewang dan tarian Singa.",
+       "bbm": "pemain muzik, prop"
+      },
+      {
+       "kod": "K1.1.2",
+       "teks": "Membuat justifikasi pemilihan pergerakan lokomotor, pergerakan bukan lokomotor konsep pergerakan, muzik dan props yang digunakan dalam mereka cipta pergerakan tarian berdasarkan tarian Sewang dan tarian Singa.",
+       "bbm": "pemain muzik, prop"
+      },
+      {
+       "kod": "A1.1.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.1.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.1.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.1.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.1.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.1.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.1.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.1.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.1.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.1.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.1.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.1.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.1.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Meniru langkah tarian Sewang mengikut muzik yang didengar. Meniru langkah tarian Singa mengikut muzik yang didengar.",
+      "Melakukan langkah tarian Sewang mengikut muzik yang didengar dan menerangkan pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang digunakan. Melakukan langkah tarian Singa mengikut muzik yang didengar dan menerangkan pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang digunakan.",
+      "Mengaplikasikan pengetahuan berkaitan pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang digunakan dalam tarian Sewang. Mengaplikasikan pengetahuan berkaitan pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang digunakan dalam tarian Singa menggunakan props.",
+      "Melakukan langkah tarian Sewang dengan lakuan yang betul menggunakan props mengikut muzik yang didengar. Melakukan langkah tarian Singa dengan lakuan yang betul menggunakan props mengikut muzik yang didengar.",
+      "Mereka cipta rangkaian pergerakan tarian dengan menggunakan langkah tarian Sewang mengikut muzik yang didengar. Mereka cipta rangkaian pergerakan tarian dengan menggunakan langkah tarian Singa mengikut muzik yang didengar. Mempersembahkan rangkaian pergerakan tarian Sewang dan tarian Singa yang direka cipta mengikut muzik yang dipilih. Berkomunikasi dalam pelbagai cara semasa melakukan tarian Sewang dan tarian Singa.",
+      "Menilai prestasi kumpulan sendiri dan kumpulan lain serta mencadangkan penambahbaikan persembahan. Mempraktikkan kemahiran pergerakan berirama sebagai aktiviti meningkatkan kecergasan fizikal. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti pergerakan berirama."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Permainan kategori serangan – bola sepak",
+     "sp": [
+      {
+       "kod": "P1.2.1",
+       "teks": "Menggunakan kemahiran bola sepak dalam strategi menyerang dengan beberapa sistem permainan.",
+       "bbm": "bola sepak, kon"
+      },
+      {
+       "kod": "P1.2.2",
+       "teks": "Menggunakan kemahiran bola sepak dalam strategi bertahan dengan beberapa sistem permainan.",
+       "bbm": "bola sepak, kon"
+      },
+      {
+       "kod": "P1.2.3",
+       "teks": "Merancang satu sistem permainan untuk menyerang dan bertahan serta menggunakan sistem tersebut dalam situasi permainan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K1.2.1",
+       "teks": "Memilih sistem permainan yang sesuai untuk menyerang berdasarkan kemampuan pasukan, keupayaan pasukan lawan dan situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.2.2",
+       "teks": "Memilih sistem permainan yang sesuai untuk bertahan berdasarkan kemampuan pasukan, keupayaan pasukan lawan dan situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.2.3",
+       "teks": "Membuat justifikasi sistem permainan yang dirancang untuk menyerang dan bertahan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "A1.2.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.2.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.2.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.2.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.2.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.2.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.2.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.2.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.2.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.2.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.2.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.2.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.2.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Menggunakan beberapa kemahiran asas bola sepak semasa menyerang dalam situasi permainan. Menggunakan beberapa kemahiran asas bola sepak semasa bertahan dalam situasi permainan.",
+      "Bermain dan menerangkan peranan posisi pemain semasa menyerang dalam situasi permainan. Bermain dan menerangkan peranan posisi pemain semasa bertahan dalam situasi permainan.",
+      "Bermain satu posisi tertentu semasa menyerang dengan satu sistem permainan yang dipilih. Bermain satu posisi tertentu semasa bertahan dengan satu sistem permainan yang dipilih.",
+      "Mengaplikasikan pengetahuan berkaitan sistem permainan yang dipilih dengan betul mengikut posisi semasa menyerang dalam situasi permainan. Mengaplikasikan pengetahuan berkaitan sistem permainan yang dipilih dengan betul mengikut posisi semasa bertahan dalam situasi permainan.",
+      "Merancang dan melaksanakan satu sistem permainan untuk menyerang berdasarkan kemampuan pasukan, keupayaan pasukan lawan dan situasi permainan. Merancang dan melaksanakan satu sistem permainan untuk bertahan berdasarkan kemampuan pasukan, keupayaan pasukan lawan dan situasi permainan. Mengaplikasikan etika dalam sukan semasa bermain bola sepak.",
+      "Membuat penambahbaikan sistem permainan yang telah dirancang untuk meningkatkan prestasi pasukan. Membentuk kumpulan dan bekerjasama dalam kumpulan semasa bermain bola sepak. Menggunakan kemahiran bola sepak sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Permainan kategori serangan – bola jaring",
+     "sp": [
+      {
+       "kod": "P1.3.1",
+       "teks": "Menggunakan kemahiran bola jaring dalam strategi menyerang dari hantaran tengah, hantaran ke dalam dan hantaran percuma atau penalti dalam situasi permainan.",
+       "bbm": "bola jaring, bib"
+      },
+      {
+       "kod": "P1.3.2",
+       "teks": "Menggunakan kemahiran bola jaring dalam strategi bertahan satu lawan satu dan strategi mengawal zon dalam situasi permainan.",
+       "bbm": "bola jaring, bib"
+      },
+      {
+       "kod": "P1.3.3",
+       "teks": "Merancang satu strategi menyerang dan bertahan serta menggunakan strategi tersebut dalam situasi permainan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K1.3.1",
+       "teks": "Memilih dan memberi justifikasi kemahiran yang sesuai digunakan dalam strategi menyerang pada pelbagai situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.3.2",
+       "teks": "Memilih dan membuat justifikasi kemahiran yang sesuai digunakan dalam strategi bertahan pada pelbagai situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "A1.3.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.3.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.3.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.3.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.3.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.3.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.3.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.3.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.3.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.3.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.3.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.3.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.3.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Menggunakan beberapa kemahiran asas bola jaring semasa menyerang dalam situasi permainan. Menggunakan beberapa kemahiran asas bola jaring semasa bertahan dalam situasi permainan.",
+      "Melakukan dan menjelaskan kemahiran bola jaring yang sesuai digunakan semasa menyerang dalam situasi permainan. Melakukan dan menjelaskan kemahiran bola jaring yang sesuai digunakan semasa bertahan dalam situasi permainan.",
+      "Mengaplikasikan strategi menyerang dari hantaran tengah, hantaran ke dalam dan hantaran percuma atau penalti dalam situasi permainan. Mengaplikasikan strategi satu lawan satu dan mengawal zon semasa bertahan dalam situasi permainan.",
+      "Mengaplikasikan strategi menyerang yang sesuai dan betul dalam situasi permainan. Mengaplikasikan strategi bertahan yang sesuai dan betul dalam situasi permainan.",
+      "Merancang dan melakukan strategi menyerang dalam situasi permainan dan menjelaskan justifikasi kemahiran bola jaring yang sesuai digunakan. Merancang dan melakukan strategi bertahan dalam situasi permainan dan menjelaskan justifikasi kemahiran bola jaring yang sesuai digunakan. Mengaplikasikan etika dalam sukan semasa bermain bola jaring.",
+      "Membuat penambahbaikan strategi permainan yang telah dirancang untuk menyerang dan bertahan bagi meningkatkan prestasi pasukan. Membentuk kumpulan dan bekerjasama dalam kumpulan semasa bermain bola jaring. Menggunakan kemahiran bola jaring sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Permainan kategori serangan – bola baling",
+     "sp": [
+      {
+       "kod": "P1.4.1",
+       "teks": "Menggunakan kemahiran bola baling dalam strategi menyerang dengan beberapa formasi dalam situasi permainan.",
+       "bbm": "bola baling, gol"
+      },
+      {
+       "kod": "P1.4.2",
+       "teks": "Menggunakan kemahiran bola baling dalam strategi bertahan dengan beberapa formasi dalam situasi permainan.",
+       "bbm": "bola baling, gol"
+      },
+      {
+       "kod": "P1.4.3",
+       "teks": "Merancang satu formasi permainan untuk menyerang dan satu formasi permainan untuk bertahan serta menggunakan formasi tersebut dalam situasi permainan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K1.4.1",
+       "teks": "Membandingkan kekuatan dan kelemahan strategi menyerang dan bertahan berdasarkan formasi yang digunakan dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.4.2",
+       "teks": "Membuat justifikasi berkaitan formasi permainan yang dirancang untuk menyerang dan bertahan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "A1.4.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.4.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.4.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.4.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.4.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.4.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.4.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.4.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.4.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.4.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.4.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.4.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.4.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan kemahiran asas bola baling semasa menyerang dalam situasi permainan. Melakukan kemahiran asas bola baling semasa bertahan dalam situasi permainan.",
+      "Bermain dan menyatakan kedudukan pemain semasa menyerang dengan menggunakan satu formasi dalam permainan. Bermain dan menyatakan kedudukan pemain semasa bertahan dengan menggunakan satu formasi dalam permainan.",
+      "Mengaplikasikan kemahiran bola baling yang sesuai dalam formasi menyerang. Mengaplikasikan kemahiran bola baling yang sesuai dalam formasi bertahan. Mengaplikasikan pengetahuan berkaitan formasi permainan semasa menyerang dan bertahan.",
+      "Melakukan strategi menyerang yang betul menggunakan formasi yang sesuai dengan situasi permainan. Melakukan strategi bertahan yang betul menggunakan formasi yang sesuai dengan situasi permainan.",
+      "Merancang, membuat justifikasi dan melakukan formasi menyerang dalam situasi permainan. Merancang, membuat justifikasi dan melakukan formasi bertahan dalam situasi permainan. Mengaplikasikan etika dalam sukan semasa bermain bola baling.",
+      "Membuat penilaian keberkesanan formasi menyerang dan bertahan yang telah dirancang dan membuat penambahbaikan. Menunjukkan keyakinan dan tanggungjawab kendiri semasa bermain bola baling. Bermain bola baling sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Permainan kategori jaring – bola tampar",
+     "sp": [
+      {
+       "kod": "P1.5.1",
+       "teks": "Melakukan kemahiran bola tampar semasa menyerang dalam situasi permainan.",
+       "bbm": "bola tampar, jaring"
+      },
+      {
+       "kod": "P1.5.2",
+       "teks": "Melakukan kemahiran bola tampar semasa bertahan dalam situasi permainan.",
+       "bbm": "bola tampar, jaring"
+      },
+      {
+       "kod": "P1.5.3",
+       "teks": "Melakukan beberapa formasi permainan bola tampar semasa menyerang dalam permainan dalam situasi permainan.",
+       "bbm": "bola tampar, jaring"
+      },
+      {
+       "kod": "P1.5.4",
+       "teks": "Merancang strategi menyerang dan bertahan dengan menggunakan beberapa formasi dalam situasi permainan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K1.5.1",
+       "teks": "Menjelaskan kemahiran bola tampar yang sesuai digunakan untuk menyerang dan bertahan dalam situasi permainan.",
+       "bbm": "bola tampar, jaring"
+      },
+      {
+       "kod": "K1.5.2",
+       "teks": "Membandingkan kekuatan dan kelemahan antara formasi permainan yang telah digunakan dalam situasi permainan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "K1.5.3",
+       "teks": "Membuat justifikasi terhadap formasi pasukan untuk menyerang dan bertahan yang telah dirancang.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "A1.5.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.5.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.5.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.5.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.5.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.5.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.5.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.5.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.5.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.5.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.5.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.5.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.5.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan kemahiran asas bola tampar semasa menyerang dalam situasi permainan. Melakukan kemahiran asas bola tampar semasa bertahan dalam situasi permainan.",
+      "Melakukan kemahiran bola tampar dengan menggunakan formasi menyerang dan bertahan dalam situasi permainan. Menerangkan kekuatan dan kelemahan formasi permainan yang telah digunakan dalam situasi permainan.",
+      "Mengaplikasikan pengetahuan berkaitan formasi menyerang dalam situasi permainan. Mengaplikasikan pengetahuan berkaitan formasi bertahan dalam situasi permainan.",
+      "Bermain bola tampar mengikut posisi yang betul dalam formasi menyerang. Bermain bola tampar mengikut posisi yang betul dalam formasi bertahan.",
+      "Merancang dan mengaplikasikan strategi yang sesuai semasa menyerang dan bertahan dalam situasi permainan. Membentuk kumpulan dan bekerjasama dalam kumpulan semasa bermain bola tampar.",
+      "Membuat refleksi strategi menyerang dan bertahan serta mencadangkan penambahbaikan strategi yang telah dirancang. Mengaplikasikan etika dalam sukan semasa bermain bola tampar. Bermain bola tampar sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.6",
+     "teks": "Permainan kategori jaring – sepak takraw",
+     "sp": [
+      {
+       "kod": "P1.6.1",
+       "teks": "Melakukan kemahiran asas sepak takraw yang sesuai untuk menyerang dalam situasi permainan.",
+       "bbm": "bola takraw, jaring"
+      },
+      {
+       "kod": "P1.6.2",
+       "teks": "Melakukan kemahiran mengadang dan menerima bola semasa bertahan dalam situasi permainan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P1.6.3",
+       "teks": "Merancang strategi menyerang dan bertahan bagi satu regu serta menggunakan strategi tersebut dalam situasi permainan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K1.6.1",
+       "teks": "Membuat justifikasi kemahiran sepak takraw yang digunakan semasa menyerang dan bertahan dalam situasi permainan.",
+       "bbm": "bola takraw, jaring"
+      },
+      {
+       "kod": "K1.6.2",
+       "teks": "Menjelaskan kedudukan pemain untuk mengadang dan menerima bola semasa bertahan dalam situasi permainan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "K1.6.3",
+       "teks": "Memilih dan membuat justifikasi kemahiran asas sepak takraw yang sesuai digunakan untuk merancang strategi menyerang dan bertahan berdasarkan kemampuan pasukan dan keupayaan pihak lawan.",
+       "bbm": "bola takraw, jaring"
+      },
+      {
+       "kod": "A1.6.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.6.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.6.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.6.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.6.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.6.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.6.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.6.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.6.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.6.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil Bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.6.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.6.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.6.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan kemahiran asas sepak takraw semasa menyerang dalam situasi permainan. Melakukan kemahiran asas sepak takraw semasa bertahan dalam situasi permainan.",
+      "Menggunakan kemahiran asas sepak takraw yang sesuai untuk menyerang dan membuat justikasi kemahiran asas sepak takraw yang digunakan. Bertahan menggunakan kemahiran mengadang dan menerima bola serta menjelaskan kedudukan pemain semasa mengadang dan menerima bola.",
+      "Mengaplikasikan pengetahuan berkaitan kemahiran asas sepak takraw yang sesuai untuk menyerang dan kedudukan pemain dalam situasi permainan. Mengaplikasikan pengetahuan berkaitan kemahiran mengadang, menerima bola dan kedudukan pemain yang sesuai untuk bertahan dalam situasi permainan.",
+      "Melakukan kemahiran asas sepak takraw yang sesuai dengan lakuan yang betul dan untuk menyerang dalam situasi permainan. Melakukan kemahiran mengadang dan menerima bola dengan lakuan yang betul dan sesuai untuk bertahan dalam situasi permainan.",
+      "Memilih kemahiran asas sepak takraw yang sesuai digunakan untuk merancang strategi menyerang dan bertahan bagi satu regu dalam situasi permainan. Menjustifikasikan pemilihan kemahiran asas sepak takraw semasa merancang strategi menyerang dan bertahan. Mengaplikasikan etika dalam sukan semasa bemain sepak takraw.",
+      "Membuat refleksi dan penambahbaikan terhadap strategi menyerang dan bertahan yang telah dirancang. Berkomunikasi dalam pelbagai cara semasa bermain sepak takraw. Bermain sepak takraw sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.7",
+     "teks": "Permainan kategori jaring – tenis",
+     "sp": [
+      {
+       "kod": "P1.7.1",
+       "teks": "Melakukan kombinasi kemahiran asas tenis yang sesuai digunakan sebagai strategi menyerang dalam situasi permainan.",
+       "bbm": "raket tenis, bola"
+      },
+      {
+       "kod": "P1.7.2",
+       "teks": "Melakukan kemahiran pukulan pepat, kilas dan lob sebagai strategi bertahan dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "P1.7.3",
+       "teks": "Melakukan pelbagai formasi permainan beregu berdasarkan situasi permainan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "K1.7.1",
+       "teks": "Menjelaskan kombinasi kemahiran tenis yang sesuai digunakan sebagai strategi serangan dalam situasi permainan.",
+       "bbm": "raket tenis, bola"
+      },
+      {
+       "kod": "K1.7.2",
+       "teks": "Membuat justifikasi kemahiran tenis yang sesuai digunakan sebagai strategi bertahan dalam situasi permainan.",
+       "bbm": "raket tenis, bola"
+      },
+      {
+       "kod": "K1.7.3",
+       "teks": "Menjelaskan formasi yang sesuai digunakan oleh beregu berdasarkan kedudukan dan jenis pukulan yang digunakan oleh beregu pihak lawan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.7.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.7.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.7.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.7.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.7.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.7.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.7.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.7.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.7.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.7.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.7.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.7.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.7.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan kombinasi kemahiran asas tenis yang sesuai digunakan sebagai strategi menyerang dalam situasi permainan. Melakukan kemahiran pukulan pepat, kilas dan lob sebagai strategi bertahan dalam situasi permainan. Melakukan pelbagai formasi permainan beregu berdasarkan situasi permainan.",
+      "Melakukan kombinasi kemahiran asas tenis semasa menyerang dan menjelaskan kesesuaian kombinasi tersebut dalam situasi permainan. Melakukan kemahiran tenis yang sesuai semasa bertahan dalam situasi permainan serta menjelaskan kesesuaian kemahiran tersebut.",
+      "Mengaplikasikan pengetahuan berkaitan kombinasi kemahiran tenis yang sesuai untuk menyerang dalam situasi permainan. Mengaplikasikan pengetahuan berkaitan kemahiran tenis yang sesuai digunakan semasa bertahan dalam situasi permainan.",
+      "Melakukan kombinasi kemahiran tenis yang sesuai untuk menyerang dengan lakuan betul dalam situasi permainan. Melakukan kemahiran tenis sebagai strategi bertahan dengan lakuan yang betul dalam situasi permainan.",
+      "Merancang dan mengaplikasikan strategi serangan dengan menggunakan formasi permainan beregu dalam situasi permainan. Mengaplikasikan etika dalam sukan semasa bermain tenis.",
+      "Membuat refleksi terhadap strategi serangan dan bertahan serta penambahbaikan formasi permainan beregu yang telah dirancang. Menunjukkan keyakinan dan tanggungjawab kendiri semasa bermain tenis. Bermain tenis sebagai aktiviti untuk meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.8",
+     "teks": "Permainan kategori pukul dan memadang – kriket",
+     "sp": [
+      {
+       "kod": "P1.8.1",
+       "teks": "Melakukan kemahiran memadang, posisi pemadang, boling dan menjaga wiket sebagai strategi mematikan pemukul (menyingkirkan pemukul) dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "P1.8.2",
+       "teks": "Melakukan strategi memukul untuk mendapatkan larian dalam situasi permainan kriket.",
+       "bbm": "pemukul kriket, bola"
+      },
+      {
+       "kod": "P1.8.3",
+       "teks": "Merancang strategi memadang dan memukul serta menggunakan strategi tersebut dalam situasi permainan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K1.8.1",
+       "teks": "Menjelaskan kemahiran memadang yang sesuai digunakan dalam situasi permainan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "K1.8.2",
+       "teks": "Melakarkan susunan posisi pemadang berdasarkan kemampuan pasukan sendiri dan keupayaan pihak lawan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "K1.8.3",
+       "teks": "Memilih dan membuat justifikasi strategi yang sesuai digunakan untuk mematikan pemukul dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.8.4",
+       "teks": "Menghuraikan strategi pemukul mendapatkan larian semasa memukul dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "A1.8.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.8.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.8.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.8.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.8.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.8.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.8.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.8.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.8.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.8.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.8.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.8.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.8.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan kemahiran memadang mengikut posisi, boling dan menjaga wiket dalam situasi permainan. Melakukan kemahiran memukul pada pelbagai arah, aras dan kelajuan dalam situasi permainan.",
+      "Melakukan kemahiran memadang dan melakarkan susunan posisi pemadang yang sesuai dalam situasi permainan. Melakukan kemahiran memukul dengan strategi untuk mendapatkan larian dalam situasi permainan dan menjelaskan cara untuk mengelak daripada dimatikan.",
+      "Mengaplikasikan pengetahuan berkaitan cara memadang untuk menyukarkan pihak lawan memukul dan mendapatkan larian dalam situasi permainan. Mengaplikasikan konsep pergerakan seperti kelajuan, arah dan aras bola yang dipukul untuk mendapatkan larian dalam situasi permainan.",
+      "Melakukan kemahiran memadang dengan lakuan yang betul dan sesuai sebagai strategi menyukarkan pihak lawan mendapatkan larian dalam situasi permainan. Melakukan pelbagai kemahiran memukul dengan lakuan yang betul untuk mendapatkan larian.",
+      "Merancang dan melakukan strategi yang sesuai untuk memadang dalam situasi permainan serta menjustifikasi pemilihan strategi. Merancang dan melakukan strategi yang sesuai untuk memukul dalam situasi permainan serta menghuraikannya. Menunjukkan keyakinan dan tanggungjawab kendiri semasa bermain kriket.",
+      "Membuat refleksi dan penambahbaikan strategi memadang dan memukul yang telah dirancang dalam situasi permainan. Mengaplikasikan etika dalam sukan semasa bermain kriket. Melakukan kemahiran kriket sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.9",
+     "teks": "Rekreasi dan kesenggangan",
+     "sp": [
+      {
+       "kod": "P1.9.1",
+       "teks": "Melakukan aktiviti rekreasi bercorak perlumbaan iaitu Perlumbaan Eksplorasi (explore race) dan Perlumbaan Berhalangan (obstacle race).",
+       "bbm": "peta, tali, kompas"
+      },
+      {
+       "kod": "P1.9.2",
+       "teks": "Melakukan kemahiran permainan tradisional Aci Bulat dan Tiang Empat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "K1.9.1",
+       "teks": "Merancang strategi untuk melaksanakan aktiviti Perlumbaan Eksplorasi dan Perlumbaan Berhalangan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K1.9.2",
+       "teks": "Menerangkan strategi untuk mengekalkan atau menukar peranan dalam permainan Aci Bulat dan Tiang Empat.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "A1.9.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.9.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.9.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A1.9.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.9.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.9.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.9.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.9.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A1.9.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.9.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil Bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.9.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.9.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.9.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan perlumbaan eksplorasi berpandukan arahan. Melakukan perlumbaan berhalangan berdasarkan jarak dan halangan yang ditetapkan. Melakukan pergerakan untuk mengejar, mengelak dan mengacah semasa bermain permainan tradisonal Aci Bulat dan Tiang Empat.",
+      "Menjelaskan maklumat daripada arahan dan melakukan aktiviti dalam perlumbaan eksplorasi. Melakukan aktiviti perlumbaan berhalangan dan mengenal pasti dan menjelaskan laluan dan cabaran yang ditetapkan. Bermain permainan Aci Bulat dan Tiang Empat serta menjelaskan peraturan permainan.",
+      "Mengaplikasikan maklumat dari arahan dan strategi untuk melakukan aktiviti dalam perlumbaan eksplorasi dan perlumbaan berhalangan. Mengaplikasikan pengetahuan berkaitan peraturan permainan Aci Bulat dan Tiang Empat semasa bermain.",
+      "Melakukan perlumbaan eksplorasi dan perlumbaan berhalangan mengikut turutan dan peraturan yang ditetapkan. Mengaplikasikan strategi bermain permainan Aci bulat dan Tiang Empat mengikut peraturan yang ditetapkan.",
+      "Mereka cipta dan melaksanakan aktiviti perlumbaan eksplorasi dan berhalangan dalam kumpulan. Mereka cipta dan melaksanakan permainan baharu berasaskan konsep Aci Bulat atau Tiang Empat. Mematuhi dan mengamalkan elemen pengurusan dan keselamatan semasa melakukan aktiviti rekreasi dan kesenggangan.",
+      "Membuat refleksi dan penambahbaikan terhadap perlumbaan eksplorasi dan halangan baharu yang telah direka cipta. Membuat refleksi dan penambahbaikan terhadap permainan baharu berasaskan Aci Bulat atau Tiang Empat. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti rekreasi dan kesenggangan. Melakukan aktiviti rekreasi dan kesenggangan sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KECERGASAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Komponen kecergasan fizikal berdasarkan kesihatan",
+     "sp": [
+      {
+       "kod": "P2.1.1",
+       "teks": "Melakukan aktiviti meningkatkan kapasiti aerobik yang dirancang pada intensiti sederhana 5 kali seminggu sekurang-kurangnya 30 minit setiap sesi atau pada intensiti tinggi 3 kali seminggu sekurang-kurangnya 25 minit setiap sesi.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "P2.1.2",
+       "teks": "Melakukan senaman kelenturan yang dirancang sekurang-kurangnya 3 kali seminggu melibatkan kumpulan otot utama, 60 saat setiap senaman secara kumulatif.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "P2.1.3",
+       "teks": "Melakukan aktiviti meningkatkan daya tahan otot yang dirancang sekurang-kurangnya 2 hingga 3 kali seminggu melibatkan kumpulan otot utama mengatasi bebanan intensiti ringan sebanyak 15 hingga 20 ulangan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "P2.1.4",
+       "teks": "Melakukan aktiviti meningkatkan kekuatan otot yang dirancang sekurang-kurangnya 2 hingga 3 kali seminggu melibatkan kumpulan otot utama mengatasi bebanan intensiti sederhana sebanyak 8 - 12 ulangan.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "P2.1.5",
+       "teks": "Mengukur lilitan (girth measurement) pada bahagian pinggul dan pinggang.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "P2.1.6",
+       "teks": "Merancang program latihan fizikal untuk satu minggu (weekly plan) yang merangkumi komponen kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot untuk mencapai komposisi badan yang disasarkan untuk diri sendiri berdasarkan prinsip FITT dan melaksanakan program tersebut.",
+       "bbm": "borang pelan kecergasan"
+      },
+      {
+       "kod": "K2.1.1",
+       "teks": "Memberi justifikasi senaman meningkatkan kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot yang sesuai digunakan untuk meningkatkan kecergasan fizikal.",
+       "bbm": "tikar senaman, jam randik"
+      },
+      {
+       "kod": "K2.1.2",
+       "teks": "Mengenal pasti dan menjelaskan jenis senaman, jangka masa senaman, kekerapan sesi senaman dan intensiti mengikut komponen kecergasan fizikal yang sesuai untuk diri sendiri.",
+       "bbm": "tikar senaman, jam randik"
+      },
+      {
+       "kod": "K2.1.3",
+       "teks": "Menentukan komposisi badan berdasarkan ukuran lilitan pada bahagian pinggul dan pinggang.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A2.1.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A2.1.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A2.1.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A2.1.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A2.1.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A2.1.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A2.1.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A2.1.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A2.1.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A2.1.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A2.1.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A2.1.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A2.1.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan senaman meningkatkan kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot. Mengukur lilitan pada pinggul dan pinggang.",
+      "Menentukan dan menjelaskan kekerapan, intensiti, jangka masa dan jenis senaman bagi komponen kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot untuk diri sendiri. Memberi justifikasi senaman yang dipilih bagi meningkatkan komponen kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot. Melakukan senaman meningkatkan kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot pada intensiti yang sesuai untuk diri sendiri. Menjelaskan rumus atau perisian yang digunakan untuk mendapatkan bacaan nisbah ukuran lilitan pinggul dan pinggang.",
+      "Mengaplikasikan rumus atau perisian untuk mendapatkan bacaan nisbah ukuran lilitan pinggul dan pinggang untuk menentukan komposisi badan. Mengaplikasikan prinsip FITT semasa melakukan senaman meningkatkan komponen kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot untuk mencapai komposisi badan yang disasarkan.",
+      "Melakukan aktiviti meningkatkan kapasiti aerobik yang dirancang pada intensiti sederhana atau tinggi dengan betul. Melakukan senaman kelenturan yang dirancang selama 60 saat secara akumulatif setiap senaman dengan betul. Melakukan aktiviti meningkatkan daya tahan otot yang dirancang dengan melibatkan kumpulan otot utama mengatasi bebanan intensiti rendah sebanyak 15 hingga 20 ulangan dengan betul. Melakukan aktiviti meningkatkan kekuatan otot yang dirancang dengan melibatkan kumpulan otot utama mengatasi bebanan intensiti sederhana sebanyak 8 hingga 12 ulangan dengan betul.",
+      "Merancang dan melakukan program latihan fizikal dengan bimbingan guru untuk satu minggu yang merangkumi komponen kecergasan fizikal berdasarkan kesihatan berdasarkan prinsip FITT. Mengenal pasti bahagian pada tubuh badan, selain pinggul dan pinggang yang boleh digunakan untuk ukuran lilitan bagi menentukan komposisi badan. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti.",
+      "Membuat refleksi dan penambahbaikan pelan latihan fizikal untuk diri sendiri. Berkomunikasi dalam pelbagai cara semasa melakukan aktiviti kecergasan. Melakukan aktiviti kecergasan fizikal secara berkala untuk meningkatkan dan mengekalkan tahap kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Pentaksiran kecergasan fizikal",
+     "sp": [
+      {
+       "kod": "P2.2.1",
+       "teks": "Mengukur tahap kecergasan fizikal menggunakan ujian SEGAK mengikut prosedur yang betul.",
+       "bbm": "peralatan ujian SEGAK"
+      },
+      {
+       "kod": "P2.2.2",
+       "teks": "Melakukan senaman yang dapat meningkatkan dan mengekalkan kecergasan fizikal berdasarkan keputusan ujian SEGAK.",
+       "bbm": "peralatan ujian SEGAK"
+      },
+      {
+       "kod": "K2.2.1",
+       "teks": "Menganalisis keputusan ujian SEGAK untuk menentukan tahap kecergasan fizikal kendiri.",
+       "bbm": "peralatan ujian SEGAK"
+      },
+      {
+       "kod": "K2.2.2",
+       "teks": "Merancang pelan kecergasan satu minggu dengan bimbingan guru sebagai tindak susul berdasarkan keputusan ujian SEGAK.",
+       "bbm": "peralatan ujian SEGAK"
+      },
+      {
+       "kod": "A2.2.1",
+       "teks": "Mematuhi prosedur pengurusan dan keselamatan semasa melakukan aktiviti.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A2.2.2",
+       "teks": "Melakukan aktiviti fizikal dalam persekitaran yang selamat.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A2.2.3",
+       "teks": "Menguruskan peralatan Pendidikan Jasmani sebelum, semasa dan selepas aktiviti fizikal dengan sistematik.",
+       "bbm": "peralatan Pendidikan Jasmani"
+      },
+      {
+       "kod": "A2.2.4",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A2.2.5",
+       "teks": "Membuat keputusan untuk diri sendiri dan orang lain semasa melakukan aktiviti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A2.2.6",
+       "teks": "Mempamerkan keseronokan dan ekspresi diri semasa melakukan aktiviti fizikal yang mencabar.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A2.2.7",
+       "teks": "Membangunkan matlamat kendiri untuk meningkatkan prestasi dalam aktiviti fizikal.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A2.2.8",
+       "teks": "Memainkan peranan bagi meningkatkan interaksi sosial melalui aktiviti.",
+       "bbm": "kad peranan"
+      },
+      {
+       "kod": "A2.2.9",
+       "teks": "Mengiktiraf kepelbagaian budaya dalam melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A2.2.10",
+       "teks": "Bekerjasama dan berinteraksi secara positif dengan ahli kumpulan semasa mengambil bahagian dalam aktiviti.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A2.2.11",
+       "teks": "Mengenal pasti dan menggunakan potensi setiap individu dalam kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A2.2.12",
+       "teks": "Menerima cabaran, kemenangan dan kekalahan dalam permainan secara positif dan reflektif.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A2.2.13",
+       "teks": "Mempamerkan permainan bersih dalam aktiviti yang dilakukan.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan senaman meningkatkan kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot. Mengukur lilitan pada pinggul dan pinggang.",
+      "Menentukan dan menjelaskan kekerapan, intensiti, jangka masa dan jenis senaman bagi komponen kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot untuk diri sendiri. Memberi justifikasi senaman yang dipilih bagi meningkatkan komponen kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot. Melakukan senaman meningkatkan kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot pada intensiti yang sesuai untuk diri sendiri. Menjelaskan rumus atau perisian yang digunakan untuk mendapatkan bacaan nisbah ukuran lilitan pinggul dan pinggang.",
+      "Mengaplikasikan rumus atau perisian untuk mendapatkan bacaan nisbah ukuran lilitan pinggul dan pinggang untuk menentukan komposisi badan. Mengaplikasikan prinsip FITT semasa melakukan senaman meningkatkan komponen kapasiti aerobik, kelenturan, daya tahan otot dan kekuatan otot untuk mencapai komposisi badan yang disasarkan.",
+      "Melakukan aktiviti meningkatkan kapasiti aerobik yang dirancang pada intensiti sederhana atau tinggi dengan betul. Melakukan senaman kelenturan yang dirancang selama 60 saat secara akumulatif setiap senaman dengan betul. Melakukan aktiviti meningkatkan daya tahan otot yang dirancang dengan melibatkan kumpulan otot utama mengatasi bebanan intensiti rendah sebanyak 15 hingga 20 ulangan dengan betul. Melakukan aktiviti meningkatkan kekuatan otot yang dirancang dengan melibatkan kumpulan otot utama mengatasi bebanan intensiti sederhana sebanyak 8 hingga 12 ulangan dengan betul.",
+      "Merancang dan melakukan program latihan fizikal dengan bimbingan guru untuk satu minggu yang merangkumi komponen kecergasan fizikal berdasarkan kesihatan berdasarkan prinsip FITT. Mengenal pasti bahagian pada tubuh badan, selain pinggul dan pinggang yang boleh digunakan untuk ukuran lilitan bagi menentukan komposisi badan. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti.",
+      "Membuat refleksi dan penambahbaikan pelan latihan fizikal untuk diri sendiri. Berkomunikasi dalam pelbagai cara semasa melakukan aktiviti kecergasan. Melakukan aktiviti kecergasan fizikal secara berkala untuk meningkatkan dan mengekalkan tahap kecergasan fizikal."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KESIHATAN DIRI DAN REPRODUKTIF",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Kemahiran membuat keputusan dalam konteks kesihatan diri dan reproduktif (kemahiran membuat keputusan: abstinen dalam pencegahan tingkah laku seksual sebelum nikah)",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan maksud abstinen.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelaskan kepentingan abstinen dalam pencegahan tingkah laku seksual sebelum nikah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengaplikasikan kemahiran abstinen dalam pencegahan tingkah laku seksual sebelum nikah.",
+       "bbm": "kad main peranan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mengenal pasti cabaran mengamalkan abstinen dalam pencegahan tingkah laku seksual sebelum nikah.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud abstinen.",
+      "Menerangkan kepentingan abstinen dalam pencegahan tingkah laku seksual sebelum nikah.",
+      "Mendemonstrasi kemahiran abstinen dalam pencegahan tingkah laku seksual sebelum nikah.",
+      "Membuat andaian situasi berisiko yang memerlukan abstinen.",
+      "Membincangkan cabaran mengamalkan abstinen dalam pencegahan tingkah laku seksual sebelum nikah.",
+      "Menyebar luas maklumat mengenai kemahiran abstinen dalam pencegahan tingkah laku seksual sebelum nikah."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kemahiran menangani pengaruh dalaman serta luaran yang mempengaruhi kesihatan diri dan reproduktif (menangani tingkah laku seksual: hubungan seks sebelum nikah)",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mengenal pasti situasi yang mendorong kepada hubungan seks sebelum nikah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menilai kesan seks sebelum nikah terhadap diri, keluarga dan masyarakat.",
+       "bbm": "peta pelbagai alir"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menjana idea cara untuk menangani hubungan seks sebelum nikah.",
+       "bbm": "kertas mahjung, pen"
+      }
+     ],
+     "tp": [
+      "Menyatakan situasi yang mendorong kepada hubungan seks sebelum nikah.",
+      "Menerangkan situasi yang mendorong kepada hubungan seks sebelum nikah.",
+      "Menjelaskan dengan contoh cara untuk menangani hubungan seks sebelum nikah.",
+      "Menganalisis situasi yang mendorong kepada hubungan seks sebelum nikah.",
+      "Meramalkan kesan hubungan seks sebelum nikah.",
+      "Menyebar luas maklumat mengenai cara untuk menangani hubungan seks sebelum nikah."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PENYALAHGUNAAN BAHAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Kemahiran menangani situasi berisiko terhadap penyalahgunaan bahan kepada diri, keluarga dan masyarakat (isu semasa: jerat dadah)",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menerangkan jerat dadah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menjelaskan situasi berisiko yang membawa kepada jerat dadah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Membincangkan implikasi jerat dadah kepada diri, keluarga dan masyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menjana idea cara mengelak jerat dadah.",
+       "bbm": "kertas mahjung, pen"
+      }
+     ],
+     "tp": [
+      "Menyatakan jerat dadah.",
+      "Mengenal pasti situasi berisiko yang membawa kepada jerat dadah.",
+      "Menjelaskan dengan contoh cara mengelak jerat dadah.",
+      "Menganalisis implikasi jerat dadah kepada diri, keluarga dan masyarakat.",
+      "Memberi pendapat tentang jerat dadah.",
+      "Merancang aktiviti cara mengelak jerat dadah."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PENGURUSAN MENTAL DAN EMOSI",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Kemahiran mengurus mental dan emosi dalam kehidupan harian (mengurus mental dan emosi: kemurungan)",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menerangkan maksud kemurungan.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Mengenal pasti tanda kemurungan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menjelaskan contoh punca kemurungan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menjana idea mengurus kesihatan mental dan emosi untuk mengelak kemurungan.",
+       "bbm": "kertas mahjung, pen"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud kemurungan.",
+      "Mengenal pasti tanda kemurungan.",
+      "Menjelaskan dengan contoh punca kemurungan.",
+      "Memberi pendapat cara mengurus kesihatan mental dan emosi.",
+      "Mengesyorkan langkah bagi mengelak kemurungan.",
+      "Merancang dan melaksanakan projek mini tentang pengurusan kesihatan mental dan emosi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "KEKELUARGAAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Peranan diri sendiri dan ahli keluarga serta kepentingan institusi kekeluargaan dalam aspek kesihatan keluarga (aspek kehidupan berkeluarga: kemahiran keibubapaan)",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menjelaskan kemahiran keibubapaan dalam konteks berkeluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Membincangkan kesan kekurangan kemahiran keibubapaan terhadap ahli keluarga.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menjana idea kepentingan kemahiran keibubapaan dalam konteks berkeluarga.",
+       "bbm": "kertas mahjung, pen"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan contoh kemahiran keibubapaan.",
+      "Menjelaskan dengan contoh kepentingan kemahiran keibubapaan dalam konteks kehidupan berkeluarga.",
+      "Menunjuk cara kemahiran keibubapaan berdasarkan situasi.",
+      "Menganalisis situasi yang membawa kepada kepincangan keluarga.",
+      "Meramalkan kesan sekiranya kekurangan kemahiran keibubapaan.",
+      "Membina konsep untuk membentuk sebuah keluarga bahagia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "PERHUBUNGAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Kemahiran interpersonal dan komunikasi berkesan dalam kehidupan harian (isu perhubungan dalam dunia siber: seks siber)",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyatakan maksud seks siber.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menyatakan salah laku berkaitan seks siber.",
+       "bbm": "video kesedaran siber"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menjelaskan kesan tingkah laku seks siber.",
+       "bbm": "video kesedaran siber"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menjana idea kemahiran mengelakkan diri daripada seks siber.",
+       "bbm": "kertas mahjung, pen"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud seks siber.",
+      "Menjelaskan contoh salah laku berkaitan seks siber.",
+      "Menjelaskan dengan contoh kesan tingkah laku seks siber.",
+      "Menjelaskan melalui contoh kemahiran mengelakkan diri daripada seks siber.",
+      "Membuat keputusan untuk mengelakkan diri daripada seks siber berdasarkan situasi atau kes.",
+      "Menyebar luas maklumat langkah mengelak diri daripada seks siber secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "PENYAKIT",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Kemahiran mencegah dan mengurangkan faktor risiko penyakit dalam kehidupan harian (penyakit genetik: Talasemia)",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Mengetahui maksud Talasemia.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mengenal pasti tanda Talasemia.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menjelaskan kesan Talasemia kepada diri, keluarga dan masyarakat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Menilai kepentingan pengesanan awal dan rawatan kepada pesakit Talasemia.",
+       "bbm": "peta pelbagai alir"
+      }
+     ],
+     "tp": [
+      "Menjelaskan maksud Talasemia.",
+      "Mengenal pasti tanda Talasemia.",
+      "Menjelaskan dengan contoh kesan Talasemia kepada diri, keluarga dan masyarakat.",
+      "Menghuraikan kepentingan pencegahan Talasemia kepada diri, keluarga dan masyarakat.",
+      "Membuat keputusan pencegahan Talasemia terhadap diri sendiri.",
+      "Menyebar luas kepentingan menjalani ujian saringan Talasemia sebagai langkah pencegahan melalui pelbagai media secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "KESELAMATAN",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Kemahiran kecekapan psikososial untuk menjaga keselamatan diri (isu hak asasi manusia: pemerdagangan manusia)",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menerangkan maksud dan jenis pemerdagangan manusia.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menjelaskan situasi yang menyebabkan individu berisiko menjadi mangsa pemerdagangan manusia.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menjana idea cara mengelakkan diri daripada menjadi mangsa pemerdagangan manusia.",
+       "bbm": "kertas mahjung, pen"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud pemerdagangan manusia.",
+      "Membincangkan jenis pemerdagangan manusia.",
+      "Menjelaskan dengan contoh situasi yang mendatangkan risiko kepada pemerdagangan manusia.",
+      "Membuat andaian kesan kepada mangsa pemerdagangan manusia.",
+      "Mengesyorkan cara mengelakkan diri daripada menjadi mangsa pemerdagangan manusia.",
+      "Menghasilkan karya secara kreatif cara mengelakkan diri daripada menjadi mangsa pemerdagangan manusia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "PEMAKANAN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Amalan pemakanan sihat dan selamat (pengurusan amalan pemakanan: suplemen)",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menjelaskan maksud suplemen.",
+       "bbm": "label suplemen"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Membincangkan tujuan pengambilan suplemen untuk kesihatan berdasarkan preskripsi doktor.",
+       "bbm": "label suplemen"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menilai kesan pengambilan suplemen untuk kesihatan tanpa preskripsi doktor.",
+       "bbm": "label suplemen"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud suplemen.",
+      "Menjelaskan tujuan pengambilan suplemen berdasarkan preskripsi doktor untuk kesihatan.",
+      "Menjelaskan dengan contoh kesan pengambilan suplemen tanpa kawalan.",
+      "Menjelaskan melalui contoh pengambilan suplemen semula jadi untuk kesihatan.",
+      "Memberi pendapat tentang kesan pengambilan suplemen untuk kesihatan tanpa preskripsi doktor.",
+      "Menghasilkan persembahan multimedia kesan pengambilan suplemen untuk kesihatan tanpa preskripsi doktor secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "PERTOLONGAN CEMAS",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Pengetahuan asas pertolongan cemas dan kemahiran bertindak dengan bijak mengikut situasi (bantuan awal: cardiopulmonary resuscitation (CPR))",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Mengetahui maksud CPR.",
+       "bbm": "patung CPR"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Menjelaskan prinsip dan prosedur CPR.",
+       "bbm": "patung CPR"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Menilai situasi kecemasan yang memerlukan CPR.",
+       "bbm": "patung CPR"
+      },
+      {
+       "kod": "11.1.4",
+       "teks": "Mendemonstrasikan pelaksanaan pertolongan cemas mengikut prosedur CPR.",
+       "bbm": "patung CPR"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud CPR.",
+      "Menjelaskan prinsip dan prosedur CPR.",
+      "Menyusun mengikut urutan prinsip dan prosedur CPR.",
+      "Menjelaskan melalui contoh situasi kecemasan yang memerlukan CPR.",
+      "Mengesyorkan cara bertindak dalam situasi kecemasan yang memerlukan CPR.",
+      "Menyebar luas maklumat tentang situasi kecemasan yang memerlukan prinsip dan prosedur CPR secara kreatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

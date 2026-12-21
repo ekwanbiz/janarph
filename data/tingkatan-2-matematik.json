@@ -1,0 +1,1093 @@
+{
+ "subjek": "MATEMATIK",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Matematik - SMK.pdf",
+ "rujukan": "Buku teks Matematik Tingkatan 2",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "POLA DAN JUJUKAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Pola",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal dan memerihalkan pola pelbagai set nombor dan objek dalam kehidupan sebenar, dan seterusnya membuat rumusan tentang pola.",
+       "bbm": "kad pola nombor"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang jujukan.",
+      "Mempamerkan kefahaman tentang pola dan jujukan.",
+      "Mengaplikasikan kefahaman tentang pola dan jujukan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Jujukan",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menerangkan maksud jujukan.",
+       "bbm": "kad jujukan nombor"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengenal pasti dan memerihalkan pola suatu jujukan, dan seterusnya melengkapkan dan melanjutkan jujukan tersebut.",
+       "bbm": "kad jujukan nombor"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang jujukan.",
+      "Mempamerkan kefahaman tentang pola dan jujukan.",
+      "Mengaplikasikan kefahaman tentang pola dan jujukan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Pola dan jujukan",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Membuat generalisasi tentang pola suatu jujukan menggunakan nombor, perkataan dan ungkapan algebra.",
+       "bbm": "jadual sebutan jujukan"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menentukan sebutan tertentu bagi suatu jujukan.",
+       "bbm": "jadual sebutan jujukan"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menyelesaikan masalah yang melibatkan jujukan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang jujukan.",
+      "Mempamerkan kefahaman tentang pola dan jujukan.",
+      "Mengaplikasikan kefahaman tentang pola dan jujukan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang pola dan jujukan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PEMFAKTORAN DAN PECAHAN ALGEBRA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Kembangan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menerangkan maksud kembangan dua ungkapan algebra.",
+       "bbm": "jubin algebra"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Melaksanakan kembangan dua ungkapan algebra.",
+       "bbm": "jubin algebra"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mempermudahkan ungkapan algebra yang melibatkan gabungan operasi termasuk kembangan.",
+       "bbm": "jubin algebra"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menyelesaikan masalah yang melibatkan kembangan dua ungkapan algebra.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang faktor.",
+      "Mempamerkan kefahaman tentang konsep kembangan dan pemfaktoran.",
+      "Mengaplikasikan kefahaman tentang kembangan dan pemfaktoran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Pemfaktoran",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menghubungkaitkan pendaraban ungkapan algebra dengan konsep faktor dan pemfaktoran, dan seterusnya menyenaraikan faktor bagi hasil darab ungkapan algebra tersebut.",
+       "bbm": "jubin algebra"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Memfaktorkan ungkapan algebra dengan pelbagai kaedah.",
+       "bbm": "jubin algebra"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan pemfaktoran.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang faktor.",
+      "Mempamerkan kefahaman tentang konsep kembangan dan pemfaktoran.",
+      "Mengaplikasikan kefahaman tentang kembangan dan pemfaktoran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Ungkapan algebra dan hukum operasi asas aritmetik",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Melaksanakan penambahan dan penolakan ungkapan algebra yang melibatkan kembangan dan pemfaktoran.",
+       "bbm": "kad ungkapan algebra"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Melaksanakan pendaraban dan pembahagian ungkapan algebra yang melibatkan kembangan dan pemfaktoran.",
+       "bbm": "kad ungkapan algebra"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Melaksanakan gabungan operasi ungkapan algebra yang melibatkan kembangan dan pemfaktoran.",
+       "bbm": "kad ungkapan algebra"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang faktor.",
+      "Mempamerkan kefahaman tentang konsep kembangan dan pemfaktoran.",
+      "Mengaplikasikan kefahaman tentang kembangan dan pemfaktoran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kembangan dan pemfaktoran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "RUMUS ALGEBRA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Rumus algebra",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Membentuk rumus berdasarkan suatu situasi.",
+       "bbm": "kad situasi rumus"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menukar perkara rumus bagi suatu persamaan algebra.",
+       "bbm": "kad situasi rumus"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menentukan nilai suatu pemboleh ubah apabila nilai pemboleh ubah lain diberi.",
+       "bbm": "kad situasi rumus"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menyelesaikan masalah yang melibatkan rumus.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang rumus.",
+      "Mempamerkan kefahaman tentang rumus.",
+      "Mengaplikasikan kefahaman tentang rumus untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang rumus dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang rumus dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang rumus dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "POLIGON",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Poligon sekata",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menghuraikan sifat geometri poligon sekata menggunakan pelbagai perwakilan.",
+       "bbm": "jangka lukis dan protraktor"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Membina poligon sekata menggunakan pelbagai kaedah dan menerangkan rasional langkah-langkah pembinaan.",
+       "bbm": "jangka lukis dan protraktor"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang poligon sekata dan tak sekata.",
+      "Mempamerkan kefahaman tentang pembinaan poligon sekata.",
+      "Mengaplikasikan kefahaman tentang sudut pedalaman, sudut peluaran dan bilangan sisi suatu poligon untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang poligon dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang poligon dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang poligon dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Sudut pedalaman dan sudut peluaran poligon",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menerbitkan rumus hasil tambah sudut pedalaman suatu poligon.",
+       "bbm": "model poligon kertas"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Membuat dan mengesahkan konjektur tentang hasil tambah sudut peluaran poligon.",
+       "bbm": "model poligon kertas"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menentukan nilai sudut pedalaman, sudut peluaran dan bilangan sisi suatu poligon.",
+       "bbm": "model poligon kertas"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menyelesaikan masalah yang melibatkan poligon.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang poligon sekata dan tak sekata.",
+      "Mempamerkan kefahaman tentang pembinaan poligon sekata.",
+      "Mengaplikasikan kefahaman tentang sudut pedalaman, sudut peluaran dan bilangan sisi suatu poligon untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang poligon dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang poligon dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang poligon dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "BULATAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Sifat bulatan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mengenal bahagian bulatan dan menerangkan sifat bulatan.",
+       "bbm": "model bulatan berlabel"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membina suatu bulatan dan bahagian bulatan berdasarkan syarat yang diberi.",
+       "bbm": "model bulatan berlabel"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bulatan.",
+      "Mempamerkan kefahaman tentang bulatan.",
+      "Mengaplikasikan kefahaman tentang bulatan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Sifat simetri perentas",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menentusahkan dan menerangkan bahawa (i) diameter ialah paksi simetri bulatan; (ii) jejari yang berserenjang dengan perentas membahagi dua sama perentas itu dan sebaliknya; (iii) pembahagi dua sama serenjang dua perentas bertemu di pusat bulatan; (iv) perentas yang sama panjang menghasilkan lengkok yang sama panjang; dan (v) perentas yang sama panjang adalah sama jarak dari pusat bulatan dan sebaliknya.",
+       "bbm": "kertas lipatan bulatan"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menentukan pusat dan panjang jejari bagi suatu bulatan melalui pembinaan geometri.",
+       "bbm": "kertas lipatan bulatan"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan sifat simetri perentas.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bulatan.",
+      "Mempamerkan kefahaman tentang bulatan.",
+      "Mengaplikasikan kefahaman tentang bulatan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Lilitan dan luas bulatan",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menentukan hubungan antara lilitan dan diameter bulatan, dan seterusnya mentakrifkan π dan menerbitkan rumus lilitan bulatan.",
+       "bbm": "tali dan objek bulat"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menerbitkan rumus luas bulatan.",
+       "bbm": "tali dan objek bulat"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Menentukan lilitan, luas bulatan, panjang lengkok, luas sektor dan ukuran lain yang berkaitan.",
+       "bbm": "tali dan objek bulat"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Menyelesaikan masalah yang melibatkan bulatan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bulatan.",
+      "Mempamerkan kefahaman tentang bulatan.",
+      "Mengaplikasikan kefahaman tentang bulatan untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bulatan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "BENTUK GEOMETRI TIGA DIMENSI",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sifat geometri bentuk tiga dimensi",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Membanding, membeza dan mengklasifikasikan bentuk tiga dimensi termasuk prisma, piramid, silinder, kon dan sfera, dan seterusnya menghuraikan sifat geometri prisma, piramid, silinder, kon dan sfera.",
+       "bbm": "model pepejal geometri"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bentuk tiga dimensi.",
+      "Mempamerkan kefahaman tentang sifat geometri bentuk tiga dimensi.",
+      "Mengaplikasikan kefahaman tentang bentangan, luas permukaan dan isi padu bentuk tiga dimensi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Bentangan bentuk tiga dimensi",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menganalisis pelbagai bentangan termasuk piramid, prisma, silinder dan kon, dan seterusnya melukis bentangan dan membina model.",
+       "bbm": "bentangan kad manila"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bentuk tiga dimensi.",
+      "Mempamerkan kefahaman tentang sifat geometri bentuk tiga dimensi.",
+      "Mengaplikasikan kefahaman tentang bentangan, luas permukaan dan isi padu bentuk tiga dimensi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Luas permukaan bentuk tiga dimensi",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menerbitkan rumus luas permukaan kubus, kuboid, piramid, prisma, silinder dan kon, dan seterusnya menentukan luas permukaan bentuk tersebut.",
+       "bbm": "bentangan bentuk 3D"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menentukan luas permukaan sfera dengan menggunakan rumus.",
+       "bbm": "bentangan bentuk 3D"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menyelesaikan masalah yang melibatkan luas permukaan bentuk tiga dimensi.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bentuk tiga dimensi.",
+      "Mempamerkan kefahaman tentang sifat geometri bentuk tiga dimensi.",
+      "Mengaplikasikan kefahaman tentang bentangan, luas permukaan dan isi padu bentuk tiga dimensi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Isi padu bentuk tiga dimensi",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menerbitkan rumus isi padu prisma dan silinder, dan seterusnya membentuk rumus piramid dan kon.",
+       "bbm": "bekas isi padu dan pasir"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Menentukan isi padu prisma, silinder, kon, piramid dan sfera dengan menggunakan rumus.",
+       "bbm": "bekas isi padu dan pasir"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Menyelesaikan masalah yang melibatkan isi padu bentuk tiga dimensi.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang bentuk tiga dimensi.",
+      "Mempamerkan kefahaman tentang sifat geometri bentuk tiga dimensi.",
+      "Mengaplikasikan kefahaman tentang bentangan, luas permukaan dan isi padu bentuk tiga dimensi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang bentuk tiga dimensi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "KOORDINAT",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Jarak dalam sistem koordinat Cartes",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menerangkan maksud jarak antara dua titik pada satah Cartes.",
+       "bbm": "kertas graf satah Cartes"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menerbitkan rumus jarak antara dua titik pada satah Cartes.",
+       "bbm": "kertas graf satah Cartes"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menentukan jarak antara dua titik pada satah Cartes.",
+       "bbm": "kertas graf satah Cartes"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menyelesaikan masalah yang melibatkan jarak antara dua titik dalam sistem koordinat Cartes.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang jarak dan titik tengah pada satah Cartes.",
+      "Mempamerkan kefahaman tentang jarak dan titik tengah pada satah Cartes.",
+      "Mengaplikasikan kefahaman tentang jarak dan titik tengah pada satah Cartes untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Titik tengah dalam sistem koordinat Cartes",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menerangkan maksud titik tengah antara dua titik pada satah Cartes.",
+       "bbm": "kertas graf satah Cartes"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menerbitkan rumus titik tengah antara dua titik pada satah Cartes.",
+       "bbm": "kertas graf satah Cartes"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menentukan koordinat titik tengah antara dua titik pada satah Cartes.",
+       "bbm": "kertas graf satah Cartes"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Menyelesaikan masalah yang melibatkan titik tengah dalam sistem koordinat Cartes.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang jarak dan titik tengah pada satah Cartes.",
+      "Mempamerkan kefahaman tentang jarak dan titik tengah pada satah Cartes.",
+      "Mengaplikasikan kefahaman tentang jarak dan titik tengah pada satah Cartes untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Sistem koordinat Cartes",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menyelesaikan masalah yang melibatkan sistem koordinat Cartes.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang jarak dan titik tengah pada satah Cartes.",
+      "Mempamerkan kefahaman tentang jarak dan titik tengah pada satah Cartes.",
+      "Mengaplikasikan kefahaman tentang jarak dan titik tengah pada satah Cartes untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang sistem koordinat Cartes dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "GRAF FUNGSI",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Fungsi",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menerangkan maksud fungsi.",
+       "bbm": "gambar rajah anak panah"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mengenal pasti fungsi dan memberi justifikasi berdasarkan perwakilan fungsi dalam bentuk pasangan tertib, jadual, graf dan persamaan.",
+       "bbm": "gambar rajah anak panah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang fungsi.",
+      "Mempamerkan kefahaman tentang graf fungsi.",
+      "Mengaplikasikan kefahaman tentang graf fungsi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf fungsi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf fungsi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf fungsi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Graf fungsi",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Membina jadual nilai bagi fungsi linear dan bukan linear, dan seterusnya melukis graf menggunakan skala yang diberi.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Mentafsir graf fungsi.",
+       "bbm": "kertas graf dan GeoGebra"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan graf fungsi.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang fungsi.",
+      "Mempamerkan kefahaman tentang graf fungsi.",
+      "Mengaplikasikan kefahaman tentang graf fungsi untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf fungsi dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf fungsi dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang graf fungsi dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "LAJU DAN PECUTAN",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Laju",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menerangkan maksud laju sebagai suatu kadar yang melibatkan jarak dan masa.",
+       "bbm": "jam randik dan pita ukur"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Memerihal perbezaan antara laju seragam dan laju tak seragam.",
+       "bbm": "jam randik dan pita ukur"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Melaksanakan pengiraan yang melibatkan laju dan laju purata termasuk penukaran unit.",
+       "bbm": "jam randik dan pita ukur"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menyelesaikan masalah yang melibatkan laju.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang laju dan pecutan.",
+      "Mempamerkan kefahaman tentang laju dan pecutan.",
+      "Mengaplikasikan kefahaman tentang laju dan pecutan untuk melaksanakan pengiraan.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang laju dan pecutan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang laju dan pecutan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang laju dan pecutan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Pecutan",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menerangkan maksud pecutan dan nyahpecutan sebagai suatu kadar yang melibatkan laju dan masa.",
+       "bbm": "graf laju-masa"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Melaksanakan pengiraan yang melibatkan pecutan termasuk penukaran unit.",
+       "bbm": "graf laju-masa"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan pecutan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang laju dan pecutan.",
+      "Mempamerkan kefahaman tentang laju dan pecutan.",
+      "Mengaplikasikan kefahaman tentang laju dan pecutan untuk melaksanakan pengiraan.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang laju dan pecutan dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang laju dan pecutan dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran tentang laju dan pecutan dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "KECERUNAN GARIS LURUS",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Kecerunan",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Memerihalkan kecuraman dan arah kecondongan berdasarkan situasi harian, dan seterusnya menerangkan maksud kecerunan sebagai nisbah jarak mencancang kepada jarak mengufuk.",
+       "bbm": "model satah condong"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Menerbitkan rumus kecerunan suatu garis lurus pada satah Cartes.",
+       "bbm": "model satah condong"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Membuat generalisasi tentang kecerunan garis lurus.",
+       "bbm": "model satah condong"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Menentukan kecerunan suatu garis lurus.",
+       "bbm": "model satah condong"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Menyelesaikan masalah yang melibatkan kecerunan garis lurus.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang kecerunan garis lurus.",
+      "Mempamerkan kefahaman tentang kecerunan garis lurus.",
+      "Mengaplikasikan kefahaman tentang kecerunan garis lurus untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kecerunan garis lurus dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kecerunan garis lurus dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kecerunan garis lurus dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "TRANSFORMASI ISOMETRI",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Transformasi",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Memerihalkan perubahan bentuk, saiz, kedudukan dan orientasi suatu objek yang melalui transformasi, dan seterusnya menerangkan idea padanan satu-dengan-satu antara titik-titik dalam transformasi.",
+       "bbm": "kertas surih"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Menerangkan idea kekongruenan dalam transformasi.",
+       "bbm": "kertas surih"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang translasi, pantulan dan putaran.",
+      "Mempamerkan kefahaman tentang translasi, pantulan dan putaran.",
+      "Mengaplikasikan kefahaman tentang translasi, pantulan dan putaran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Translasi",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Mengenal translasi.",
+       "bbm": "kertas grid dan vektor"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Memerihalkan translasi menggunakan pelbagai perwakilan termasuk dalam bentuk vektor translasi.",
+       "bbm": "kertas grid dan vektor"
+      },
+      {
+       "kod": "11.2.3",
+       "teks": "Menentukan imej dan objek bagi suatu translasi.",
+       "bbm": "kertas grid dan vektor"
+      },
+      {
+       "kod": "11.2.4",
+       "teks": "Menyelesaikan masalah yang melibatkan translasi.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang translasi, pantulan dan putaran.",
+      "Mempamerkan kefahaman tentang translasi, pantulan dan putaran.",
+      "Mengaplikasikan kefahaman tentang translasi, pantulan dan putaran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Pantulan",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Mengenal pantulan.",
+       "bbm": "cermin satah"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Memerihalkan pantulan menggunakan pelbagai perwakilan.",
+       "bbm": "cermin satah"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Menentukan imej dan objek bagi suatu pantulan.",
+       "bbm": "cermin satah"
+      },
+      {
+       "kod": "11.3.4",
+       "teks": "Menyelesaikan masalah yang melibatkan pantulan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang translasi, pantulan dan putaran.",
+      "Mempamerkan kefahaman tentang translasi, pantulan dan putaran.",
+      "Mengaplikasikan kefahaman tentang translasi, pantulan dan putaran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "11.4",
+     "teks": "Putaran",
+     "sp": [
+      {
+       "kod": "11.4.1",
+       "teks": "Mengenal putaran.",
+       "bbm": "kertas surih dan pin"
+      },
+      {
+       "kod": "11.4.2",
+       "teks": "Memerihalkan putaran menggunakan pelbagai perwakilan.",
+       "bbm": "kertas surih dan pin"
+      },
+      {
+       "kod": "11.4.3",
+       "teks": "Menentukan imej dan objek bagi suatu putaran.",
+       "bbm": "kertas surih dan pin"
+      },
+      {
+       "kod": "11.4.4",
+       "teks": "Menyelesaikan masalah yang melibatkan putaran.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang translasi, pantulan dan putaran.",
+      "Mempamerkan kefahaman tentang translasi, pantulan dan putaran.",
+      "Mengaplikasikan kefahaman tentang translasi, pantulan dan putaran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "11.5",
+     "teks": "Translasi, pantulan dan putaran sebagai isometri",
+     "sp": [
+      {
+       "kod": "11.5.1",
+       "teks": "Menyiasat hubungan antara kesan translasi, pantulan dan putaran terhadap jarak antara dua titik pada objek dan imej, dan seterusnya menerangkan isometri.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "11.5.2",
+       "teks": "Menerangkan hubungan antara isometri dan kekongruenan.",
+       "bbm": "perisian GeoGebra"
+      },
+      {
+       "kod": "11.5.3",
+       "teks": "Menyelesaikan masalah yang melibatkan isometri dan kekongruenan.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang translasi, pantulan dan putaran.",
+      "Mempamerkan kefahaman tentang translasi, pantulan dan putaran.",
+      "Mengaplikasikan kefahaman tentang translasi, pantulan dan putaran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "11.6",
+     "teks": "Simetri putaran",
+     "sp": [
+      {
+       "kod": "11.6.1",
+       "teks": "Menerangkan simetri putaran.",
+       "bbm": "kad corak simetri"
+      },
+      {
+       "kod": "11.6.2",
+       "teks": "Menentukan peringkat simetri putaran bagi suatu objek.",
+       "bbm": "kad corak simetri"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang translasi, pantulan dan putaran.",
+      "Mempamerkan kefahaman tentang translasi, pantulan dan putaran.",
+      "Mengaplikasikan kefahaman tentang translasi, pantulan dan putaran untuk melaksanakan tugasan mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang translasi, pantulan dan putaran dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "SUKATAN KECENDERUNGAN MEMUSAT",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Sukatan kecenderungan memusat",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Menentukan mod, min dan median bagi suatu set data tak terkumpul.",
+       "bbm": "set data murid kelas"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Membuat kesimpulan tentang kesan perubahan suatu set data terhadap nilai mod, min dan median.",
+       "bbm": "set data murid kelas"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Mengumpul data, membina dan mentafsir jadual kekerapan bagi data terkumpul.",
+       "bbm": "set data murid kelas"
+      },
+      {
+       "kod": "12.1.4",
+       "teks": "Menentukan kelas mod dan min bagi suatu set data terkumpul.",
+       "bbm": "set data murid kelas"
+      },
+      {
+       "kod": "12.1.5",
+       "teks": "Memilih dan menjustifikasikan sukatan kecenderungan memusat yang sesuai untuk memerihal taburan suatu set data, termasuk set data yang mempunyai nilai ekstrem.",
+       "bbm": "set data murid kelas"
+      },
+      {
+       "kod": "12.1.6",
+       "teks": "Menentukan mod, min dan median daripada perwakilan data.",
+       "bbm": "set data murid kelas"
+      },
+      {
+       "kod": "12.1.7",
+       "teks": "Mengaplikasikan kefahaman tentang sukatan kecenderungan memusat untuk membuat ramalan, membentuk hujah yang meyakinkan dan membuat kesimpulan.",
+       "bbm": "set data murid kelas"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang mod, min dan median.",
+      "Mempamerkan kefahaman tentang mod, min dan median.",
+      "Mengaplikasikan kefahaman tentang mod, min dan median.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang mod, min dan median dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang mod, min dan median dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang mod, min dan median dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "KEBARANGKALIAN MUDAH",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Kebarangkalian eksperimen",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Melaksanakan eksperimen kebarangkalian mudah, dan seterusnya menentukan nisbah (kekerapan berlakunya suatu peristiwa / bilangan cubaan) sebagai kebarangkalian eksperimen bagi suatu peristiwa.",
+       "bbm": "duit syiling dan dadu"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Membuat kesimpulan tentang kebarangkalian eksperimen suatu peristiwa apabila bilangan cubaan cukup besar.",
+       "bbm": "duit syiling dan dadu"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang ruang sampel dan peristiwa.",
+      "Mempamerkan kefahaman tentang hubungan antara ruang sampel dan peristiwa dengan kebarangkalian mudah.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Kebarangkalian teori yang melibatkan kesudahan sama boleh jadi",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Menentukan ruang sampel dan peristiwa bagi suatu eksperimen.",
+       "bbm": "gambar rajah pokok"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Membina model kebarangkalian suatu peristiwa, dan seterusnya membuat perkaitan antara kebarangkalian teori dengan kebarangkalian eksperimen.",
+       "bbm": "gambar rajah pokok"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Menentukan kebarangkalian suatu peristiwa.",
+       "bbm": "gambar rajah pokok"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang ruang sampel dan peristiwa.",
+      "Mempamerkan kefahaman tentang hubungan antara ruang sampel dan peristiwa dengan kebarangkalian mudah.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "13.3",
+     "teks": "Kebarangkalian peristiwa pelengkap",
+     "sp": [
+      {
+       "kod": "13.3.1",
+       "teks": "Memerihalkan peristiwa pelengkap dalam perkataan dan dengan menggunakan tatatanda set.",
+       "bbm": "gambar rajah Venn"
+      },
+      {
+       "kod": "13.3.2",
+       "teks": "Menentukan kebarangkalian peristiwa pelengkap.",
+       "bbm": "gambar rajah Venn"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang ruang sampel dan peristiwa.",
+      "Mempamerkan kefahaman tentang hubungan antara ruang sampel dan peristiwa dengan kebarangkalian mudah.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    },
+    {
+     "kod": "13.4",
+     "teks": "Kebarangkalian mudah",
+     "sp": [
+      {
+       "kod": "13.4.1",
+       "teks": "Menyelesaikan masalah yang melibatkan kebarangkalian suatu peristiwa.",
+       "bbm": "lembaran soalan penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Mempamerkan pengetahuan asas tentang ruang sampel dan peristiwa.",
+      "Mempamerkan kefahaman tentang hubungan antara ruang sampel dan peristiwa dengan kebarangkalian mudah.",
+      "Mengaplikasikan kefahaman tentang kebarangkalian mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang mudah.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah rutin yang kompleks.",
+      "Mengaplikasikan pengetahuan dan kemahiran yang sesuai tentang kebarangkalian mudah dalam konteks penyelesaian masalah bukan rutin secara kreatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

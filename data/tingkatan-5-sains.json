@@ -1,0 +1,867 @@
+{
+ "subjek": "SAINS",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Sains - SMK.pdf",
+ "rujukan": "Buku teks Sains Tingkatan 5",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "MIKROORGANISMA",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Dunia mikroorganisma",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Berkomunikasi mengenai mikroorganisma.",
+       "bbm": "persembahan multimedia dunia mikroorganisma"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menjalankan eksperimen bagi menunjukkan kewujudan mikroorganisma.",
+       "bbm": "radas eksperimen dunia mikroorganisma"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menjalankan eksperimen untuk mengkaji faktor yang mempengaruhi pertumbuhan mikroorganisma.",
+       "bbm": "radas eksperimen dunia mikroorganisma"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai mikroorganima.",
+      "Memahami mikroorganisma dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai mikroorganisma dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai mikroorganisma dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai mikroorganisma dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai mikroorganisma dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Mikroorganisma berfaedah",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mewajarkan aplikasi mikroorganisma berfaedah dalam kehidupan.",
+       "bbm": "kad isu perbincangan mikroorganisma berfaedah"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menjana idea potensi kegunaan mikroorganisma dalam bioteknologi dan kelestarian alam sekitar.",
+       "bbm": "kad isu perbincangan mikroorganisma berfaedah"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai mikroorganima.",
+      "Memahami mikroorganisma dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai mikroorganisma dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai mikroorganisma dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai mikroorganisma dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai mikroorganisma dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Pencegahan dan rawatan penyakit yang disebabkan oleh mikroorganisma",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menjelaskan konsep ‘mencegah lebih baik daripada merawat’ penyakit yang dibawa oleh mikroorganisma.",
+       "bbm": "carta pencegahan dan rawatan"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menerangkan teknik aseptik dalam pengawalan penyebaran mikroorganisma.",
+       "bbm": "carta pencegahan dan rawatan"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menjalankan eksperimen mengkaji kesan antibiotik terhadap pertumbuhan bakteria.",
+       "bbm": "radas eksperimen pencegahan dan rawatan"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Berkomunikasi tentang kaedah rawatan penyakit berjangkit.",
+       "bbm": "persembahan multimedia pencegahan dan rawatan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai mikroorganima.",
+      "Memahami mikroorganisma dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai mikroorganisma dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai mikroorganisma dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai mikroorganisma dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai mikroorganisma dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "NUTRISI DAN TEKNOLOGI MAKANAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Gizi seimbang dan nilai kalori",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Memerihalkan gizi seimbang.",
+       "bbm": "carta gizi seimbang"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menjalankan eksperimen untuk menganggarkan nilai kalori dalam sampel makanan.",
+       "bbm": "radas eksperimen gizi seimbang"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mewajarkan kesan pengambilan jumlah kalori yang tidak menepati keperluan individu.",
+       "bbm": "kad isu perbincangan gizi seimbang"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai nutrisi dan teknologi makanan.",
+      "Memahami nutrisi dan teknologi makanan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dan teknologi makanan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Keperluan nutrien oleh tumbuhan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menjelaskan dengan contoh fungsi makronutrien dan mikronutrien kepada tumbuhan.",
+       "bbm": "carta keperluan nutrien"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjalankan eksperimen untuk mengkaji kesan kekurangan makronutrien kepada tumbuhan.",
+       "bbm": "radas eksperimen keperluan nutrien"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai nutrisi dan teknologi makanan.",
+      "Memahami nutrisi dan teknologi makanan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dan teknologi makanan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Kitar Nitrogen",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Berkomunikasi mengenai Kitar Nitrogen dan kepentingannya.",
+       "bbm": "persembahan multimedia kitar nitrogen"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai nutrisi dan teknologi makanan.",
+      "Memahami nutrisi dan teknologi makanan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dan teknologi makanan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Teknologi pengeluaran makanan",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Berkomunikasi mengenai cara meningkatkan sumber, kualiti makanan dan kuantiti pengeluaran makanan.",
+       "bbm": "persembahan multimedia teknologi pengeluaran makanan"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menilai penggunaan racun serangga dan kawalan biologi dalam meningkatkan kualiti dan kuantiti pengeluaran makanan.",
+       "bbm": "kad isu perbincangan teknologi pengeluaran"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai nutrisi dan teknologi makanan.",
+      "Memahami nutrisi dan teknologi makanan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dan teknologi makanan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Teknologi pemprosesan makanan",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Berkomunikasi mengenai teknologi pemprosesan makanan.",
+       "bbm": "persembahan multimedia teknologi pemprosesan makanan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai nutrisi dan teknologi makanan.",
+      "Memahami nutrisi dan teknologi makanan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dan teknologi makanan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.6",
+     "teks": "Makanan dan suplemen kesihatan",
+     "sp": [
+      {
+       "kod": "2.6.1",
+       "teks": "Berkomunikasi mengenai isu berkaitan makanan kesihatan dan suplemen kesihatan.",
+       "bbm": "persembahan multimedia makanan dan suplemen"
+      },
+      {
+       "kod": "2.6.2",
+       "teks": "Berkomunikasi mengenai isu berkaitan Status Halal makanan.",
+       "bbm": "persembahan multimedia makanan dan suplemen"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai nutrisi dan teknologi makanan.",
+      "Memahami nutrisi dan teknologi makanan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai nutrisi dan teknologi makanan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai nutrisi dan teknologi makanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KELESTARIAN ALAM SEKITAR",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Kitaran hayat produk",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menjelaskan maksud jejak karbon (carbon footprint).",
+       "bbm": "carta kitaran hayat produk"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mencerakinkan produk yang digunakan dalam satu hari kehidupan seorang individu.",
+       "bbm": "carta kitaran hayat produk"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mewajarkan tindakan yang perlu diambil iaitu langkah tapak tangan karbon (carbon handprint) bagi mengurangkan pembebasan gas rumah hijau dalam satu hari kehidupan individu.",
+       "bbm": "kad isu perbincangan kitaran hayat"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Berkomunikasi mengenai kitar hayat satu produk.",
+       "bbm": "persembahan multimedia kitaran hayat produk"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menjana idea pengurusan yang cekap bagi sisa plastik ke arah kelestarian alam sekitar.",
+       "bbm": "kad isu perbincangan kitaran hayat"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai kelestarian alam.",
+      "Memahami kelestarian alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kelestarian alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Pencemaran alam sekitar",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menerangkan jenis dan punca pencemaran alam sekitar.",
+       "bbm": "carta pencemaran alam sekitar"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Mengkaji tahap pencemaran air daripada sisa domestik.",
+       "bbm": "radas eksperimen pencemaran alam sekitar"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mereka cipta kaedah pembersihan air yang tercemar menggunakan teknologi hijau.",
+       "bbm": "bahan projek pencemaran alam sekitar"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai kelestarian alam.",
+      "Memahami kelestarian alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kelestarian alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Pemeliharaan dan pemuliharaan alam sekitar",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menjustifikasi peranan setiap individu dalam mengurus sumber semula jadi untuk mengekalkan keseimbangan alam sekitar.",
+       "bbm": "carta pemeliharaan dan pemuliharaan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Membahaskan peranan Pertubuhan Bangsa-Bangsa Bersatu (PBB) dalam menangani isu alam sekitar pada peringkat global.",
+       "bbm": "kad isu perbincangan pemeliharaan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai kelestarian alam.",
+      "Memahami kelestarian alam dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kelestarian alam dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai kelestarian alam dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KADAR TINDAK BALAS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Pengenalan kadar tindak balas",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menjelaskan melalui contoh tindak balas cepat dan tindak balas perlahan dalam kehidupan harian.",
+       "bbm": "carta pengenalan kadar tindak"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Mentakrif kadar tindak balas.",
+       "bbm": "kad maklumat pengenalan kadar tindak"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menentukan kadar tindak balas.",
+       "bbm": "lembaran kerja pengenalan kadar tindak"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai kadar tindak balas.",
+      "Memahami kadar tindak balas dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kadar tindak balas dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kadar tindak balas dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kadar tindak balas dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan kadar tindak balas dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Faktor yang mempengaruhi kadar tindak balas",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menjalankan eksperimen untuk mengkaji faktor yang mempengaruhi kadar tindak balas.",
+       "bbm": "radas eksperimen faktor yang mempengaruhi"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai kadar tindak balas.",
+      "Memahami kadar tindak balas dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kadar tindak balas dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kadar tindak balas dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kadar tindak balas dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan kadar tindak balas dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Aplikasi kadar tindak balas",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Berkomunikasi mengenai aplikasi kadar tindak balas dalam kehidupan harian dan industri.",
+       "bbm": "persembahan multimedia aplikasi kadar tindak"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai kadar tindak balas.",
+      "Memahami kadar tindak balas dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai kadar tindak balas dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai kadar tindak balas dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai kadar tindak balas dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains berkaitan kadar tindak balas dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "SEBATIAN KARBON",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Pengenalan sebatian karbon",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Mengenal pasti sebatian karbon dalam alam.",
+       "bbm": "kad maklumat pengenalan sebatian karbon"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menjelaskan kepentingan Kitar Karbon.",
+       "bbm": "carta pengenalan sebatian karbon"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai sebatian karbon.",
+      "Memahami sebatian karbon dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sebatian karbon dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Hidrokarbon",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Memerihalkan sebatian hidrokarbon dan menerangkan bagaimana sebatian hidrokarbon diperoleh daripada sumber semula jadi.",
+       "bbm": "carta hidrokarbon"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menamakan ahli kumpulan homolog alkana dan alkena dari karbon 1 hingga karbon 6.",
+       "bbm": "carta hidrokarbon"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Berkomunikasi tentang sumber tenaga alternatif dan tenaga boleh baharu dalam kehidupan harian.",
+       "bbm": "persembahan multimedia hidrokarbon"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai sebatian karbon.",
+      "Memahami sebatian karbon dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sebatian karbon dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Alkohol",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Memerihal proses penyediaan alkohol.",
+       "bbm": "carta alkohol"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Mengenal pasti sifat fizik dan sifat kimia alkohol.",
+       "bbm": "kad maklumat alkohol"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Berkomunikasi tentang kegunaan alkohol dalam kehidupan harian.",
+       "bbm": "persembahan multimedia alkohol"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Berkomunikasi tentang kesan pengambilan alkohol secara berlebihan.",
+       "bbm": "persembahan multimedia alkohol"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai sebatian karbon.",
+      "Memahami sebatian karbon dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sebatian karbon dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Lemak",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Menyatakan kandungan lemak serta sumbernya.",
+       "bbm": "kad maklumat lemak"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Membanding beza antara lemak tepu dan lemak tak tepu.",
+       "bbm": "jadual perbandingan lemak"
+      },
+      {
+       "kod": "5.4.3",
+       "teks": "Menjelaskan dengan contoh kesan pengambilan makanan yang mengandungi lemak berlebihan terhadap kesihatan.",
+       "bbm": "carta lemak"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai sebatian karbon.",
+      "Memahami sebatian karbon dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sebatian karbon dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Minyak Sawit",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Memerihalkan struktur buah kelapa sawit.",
+       "bbm": "carta minyak sawit"
+      },
+      {
+       "kod": "5.5.2",
+       "teks": "Mengenal pasti aspek kuantiti minyak daripada sabut dan isirung.",
+       "bbm": "kad maklumat minyak sawit"
+      },
+      {
+       "kod": "5.5.3",
+       "teks": "Menerangkan urutan proses pengestrakan minyak sawit secara industri.",
+       "bbm": "carta minyak sawit"
+      },
+      {
+       "kod": "5.5.4",
+       "teks": "Memerihalkan komponen dalam minyak sawit.",
+       "bbm": "carta minyak sawit"
+      },
+      {
+       "kod": "5.5.5",
+       "teks": "Membanding dan membezakan komposisi minyak sawit dengan minyak sayuran lain.",
+       "bbm": "jadual perbandingan minyak sawit"
+      },
+      {
+       "kod": "5.5.6",
+       "teks": "Menyatakan sifat kimia bagi minyak sawit.",
+       "bbm": "kad maklumat minyak sawit"
+      },
+      {
+       "kod": "5.5.7",
+       "teks": "Menerangkan proses pengemulsian bagi minyak sawit.",
+       "bbm": "carta minyak sawit"
+      },
+      {
+       "kod": "5.5.8",
+       "teks": "Menyenaraikan kandungan nutrisi dalam minyak sawit.",
+       "bbm": "kad maklumat minyak sawit"
+      },
+      {
+       "kod": "5.5.9",
+       "teks": "Mewajarkan penggunaan minyak sawit dalam bidang penjagaan kesihatan dan makanan.",
+       "bbm": "kad isu perbincangan minyak sawit"
+      },
+      {
+       "kod": "5.5.10",
+       "teks": "Menjalankan eksperimen menghasilkan sabun melalui proses saponifikasi.",
+       "bbm": "radas eksperimen minyak sawit"
+      },
+      {
+       "kod": "5.5.11",
+       "teks": "Berkomunikasi mengenai tindakan pencucian sabun.",
+       "bbm": "persembahan multimedia minyak sawit"
+      },
+      {
+       "kod": "5.5.12",
+       "teks": "Menjana idea pengurusan yang lestari dan kepentingannya dalam industri kelapa sawit.",
+       "bbm": "kad isu perbincangan minyak sawit"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai sebatian karbon.",
+      "Memahami sebatian karbon dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai sebatian karbon dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains sebatian karbon dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "ELEKTROKIMIA",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Sel Elektrolitik",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Memahami elektrolisis.",
+       "bbm": "carta sel elektrolitik"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menjalankan eksperimen untuk mengkaji proses elektrolisis bagi sebatian ion dalam pelbagai keadaan.",
+       "bbm": "radas eksperimen sel elektrolitik"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menjalankan eksperimen bagi mengkaji faktor yang mempengaruhi hasil elektrolisis.",
+       "bbm": "radas eksperimen sel elektrolitik"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Berkomunikasi mengenai aplikasi elektrolisis dalam industri.",
+       "bbm": "persembahan multimedia sel elektrolitik"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai elektrokimia.",
+      "Memahami elektrokimia dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai elektrokimia dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai elektrokimia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai elektrokimia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai elektrokimia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Sel kimia",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menerangkan perubahan tenaga dalam sel kimia ringkas.",
+       "bbm": "carta sel kimia"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menjana idea tentang aplikasi konsep sel kimia dalam menghasilkan tenaga elektrik daripada pelbagai sumber.",
+       "bbm": "bahan projek sel kimia"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai elektrokimia.",
+      "Memahami elektrokimia dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai elektrokimia dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai elektrokimia dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai elektrokimia dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai elektrokimia dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "CAHAYA DAN OPTIK",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Pembentukan imej oleh kanta",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Memerihalkan kanta cembung sebagai kanta penumpu dan kanta cekung sebagai kanta pencapah.",
+       "bbm": "carta pembentukan imej"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menentukan panjang fokus bagi suatu kanta cembung menggunakan objek jauh.",
+       "bbm": "lembaran kerja pembentukan imej"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menentukan ciri imej melalui gambarajah sinar untuk imej yang dibentuk oleh kanta cembung dan kanta cekung.",
+       "bbm": "lembaran kerja pembentukan imej"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai cahaya dan optik.",
+      "Memahami cahaya dan optik dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai cahaya dan optik dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai cahaya dan optik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai cahaya dan optik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai cahaya dan optik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Peralatan optik",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Memerihalkan pembentukan imej akhir oleh teleskop dan mikroskop.",
+       "bbm": "carta peralatan optik"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Mereka bentuk dan membina teleskop ringkas.",
+       "bbm": "bahan projek peralatan optik"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Berkomunikasi tentang aplikasi kanta dalam peralatan optik.",
+       "bbm": "persembahan multimedia peralatan optik"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai cahaya dan optik.",
+      "Memahami cahaya dan optik dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai cahaya dan optik dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai cahaya dan optik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai cahaya dan optik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai cahaya dan optik dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "DAYA DAN TEKANAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Tekanan dalam bendalir",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menjelaskan konsep tekanan dalam bendalir dalam suatu sistem yang tertutup.",
+       "bbm": "carta tekanan dalam bendalir"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Berkomunikasi mengenai aplikasi prinsip Pascal dalam kehidupan harian.",
+       "bbm": "persembahan multimedia tekanan dalam bendalir"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menjelaskan perkaitan halaju bendalir dengan tekanan.",
+       "bbm": "carta tekanan dalam bendalir"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Berkomunikasi mengenai aplikasi Prinsip Bernoulli dalam kehidupan harian.",
+       "bbm": "persembahan multimedia tekanan dalam bendalir"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Mereka bentuk alat menggunakan prinsip tekanan dalam bendalir.",
+       "bbm": "bahan projek tekanan dalam bendalir"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai daya dan tekanan.",
+      "Memahami daya dan tekanan dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai daya dan tekanan dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai daya dan tekanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai daya dan tekanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai daya dan tekanan dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "TEKNOLOGI ANGKASA LEPAS",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Satelit",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menerangkan jenis-jenis orbit satelit.",
+       "bbm": "carta satelit"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menjelaskan dengan menggunakan gambar rajah kedudukan apogi (apogee) dan perigi (perigee) satu satelit dalam orbit elips.",
+       "bbm": "carta satelit"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Membuat perkaitan hubungan antara ketinggian orbit dengan halaju satelit.",
+       "bbm": "carta satelit"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menerangkan bagaimana satelit dilancarkan dan ditempatkan dalam orbit.",
+       "bbm": "carta satelit"
+      },
+      {
+       "kod": "9.1.4b",
+       "teks": "Menerangkan fungsi stesen angkasa.",
+       "bbm": "carta satelit"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Berkomunikasi mengenai kaedah menjejaki stesen angkasa.",
+       "bbm": "persembahan multimedia satelit"
+      },
+      {
+       "kod": "9.1.6",
+       "teks": "Menghuraikan kesan perkembangan pesat dalam teknologi angkasa lepas.",
+       "bbm": "carta satelit"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai teknologi angkasa lepas.",
+      "Memahami teknologi angkasa lepas dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi angkasa lepas dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi angkasa lepas dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi angkasa lepas dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi angkasa lepas dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Sistem Penentu Sejagat (Global Positioning System, GPS)",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menjelaskan tentang Sistem Penentu Sejagat (Global Positioning System, GPS).",
+       "bbm": "carta sistem penentu sejagat"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Mengaplikasikan sistem koordinat GPS untuk tujuan navigasi.",
+       "bbm": "carta sistem penentu sejagat"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran saintifik mengenai teknologi angkasa lepas.",
+      "Memahami teknologi angkasa lepas dan dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai teknologi angkasa lepas dan dapat melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai teknologi angkasa lepas dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai teknologi angkasa lepas dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta dengan menggunakan pengetahuan dan kemahiran sains mengenai teknologi angkasa lepas dalam konteks penyelesaian masalah dan membuat keputusan atau dalam melaksanakan satu tugasan dalam situasi baru secara kreatif dan inovatif dengan mengambil kira nilai sosial/ekonomi/budaya masyarakat."
+     ]
+    }
+   ]
+  }
+ ]
+}

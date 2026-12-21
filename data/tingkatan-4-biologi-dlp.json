@@ -1,0 +1,2219 @@
+{
+ "subjek": "BIOLOGI (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Biologi - DLP.pdf",
+ "rujukan": "Textbook Biology Form 4",
+ "nilai": "Menghargai kehidupan",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "INTRODUCTION TO BIOLOGY AND LABORATORY RULES",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Fields and Careers in Biology",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "State the meaning of biology.",
+       "bbm": "info cards fields and careers"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "List the fields of study in biology, careers and development in related fields.",
+       "bbm": "info cards fields and careers"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Generate ideas about development in biology fields and contribution of technology in biology to humanity.",
+       "bbm": "discussion cards fields and careers"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Give examples of careers related to the fields of biology.",
+       "bbm": "chart fields and careers"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of biology and laboratory rules.",
+      "Understand and able to explain biology and laboratory rules.",
+      "Apply knowledge and skills about biology and laboratory rules to carry out simple task.",
+      "Analyse information about biology and laboratory rules and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about biology and laboratory rules and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to biology and laboratory rules in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Safety and Rules in Biology Laboratory",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Explain self protective equipments and their functions.",
+       "bbm": "chart safety and rules"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Identify and justify substances that can be disposed into the sink.",
+       "bbm": "discussion cards safety and rules"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Identify and justify substances that cannot be disposed into the sink.",
+       "bbm": "discussion cards safety and rules"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Describe methods in managing biological wastes.",
+       "bbm": "chart safety and rules"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Communicate about steps to manage accidents in a laboratory.",
+       "bbm": "multimedia presentation safety and rules"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Conclude safety practices in a Biology laboratory.",
+       "bbm": "chart safety and rules"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of biology and laboratory rules.",
+      "Understand and able to explain biology and laboratory rules.",
+      "Apply knowledge and skills about biology and laboratory rules to carry out simple task.",
+      "Analyse information about biology and laboratory rules and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about biology and laboratory rules and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to biology and laboratory rules in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Communicating in Biology",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Communicate by constructing tables based on experimental data.",
+       "bbm": "apparatus for communicating in biology"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Plot a suitable graph based on the data from an experiment.",
+       "bbm": "apparatus for communicating in biology"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Sketch biological drawings based on observations.",
+       "bbm": "labelled diagram communicating in biology"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Identify body planes, sections and directional terms in organisms.",
+       "bbm": "info cards communicating in biology"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of biology and laboratory rules.",
+      "Understand and able to explain biology and laboratory rules.",
+      "Apply knowledge and skills about biology and laboratory rules to carry out simple task.",
+      "Analyse information about biology and laboratory rules and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about biology and laboratory rules and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to biology and laboratory rules in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Scientific Investigation in Biology",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Design an experiment to solve a problem using scientific investigation methods.",
+       "bbm": "apparatus for scientific investigation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of biology and laboratory rules.",
+      "Understand and able to explain biology and laboratory rules.",
+      "Apply knowledge and skills about biology and laboratory rules to carry out simple task.",
+      "Analyse information about biology and laboratory rules and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about biology and laboratory rules and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to biology and laboratory rules in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "CELL BIOLOGY AND ORGANISATION",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Cell Structure and Function",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Prepare microscope slides of animal and plant cells.",
+       "bbm": "chart cell structure"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Identify the structures of animal and plant cells based on observations through a light microscope.",
+       "bbm": "info cards cell structure"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Analyse the components of animal and plant cells as seen on micrographs.",
+       "bbm": "chart cell structure"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "State the main functions of components of animal and plant cells as seen on micrographs.",
+       "bbm": "info cards cell structure"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Compare and contrast components of animal and plant cells.",
+       "bbm": "comparison table cell structure"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell biology and organisation.",
+      "Understand and able to explain cell biology and organisation.",
+      "Apply knowledge and skills about cell biology and organisation to carry out simple task.",
+      "Analyse information about cell biology and organisation and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell biology and organisation and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell biology and organisation in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Living Processes in Unicellular Organisms",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Conceptualise living processes in unicellular organisms such as Amoeba sp. and Paramecium sp..",
+       "bbm": "chart living processes"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Deduce living processes in unicellular organisms as seen through a light microscope.",
+       "bbm": "chart living processes"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell biology and organisation.",
+      "Understand and able to explain cell biology and organisation.",
+      "Apply knowledge and skills about cell biology and organisation to carry out simple task.",
+      "Analyse information about cell biology and organisation and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell biology and organisation and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell biology and organisation in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Living Processes in Multicellular Organisms",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Correlate the uniqueness of specialised cell structures with their functions in multicellular organisms.",
+       "bbm": "chart living processes"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Identify specialised cells in multicellular organisms.",
+       "bbm": "info cards living processes"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Analyse the density of certain organelles with the functions of specialised cells in multicellular organisms.",
+       "bbm": "chart living processes"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Describe the effects of deficiency, absence or failure in the function of an organelle of certain cells in multicellular organisms.",
+       "bbm": "chart living processes"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell biology and organisation.",
+      "Understand and able to explain cell biology and organisation.",
+      "Apply knowledge and skills about cell biology and organisation to carry out simple task.",
+      "Analyse information about cell biology and organisation and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell biology and organisation and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell biology and organisation in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Levels of Organisationin Multicellular Organisms",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Make a sequence of levels of organisation in multicellular organisms.",
+       "bbm": "chart levels of organisationin"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Identify cells, tissues or organs in an organ system.",
+       "bbm": "info cards levels of organisationin"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Communicate about organ systems in multicellular organisms with their main functions.",
+       "bbm": "multimedia presentation levels of organisationin"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell biology and organisation.",
+      "Understand and able to explain cell biology and organisation.",
+      "Apply knowledge and skills about cell biology and organisation to carry out simple task.",
+      "Analyse information about cell biology and organisation and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell biology and organisation and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell biology and organisation in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MOVEMENT OF SUBSTANCES ACROSS A PLASMA MEMBRANE",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Structure of Plasma Membrane",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Justify the necessity of movement of substances across a plasma membrane.",
+       "bbm": "discussion cards structure of plasma"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Describe the components of a plasma membrane and its function based on the fluid mosaic model.",
+       "bbm": "chart structure of plasma"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Draw and label the components of a plasma membrane based on the fluid mosaic model.",
+       "bbm": "labelled diagram structure of plasma"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Describe the permeability of a plasma membrane.",
+       "bbm": "chart structure of plasma"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic science skills of movement of substances across a plasma membrane.",
+      "Understand and able to explain movement of substances across a plasma membrane.",
+      "Apply knowledge and skills about movement of substances across a plasma membrane to carry out simple task.",
+      "Analyse information about movement of substances across a plasma membrane and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about movement of substances across a plasma membrane and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to movement of substances across a plasma membrane in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Concept of Movement of Substances Across a Plasma Membrane",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "State the characteristics of substances that are able to move across a plasma membrane in these aspects: (i) size of molecules. (ii) polarity of molecules. (iii) ionic charge.",
+       "bbm": "info cards concept of movement"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Conduct experiments to study the movement of substances across a selectively permeable membrane by using: (i) Visking tubing. (ii) simple osmometer.",
+       "bbm": "apparatus for concept of movement"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Describe by using examples movement of substances across a plasma membrane: (i) passive transport. (ii) active transport.",
+       "bbm": "chart concept of movement"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Compare and contrast passive transport and active transport.",
+       "bbm": "comparison table concept of movement"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic science skills of movement of substances across a plasma membrane.",
+      "Understand and able to explain movement of substances across a plasma membrane.",
+      "Apply knowledge and skills about movement of substances across a plasma membrane to carry out simple task.",
+      "Analyse information about movement of substances across a plasma membrane and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about movement of substances across a plasma membrane and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to movement of substances across a plasma membrane in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Movement of Substances Across a Plasma Membrane in Living Organisms",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Explain by using examples the process of passive transport in organisms.",
+       "bbm": "chart movement of substances"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Explain by using examples the process of active transport in organisms.",
+       "bbm": "chart movement of substances"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Define: (i) hypotonic solution. (ii) hypertonic solution. (iii) isotonic solution.",
+       "bbm": "info cards movement of substances"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Design an experiment to study the effects of different concentrations of solution on animal and plant cells.",
+       "bbm": "apparatus for movement of substances"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Communicate about the effects of hypotonic, hypertonic and isotonic solutionson cell based on movement of water molecules: (i) animal cell. (ii) plant cell.",
+       "bbm": "multimedia presentation movement of substances"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic science skills of movement of substances across a plasma membrane.",
+      "Understand and able to explain movement of substances across a plasma membrane.",
+      "Apply knowledge and skills about movement of substances across a plasma membrane to carry out simple task.",
+      "Analyse information about movement of substances across a plasma membrane and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about movement of substances across a plasma membrane and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to movement of substances across a plasma membrane in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Movement of Substances Across a Plasma Membrane and its Application in Daily Life.",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Conduct an experiment to determine the concentration of cell sap of a plant tissue.",
+       "bbm": "apparatus for movement of substances"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Correlate the concentration of cell sap in a plant tissue with the phenomenon of plant wilting.",
+       "bbm": "chart movement of substances"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Explain by using examples the application of the concept of movement of substances across a plasma membrane in daily life.",
+       "bbm": "chart movement of substances"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Communicate about reverse osmosis in water purification.",
+       "bbm": "multimedia presentation movement of substances"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic science skills of movement of substances across a plasma membrane.",
+      "Understand and able to explain movement of substances across a plasma membrane.",
+      "Apply knowledge and skills about movement of substances across a plasma membrane to carry out simple task.",
+      "Analyse information about movement of substances across a plasma membrane and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about movement of substances across a plasma membrane and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to movement of substances across a plasma membrane in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "CHEMICAL COMPOSITION IN A CELL",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Water",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Describe the properities water molecule.",
+       "bbm": "chart water"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Correlate the properties of water with its importance in the cell.",
+       "bbm": "chart water"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of chemical composition in a cell.",
+      "Understand and able to explain chemical composition in a cell.",
+      "Apply knowledge and skills about chemical composition in a cell to carry out simple task.",
+      "Analyse information about chemical composition in a cell and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about chemical composition in a cell and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to chemical composition in a cell in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Carbohydrates",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "List the elements of carbohydrate.",
+       "bbm": "info cards carbohydrates"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Explain the types of carbohydrates: (i) monosaccharides. (ii) disaccharides. (iii) polysaccharides.",
+       "bbm": "chart carbohydrates"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Conceptualise the formation and breakdown of: (i) disaccharides. (ii) polysaccharides.",
+       "bbm": "chart carbohydrates"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Write and explain the word equation for the formation and the breakdown of disaccharides.",
+       "bbm": "chart carbohydrates"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Justify the importance of carbohydrates in cell.",
+       "bbm": "discussion cards carbohydrates"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of chemical composition in a cell.",
+      "Understand and able to explain chemical composition in a cell.",
+      "Apply knowledge and skills about chemical composition in a cell to carry out simple task.",
+      "Analyse information about chemical composition in a cell and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about chemical composition in a cell and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to chemical composition in a cell in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Proteins",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "List the elements of proteins.",
+       "bbm": "info cards proteins"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Conceptualise the formation and the breakdown of dipeptides and polypeptides.",
+       "bbm": "chart proteins"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Write and explain the word equation for the formation and the breakdown of dipeptides.",
+       "bbm": "chart proteins"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Justify the importance of proteins in a cell.",
+       "bbm": "discussion cards proteins"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of chemical composition in a cell.",
+      "Understand and able to explain chemical composition in a cell.",
+      "Apply knowledge and skills about chemical composition in a cell to carry out simple task.",
+      "Analyse information about chemical composition in a cell and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about chemical composition in a cell and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to chemical composition in a cell in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Lipids",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "List the elements in lipids.",
+       "bbm": "info cards lipids"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Explain the main types of lipids.",
+       "bbm": "chart lipids"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Describe the formation and the breakdown of a triglyceride.",
+       "bbm": "chart lipids"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Write and explain the word equation for the formation and the breakdown of a triglyceride.",
+       "bbm": "chart lipids"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Justify the importance of lipids in cell and multicellular organisms.",
+       "bbm": "discussion cards lipids"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of chemical composition in a cell.",
+      "Understand and able to explain chemical composition in a cell.",
+      "Apply knowledge and skills about chemical composition in a cell to carry out simple task.",
+      "Analyse information about chemical composition in a cell and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about chemical composition in a cell and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to chemical composition in a cell in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Nucleic acids",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "List the elements in nucleic acids.",
+       "bbm": "info cards nucleic acids"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Explain the structure of nucleotides: (i) nitrogenous base. (ii) ribose or deoxyribose sugars. (iii) phosphate.",
+       "bbm": "chart nucleic acids"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Describe the structure of the nucleic acids: (i) deoxyribonucleic acid (DNA). (ii) ribonucleic acid (RNA).",
+       "bbm": "chart nucleic acids"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Justify the importance of nucleic acids in cells: (i) carrier of herediritary information. (ii) production of proteins.",
+       "bbm": "discussion cards nucleic acids"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Describe the formation of chromosomes from DNA and proteins.",
+       "bbm": "chart nucleic acids"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of chemical composition in a cell.",
+      "Understand and able to explain chemical composition in a cell.",
+      "Apply knowledge and skills about chemical composition in a cell to carry out simple task.",
+      "Analyse information about chemical composition in a cell and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about chemical composition in a cell and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to chemical composition in a cell in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "METABOLISM AND ENZYMES",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Metabolism",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Define metabolism.",
+       "bbm": "info cards metabolism"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "State the types of metabolism in a cell: (i) anabolism. (ii) catabolism.",
+       "bbm": "info cards metabolism"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of metabolism and enzymes.",
+      "Understand and able to explain metabolism and enzymes.",
+      "Apply knowledge and skills about metabolism and enzymes to carry out simple task.",
+      "Analyse information about metabolism and enzymes and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about metabolism and enzymes and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to metabolism and enzymes in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Enzymes",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Define enzymes.",
+       "bbm": "info cards enzymes"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Reason out the necessity of enzymes in metabolism.",
+       "bbm": "chart enzymes"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Describe the naming of enzymes with the addition of –ase to their substrates.",
+       "bbm": "chart enzymes"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Characterise the general properties of enzymes.",
+       "bbm": "chart enzymes"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Communicate about the involvement of specific organelles in the production of: (i) intracellular enzymes. (ii) extracellular enzymes.",
+       "bbm": "multimedia presentation enzymes"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Explain the mechanism of enzyme action using the ‘lock and key’ hypothesis.",
+       "bbm": "chart enzymes"
+      },
+      {
+       "kod": "5.2.7",
+       "teks": "Interpret energy diagrams to explain the mechanism of enzyme action.",
+       "bbm": "chart enzymes"
+      },
+      {
+       "kod": "5.2.8",
+       "teks": "Correlate the mechanism of enzyme action with the change in the following factors: (i) temperature. (ii) pH. (iii) substrate concentration. (iv) enzyme concentration.",
+       "bbm": "chart enzymes"
+      },
+      {
+       "kod": "5.2.9",
+       "teks": "Design and conduct experiments to study the effects of temperature and pH on the activities of amylase and pepsin.",
+       "bbm": "apparatus for enzymes"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of metabolism and enzymes.",
+      "Understand and able to explain metabolism and enzymes.",
+      "Apply knowledge and skills about metabolism and enzymes to carry out simple task.",
+      "Analyse information about metabolism and enzymes and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about metabolism and enzymes and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to metabolism and enzymes in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Application of Enzymes in Daily Life",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Explain by using examples the application of enzymes in daily life.",
+       "bbm": "chart application of enzymes"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of metabolism and enzymes.",
+      "Understand and able to explain metabolism and enzymes.",
+      "Apply knowledge and skills about metabolism and enzymes to carry out simple task.",
+      "Analyse information about metabolism and enzymes and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about metabolism and enzymes and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to metabolism and enzymes in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "CELL DIVISION",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Cell Division",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Describe: (i) karyokinesis (nuclear division). (ii) cytokinesis (cytoplasmic division).",
+       "bbm": "chart cell division"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Describe the terms haploid, diploid, chromatin, homologous chromosomes, paternal chromosome and maternal chromosome.",
+       "bbm": "chart cell division"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell division.",
+      "Understand and able to explain cell division.",
+      "Apply knowledge and skills about cell division to carry out simple task.",
+      "Analyse information about cell division and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell division and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell division in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Cell Cycle and Mitosis",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Describe the phases in a cell cycle: (i) interphase. (ii) G1 phase. (iii) S phase. (iv) G2 phase. (v) M phase. (vi) mitosis. (vii) cytokinesis.",
+       "bbm": "chart cell cycle"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Arrange the stages of mitosis in the correct order.",
+       "bbm": "chart cell cycle"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Communicate about the cell structure of each stage of mitosis and cytokinesis by using labelled diagrams.",
+       "bbm": "multimedia presentation cell cycle"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Compare and contrast mitosis and cytokinesis in animal and plant cells.",
+       "bbm": "comparison table cell cycle"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Discuss the necessity of mitosis in: (i) development of embryo. (ii) growth of organisms. (iii) healing of wounds on the skin. (iv) regeneration. (v) asexual reproduction.",
+       "bbm": "chart cell cycle"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell division.",
+      "Understand and able to explain cell division.",
+      "Apply knowledge and skills about cell division to carry out simple task.",
+      "Analyse information about cell division and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell division and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell division in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Meiosis",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "State the meaning of meiosis.",
+       "bbm": "info cards meiosis"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Identify types of cells that undergo meiosis.",
+       "bbm": "info cards meiosis"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "State the necessity of meoisis in: (i) the formation of gametes. (gametogenesis). (ii) producing genetic variation. (iii) maintaining diploid chromosomal numbers from one generation to another.",
+       "bbm": "info cards meiosis"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Explain the stages of meiosis in the correct order: (i) Meiosis I. (ii) Meiosis II.",
+       "bbm": "chart meiosis"
+      },
+      {
+       "kod": "6.3.5",
+       "teks": "Draw and label the cell structure in each stage of meiosis I, meiosis II and cytokinesis.",
+       "bbm": "labelled diagram meiosis"
+      },
+      {
+       "kod": "6.3.7",
+       "teks": "Compare and contrast meiosis and mitosis.",
+       "bbm": "comparison table meiosis"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell division.",
+      "Understand and able to explain cell division.",
+      "Apply knowledge and skills about cell division to carry out simple task.",
+      "Analyse information about cell division and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell division and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell division in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Issues of Cell Division on Human Health",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Explain the effects of abnormal mitosis on human health: (i) tumour. (ii) cancer.",
+       "bbm": "chart issues of cell"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Evaluate the effects of abnormal meiosis on Down Syndrome individuals.",
+       "bbm": "discussion cards issues of cell"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cell division.",
+      "Understand and able to explain cell division.",
+      "Apply knowledge and skills about cell division to carry out simple task.",
+      "Analyse information about cell division and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cell division and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cell division in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "CELLULAR RESPIRATION",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Production of energy through cellular respiration",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Justify the necessity of energy in metabolic processes.",
+       "bbm": "discussion cards production of energy"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Identify the main substrate used in energy production.",
+       "bbm": "info cards production of energy"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "List the types of cellular respiration: (i) aerobic respiration. (ii) anaerobic respiration. (iii) fermentation.",
+       "bbm": "info cards production of energy"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cellular respiration.",
+      "Understand and able to explain cellular respiration.",
+      "Apply knowledge and skills about cellular respiration to carry out simple task.",
+      "Analyse information about cellular respiration and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cellular respiration and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cellular respiration in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Aerobic respiration",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Conceptualise energy production from glucose during aerobic respiration in cells.",
+       "bbm": "chart aerobic respiration"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Write a word equation for aerobic respiration in cells.",
+       "bbm": "chart aerobic respiration"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Conduct an experiment to study aerobic respiration.",
+       "bbm": "apparatus for aerobic respiration"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cellular respiration.",
+      "Understand and able to explain cellular respiration.",
+      "Apply knowledge and skills about cellular respiration to carry out simple task.",
+      "Analyse information about cellular respiration and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cellular respiration and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cellular respiration in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Fermentation",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "State the factors that cause fermentation to occur in cells.",
+       "bbm": "info cards fermentation"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Explain by using examples energy production from glucose during fermentation in: (i) human muscle cells. (ii) Lactobacillus. (iii) yeast. (iv) plants such as paddy.",
+       "bbm": "chart fermentation"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Write and explain word equations for: (i) lactic acid fermentation. (ii) alcohol fermentation.",
+       "bbm": "chart fermentation"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Conduct an experiment to study fermentation in yeast.",
+       "bbm": "apparatus for fermentation"
+      },
+      {
+       "kod": "7.3.6",
+       "teks": "Compare and contrast aerobic respiration and fermentation.",
+       "bbm": "comparison table fermentation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of cellular respiration.",
+      "Understand and able to explain cellular respiration.",
+      "Apply knowledge and skills about cellular respiration to carry out simple task.",
+      "Analyse information about cellular respiration and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about cellular respiration and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to cellular respiration in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "RESPIRATORY SYSTEMS IN HUMANS AND ANIMALS",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Types of Respiratory System",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Identify respiratory structures in: (i) insects. (ii) fish. (iii) amphibians. (iv) humans.",
+       "bbm": "info cards types of respiratory"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Describe the adaptation of respiratory structures and their functions for gaseous exchange in: (i) animals. (ii) humans.",
+       "bbm": "chart types of respiratory"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Compare and contrast respiratory structures in humans and animals.",
+       "bbm": "comparison table types of respiratory"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of respiratory systems in humans and animals.",
+      "Understand and able to explain respiratory systems in humans and animals.",
+      "Apply knowledge and skills about respiratory systems in humans and animals to carry out simple task.",
+      "Analyse information about respiratory systems in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about respiratory systems in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to respiratory systems in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Mechanisms of Breathing",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Compare and contrast breathing mechanisms in humans and animals.",
+       "bbm": "comparison table mechanisms of breathing"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of respiratory systems in humans and animals.",
+      "Understand and able to explain respiratory systems in humans and animals.",
+      "Apply knowledge and skills about respiratory systems in humans and animals to carry out simple task.",
+      "Analyse information about respiratory systems in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about respiratory systems in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to respiratory systems in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Gaseous Exchange in Humans",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Communicate about external and internal respirations: (i) gaseous exchange between lungs and blood. (ii) transport of respiratory gases from lungs to tissues. (iii) gaseous exchange between blood and tissues. (iv) transport of respiratory gases from tissues to lungs.",
+       "bbm": "multimedia presentation gaseous exchange"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of respiratory systems in humans and animals.",
+      "Understand and able to explain respiratory systems in humans and animals.",
+      "Apply knowledge and skills about respiratory systems in humans and animals to carry out simple task.",
+      "Analyse information about respiratory systems in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about respiratory systems in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to respiratory systems in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Health Issues Related to the Human Respiratory System",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Narrate the effects of Chronic Obstructive Pulmonary Disease (COPD) on the human respiratory system: (i) asthma. (ii) chronic bronchitis. (iii) emphysema.",
+       "bbm": "chart health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of respiratory systems in humans and animals.",
+      "Understand and able to explain respiratory systems in humans and animals.",
+      "Apply knowledge and skills about respiratory systems in humans and animals to carry out simple task.",
+      "Analyse information about respiratory systems in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about respiratory systems in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to respiratory systems in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "NUTRITION AND HUMAN DIGESTIVE SYSTEM",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Digestive System",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Identify structures of the human digestive system.",
+       "bbm": "info cards digestive system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of nutrition and human digestive system.",
+      "Understand and able to explain nutrition and human digestive system.",
+      "Apply knowledge and skills about nutrition and human digestive system to carry out simple task.",
+      "Analyse information about nutrition and human digestive system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about nutrition and human digestive system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to nutrition and human digestive system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Digestion",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Describe the types of digestion: (i) physical digestion. (ii) chemical digestion.",
+       "bbm": "chart digestion"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Analyse the process and products of carbohydrate digestion in the mouth.",
+       "bbm": "chart digestion"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Analyse the process and products of protein digestion in the stomach.",
+       "bbm": "chart digestion"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Describe digestions of carbohydrates, proteins and lipids in the small intestine.",
+       "bbm": "chart digestion"
+      },
+      {
+       "kod": "9.2.5",
+       "teks": "Conduct experiments to study digestions of starch, proteins and lipids in food samples.",
+       "bbm": "apparatus for digestion"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of nutrition and human digestive system.",
+      "Understand and able to explain nutrition and human digestive system.",
+      "Apply knowledge and skills about nutrition and human digestive system to carry out simple task.",
+      "Analyse information about nutrition and human digestive system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about nutrition and human digestive system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to nutrition and human digestive system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Absorption",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Identify the structure of a villus in the ileum.",
+       "bbm": "info cards absorption"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Communicate about the adaptations of ileum and villus in the absorption of digested food.",
+       "bbm": "multimedia presentation absorption"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of nutrition and human digestive system.",
+      "Understand and able to explain nutrition and human digestive system.",
+      "Apply knowledge and skills about nutrition and human digestive system to carry out simple task.",
+      "Analyse information about nutrition and human digestive system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about nutrition and human digestive system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to nutrition and human digestive system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Assimilation",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Describe the roles of the circulatory system in assimilation of digested food.",
+       "bbm": "chart assimilation"
+      },
+      {
+       "kod": "9.4.2",
+       "teks": "Discuss the functions of liver in assimilation of digested food: (i) metabolisms of digested food (carbohydrates and proteins). (ii) storage of nutrients. (iii) detoxification.",
+       "bbm": "chart assimilation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of nutrition and human digestive system.",
+      "Understand and able to explain nutrition and human digestive system.",
+      "Apply knowledge and skills about nutrition and human digestive system to carry out simple task.",
+      "Analyse information about nutrition and human digestive system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about nutrition and human digestive system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to nutrition and human digestive system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "9.5",
+     "teks": "Defaecation",
+     "sp": [
+      {
+       "kod": "9.5.1",
+       "teks": "Explain the functions of the large intestine: (i) absorption of water and vitamins. (ii) formation of faeces.",
+       "bbm": "chart defaecation"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of nutrition and human digestive system.",
+      "Understand and able to explain nutrition and human digestive system.",
+      "Apply knowledge and skills about nutrition and human digestive system to carry out simple task.",
+      "Analyse information about nutrition and human digestive system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about nutrition and human digestive system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to nutrition and human digestive system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "9.6",
+     "teks": "Balanced Diet",
+     "sp": [
+      {
+       "kod": "9.6.1",
+       "teks": "Conduct an experiment to study the energy values in food samples.",
+       "bbm": "apparatus for balanced diet"
+      },
+      {
+       "kod": "9.6.2",
+       "teks": "Conduct an experiment to determine the contents of vitamin C in fruit or vegetables juices.",
+       "bbm": "apparatus for balanced diet"
+      },
+      {
+       "kod": "9.6.3",
+       "teks": "Justify the modification of diets for individuals that: (i) experience obesity. (ii) experience a specific disease - diabetes mellitus. - cardiovascular. - cancer.",
+       "bbm": "discussion cards balanced diet"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of nutrition and human digestive system.",
+      "Understand and able to explain nutrition and human digestive system.",
+      "Apply knowledge and skills about nutrition and human digestive system to carry out simple task.",
+      "Analyse information about nutrition and human digestive system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about nutrition and human digestive system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to nutrition and human digestive system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "9.7",
+     "teks": "Health Issues Related to Digestive System and Eating Habits",
+     "sp": [
+      {
+       "kod": "9.7.1",
+       "teks": "Predict the effects of modifying digestive organs on human health.",
+       "bbm": "chart health issues related"
+      },
+      {
+       "kod": "9.7.2",
+       "teks": "Outline health issues related to defecation.",
+       "bbm": "chart health issues related"
+      },
+      {
+       "kod": "9.7.3",
+       "teks": "Correlate health issues that are related to eating habits.",
+       "bbm": "chart health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of nutrition and human digestive system.",
+      "Understand and able to explain nutrition and human digestive system.",
+      "Apply knowledge and skills about nutrition and human digestive system to carry out simple task.",
+      "Analyse information about nutrition and human digestive system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about nutrition and human digestive system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to nutrition and human digestive system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "TRANSPORT IN HUMANS AND ANIMALS",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Types of Circulatory System",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Justify the necessity of transport systems in complex multicellular organisms.",
+       "bbm": "discussion cards types of circulatory"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Identify substances that are transported by the transport system: (i) substances required by a cell. (ii) waste products of a cell.",
+       "bbm": "info cards types of circulatory"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Conceptualise types of circulatory system in complex multicellular organisms. (i) open circulatory system. (ii) closed circulatory system.",
+       "bbm": "chart types of circulatory"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Compare and contrast circulatory systems in complex multicellular organisms: (i) insects. (ii) fish. (iii) amphibians. (iv) humans.",
+       "bbm": "comparison table types of circulatory"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Circulatory System of Humans",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Describe components of the human circulatory system: (i) heart. (ii) blood vessel. (iii) blood.",
+       "bbm": "chart circulatory system"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Explain the composition of blood: (i) blood plasma. (ii) blood cells.",
+       "bbm": "chart circulatory system"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Compare and contrast the types of blood vessels: (i) artery. (ii) vein. (iii) capillary.",
+       "bbm": "comparison table circulatory system"
+      },
+      {
+       "kod": "10.2.4",
+       "teks": "Label the structure of a human heart and associated blood vessels: (i) aorta. (ii) vena cava. (iii) pulmonary artery and pulmonary vein. (iv) coronary artery and coronary vein. (v) semilunar valve. (vi) bicuspid valve and tricuspid valve. (vii) septum.",
+       "bbm": "labelled diagram circulatory system"
+      },
+      {
+       "kod": "10.2.5",
+       "teks": "Describe the functions of parts of the heart.",
+       "bbm": "chart circulatory system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Mechanism of Heart Beat",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Describe the human heart beat mechanism: (i) sinoatrial node (pacemaker). (ii) atrioventricular node. (iii) bundle of His. (iv) Purkinje fibres.",
+       "bbm": "chart mechanism of heart"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Communicate about forces that cause the blood to circulate in humans: (i) pumping of the heart. (ii) contraction of skeletal muscles.",
+       "bbm": "multimedia presentation mechanism of heart"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "10.4",
+     "teks": "Mechanism of Blood Clotting",
+     "sp": [
+      {
+       "kod": "10.4.1",
+       "teks": "Justify the necessity for blood clotting mechanism.",
+       "bbm": "discussion cards mechanism of blood"
+      },
+      {
+       "kod": "10.4.2",
+       "teks": "Describe blood clotting mechanism.",
+       "bbm": "chart mechanism of blood"
+      },
+      {
+       "kod": "10.4.3",
+       "teks": "Describe health issues related to blood clotting: (i) thrombosis. (ii) embolism. (iii) haemophilia.",
+       "bbm": "chart mechanism of blood"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "10.5",
+     "teks": "Blood Grouping of Humans",
+     "sp": [
+      {
+       "kod": "10.5.1",
+       "teks": "Describe ABO blood group.",
+       "bbm": "chart blood grouping"
+      },
+      {
+       "kod": "10.5.2",
+       "teks": "Correlate ABO blood group with blood donation.",
+       "bbm": "chart blood grouping"
+      },
+      {
+       "kod": "10.5.3",
+       "teks": "Describe Rhesus factor.",
+       "bbm": "chart blood grouping"
+      },
+      {
+       "kod": "10.5.4",
+       "teks": "Reason out incompatibility of Rhesus factor in pregnancies.",
+       "bbm": "chart blood grouping"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "10.6",
+     "teks": "Health Issues Related to the Human Circulatory System",
+     "sp": [
+      {
+       "kod": "10.6.1",
+       "teks": "Justify the necessity for a healthy circulatory system.",
+       "bbm": "discussion cards health issues related"
+      },
+      {
+       "kod": "10.6.2",
+       "teks": "Communicate about cardiovascular diseases.",
+       "bbm": "multimedia presentation health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "10.7",
+     "teks": "Lymphatic System of Humans",
+     "sp": [
+      {
+       "kod": "10.7.1",
+       "teks": "Synthesise the process of formation of tissue fluid and lymph.",
+       "bbm": "chart lymphatic system"
+      },
+      {
+       "kod": "10.7.2",
+       "teks": "Compare and contrast the contents of lymph and: (i) tissue fluid. (ii) blood.",
+       "bbm": "comparison table lymphatic system"
+      },
+      {
+       "kod": "10.7.3",
+       "teks": "Describe components of the lymphatic system: (i) lymph. (ii) lymphatic capillaries. (iii) lymphatic vessels. (iv) lymph nodes. (v) lymphatic organs.",
+       "bbm": "chart lymphatic system"
+      },
+      {
+       "kod": "10.7.4",
+       "teks": "Justify the necessity of the lymphatic system: (i) complements the blood circulatory system. (ii) transports lipid soluble substances. (iii) body defence.",
+       "bbm": "discussion cards lymphatic system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "10.8",
+     "teks": "Health Issues Related to the Human Lymphatic System",
+     "sp": [
+      {
+       "kod": "10.8.1",
+       "teks": "Describe health issues related to the lymphatic system.",
+       "bbm": "chart health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of transport in humans and animals.",
+      "Understand and able to explain transport in humans and animals.",
+      "Apply knowledge and skills about transport in humans and animals to carry out simple task.",
+      "Analyse information about transport in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about transport in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to transport in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "IMMUNITY IN HUMANS",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Body Defence",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Define: (i) immunity. (ii) antigen. (iii) antibody.",
+       "bbm": "info cards body defence"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Describe the three lines of body defence in humans: (i) first line of defence - physical - chemical (ii) second line of defence - fever - inflammation - phagocytosis (iii) third line of defence - antibody - memory cell.",
+       "bbm": "chart body defence"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of immunity in humans.",
+      "Understand and able to explain immunity in humans.",
+      "Apply knowledge and skills about immunity in humans to carry out simple task.",
+      "Analyse information about immunity in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about immunity in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to immunity in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Actions of Antibodies",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Discuss the actions of antibodies on foreign antigens: (i) neutralisation. (ii) agglutination. (iii) precipitation. (iv) opsonisation. (v) complement fixation.",
+       "bbm": "chart actions of antibodies"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of immunity in humans.",
+      "Understand and able to explain immunity in humans.",
+      "Apply knowledge and skills about immunity in humans to carry out simple task.",
+      "Analyse information about immunity in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about immunity in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to immunity in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Types of Immunity",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Communicate about the types of immunity: (i) passive immunity. (ii) active immunity.",
+       "bbm": "multimedia presentation types of immunity"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Compare and contrast passive immunity and active immunity.",
+       "bbm": "comparison table types of immunity"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of immunity in humans.",
+      "Understand and able to explain immunity in humans.",
+      "Apply knowledge and skills about immunity in humans to carry out simple task.",
+      "Analyse information about immunity in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about immunity in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to immunity in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "11.4",
+     "teks": "Health Issues Related to Immunity",
+     "sp": [
+      {
+       "kod": "11.4.1",
+       "teks": "Describe health issues related to Acquired Immuno Deficiency Syndrome (AIDS).",
+       "bbm": "chart health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of immunity in humans.",
+      "Understand and able to explain immunity in humans.",
+      "Apply knowledge and skills about immunity in humans to carry out simple task.",
+      "Analyse information about immunity in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about immunity in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to immunity in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "COORDINATION AND RESPONSE IN HUMANS",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Coordination and Response",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Make a sequence and describe components in human coordination: (i) stimulus. (ii) receptor. (iii) integration centre. (iv) effector. (v) response.",
+       "bbm": "chart coordination and response"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Identify and describe external and internal stimuli.",
+       "bbm": "info cards coordination and response"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "List the types of sensory receptors based on the stimuli involved: (i) chemoreceptor. (ii) mechanoreceptor. (iii) photoreceptor. (iv) thermoreceptor. (v) baroreceptor. (vi) nocireceptor.",
+       "bbm": "info cards coordination and response"
+      },
+      {
+       "kod": "12.1.4",
+       "teks": "Justify the necessity to respond to external and internal stimuli.",
+       "bbm": "discussion cards coordination and response"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of coordination and response in humans.",
+      "Understand and able to explain coordination and response in humans.",
+      "Apply knowledge and skills about coordination and response in humans to carry out simple task.",
+      "Analyse information about coordination and response in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about coordination and response in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to coordination and response in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Nervous System",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Construct an organisational chart and explain the structures of the human nervous system: (i) central nervous system - brain - spinal cord (i) peripheral nervous system - sensory receptor - cranial nerve - spinal nerve.",
+       "bbm": "project materials nervous system"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Explain the functions of parts of in the central nervous system related to coordination and response. (i) brain - cerebrum - cerebellum - medulla oblongata - hypotalamus - pituitary gland (ii) spinal cord.",
+       "bbm": "chart nervous system"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Communicate about the functions of parts of the peripheral nervous system in coordination and response.",
+       "bbm": "multimedia presentation nervous system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of coordination and response in humans.",
+      "Understand and able to explain coordination and response in humans.",
+      "Apply knowledge and skills about coordination and response in humans to carry out simple task.",
+      "Analyse information about coordination and response in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about coordination and response in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to coordination and response in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Neurones and Synapse",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Draw and label structures of a sensory neurone and a motor neurone: (i) dendrite. (ii) axon. (iii) cell body. (iv) myelin sheath. (v) node of Ranvier.",
+       "bbm": "labelled diagram neurones and synapse"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Analyse the functions of each type of neurone in impulse transmission.",
+       "bbm": "chart neurones and synapse"
+      },
+      {
+       "kod": "12.3.3",
+       "teks": "Explain the structure and function of synapse.",
+       "bbm": "chart neurones and synapse"
+      },
+      {
+       "kod": "12.3.4",
+       "teks": "Explain the transmission of impulse across a synapse.",
+       "bbm": "chart neurones and synapse"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of coordination and response in humans.",
+      "Understand and able to explain coordination and response in humans.",
+      "Apply knowledge and skills about coordination and response in humans to carry out simple task.",
+      "Analyse information about coordination and response in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about coordination and response in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to coordination and response in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "12.4",
+     "teks": "Voluntary and Involuntary Actions",
+     "sp": [
+      {
+       "kod": "12.4.1",
+       "teks": "Compare and contrast voluntary and involuntary actions.",
+       "bbm": "comparison table voluntary and involuntary"
+      },
+      {
+       "kod": "12.4.2",
+       "teks": "Describe the reflex actions involving: (i) two neurones. (ii) three neurones.",
+       "bbm": "chart voluntary and involuntary"
+      },
+      {
+       "kod": "12.4.3",
+       "teks": "Draw a reflex arc.",
+       "bbm": "labelled diagram voluntary and involuntary"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of coordination and response in humans.",
+      "Understand and able to explain coordination and response in humans.",
+      "Apply knowledge and skills about coordination and response in humans to carry out simple task.",
+      "Analyse information about coordination and response in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about coordination and response in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to coordination and response in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "12.5",
+     "teks": "Health Issues Related to the Nervous System",
+     "sp": [
+      {
+       "kod": "12.5.1",
+       "teks": "Communicate about the health issues related to the nervous system.",
+       "bbm": "multimedia presentation health issues related"
+      },
+      {
+       "kod": "12.5.2",
+       "teks": "Describe the effects of drug and alcohol abuse on human coordination and response.",
+       "bbm": "chart health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of coordination and response in humans.",
+      "Understand and able to explain coordination and response in humans.",
+      "Apply knowledge and skills about coordination and response in humans to carry out simple task.",
+      "Analyse information about coordination and response in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about coordination and response in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to coordination and response in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "12.6",
+     "teks": "Endocrine System",
+     "sp": [
+      {
+       "kod": "12.6.1",
+       "teks": "State the role of endocrine glands in humans.",
+       "bbm": "info cards endocrine system"
+      },
+      {
+       "kod": "12.6.2",
+       "teks": "Identify and label the endocrine glands in humans.",
+       "bbm": "labelled diagram endocrine system"
+      },
+      {
+       "kod": "12.6.3",
+       "teks": "Analyse the functions of hormones secreted by each endocrine glands: (i) hypothalamus - gonadotropin releasing hormone (GnRH) (ii) anterior lobe of pituitary - growth hormone (GH) - follicle stimulating hormone (FSH) - luteinising hormone (LH) - thyroid stimulating hormone (TSH) - adrenocorticotropic hormone (ACTH) (iii) posterior lobe of pituitary - oxytocin hormone - antidiuretic hormone (ADH) (iv) thyroid - thyroxine hormone (v) pancreas - insulin hormone - glucagon hormone (vi) adrenal - adrenaline hormone - aldosterone hormone (vii) ovary - oestrogen hormone - progesterone hormone (viii) testis - testosterone hormone.",
+       "bbm": "chart endocrine system"
+      },
+      {
+       "kod": "12.6.4",
+       "teks": "Discuss involvements of the nervous system and endocrine system in a “fight or flight” situation.",
+       "bbm": "chart endocrine system"
+      },
+      {
+       "kod": "12.6.5",
+       "teks": "Compare and contrast the nervous and the endocrine system.",
+       "bbm": "comparison table endocrine system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of coordination and response in humans.",
+      "Understand and able to explain coordination and response in humans.",
+      "Apply knowledge and skills about coordination and response in humans to carry out simple task.",
+      "Analyse information about coordination and response in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about coordination and response in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to coordination and response in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "12.7",
+     "teks": "Health Issues Related to the Endocrine System",
+     "sp": [
+      {
+       "kod": "12.7.1",
+       "teks": "Predict the effects of hormonal imbalances on human health.",
+       "bbm": "chart health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of coordination and response in humans.",
+      "Understand and able to explain coordination and response in humans.",
+      "Apply knowledge and skills about coordination and response in humans to carry out simple task.",
+      "Analyse information about coordination and response in humans and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about coordination and response in humans and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to coordination and response in humans in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "HOMEOSTASIS AND HUMAN URINARY SYSTEM",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Homeostasis",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Explain the meaning of homeostasis.",
+       "bbm": "chart homeostasis"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Justify the neccesity to maintain physical and chemical factors in the internal environment.",
+       "bbm": "discussion cards homeostasis"
+      },
+      {
+       "kod": "13.1.3",
+       "teks": "Describe the involvement of various organ systems in maintaining an optimal internal environment.",
+       "bbm": "chart homeostasis"
+      },
+      {
+       "kod": "13.1.4",
+       "teks": "Apply the knowledge of homeostasis concept in regulation of: (i) body temperature. (ii) blood sugar level. (iii) partial pressure of carbon dioxide. (iv) blood pressure.",
+       "bbm": "chart homeostasis"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of homeostasis and human urinary system.",
+      "Understand and able to explain homeostasis and human urinary system.",
+      "Apply knowledge and skills about homeostasis and human urinary system to carry out simple task.",
+      "Analyse information about homeostasis and human urinary system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about homeostasis and human urinary system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to homeostasis and human urinary system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Urinary System",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Identify the structure and functions of a kidney.",
+       "bbm": "info cards urinary system"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Draw, label and explain the structure of a nephrone and collecting duct.",
+       "bbm": "labelled diagram urinary system"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Describe the formation of urine: (i) ultrafiltration. (ii) reabsorption. (iii) secretion.",
+       "bbm": "chart urinary system"
+      },
+      {
+       "kod": "13.2.4",
+       "teks": "Synthesise the concept of homeostasis by using negative feedback mechanism in osmoregulation.",
+       "bbm": "chart urinary system"
+      },
+      {
+       "kod": "13.2.5",
+       "teks": "Conduct an experiment to study the effects of different volumes of of water intake on urine formation.",
+       "bbm": "apparatus for urinary system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of homeostasis and human urinary system.",
+      "Understand and able to explain homeostasis and human urinary system.",
+      "Apply knowledge and skills about homeostasis and human urinary system to carry out simple task.",
+      "Analyse information about homeostasis and human urinary system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about homeostasis and human urinary system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to homeostasis and human urinary system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "13.3",
+     "teks": "Health Issues Related to the Urinary System",
+     "sp": [
+      {
+       "kod": "13.3.1",
+       "teks": "Describe health issues that are related to the urinary system.",
+       "bbm": "chart health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of homeostasis and human urinary system.",
+      "Understand and able to explain homeostasis and human urinary system.",
+      "Apply knowledge and skills about homeostasis and human urinary system to carry out simple task.",
+      "Analyse information about homeostasis and human urinary system and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about homeostasis and human urinary system and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to homeostasis and human urinary system in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "14.0",
+   "tajuk": "SUPPORT AND MOVEMENT IN HUMANS AND ANIMALS",
+   "sk": [
+    {
+     "kod": "14.1",
+     "teks": "Types of Skeleton",
+     "sp": [
+      {
+       "kod": "14.1.1",
+       "teks": "List the types of skeleton in humans and animals: (i) hydrostatic skeleton. (ii) exoskeleton. (iii) endoskeleton.",
+       "bbm": "info cards types of skeleton"
+      },
+      {
+       "kod": "14.1.2",
+       "teks": "Justify the necessity of skeletons in humans and animals.",
+       "bbm": "discussion cards types of skeleton"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of support and movement in humans and animals.",
+      "Understand and able to explain support and movement in humans and animals.",
+      "Apply knowledge and skills about support and movement in humans and animals to carry out simple task.",
+      "Analyse information about support and movement in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about support and movement in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to support and movement in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "14.2",
+     "teks": "Musculoskeletal System of Humans",
+     "sp": [
+      {
+       "kod": "14.2.1",
+       "teks": "Identify bones that form the human skeletal system: (i) axial skeleton. (ii) appendicular skeleton.",
+       "bbm": "info cards musculoskeletal system"
+      },
+      {
+       "kod": "14.2.2",
+       "teks": "Characterise types of vertebrae in the backbone: (i) cervical vertebrae (including atlas and axial). (ii) thoracic vertebrae. (iii) lumbar vertebrae. (iv) sacral vertebrae. (v) caudal vertebrae.",
+       "bbm": "chart musculoskeletal system"
+      },
+      {
+       "kod": "14.2.3",
+       "teks": "Compare and contrast the types of vertebrae.",
+       "bbm": "comparison table musculoskeletal system"
+      },
+      {
+       "kod": "14.2.4",
+       "teks": "State types of joints in the human skeletal system. (i) immovable joints. (ii) slightly moveable joints. (iii) freely moveable joints.",
+       "bbm": "info cards musculoskeletal system"
+      },
+      {
+       "kod": "14.2.5",
+       "teks": "Draw, label and explain the human forearm hinge joint structure: (i) bones. (ii) cartilages. (iii) skeletal muscles. (iv) tendons. (v) ligaments. (vi) sinovial membrane. (vii) sinovial fluid.",
+       "bbm": "labelled diagram musculoskeletal system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of support and movement in humans and animals.",
+      "Understand and able to explain support and movement in humans and animals.",
+      "Apply knowledge and skills about support and movement in humans and animals to carry out simple task.",
+      "Analyse information about support and movement in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about support and movement in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to support and movement in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "14.3",
+     "teks": "Movement and Locomotion",
+     "sp": [
+      {
+       "kod": "14.3.1",
+       "teks": "Explain the movement mechanisms in: (i) human forearm. (ii) human leg (walking).",
+       "bbm": "chart movement and locomotion"
+      },
+      {
+       "kod": "14.3.2",
+       "teks": "Describe briefly the locomotion mechanisms in animals.",
+       "bbm": "chart movement and locomotion"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of support and movement in humans and animals.",
+      "Understand and able to explain support and movement in humans and animals.",
+      "Apply knowledge and skills about support and movement in humans and animals to carry out simple task.",
+      "Analyse information about support and movement in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about support and movement in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to support and movement in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "14.4",
+     "teks": "Health Issues Related to the Human Musculoskeletal System",
+     "sp": [
+      {
+       "kod": "14.4.1",
+       "teks": "Describe health issues related to thehuman musculoskeletal system: (i) osteoporosis. (ii) osteomalacia. (iii) rickets. (iv) arthritis. (v) scoliosis.",
+       "bbm": "chart health issues related"
+      },
+      {
+       "kod": "14.4.2",
+       "teks": "Justify practices to maintain a healthy musculoskeletal system.",
+       "bbm": "discussion cards health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of support and movement in humans and animals.",
+      "Understand and able to explain support and movement in humans and animals.",
+      "Apply knowledge and skills about support and movement in humans and animals to carry out simple task.",
+      "Analyse information about support and movement in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about support and movement in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to support and movement in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "15.0",
+   "tajuk": "SEXUAL REPRODUCTION, DEVELOPMENT AND GROWTH IN HUMANS AND ANIMALS",
+   "sk": [
+    {
+     "kod": "15.1",
+     "teks": "Reproductive System of Humans",
+     "sp": [
+      {
+       "kod": "15.1.1",
+       "teks": "Characterise the anatomy of: (i) male reproductive system. (ii) female reproductive system.",
+       "bbm": "chart reproductive system"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of sexual reproduction, development and growth in humans and animals.",
+      "Understand and able to explain sexual reproduction, development and growth in humans and animals.",
+      "Apply knowledge and skills about sexual reproduction, development and growth in humans and animals to carry out simple task.",
+      "Analyse information about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to sexual reproduction, development and growth in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "15.2",
+     "teks": "Gametogenesis in Humans",
+     "sp": [
+      {
+       "kod": "15.2.1",
+       "teks": "Justify the necessity of gametogenesis.",
+       "bbm": "discussion cards gametogenesis in humans"
+      },
+      {
+       "kod": "15.2.2",
+       "teks": "Describe gamete formation: (i) spermatogenesis. (ii) oogenesis.",
+       "bbm": "chart gametogenesis in humans"
+      },
+      {
+       "kod": "15.2.3",
+       "teks": "Identify the structure of: (i) sperm - head - middle piece - tail (ii) Graafian follicle - secondary oocyte - follicular cells.",
+       "bbm": "info cards gametogenesis in humans"
+      },
+      {
+       "kod": "15.2.4",
+       "teks": "Compare and contrast between spermatogenesis and oogenesis.",
+       "bbm": "comparison table gametogenesis in humans"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of sexual reproduction, development and growth in humans and animals.",
+      "Understand and able to explain sexual reproduction, development and growth in humans and animals.",
+      "Apply knowledge and skills about sexual reproduction, development and growth in humans and animals to carry out simple task.",
+      "Analyse information about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to sexual reproduction, development and growth in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "15.3",
+     "teks": "Menstrual Cycle",
+     "sp": [
+      {
+       "kod": "15.3.1",
+       "teks": "Analyse the changes in the levels of hormones involved during: (i) menstruation. (ii) folicle development. (iii) thickening of the endometrium. (iv) ovulation. (v) corpus luteum formation.",
+       "bbm": "chart menstrual cycle"
+      },
+      {
+       "kod": "15.3.2",
+       "teks": "Correlate the changes in the levels of hormones involved with: (i) pregnancy. (ii) miscarriage.",
+       "bbm": "chart menstrual cycle"
+      },
+      {
+       "kod": "15.3.3",
+       "teks": "State the meaning of premenstrual syndrome and menopausal syndrome.",
+       "bbm": "info cards menstrual cycle"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of sexual reproduction, development and growth in humans and animals.",
+      "Understand and able to explain sexual reproduction, development and growth in humans and animals.",
+      "Apply knowledge and skills about sexual reproduction, development and growth in humans and animals to carry out simple task.",
+      "Analyse information about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to sexual reproduction, development and growth in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "15.4",
+     "teks": "Development of Human Foetus",
+     "sp": [
+      {
+       "kod": "15.4.1",
+       "teks": "Describe fertilisation process and the formation of zygotes.",
+       "bbm": "chart development of human"
+      },
+      {
+       "kod": "15.4.2",
+       "teks": "Make a sequences and explain the early development of an embryo until implantation: (i) two-celled embryo. (ii) morula. (iii) blastocyst.",
+       "bbm": "chart development of human"
+      },
+      {
+       "kod": "15.4.3",
+       "teks": "Explain the role of human chorionic gonadotropin (HCG) hormone in the early stages of pregnancy.",
+       "bbm": "chart development of human"
+      },
+      {
+       "kod": "15.4.4",
+       "teks": "Communicate about the roles of following structures in the development of a foetus: (i) placenta. (ii) umbilical cord.",
+       "bbm": "multimedia presentation development of human"
+      },
+      {
+       "kod": "15.4.5",
+       "teks": "Justify the necessity for separate foetal and maternal blood circulatory systems.",
+       "bbm": "discussion cards development of human"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of sexual reproduction, development and growth in humans and animals.",
+      "Understand and able to explain sexual reproduction, development and growth in humans and animals.",
+      "Apply knowledge and skills about sexual reproduction, development and growth in humans and animals to carry out simple task.",
+      "Analyse information about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to sexual reproduction, development and growth in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "15.5",
+     "teks": "Formation of Twins",
+     "sp": [
+      {
+       "kod": "15.5.1",
+       "teks": "Describe the processes in the formation of twins: (i) identical twins. (ii) fraternal twins.",
+       "bbm": "chart formation of twins"
+      },
+      {
+       "kod": "15.5.2",
+       "teks": "Compare and contrast between identical and fraternal twins.",
+       "bbm": "comparison table formation of twins"
+      },
+      {
+       "kod": "15.5.3",
+       "teks": "Correlate cellular division with the formation of conjoined twins.",
+       "bbm": "chart formation of twins"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of sexual reproduction, development and growth in humans and animals.",
+      "Understand and able to explain sexual reproduction, development and growth in humans and animals.",
+      "Apply knowledge and skills about sexual reproduction, development and growth in humans and animals to carry out simple task.",
+      "Analyse information about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to sexual reproduction, development and growth in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "15.6",
+     "teks": "Health Issues Related to the Human Reproductive System",
+     "sp": [
+      {
+       "kod": "15.6.1",
+       "teks": "State the meaning of impotency.",
+       "bbm": "info cards health issues related"
+      },
+      {
+       "kod": "15.6.2",
+       "teks": "Communicate about causes of human impotency.",
+       "bbm": "multimedia presentation health issues related"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of sexual reproduction, development and growth in humans and animals.",
+      "Understand and able to explain sexual reproduction, development and growth in humans and animals.",
+      "Apply knowledge and skills about sexual reproduction, development and growth in humans and animals to carry out simple task.",
+      "Analyse information about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to sexual reproduction, development and growth in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    },
+    {
+     "kod": "15.7",
+     "teks": "Growth in Humans and Animals",
+     "sp": [
+      {
+       "kod": "15.7.1",
+       "teks": "Explain the meaning of growth in organisms.",
+       "bbm": "chart growth in humans"
+      },
+      {
+       "kod": "15.7.2",
+       "teks": "Determine parameters to measure growth in humans and animals.",
+       "bbm": "worksheet growth in humans"
+      },
+      {
+       "kod": "15.7.3",
+       "teks": "Describe the growth of insects with exoskeleton: • complete metamorphosis. • incomplete metamorphosis.",
+       "bbm": "chart growth in humans"
+      },
+      {
+       "kod": "15.7.4",
+       "teks": "Analyse the growth phases on sigmoid growth curves of humans and animals.",
+       "bbm": "chart growth in humans"
+      },
+      {
+       "kod": "15.7.5",
+       "teks": "Analyse the staircase-shaped growth curve of animals with exoskeletons.",
+       "bbm": "chart growth in humans"
+      }
+     ],
+     "tp": [
+      "Recall the knowledge and basic scientific skills of sexual reproduction, development and growth in humans and animals.",
+      "Understand and able to explain sexual reproduction, development and growth in humans and animals.",
+      "Apply knowledge and skills about sexual reproduction, development and growth in humans and animals to carry out simple task.",
+      "Analyse information about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving.",
+      "Evaluate to make judgement about sexual reproduction, development and growth in humans and animals and apply science skills in the context of problem solving and decision making to carry out a task.",
+      "Create using knowledge and scientific skills related to sexual reproduction, development and growth in humans and animals in the context of problem solving and decision making or carrying out an assignment in a new situation creatively and innovatively giving due consideration to the social values/ economy/ culture of the community."
+     ]
+    }
+   ]
+  }
+ ]
+}

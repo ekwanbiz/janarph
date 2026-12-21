@@ -1,0 +1,562 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TAHUN",
+ "tahun": 3,
+ "sumber": "Tahun 3 - Pendidikan Moral - SK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tahun 3",
+ "nilai": "Hormat",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SAYA DAN SEKOLAH",
+   "sk": [
+    {
+     "kod": "1.0",
+     "teks": "Kepelbagaian perayaan warga sekolah",
+     "sp": [
+      {
+       "kod": "1.1",
+       "teks": "Menyenaraikan pelbagai perayaan di Malaysia.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.2",
+       "teks": "Menjelaskan amalan pelbagai perayaan yang disambut oleh warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "1.3",
+       "teks": "Menilai kepentingan menerima, menghormati dan mengurus kepelbagaian perayaan yang disambut oleh warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.4",
+       "teks": "Mengekspresikan perasaan apabila dapat menerima, menghormati dan mengurus kepelbagaian perayaan warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "1.5",
+       "teks": "Mengamalkan sikap menerima, menghormati dan mengurus kepelbagaian perayaan warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan pelbagai perayaan di Malaysia.",
+      "Menerangkan amalan pelbagai perayaan yang disambut oleh warga sekolah.",
+      "Menghubungkait sikap menerima, menghormati dan mengurus kepelbagaian perayaan yang disambut oleh warga sekolah dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat menerima, menghormati dan mengurus kepelbagaian perayaan warga sekolah.",
+      "Menghayati dan melaksanakan sikap menerima, menghormati dan mengurus kepelbagaian perayaan warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap menerima, menghormati dan mengurus kepelbagaian perayaan warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.0",
+     "teks": "Bantuan kepada warga sekolah",
+     "sp": [
+      {
+       "kod": "2.1",
+       "teks": "Menyenaraikan jenis bantuan yang boleh diberi kepada warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.2",
+       "teks": "Mengenal pasti cara membantu warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "2.3",
+       "teks": "Menjelaskan kepentingan bersikap ikhlas membantu warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "2.4",
+       "teks": "Mengekspresikan perasaan apabila dapat membantu warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "2.5",
+       "teks": "Mengamalkan sikap saling membantu dalam kalangan warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis bantuan yang boleh diberi kepada warga sekolah.",
+      "Menerangkan cara membantu warga sekolah.",
+      "Menghubungkait sikap ikhlas membantu warga sekolah dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat membantu warga sekolah.",
+      "Menghayati dan melaksanakan sikap saling membantu warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap saling membantu warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.0",
+     "teks": "Tanggungjawab di sekolah",
+     "sp": [
+      {
+       "kod": "3.1",
+       "teks": "Menyenaraikan tanggungjawab di sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.2",
+       "teks": "Menjelaskan cara melaksanakan tanggungjawab mengikut peranan dan tugas di sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "3.3",
+       "teks": "Menghuraikan kepentingan melaksanakan tanggungjawab di sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.4",
+       "teks": "Mengekspresikan perasaan apabila dapat melaksanakan tanggungjawab di sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "3.5",
+       "teks": "Mengamalkan sikap bertanggungjawab di sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan tanggungjawab di sekolah.",
+      "Menerangkan cara melaksanakan tanggungjawab mengikut peranan dan tugas di sekolah.",
+      "Menghubungkait sikap bertanggungjawab di sekolah dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat melaksanakan tanggungjawab di sekolah.",
+      "Menghayati dan melaksanakan sikap bertanggungjawab di sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap bertanggungjawab di sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.0",
+     "teks": "Amalan berterima kasih terhadap warga sekolah",
+     "sp": [
+      {
+       "kod": "4.1",
+       "teks": "Menyenaraikan cara berterima kasih terhadap warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.2",
+       "teks": "Menjelaskan kepentingan amalan berterima kasih terhadap warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "4.3",
+       "teks": "Menganalisis kesan mengabaikan amalan berterima kasih terhadap warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.4",
+       "teks": "Mengekspresikan perasaan apabila dapat menunjukkan sikap berterima kasih terhadap warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "4.5",
+       "teks": "Mengamalkan sikap berterima kasih terhadap warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara berterima kasih terhadap warga sekolah.",
+      "Menerangkan kepentingan amalan berterima kasih terhadap warga sekolah.",
+      "Menghubungkait sikap mengabaikan amalan berterima kasih terhadap warga sekolah dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat menunjukkan sikap berterima kasih terhadap warga sekolah.",
+      "Menghayati dan melaksanakan sikap berterima kasih terhadap warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap berterima kasih terhadap warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.0",
+     "teks": "Bersopan dan berbudi pekerti mulia terhadap warga sekolah",
+     "sp": [
+      {
+       "kod": "5.1",
+       "teks": "Menyenaraikan contoh pertuturan dan perlakuan yang sopan terhadap warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.2",
+       "teks": "Mengenal pasti kepentingan bersikap sopan dan berbudi pekerti mulia terhadap warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "5.3",
+       "teks": "Menjelaskan kesan tidak bersopan dan berbudi pekerti mulia terhadap warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.4",
+       "teks": "Mengekspresikan perasaan apabila dapat bersikap sopan dan berbudi pekerti mulia terhadap warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "5.5",
+       "teks": "Mengamalkan sikap bersopan dan berbudi pekerti mulia terhadap warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh pertuturan dan perlakuan yang sopan terhadap warga sekolah.",
+      "Menerangkan kepentingan bersikap sopan dan berbudi pekerti mulia terhadap warga sekolah.",
+      "Menghubungkait sikap tidak bersopan dan berbudi pekerti mulia terhadap warga sekolah dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat bersikap sopan dan berbudi pekerti mulia terhadap warga sekolah.",
+      "Menghayati dan melaksanakan sikap sopan dan berbudi pekerti mulia terhadap warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap sopan dan berbudi pekerti mulia terhadap warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.0",
+     "teks": "Hormati warga sekolah dan pelawat",
+     "sp": [
+      {
+       "kod": "6.1",
+       "teks": "Menyenaraikan warga sekolah dan pelawat.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "6.2",
+       "teks": "Menjelaskan cara menghormati warga sekolah dan pelawat.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "6.3",
+       "teks": "Mengkaji kepentingan menghormati warga sekolah dan pelawat.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.4",
+       "teks": "Mengekspresikan perasaan apabila dapat menghormati warga sekolah dan pelawat.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "6.5",
+       "teks": "Mengamalkan perlakuan sikap hormat terhadap warga sekolah dan pelawat.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh warga sekolah dan pelawat.",
+      "Menerangkan cara menghormati warga sekolah dan pelawat.",
+      "Menghubungkait sikap menghormati warga sekolah dan pelawat dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat menghormati warga sekolah dan pelawat.",
+      "Menghayati dan melaksanakan sikap menghormati warga sekolah dan pelawat dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap menghormati warga sekolah dan pelawat secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.0",
+     "teks": "Sayangi sekolah dan warga sekolah",
+     "sp": [
+      {
+       "kod": "7.1",
+       "teks": "Mengenal pasti cara menyayangi sekolah dan warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "7.2",
+       "teks": "Menghuraikan kepentingan menyayangi sekolah dan warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "7.3",
+       "teks": "Menjelaskan kesan sekiranya tidak menyayangi sekolah dan warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "7.4",
+       "teks": "Mengekspresikan perasaan apabila dapat menyayangi sekolah dan warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "7.5",
+       "teks": "Mengamalkan sikap menyayangi sekolah dan warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara menyayangi sekolah dan warga sekolah.",
+      "Menerangkan kepentingan menyayangi sekolah dan warga sekolah.",
+      "Menghubungkait sikap tidak menyayangi sekolah dan warga sekolah dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat menyayangi sekolah dan warga sekolah.",
+      "Menghayati dan melaksanakan sikap menyayangi sekolah dan warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap menyayangi sekolah dan warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "8.0",
+     "teks": "Bersikap adil sesama warga sekolah",
+     "sp": [
+      {
+       "kod": "8.1",
+       "teks": "Memerihalkan cara bersikap adil sesama warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "8.2",
+       "teks": "Menjelaskan kepentingan bersikap adil sesama warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "8.3",
+       "teks": "Menghuraikan kesan tidak bersikap adil sesama warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "8.4",
+       "teks": "Mengekspresikan perasaan apabila dapat bersikap adil sesama warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "8.5",
+       "teks": "Mengamalkan sikap adil sesama warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara bersikap adil sesama warga sekolah.",
+      "Menerangkan kepentingan bersikap adil sesama warga sekolah.",
+      "Menghubungkait perlakuan tidak bersikap adil sesama warga sekolah dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat bersikap adil sesama warga sekolah.",
+      "Menghayati dan melaksanakan sikap adil sesama warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap adil sesama warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "9.0",
+     "teks": "Berani menghadapi cabaran di sekolah",
+     "sp": [
+      {
+       "kod": "9.1",
+       "teks": "Menyenaraikan contoh menghadapi cabaran yang terdapat di sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "9.2",
+       "teks": "Mengenal pasti cara berani menghadapi cabaran yang terdapat di sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "9.3",
+       "teks": "Menjelaskan kepentingan berani menghadapi cabaran yang terdapat di sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "9.4",
+       "teks": "Mengekspresikan perasaan apabila berani menghadapi cabaran di sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "9.5",
+       "teks": "Mengamalkan sikap berani menghadapi cabaran di sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh berani menghadapi cabaran yang terdapat di sekolah.",
+      "Menerangkan cara berani menghadapi cabaran yang terdapat di sekolah.",
+      "Menghubungkait sikap berani menghadapi cabaran yang terdapat di sekolah dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila berani menghadapi cabaran di sekolah.",
+      "Menghayati dan melaksanakan sikap berani menghadapi cabaran di sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap berani menghadapi cabaran di sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "10.0",
+     "teks": "Jujur terhadap warga sekolah",
+     "sp": [
+      {
+       "kod": "10.1",
+       "teks": "Menyenaraikan contoh perlakuan jujur terhadap warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "10.2",
+       "teks": "Menjelaskan kepentingan bersikap jujur terhadap warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "10.3",
+       "teks": "Menilai kesan tidak bersikap jujur terhadap warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "10.4",
+       "teks": "Mengekspresikan perasaan apabila dapat bersikap jujur terhadap warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "10.5",
+       "teks": "Mengamalkan sikap jujur terhadap warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh perlakuan jujur terhadap warga sekolah.",
+      "Menerangkan kepentingan bersikap jujur terhadap warga sekolah.",
+      "Menghubungkait perlakuan tidak bersikap jujur terhadap warga sekolah dan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat bersikap jujur terhadap warga sekolah.",
+      "Menghayati dan melaksanakan sikap jujur terhadap warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap jujur terhadap warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "11.0",
+     "teks": "Bersikap rajin di sekolah",
+     "sp": [
+      {
+       "kod": "11.1",
+       "teks": "Menyenaraikan contoh perlakuan rajin di sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "11.2",
+       "teks": "Menghuraikan kepentingan bersikap rajin di sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "11.3",
+       "teks": "Menjelaskan akibat tidak bersikap rajin di sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "11.4",
+       "teks": "Mengekspresikan perasaan apabila bersikap rajin di sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "11.5",
+       "teks": "Mengamalkan sikap rajin di sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh perlakuan rajin di sekolah.",
+      "Menerangkan kepentingan bersikap rajin di sekolah.",
+      "Menghubungkait perlakuan tidak bersikap rajin di sekolah dan akibatnya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila dapat bersikap rajin di sekolah.",
+      "Menghayati dan melaksanakan sikap rajin di sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap rajin di sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "12.0",
+     "teks": "Kerjasama dengan warga sekolah",
+     "sp": [
+      {
+       "kod": "12.1",
+       "teks": "Menyenaraikan contoh aktiviti yang dilakukan bersama-sama warga sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "12.2",
+       "teks": "Mencadangkan cara melaksanakan aktiviti bersama-sama warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "12.3",
+       "teks": "Menghuraikan kepentingan bekerjasama dengan warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "12.4",
+       "teks": "Mengekspresikan perasaan apabila bekerjasama dengan warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "12.5",
+       "teks": "Mengamalkan sikap bekerjasama dengan warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh aktiviti yang dilakukan bersama-sama warga sekolah.",
+      "Menerangkan cara melaksanakan aktiviti bersama-sama warga sekolah.",
+      "Menghubungkait sikap bekerjasama dengan warga sekolah dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bekerjasama dengan warga sekolah.",
+      "Menghayati dan melaksanakan sikap bekerjasama dengan warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap bekerjasama dengan warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "13.0",
+     "teks": "Kesederhanaan di sekolah",
+     "sp": [
+      {
+       "kod": "13.1",
+       "teks": "Menyenaraikan contoh perlakuan sederhana di sekolah.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "13.2",
+       "teks": "Memerihalkan cara bersikap sederhana di sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "13.3",
+       "teks": "Menghuraikan kebaikan bersikap sederhana di sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "13.4",
+       "teks": "Mengekspresikan perasaan apabila bersikap sederhana di sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "13.5",
+       "teks": "Mengamalkan kesederhanaan di sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh perlakuan sederhana di sekolah.",
+      "Menerangkan cara bersikap sederhana di sekolah.",
+      "Menghubungkait sikap sederhana di sekolah dan kebaikannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap sederhana di sekolah.",
+      "Menghayati dan melaksanakan kesederhanaan di sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan kesederhanaan di sekolah secara tekal atau boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "14.0",
+     "teks": "Toleransi sesama warga sekolah",
+     "sp": [
+      {
+       "kod": "14.1",
+       "teks": "Menyenaraikan ciri toleransi.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "14.2",
+       "teks": "Menjelaskan dengan contoh sikap toleransi sesama warga sekolah.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "14.3",
+       "teks": "Menghuraikan kepentingan bersikap toleransi sesama warga sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "14.4",
+       "teks": "Mengekspresikan perasaan apabila bersikap toleransi sesama warga sekolah.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "14.5",
+       "teks": "Mengamalkan sikap bertoleransi untuk mengeratkan perpaduan sesama warga sekolah.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri toleransi.",
+      "Menerangkan contoh sikap toleransi sesama warga sekolah.",
+      "Menghubungkait sikap toleransi sesama warga sekolah dan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan apabila bersikap toleransi sesama warga sekolah.",
+      "Menghayati dan melaksanakan sikap toleransi untuk mengeratkan perpaduan sesama warga sekolah dalam kehidupan seharian.",
+      "Menghayati dan mengamalkan sikap toleransi untuk mengeratkan perpaduan sesama warga sekolah secara tekal atau boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

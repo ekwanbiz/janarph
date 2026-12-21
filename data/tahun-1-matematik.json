@@ -1,0 +1,334 @@
+{
+ "subjek": "MATEMATIK",
+ "label": "TAHUN",
+ "tahun": 1,
+ "sumber": "Tahun 1 - Matematik - SK KP2027.pdf",
+ "rujukan": "Buku teks Matematik Tahun 1",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "NOMBOR BULAT HINGGA 100",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Nilai nombor",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menamakan nombor hingga 100.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Membandingkan nilai nombor hingga 100.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mengenal susunan nombor.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Mengenal pasti kedudukan nombor.",
+       "bbm": "kad nombor"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100.",
+      "Menentukan ikatan nombor dan kedudukan nombor pertama hingga kesepuluh.",
+      "Menunjukkan perbandingan nilai hingga tiga nombor dan susunan nombor."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Ikatan nombor",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menyatakan ikatan nombor satu digit.",
+       "bbm": "kad ikatan nombor"
+      }
+     ],
+     "tp": [
+      "Menyatakan sebarang nombor hingga 100.",
+      "Menentukan ikatan nombor dan kedudukan nombor pertama hingga kesepuluh.",
+      "Menunjukkan perbandingan nilai hingga tiga nombor dan susunan nombor."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "OPERASI ASAS",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Tambah hingga 30",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Memahami operasi tambah.",
+       "bbm": "abakus 4:1"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menambah dua nombor dan hasil tambah hingga 30.",
+       "bbm": "abakus 4:1"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menyelesaikan masalah operasi tambah hingga 30.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan hasil tambah dan hasil tolak, tanpa mengumpul semula.",
+      "Menentukan hasil tambah dan hasil tolak, dengan mengumpul semula.",
+      "Menunjukkan penyelesaian bagi masalah melibatkan operasi tambah dan tolak."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Tolak dalam lingkungan 30",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Memahami operasi tolak.",
+       "bbm": "batang aiskrim"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menolak dua nombor dalam lingkungan 30.",
+       "bbm": "batang aiskrim"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menyelesaikan masalah operasi tolak dalam lingkungan 30.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan hasil tambah dan hasil tolak, tanpa mengumpul semula.",
+      "Menentukan hasil tambah dan hasil tolak, dengan mengumpul semula.",
+      "Menunjukkan penyelesaian bagi masalah melibatkan operasi tambah dan tolak."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "WANG",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Wang kertas dan duit syiling",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal wang kertas dan duit syiling.",
+       "bbm": "wang mainan"
+      }
+     ],
+     "tp": [
+      "Menyatakan nilai wang kertas dan duit syiling.",
+      "Menentukan dan membandingkan nilai wang kertas dengan wang kertas dan duit syiling dengan duit syiling.",
+      "Menunjukkan gabungan serta penukaran nilai wang kertas dengan wang kertas dan duit syiling dengan duit syiling."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Nilai wang",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menukar: (i) wang kertas hingga RM10; dan (ii) duit syiling hingga RM1.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membandingkan nilai wang melibatkan: (i) wang kertas dengan wang kertas; dan (ii) duit syiling dengan duit syiling.",
+       "bbm": "wang mainan"
+      }
+     ],
+     "tp": [
+      "Menyatakan nilai wang kertas dan duit syiling.",
+      "Menentukan dan membandingkan nilai wang kertas dengan wang kertas dan duit syiling dengan duit syiling.",
+      "Menunjukkan gabungan serta penukaran nilai wang kertas dengan wang kertas dan duit syiling dengan duit syiling."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "RUANG",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Bentuk dua dimensi",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengenal bentuk segi empat sama, segi empat tepat, segi tiga dan bulatan serta ciri-cirinya.",
+       "bbm": "kepingan bentuk 2D"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menyusun bentuk dua dimensi mengikut pola.",
+       "bbm": "kepingan bentuk 2D"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mengenal pasti bentuk asas daripada gabungan bentuk.",
+       "bbm": "kepingan bentuk 2D"
+      }
+     ],
+     "tp": [
+      "Menyatakan bentuk dua dimensi.",
+      "Menentukan ciri-ciri bentuk dua dimensi dan mengaitkannya dengan objek sebenar.",
+      "Menunjukkan kemahiran menyusun pola bentuk dan menggabungkan kepingan bentuk dua dimensi untuk menghasilkan corak baharu."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "MASA",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Masa dalam sehari",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan masa dalam jam.",
+       "bbm": "model muka jam"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Mengenal pasti urutan masa dalam sehari.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "Menyatakan masa dalam jam.",
+      "Menentukan hari dalam seminggu dan bulan dalam setahun.",
+      "Menunjukkan masa dalam jam, menyusun urutan masa dalam sehari dan menggunakan kalendar untuk mendapatkan maklumat peristiwa penting."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Tarikh, hari, minggu, bulan dan tahun",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Membaca dan memahami maklumat dalam kalendar Masihi.",
+       "bbm": "kalendar Masihi"
+      }
+     ],
+     "tp": [
+      "Menyatakan masa dalam jam.",
+      "Menentukan hari dalam seminggu dan bulan dalam setahun.",
+      "Menunjukkan masa dalam jam, menyusun urutan masa dalam sehari dan menggunakan kalendar untuk mendapatkan maklumat peristiwa penting."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "UKURAN PANJANG",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Unit bukan piawai",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Mengukur panjang menggunakan unit bukan piawai dan objek bukan piawai.",
+       "bbm": "klip kertas dan pensel"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Membanding ukuran panjang menggunakan objek bukan piawai.",
+       "bbm": "klip kertas dan pensel"
+      }
+     ],
+     "tp": [
+      "Menyatakan ukuran panjang objek menggunakan unit bukan piawai dan objek bukan piawai.",
+      "Menentukan nilai ukuran dan mengukur panjang objek menggunakan unit piawai.",
+      "Menunjukkan ukuran panjang objek dan membuat perbandingan antara dua hingga tiga nilai ukuran."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Unit piawai",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Mengenal unit panjang.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Mengukur unit panjang.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Membandingkan ukuran panjang hingga tiga objek.",
+       "bbm": "pembaris meter"
+      }
+     ],
+     "tp": [
+      "Menyatakan ukuran panjang objek menggunakan unit bukan piawai dan objek bukan piawai.",
+      "Menentukan nilai ukuran dan mengukur panjang objek menggunakan unit piawai.",
+      "Menunjukkan ukuran panjang objek dan membuat perbandingan antara dua hingga tiga nilai ukuran."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "PENGURUSAN DATA",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Piktograf",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Mengumpul maklumat berdasarkan situasi harian.",
+       "bbm": "carta piktograf"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Memahami piktograf.",
+       "bbm": "carta piktograf"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Membaca dan mendapatkan maklumat daripada piktograf.",
+       "bbm": "carta piktograf"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menyelesaikan masalah yang melibatkan situasi harian.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Menyatakan maklumat daripada piktograf bagi perwakilan satu simbol satu unit.",
+      "Menentukan maklumat daripada piktograf bagi perwakilan satu simbol sepuluh unit.",
+      "Menunjukkan penyelesaian bagi masalah melibatkan piktograf."
+     ]
+    }
+   ]
+  }
+ ]
+}

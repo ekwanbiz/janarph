@@ -1,0 +1,495 @@
+{
+ "subjek": "EKONOMI",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4 - Ekonomi - SMK.pdf",
+ "rujukan": "Buku teks Ekonomi Tingkatan 4",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN KEPADA EKONOMI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Konsep kekurangan, pilihan dan kos lepas",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mentakrif ilmu ekonomi.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menjelaskan konsep kekurangan dan pilihan berasaskan sumber ekonomi terhad dan kehendak tidak terhad.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mendefinisikan faktor pengeluaran iaitu tanah, buruh, modal dan usahawan.",
+       "bbm": "data tenaga buruh"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Mendefinisikan kos lepas.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menganalisis sesuatu situasi untuk menerangkan kos lepas.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Menilai implikasi pilihan yang dibuat oleh individu, kerajaan atau masyarakat dari aspek kos lepas dengan menggunakan contoh.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Menganalisis keluk kemungkinan pengeluaran untuk menunjukkan kos lepas.",
+       "bbm": "graf keluk kemungkinan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud kekurangan, pilihan dan kos lepas.",
+      "Menerangkan konsep kekurangan berasaskan faktor pengeluaran terhad.",
+      "Menjelaskan konsep kekurangan, pilihan dan kos lepas dari sudut individu, firma dan kerajaan berdasarkan contoh.",
+      "Mengaplikasikan konsep kos lepas dengan menganalisis satu situasi dan membuat keputusan.",
+      "Membuat keputusan pemilihan di antara dua alternatif barang dan perkhidmatan berdasarkan keluk kemungkinan pengeluaran.",
+      "Menilai kos dan faedah yang terlibat daripada beberapa alternatif program komuniti/masyarakat/ kerajaan. Buat pilihan dari penilaian tersebut dan berikan justifikasi."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Sistem ekonomi dan penyelesaian masalah asas ekonomi",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menghuraikan masalah asas ekonomi iaitu apa, berapa, bagaimana dan untuk siapa barang dikeluarkan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengenal pasti ciri-ciri utama sistem ekonomi pasaran bebas, sistem ekonomi perancangan pusat dan sistem ekonomi campuran.",
+       "bbm": "gambar situasi pasar"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Membincangkan penyelesaian masalah asas ekonomi oleh setiap sistem ekonomi tersebut.",
+       "bbm": "jadual perbandingan sistem"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menerangkan ciri-ciri utama ekonomi Islam.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan empat masalah asas ekonomi",
+      "Menerangkan maksud ringkas sistem ekonomi pasaran bebas, sistem ekonomi perancangan pusat dan sistem ekonomi campuran.",
+      "Menerangkan ciri-ciri utama sistem ekonomi pasaran bebas, sistem ekonomi perancangan pusat, sistem ekonomi campuran dan ekonomi Islam dan mengenal pasti contoh negara yang mirip kepada sistem berkenaan.",
+      "Membezakan cara masalah asas ekonomi diuruskan oleh negara- negara yang mirip kepada sistem ekonomi perancangan pusat, sistem ekonomi pasaran bebas dan sistem ekonomi campuran.",
+      "Membandingkan bagaimana masalah penentuan jenis barang yang hendak dikeluarkan, penentuan kadar upah dan harga diuruskan oleh sistem ekonomi pasaran dan sistem ekonomi perancangan pusat berdasarkan contoh.",
+      "Mengenal pasti ciri-ciri ekonomi campuran di Malaysia berdasarkan contoh dan memberi cadangan sejauh mana perlunya campur tangan kerajaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PASARAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Keseimbangan pasaran",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menjelaskan hukum permintaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Melukis dan menjelaskan pembentukan keluk permintaan individu dan pasaran.",
+       "bbm": "kertas graf, jadual"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menghuraikan penentu permintaan iaitu harga barang itu, harga barang lain, cita rasa, pendapatan, musim, jangkaan harga masa depan dan dasar kerajaan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menjelaskan dengan gambar rajah perubahan harga mengakibatkan perubahan dalam kuantiti diminta.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menjelaskan dengan gambar rajah penentu permintaan bukan harga menyebabkan perubahan dalam permintaan.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Menerangkan hukum penawaran.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.1.7",
+       "teks": "Melukis dan menjelaskan pembentukan keluk penawaran individu dan pasaran.",
+       "bbm": "kertas graf, jadual"
+      },
+      {
+       "kod": "2.1.8",
+       "teks": "Menghuraikan penentu penawaran iaitu harga barang itu, harga faktor pengeluaran, cuaca, jangkaan harga masa depan, tingkat teknologi, matlamat pengeluar dan dasar kerajaan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "2.1.9",
+       "teks": "Menjelaskan dengan gambar rajah perubahan harga mengakibatkan perubahan dalam kuantiti ditawar.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.1.10",
+       "teks": "Menjelaskan dengan gambar rajah penentu penawaran bukan harga menyebabkan perubahan dalam penawaran.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.1.11",
+       "teks": "Menerangkan konsep keseimbangan pasaran.",
+       "bbm": "gambar situasi pasar"
+      },
+      {
+       "kod": "2.1.12",
+       "teks": "Melukis rajah keseimbangan pasaran berdasarkan jadual permintaan dan penawaran pasaran.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.1.13",
+       "teks": "Menjelaskan kesan lebihan permintaan atau lebihan penawaran ke atas harga dan kuantiti berdasarkan jadual dan rajah.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.1.14",
+       "teks": "Menganalisis kesan perubahan permintaan atau perubahan penawaran ke atas keseimbangan pasaran.",
+       "bbm": "gambar situasi pasar"
+      }
+     ],
+     "tp": [
+      "Menyatakan hubungan antara harga dengan kuantiti diminta dan ditawar.",
+      "Membina jadual permintaan dan penawaran individu dan pasaran serta mengaitkannya dengan hukum permintaan dan penawaran.",
+      "Mengenal pasti dan menghuraikan penentu permintaan dan penentu penawaran berdasarkan situasi yang diberi serta membezakan antara perubahan kuantiti diminta/ditawar dengan perubahan permintaan/penawaran sesuatu barang berdasarkan keluk.",
+      "Memaparkan dan menjelaskan dengan gambar rajah penentuan harga dan kuantiti pasaran melalui mekanisme harga.",
+      "Menganalisis kesan perubahan dalam permintaan dan penawaran ke atas harga keseimbangan pasaran, kuantiti diminta dan kuantiti ditawar berdasarkan situasi.",
+      "Menilai keputusan yang diambil oleh seorang usahawan berdasarkan kepada perubahan keluk permintaan dan keluk penawaran barang dan perkhidmatan yang hendak dikeluarkan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Keanjalan harga",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menjelaskan konsep keanjalan harga permintaan dan membuat pengiraan mudah.",
+       "bbm": "kalkulator, jadual data"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelaskan keanjalan harga permintaan anjal dan keanjalan harga permintaan tak anjal berdasarkan rajah dan pekali keanjalan.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menjelaskan penentu keanjalan permintaan.",
+       "bbm": "kalkulator, jadual data"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menerangkan hubungan antara perubahan dalam harga permintaan dengan perubahan dalam jumlah hasil bagi keanjalan yang berbeza.",
+       "bbm": "kalkulator, jadual data"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Menjelaskan konsep keanjalan harga penawaran dan membuat pengiraan mudah.",
+       "bbm": "kalkulator, jadual data"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Menjelaskan keanjalan harga penawaran anjal dan keanjalan harga penawaran tak anjal melalui gambar rajah.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "2.2.7",
+       "teks": "Menjelaskan penentu keanjalan penawaran.",
+       "bbm": "kalkulator, jadual data"
+      },
+      {
+       "kod": "2.2.8",
+       "teks": "Menganalisis kepentingan keanjalan harga permintaan terhadap perubahan hasil firma dan perbelanjaan pengguna.",
+       "bbm": "kalkulator, jadual data"
+      }
+     ],
+     "tp": [
+      "Memberi maksud keanjalan harga permintaan dan keanjalan harga penawaran.",
+      "Membezakan antara keanjalan harga permintaan/penawaran anjal dengan keanjalan harga permintaan/penawaran tak anjal berdasarkan gambar rajah.",
+      "Menjelaskan penentu keanjalan permintaan dan penentu keanjalan penawaran berdasarkan situasi.",
+      "Menggunakan pengiraan jumlah hasil untuk menunjukkan perhubungan di antara perubahan harga dengan perubahan jumlah hasil untuk keanjalan yang berbeza.",
+      "Menganalisis perbezaan keanjalan harga penawaran di antara barang perkilangan dengan barang pertanian.",
+      "Menilai kewajaran tindakan firma dan kerajaan membuat keputusan berdasarkan keanjalan harga permintaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PENDAPATAN INDIVIDU",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Wang dan bank",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menjelaskan fungsi wang.",
+       "bbm": "gambar mata wang"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menjelaskan fungsi bank pusat mengawal kestabilan nilai mata wang, jurubank kepada kerajaan dan jurubank kepada bank perdagangan.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menjelaskan fungsi bank perdagangan dalam menerima deposit, memberi pinjaman, menerima dan membuat bayaran dan perkhidmatan lain.",
+       "bbm": "risalah produk bank"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan fungsi wang, bank pusat dan bank perdagangan.",
+      "Menjelaskan fungsi wang, bank pusat dan bank perdagangan.",
+      "Mengenal pasti pelbagai produk perbankan termasuk produk berlandaskan prinsip syariah dan mengaitkannya dengan fungsi bank.",
+      "Membanding beza fungsi bank perdagangan dengan bank pusat.",
+      "Menganalisis kelebihan dan kekurangan jenis-jenis tabungan dan pinjaman berdasarkan contoh.",
+      "Mencadangkan perkhidmatan bank perdagangan yang terbaik untuk keperluan tertentu dan memberi justifikasi berdasarkan analisis maklumat dari pelbagai sumber."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Pendapatan individu",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mengklasifikasikan jenis-jenis pekerjaan mengikut sektor ekonomi.",
+       "bbm": "iklan jawatan kosong"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menjelaskan kepentingan setiap sektor ekonomi dari segi pekerjaan mengikut trend di Malaysia.",
+       "bbm": "iklan jawatan kosong"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membincangkan faktor- faktor yang mempengaruhi pemilihan pekerjaan.",
+       "bbm": "iklan jawatan kosong"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menjelaskan jenis-jenis pendapatan individu iaitu upah, sewa, faedah, dividen, untung dan bayaran pindahan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Menganalisis kaitan antara pelbagai kerjaya dengan matlamat pendapatan peribadi.",
+       "bbm": "iklan jawatan kosong"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan jenis pekerjaan dalam setiap sektor ekonomi.",
+      "Menerangkan faktor pemilihan pekerjaan.",
+      "Mengenal pasti pelbagai jenis pendapatan orang dewasa dan kaitkannya dengan jenis pendapatan.",
+      "Menganalisis jenis-jenis pekerjaan di pasaran dan membuat keputusan pemilihan pekerjaan berdasarkan kriteria ditetapkan.",
+      "Membuat ramalan tentang jenis dan tren pekerjaan di masa hadapan dan memberikan justifikasi.",
+      "Mengenal pasti matlamat kerjaya dan mewujudkan pelan dan jadual waktu untuk mencapainya, termasuk keperluan pendidikan/latihan, kos dan kemungkinan hutang yang ditanggung."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Penggunaan pendapatan individu",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menjelaskan konsep pendapatan boleh guna individu.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Mengenal pasti pelbagai jenis potongan wajib ke atas gaji dari segi tujuan dan kesannya terhadap pendapatan semasa dan pendapatan masa hadapan pekerja.",
+       "bbm": "contoh slip gaji"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menjelaskan perbezaan antara keperluan dan kehendak.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menjelaskan penggunaan pendapatan boleh guna individu.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Mengenal pasti dan menjelaskan faktor yang mempengaruhi corak perbelanjaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.3.6",
+       "teks": "Mengenal pasti kelebihan dan kekurangan kaedah pembayaran secara tunai atau kredit.",
+       "bbm": "contoh perjanjian kredit"
+      },
+      {
+       "kod": "3.3.7",
+       "teks": "Menganalisis fitur ekonomi yang terdapat dalam pembelian kredit seperti deposit, kadar faedah, caj kewangan, terma dan syarat dan jumlah perlu bayar.",
+       "bbm": "contoh perjanjian kredit"
+      },
+      {
+       "kod": "3.3.8",
+       "teks": "Menjelaskan konsep belanjawan peribadi.",
+       "bbm": "templat belanjawan peribadi"
+      },
+      {
+       "kod": "3.3.9",
+       "teks": "Menghasilkan belanjawan peribadi yang merangkumi simpanan, perbelanjaan, derma dan simpanan/ pelaburan yang konsisten dengan matlamat kewangan masing-masing.",
+       "bbm": "templat belanjawan peribadi"
+      },
+      {
+       "kod": "3.3.10",
+       "teks": "Menjelaskan kepentingan belanjawan peribadi.",
+       "bbm": "templat belanjawan peribadi"
+      },
+      {
+       "kod": "3.3.11",
+       "teks": "Mengenal pasti dan membandingkan strategi simpanan.",
+       "bbm": "risalah pelaburan"
+      },
+      {
+       "kod": "3.3.12",
+       "teks": "Menerangkan konsep risiko dan pulangan dalam pelaburan.",
+       "bbm": "risalah pelaburan"
+      },
+      {
+       "kod": "3.3.13",
+       "teks": "Membandingkan tahap risiko, pulangan dan kecairan berkaitan pelbagai jenis pelaburan peribadi.",
+       "bbm": "risalah pelaburan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud pendapatan boleh guna dan mengenal pasti pelbagai jenis potongan wajib.",
+      "Menerangkan penggunaan pendapatan boleh guna dari aspek perbelanjaan pendapatan, belanjawan peribadi dan perancangan kewangan peribadi.",
+      "Menghuraikan beserta contoh cara berbelanja dan mengurus belanjawan dengan berhemah serta merancang kewangan peribadi dengan bijak untuk kesejahteraan masa hadapan.",
+      "Menerangkan kepentingan belanjawan peribadi dan membandingkan belanjawan peribadi antara beberapa kumpulan individu serta membincangkan perbezaan tersebut.",
+      "Menganalisis dan membandingkan pelbagai jenis simpanan dan pelaburan peribadi.",
+      "Menilai beberapa potensi pelaburan dan membuat keputusan pelaburan peribadi dengan mempertimbangkan tahap risiko dan pulangan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PENGELUARAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Konsep pengeluaran, kos dan hasil",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menjelaskan konsep pengeluaran.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menjelaskan fungsi pengeluaran jangka pendek secara deskriptif dengan menggunakan jadual.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menjelaskan kos tetap, kos berubah, jumlah kos, kos marginal dan kos purata.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Membuat pengiraan mudah kos tetap, kos berubah, jumlah kos, kos purata dan kos marginal berdasarkan jadual.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Menganalisis situasi yang menunjukkan perubahan dalam kos purata dan jumlah kos akibat perubahan dalam jumlah output.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Menjelaskan konsep hasil dan untung.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Membuat pengiraan mudah jumlah hasil dan untung.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "4.1.8",
+       "teks": "Mengenal pasti tahap pengeluaran paling cekap.",
+       "bbm": "carta aliran operasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud pengeluaran, kos, jumlah hasil dan untung.",
+      "Menjelaskan fungsi pengeluaran jangka pendek, kos pengeluaran, jumlah hasil dan untung berdasarkan jadual.",
+      "Menghitung kos pengeluaran, jumlah hasil dan untung serta menentukan tingkat pengeluaran paling cekap berdasarkan jadual atau situasi.",
+      "Mengenal pasti pengeluaran jangka pendek berdasarkan contoh pengeluaran suatu barang.",
+      "Menganalisis jadual yang menunjukkan hubungan antara perubahan output dengan perubahan dalam jumlah kos, kos purata dan kos marginal dan mengenal pasti tahap di mana firma perlu tutup perniagaan.",
+      "Dengan menggunakan konsep kos dan hasil murid mencadangkan strategi untuk menambah baik sesuatu perniagaan."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Produktiviti dan eksternaliti",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menerangkan konsep produktiviti.",
+       "bbm": "kajian kes firma"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menjelaskan faktor-faktor yang mempengaruhi produktiviti iaitu tanah, buruh, modal dan usahawan.",
+       "bbm": "kajian kes firma"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menerangkan konsep eksternaliti.",
+       "bbm": "keratan akhbar alam sekitar"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menjelaskan maksud kos sosial dan faedah sosial.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Menilai faedah sosial dan kos sosial berdasarkan contoh yang sesuai.",
+       "bbm": "lembaran kerja kos"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud produktiviti dan eksternaliti.",
+      "Menjelaskan faktor yang mempengaruhi produktiviti dan faktor yang menyebabkan eksternaliti.",
+      "Mengenal pasti dan menerangkan faktor yang mempengaruhi produktiviti berdasarkan contoh Mengenal pasti eksternaliti positif (faedah sosial) dan eksternaliti negatif (kos sosial) berdasarkan contoh.",
+      "Menganalisis dan menilai kewujudan eksternaliti negatif dan positif berdasarkan contoh.",
+      "Menilai kos dan faedah persendirian serta kos dan faedah sosial berkaitan dengan satu projek pembangunan.",
+      "Mencadangkan dasar untuk mengurangkan pencemaran persekitaran yang disebabkan oleh dasar sedia ada dengan mengenal pasti faedah sosial dan kos sosial kedua-dua dasar sedia ada dan dasar yang dicadangkan."
+     ]
+    }
+   ]
+  }
+ ]
+}

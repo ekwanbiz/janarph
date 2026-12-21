@@ -1,0 +1,957 @@
+{
+ "subjek": "PENDIDIKAN JASMANI",
+ "label": "TAHUN",
+ "tahun": 1,
+ "sumber": "Tahun 1 - Pendidikan Jasmani - SK KP2027.pdf",
+ "rujukan": "Buku teks Pendidikan Jasmani Tahun 1",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "ASAS PERGERAKAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Konsep pergerakan",
+     "sp": [
+      {
+       "kod": "P1.1.1",
+       "teks": "Melakukan pergerakan yang melibatkan kesedaran tubuh badan dari segi bentuk, imbangan, pemindahan berat badan dan layangan.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "P1.1.2",
+       "teks": "Melakukan pergerakan yang melibatkan kesedaran ruang diri, ruang am dan batasan ruang.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "P1.1.3",
+       "teks": "Melakukan pergerakan mengikut arah depan, belakang, kiri, kanan, atas dan bawah berdasarkan isyarat, tempo dan muzik yang didengar.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "P1.1.4",
+       "teks": "Melakukan pergerakan dalam laluan lurus, berlengkok, berlingkar dan zig-zag.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "P1.1.5",
+       "teks": "Melakukan pergerakan pada pelbagai kelajuan dan mengawal kelajuan semasa bergerak.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "P1.1.6",
+       "teks": "Meneroka penggunaan daya untuk melakukan pergerakan ringan-berat, lemah-kuat dan lembut-kasar.",
+       "bbm": "bola, tali"
+      },
+      {
+       "kod": "P1.1.7",
+       "teks": "Melakukan aktiviti yang melibatkan hubungan dengan rakan dan alatan pada pelbagai arah, aras, jarak dan ruang.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "K1.1.1",
+       "teks": "Menyatakan pelbagai bentuk badan yang boleh dilakukan.",
+       "bbm": "carta tubuh badan"
+      },
+      {
+       "kod": "K1.1.2",
+       "teks": "Menamakan bahagian anggota badan yang boleh menyokong berat badan semasa mengimbang.",
+       "bbm": "tilam, kad bergambar"
+      },
+      {
+       "kod": "K1.1.3",
+       "teks": "Mengenal pasti bahagian badan yang boleh menjadi tapak sokongan semasa mengimbang.",
+       "bbm": "tilam, kad bergambar"
+      },
+      {
+       "kod": "K1.1.4",
+       "teks": "Mengenal pasti anggota badan yang terlibat dengan pemindahan berat badan semasa pergerakan.",
+       "bbm": "tilam, kad bergambar"
+      },
+      {
+       "kod": "K1.1.5",
+       "teks": "Menyatakan pergerakan yang membolehkan badan membuat layangan.",
+       "bbm": "tilam, kad bergambar"
+      },
+      {
+       "kod": "K1.1.6",
+       "teks": "Menyatakan perbezaan antara ruang diri dengan ruang am untuk melakukan pergerakan.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "K1.1.7",
+       "teks": "Menunjukkan arah dan aras pergerakan yang dilakukan.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "K1.1.8",
+       "teks": "Melakar laluan pergerakan yang dilakukan.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "K1.1.9",
+       "teks": "Menyatakan perbezaan cara bergerak laju dengan perlahan.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "K1.1.10",
+       "teks": "Memberikan contoh pergerakan ringan, berat, kuat, lemah, kasar dan lembut.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "K1.1.11",
+       "teks": "Menyatakan aktiviti yang melibatkan hubungan dengan rakan dan alatan.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.1.1",
+       "teks": "Mempamerkan persediaan diri sebelum, semasa dan selepas melakukan aktiviti Pendidikan Jasmani.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.1.2",
+       "teks": "Mematuhi arahan guru semasa melakukan aktiviti Pendidikan Jasmani.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A1.1.3",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A1.1.4",
+       "teks": "Melibatkan diri secara aktif dalam aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.1.5",
+       "teks": "Mempamerkan keseronokan dan berkeyakinan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.1.6",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.1.7",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan seronok.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Asas Pergerakan dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan untuk melakukan pergerakan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Kemahiran lokomotor dan bukan lokomotor",
+     "sp": [
+      {
+       "kod": "P1.2.1",
+       "teks": "Melakukan kemahiran berjalan, berlari, berskip, mencongklang (galloping), melonjak (leaping), menggelongsor, melompat dan melompat sebelah kaki (hopping) dengan teknik yang betul.",
+       "bbm": "bet, tee, bola"
+      },
+      {
+       "kod": "P1.2.2",
+       "teks": "Melompat tali yang diayun berulang-ulang oleh dua orang rakan.",
+       "bbm": "tali lompat"
+      },
+      {
+       "kod": "P1.2.3",
+       "teks": "Melakukan pergerakan lokomotor mengikut tempo.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "P1.2.4",
+       "teks": "Melakukan pergerakan bukan lokomotor seperti membongkok, memusing, mengayun, meregang, menolak, menarik dan mengilas sambil mengekalkan imbangan.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "P1.2.5",
+       "teks": "Melakukan pergerakan bukan lokomotor mengikut tempo.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "K1.2.1",
+       "teks": "Menyatakan cara melakukan pergerakan lokomotor.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "K1.2.2",
+       "teks": "Menyatakan perkaitan pergerakan lokomotor dalam kehidupan seharian berdasarkan carian maklumat menggunakan sumber teknologi.",
+       "bbm": "video, tablet"
+      },
+      {
+       "kod": "K1.2.3",
+       "teks": "Mengenal pasti pemasaan yang sesuai semasa melompat tali yang diayun.",
+       "bbm": "tali lompat"
+      },
+      {
+       "kod": "K1.2.4",
+       "teks": "Mengenal pasti perbezaan tempo semasa melakukan pergerakan lokomotor.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "K1.2.5",
+       "teks": "Menyatakan cara melakukan pergerakan bukan lokomotor.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "K1.2.6",
+       "teks": "Menyatakan cara mengekalkan imbangan semasa melakukan pergerakan bukan lokomotor.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "K1.2.7",
+       "teks": "Mengenal pasti perbezaan tempo semasa melakukan pergerakan bukan lokomotor.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "K1.2.8",
+       "teks": "Menyatakan perkaitan pergerakan bukan lokomotor dalam kehidupan seharian berdasarkan carian maklumat menggunakan sumber teknologi.",
+       "bbm": "video, tablet"
+      },
+      {
+       "kod": "A1.2.1",
+       "teks": "Mematuhi arahan guru semasa melakukan aktiviti Pendidikan Jasmani.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A1.2.2",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A1.2.3",
+       "teks": "Melibatkan diri secara aktif dalam aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.2.4",
+       "teks": "Mempamerkan keseronokan dan berkeyakinan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.2.5",
+       "teks": "Menerima kemenangan dan kekalahan dalam aktiviti secara positif.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.2.6",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.2.7",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan seronok.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Asas Pergerakan dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan untuk melakukan pergerakan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Pergerakan berirama",
+     "sp": [
+      {
+       "kod": "P1.3.1",
+       "teks": "Meniru pergerakan guru menggunakan konsep cermin mengikut muzik yang didengar.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "P1.3.2",
+       "teks": "Meniru pergerakan pelbagai watak mengikut lirik dan muzik yang didengar.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "P1.3.3",
+       "teks": "Bergerak dalam empat kiraan menggunakan pelbagai pergerakan lokomotor mengikut tempo.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "P1.3.4",
+       "teks": "Meniru pergerakan dalam empat kiraan mengikut tempo melalui carian maklumat dan merakamkan menggunakan teknologi digital.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "K1.3.1",
+       "teks": "Mengenal pasti arah kanan dan kiri pergerakan mengikut konsep cermin.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "K1.3.2",
+       "teks": "Menamakan watak yang ditiru.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "K1.3.3",
+       "teks": "Menyatakan pergerakan lokomotor yang digunakan dalam empat kiraan.",
+       "bbm": "pemain muzik"
+      },
+      {
+       "kod": "A1.3.1",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A1.3.2",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti fizikal.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.3.3",
+       "teks": "Mempamerkan keseronokan dan berkeyakinan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.3.4",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.3.5",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan seronok.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Asas Pergerakan dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan untuk melakukan pergerakan."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Gimnastik asas",
+     "sp": [
+      {
+       "kod": "P1.4.1",
+       "teks": "Meneroka pelbagai aksi pergerakan haiwan yang menggunakan dua, tiga dan empat bahagian badan untuk bergerak pada pelbagai arah dan laluan.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "P1.4.2",
+       "teks": "Melakukan imbangan dengan sebelah kaki di sisi, depan dan belakang.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "P1.4.3",
+       "teks": "Melakukan imbangan dengan empat, tiga, dua dan satu tapak sokongan pada bahagian badan.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "P1.4.4",
+       "teks": "Melakukan imbangan songsang lejang (Switcheroo).",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "P1.4.5",
+       "teks": "Melakukan putaran menegak 90 darjah dan 180 darjah di atas trampolin.",
+       "bbm": "trampolin, tilam"
+      },
+      {
+       "kod": "P1.4.6",
+       "teks": "Melakukan guling balak berterusan.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "P1.4.7",
+       "teks": "Melakukan guling sisi.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "P1.4.8",
+       "teks": "Melakukan guling depan posisi tuck.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "K1.4.1",
+       "teks": "Mengenal pasti bilangan dan bahagian badan yang digunakan untuk bergerak seperti haiwan.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "K1.4.2",
+       "teks": "Menyatakan haiwan berdasarkan aksi pergerakan yang dilakukan.",
+       "bbm": "kad gambar haiwan"
+      },
+      {
+       "kod": "K1.4.3",
+       "teks": "Mengenal pasti kedudukan bahagian badan yang membantu kestabilan.",
+       "bbm": "tilam, kad bergambar"
+      },
+      {
+       "kod": "K1.4.4",
+       "teks": "Menyatakan perkaitan antara bilangan tapak sokongan dengan kestabilan.",
+       "bbm": "tilam, kad bergambar"
+      },
+      {
+       "kod": "K1.4.5",
+       "teks": "Menyatakan cara bahagian badan boleh membantu melakukan putaran menegak.",
+       "bbm": "tilam, kad bergambar"
+      },
+      {
+       "kod": "K1.4.6",
+       "teks": "Mengenal pasti cara melakukan guling balak, guling sisi dan guling depan menggunakan sumber teknologi.",
+       "bbm": "tilam gimnastik"
+      },
+      {
+       "kod": "A1.4.1",
+       "teks": "Memakai pakaian yang bersesuaian dengan aktiviti fizikal.",
+       "bbm": "pakaian sukan"
+      },
+      {
+       "kod": "A1.4.2",
+       "teks": "Menggunakan alatan yang selamat semasa melakukan aktiviti fizikal.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A1.4.3",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A1.4.4",
+       "teks": "Melakukan aktiviti yang mencabar dengan seronok.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.4.5",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.4.6",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan aktif dan seronok.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A1.4.7",
+       "teks": "Menerima kelebihan dan kekurangan diri ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Asas Pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Asas Pergerakan dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan untuk melakukan pergerakan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SUKAN DAN PERMAINAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Kemahiran manipulasi",
+     "sp": [
+      {
+       "kod": "P2.1.1",
+       "teks": "Membaling objek pelbagai saiz ke sasaran pada pelbagai arah dan aras.",
+       "bbm": "pundi kacang, sasaran"
+      },
+      {
+       "kod": "P2.1.2",
+       "teks": "Menangkap objek yang dilambung sendiri.",
+       "bbm": "bola, pundi kacang"
+      },
+      {
+       "kod": "P2.1.3",
+       "teks": "Menangkap bola besar.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "P2.1.4",
+       "teks": "Melantun bola setempat menggunakan sebelah tangan dan melantun sambil berjalan.",
+       "bbm": "bola, kon"
+      },
+      {
+       "kod": "P2.1.5",
+       "teks": "Mengelecek bola menggunakan bahagian dalam kaki sambil berjalan.",
+       "bbm": "bola sepak, kon"
+      },
+      {
+       "kod": "P2.1.6",
+       "teks": "Bergerak ke arah bola dan menendang bola pegun menggunakan pelbagai bahagian kaki.",
+       "bbm": "bola sepak, kon"
+      },
+      {
+       "kod": "P2.1.7",
+       "teks": "Memukul bola menggunakan anggota badan dan raket lengan pendek ke pelbagai arah dan aras.",
+       "bbm": "raket, bola"
+      },
+      {
+       "kod": "P2.1.8",
+       "teks": "Memukul bola leret menggunakan alatan yang sesuai.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "P2.1.9",
+       "teks": "Memukul bola yang berada di atas tee menggunakan bet berbentuk silinder.",
+       "bbm": "bet, tee, bola"
+      },
+      {
+       "kod": "K2.1.1",
+       "teks": "Menyatakan cara membaling objek ke sasaran.",
+       "bbm": "pundi kacang, sasaran"
+      },
+      {
+       "kod": "K2.1.2",
+       "teks": "Menyatakan kedudukan tangan semasa menangkap bola.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "K2.1.3",
+       "teks": "Menyatakan cara melantun bola yang betul.",
+       "bbm": "bet, tee, bola"
+      },
+      {
+       "kod": "K2.1.4",
+       "teks": "Menyatakan cara mengawal bola semasa mengelecek.",
+       "bbm": "bola sepak, kon"
+      },
+      {
+       "kod": "K2.1.5",
+       "teks": "Menyatakan cara menendang bola.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "K2.1.6",
+       "teks": "Mengenal pasti dan menyatakan tempat kontak pada bola yang dipukul.",
+       "bbm": "raket, bola"
+      },
+      {
+       "kod": "K2.1.7",
+       "teks": "Menyatakan cara memukul bola menggunakan anggota badan, raket lengan pendek dan bet.",
+       "bbm": "bet, tee, bola"
+      },
+      {
+       "kod": "K2.1.8",
+       "teks": "Mengenal pasti cara memukul bola di atas tee menggunakan alatan berdasarkan sumber teknologi.",
+       "bbm": "bet, tee, bola"
+      },
+      {
+       "kod": "A2.1.1",
+       "teks": "Mengenal pasti dan memakai kasut yang sesuai dan selamat untuk melakukan aktiviti fizikal.",
+       "bbm": "pakaian sukan"
+      },
+      {
+       "kod": "A2.1.2",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A2.1.3",
+       "teks": "Menggunakan alatan yang selamat semasa melakukan aktiviti fizikal.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A2.1.4",
+       "teks": "Mematuhi peraturan keselamatan di tempat aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A2.1.5",
+       "teks": "Melibatkan diri secara aktif semasa melakukan aktiviti fizikal.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A2.1.6",
+       "teks": "Mempamerkan keseronokan dan berkeyakinan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A2.1.7",
+       "teks": "Menerima kemenangan dan kekalahan dalam aktiviti secara positif.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A2.1.8",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A2.1.9",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan seronok.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Sukan dan Permainan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Sukan dan Permainan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Sukan dan Permainan dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "REKREASI DAN PENDIDIKAN LUAR",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Rekreasi dan pendidikan luar",
+     "sp": [
+      {
+       "kod": "P3.1.1",
+       "teks": "Bermain permainan tradisional Datuk Harimau.",
+       "bbm": "gelung rotan, kon"
+      },
+      {
+       "kod": "P3.1.2",
+       "teks": "Bermain permainan tradisional congkak.",
+       "bbm": "papan congkak, guli"
+      },
+      {
+       "kod": "P3.1.3",
+       "teks": "Membina objek dengan menggunakan pasir, doh atau blok mainan berdasarkan tema.",
+       "bbm": "pasir, doh, blok"
+      },
+      {
+       "kod": "P3.1.4",
+       "teks": "Meneroka arah pergerakan berdasarkan muka jam analog.",
+       "bbm": "jam analog, kad penunjuk"
+      },
+      {
+       "kod": "P3.1.5",
+       "teks": "Mencari Harta Karun menggunakan arah jam analog dan penunjuk (clue).",
+       "bbm": "jam analog, kad penunjuk"
+      },
+      {
+       "kod": "P3.1.6",
+       "teks": "Melakukan kemahiran keyakinan dalam air (water confident) seperti masuk ke dalam air, berdiri, berjalan, bobbing, mengapung tiarap, berdiri dalam air dari posisi apungan tiarap dan meluncur (gliding) dengan bantuan alat apungan.",
+       "bbm": "alat apungan, kolam"
+      },
+      {
+       "kod": "K3.1.1",
+       "teks": "Menyatakan kemahiran lokomotor yang boleh digunakan dalam permainan tradisional Datuk Harimau.",
+       "bbm": "gelung rotan, kon"
+      },
+      {
+       "kod": "K3.1.2",
+       "teks": "Menyatakan cara bermain permainan tradisional Datuk Harimau dan congkak.",
+       "bbm": "gelung rotan, kon"
+      },
+      {
+       "kod": "K3.1.3",
+       "teks": "Menyatakan reka bentuk objek yang dibina.",
+       "bbm": "pasir, doh, blok"
+      },
+      {
+       "kod": "K3.1.4",
+       "teks": "Menyatakan kemahiran motor halus yang digunakan semasa membina objek.",
+       "bbm": "pasir, doh, blok"
+      },
+      {
+       "kod": "K3.1.5",
+       "teks": "Menyatakan arah pergerakan pukul 3.00, 6.00, 9.00 dan 12.00 berdasarkan muka jam analog.",
+       "bbm": "jam analog, kad penunjuk"
+      },
+      {
+       "kod": "K3.1.6",
+       "teks": "Menyatakan penunjuk bagi mencari harta karun.",
+       "bbm": "jam analog, kad penunjuk"
+      },
+      {
+       "kod": "K3.1.7",
+       "teks": "Mengenal pasti kemahiran bobbing yang betul.",
+       "bbm": "alat apungan, kolam"
+      },
+      {
+       "kod": "K3.1.8",
+       "teks": "Mengenal pasti kemahiran apungan tiarap yang betul.",
+       "bbm": "alat apungan, kolam"
+      },
+      {
+       "kod": "K3.1.9",
+       "teks": "Mengenal pasti kemahiran luncur yang betul.",
+       "bbm": "alat apungan, kolam"
+      },
+      {
+       "kod": "K3.1.10",
+       "teks": "Menyatakan kemahiran keyakinan dalam air.",
+       "bbm": "alat apungan, kolam"
+      },
+      {
+       "kod": "A3.1.1",
+       "teks": "Memakai pakaian yang bersesuaian dengan aktiviti fizikal.",
+       "bbm": "pakaian sukan"
+      },
+      {
+       "kod": "A3.1.2",
+       "teks": "Memakai kasut yang sesuai untuk melakukan aktiviti fizikal.",
+       "bbm": "pakaian sukan"
+      },
+      {
+       "kod": "A3.1.3",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A3.1.4",
+       "teks": "Mematuhi peraturan keselamatan di tempat aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A3.1.5",
+       "teks": "Mempamerkan keseronokan dan berkeyakinan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A3.1.6",
+       "teks": "Menerima kemenangan dan kekalahan dalam aktiviti secara positif.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A3.1.7",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A3.1.8",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan aktif dan seronok.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Rekreasi dan Pendidikan Luar serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Rekreasi dan Pendidikan Luar serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Rekreasi dan Pendidikan Luar dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan untuk melakukan pergerakan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KECERGASAN FIZIKAL",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Konsep kecergasan",
+     "sp": [
+      {
+       "kod": "P4.1.1",
+       "teks": "Melakukan pelbagai aktiviti memanaskan badan yang boleh meningkatkan kelajuan pernafasan dan degupan jantung.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "P4.1.2",
+       "teks": "Melakukan pelbagai aktiviti menyejukkan badan yang boleh menurunkan kelajuan pernafasan dan degupan jantung.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "P4.1.3",
+       "teks": "Meminum air sebelum, semasa dan selepas melakukan aktiviti fizikal.",
+       "bbm": "botol air"
+      },
+      {
+       "kod": "K4.1.1",
+       "teks": "Menyatakan kelajuan degupan jantung dan pernafasan semasa melakukan aktiviti memanaskan badan.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "K4.1.2",
+       "teks": "Menyatakan kelajuan degupan jantung dan pernafasan selepas melakukan aktiviti menyejukkan badan.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "K4.1.3",
+       "teks": "Membezakan kelajuan degupan jantung semasa memanaskan badan dengan menyejukkan badan.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "K4.1.4",
+       "teks": "Menamakan aktiviti memanaskan badan dan menyejukkan badan.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "K4.1.5",
+       "teks": "Menyatakan keperluan meminum air sebelum, semasa dan selepas melakukan aktiviti fizikal.",
+       "bbm": "botol air"
+      },
+      {
+       "kod": "A4.1.1",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A4.1.2",
+       "teks": "Melibatkan diri secara aktif dalam aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.1.3",
+       "teks": "Mempamerkan keseronokan dan berkeyakinan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.1.4",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.1.5",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan aktif dan seronok.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Kecergasan Fizikal serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Kecergasan Fizikal serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial serta dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Kecergasan Fizikal dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial serta dinamika kumpulan untuk melakukan pergerakan."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Komponen kecergasan fizikal berdasarkan kesihatan",
+     "sp": [
+      {
+       "kod": "P4.2.1",
+       "teks": "Melakukan aktiviti fizikal bagi meningkatkan kapasiti aerobik dalam jangka masa yang ditetapkan.",
+       "bbm": "jam randik, kon"
+      },
+      {
+       "kod": "P4.2.2",
+       "teks": "Melakukan senaman regangan dinamik dan statik pada sendi-sendi utama.",
+       "bbm": "tilam senaman"
+      },
+      {
+       "kod": "P4.2.3",
+       "teks": "Melakukan dan mengekalkan posisi sedia tekan tubi, posisi separa cangkung (half squat) dan ringkuk tubi separa selama 10 saat dengan beberapa ulangan.",
+       "bbm": "tilam senaman"
+      },
+      {
+       "kod": "P4.2.4",
+       "teks": "Melakukan pergerakan dari posisi duduk ke berdiri tanpa sokongan dan dari posisi baring ke duduk dan berdiri tanpa sokongan.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "P4.2.5",
+       "teks": "Mengukur ketinggian dan menimbang berat badan.",
+       "bbm": "penimbang, pita ukur"
+      },
+      {
+       "kod": "P4.2.6",
+       "teks": "Merekod tinggi dan berat untuk melihat pertumbuhan diri sendiri.",
+       "bbm": "penimbang, pita ukur"
+      },
+      {
+       "kod": "P4.2.7",
+       "teks": "Melakukan ujian Standard Pengukuran Indeks Jisim Badan [Body Mass Index (BMI)] untuk Murid Sekolah Malaysia Berumur Lima hingga Sembilan Tahun (BMI 5-9T) dengan bantuan guru.",
+       "bbm": "penimbang, pita ukur"
+      },
+      {
+       "kod": "K4.2.1",
+       "teks": "Menamakan organ utama yang terlibat mengepam darah dan pernafasan.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "K4.2.2",
+       "teks": "Menyenaraikan aktiviti fizikal yang boleh menguatkan jantung.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "K4.2.3",
+       "teks": "Menamakan senaman regangan dinamik dan statik berdasarkan maklumat dari sumber teknologi.",
+       "bbm": "tilam senaman"
+      },
+      {
+       "kod": "K4.2.4",
+       "teks": "Menyatakan tujuan melakukan senaman regangan.",
+       "bbm": "tilam senaman"
+      },
+      {
+       "kod": "K4.2.5",
+       "teks": "Mengenal pasti otot utama yang terlibat pada bahagian badan semasa melakukan senaman daya tahan otot.",
+       "bbm": "tilam senaman"
+      },
+      {
+       "kod": "K4.2.6",
+       "teks": "Menyatakan aktiviti harian yang boleh dilakukan apabila mempunyai otot yang kuat dan boleh bekerja berulang-ulang.",
+       "bbm": "tilam senaman"
+      },
+      {
+       "kod": "K4.2.7",
+       "teks": "Mengenal pasti komponen dalam badan seperti tulang, otot, organ dan lemak.",
+       "bbm": "tilam senaman"
+      },
+      {
+       "kod": "K4.2.8",
+       "teks": "Mengenal bentuk badan kurus, sederhana dan berlebihan berat badan.",
+       "bbm": "carta tubuh badan"
+      },
+      {
+       "kod": "K4.2.9",
+       "teks": "Menyatakan status pertumbuhan diri dengan bantuan guru.",
+       "bbm": "penimbang, pita ukur"
+      },
+      {
+       "kod": "K4.2.10",
+       "teks": "Menyatakan status BMI diri sendiri dengan bantuan guru.",
+       "bbm": "penimbang, pita ukur"
+      },
+      {
+       "kod": "A4.2.1",
+       "teks": "Memakai pakaian yang bersesuaian dengan aktiviti fizikal.",
+       "bbm": "pakaian sukan"
+      },
+      {
+       "kod": "A4.2.2",
+       "teks": "Memakai kasut yang sesuai dengan aktiviti fizikal.",
+       "bbm": "pakaian sukan"
+      },
+      {
+       "kod": "A4.2.3",
+       "teks": "Melakukan aktiviti dalam ruang yang selamat.",
+       "bbm": "kon, gelung rotan"
+      },
+      {
+       "kod": "A4.2.4",
+       "teks": "Mematuhi peraturan keselamatan di tempat aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.2.5",
+       "teks": "Melibatkan diri secara aktif dalam aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.2.6",
+       "teks": "Mempamerkan keseronokan dan berkeyakinan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.2.7",
+       "teks": "Berkomunikasi antara rakan, guru dan ahli kumpulan semasa melakukan aktiviti.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.2.8",
+       "teks": "Menerima ahli kumpulan dan bekerjasama.",
+       "bbm": "kon, wisel"
+      },
+      {
+       "kod": "A4.2.9",
+       "teks": "Melakukan aktiviti secara berpasangan dan berkumpulan dengan aktif serta seronok.",
+       "bbm": "kon, wisel"
+      }
+     ],
+     "tp": [
+      "Meniru atau melakukan kemahiran asas dan menyatakan pengetahuan asas bagi kemahiran dalam Bidang Kecergasan Fizikal serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial dan dinamika kumpulan.",
+      "Melakukan kemahiran dan menerangkan pengetahuan berkaitan kemahiran dalam Bidang Kecergasan Fizikal serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial serta dinamika kumpulan.",
+      "Melakukan kemahiran dalam Bidang Kecergasan Fizikal dengan betul dan mengaplikasikan pengetahuan konsep dan prinsip pergerakan serta mempamerkan amalan keselamatan, tanggungjawab kendiri, interaksi sosial serta dinamika kumpulan untuk melakukan pergerakan."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "subjek": "GEOGRAFI",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Geografi - SMK.pdf",
+ "rujukan": "Buku teks Geografi Tingkatan 2",
+ "nilai": "Cinta akan negara",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN GEOGRAFI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Skala dan Jarak",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan jarak mutlak, jarak relatif, skala penyata, skala lurus dan pecahan wakilan.",
+       "bbm": "carta jenis skala"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menerangkan jarak mutlak, jarak relatif, skala penyata, skala lurus dan pecahan wakilan.",
+       "bbm": "peta berskala"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menggunakan skala penyata, skala lurus dan pecahan wakilan untuk menentukan jarak sebenar.",
+       "bbm": "pembaris dan peta"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menentukan jarak sebenar berpandukan skala pada peta.",
+       "bbm": "peta dan pembaris"
+      }
+     ],
+     "tp": [
+      "Menamakan jenis skala dan jenis jarak.",
+      "Menjelaskan jenis skala dan jenis jarak.",
+      "Menunjuk cara menggunakan skala untuk menentukan jarak.",
+      "Membezakan penggunaan skala penyata, skala lurus dan pecahan wakilan untuk menentukan jarak sebenar.",
+      "Menentukan jarak antara dua tempat pada peta berdasarkan nisbah skala yang berbeza.",
+      "Mencadangkan idea perjalanan ke sesuatu destinasi dengan menggunakankan peta berdasarkan skala dan jarak."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Peta Topografi",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menyatakan maksud peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengenal pasti garisan timuran dan garisan utaraan dalam peta topografi.",
+       "bbm": "peta topografi bergrid"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menyatakan rujukan grid.",
+       "bbm": "lembaran rujukan grid"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menerangkan perbezaan kegunaan rujukan grid 4 angka dan 6 angka.",
+       "bbm": "peta topografi bergrid"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Menunjuk cara membaca rujukan grid 4 angka dan 6 angka untuk menentukan kedudukan dalam peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Menganalisis hubung kait ciri pandang darat fizikal dan ciri pandang darat budaya dalam peta topografi.",
+       "bbm": "peta topografi berwarna"
+      },
+      {
+       "kod": "1.2.7",
+       "teks": "Mentafsir peta topografi secara keseluruhan.",
+       "bbm": "peta topografi"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan maklumat yang terdapat dalam peta topografi.",
+      "Menjelaskan cara membaca rujukan grid 4 angka dan 6 angka dalam peta topografi.",
+      "Menggunakan rujukan grid 4 angka dan rujukan grid 6 angka untuk menentukan kedudukan dalam peta topografi.",
+      "Mengesan hubung kait ciri pandang darat fizikal dan ciri pandang darat budaya dalam peta topografi.",
+      "Membahaskan hubung kait ciri pandang darat fizikal dan ciri pandang darat budaya dalam peta topografi secara keseluruhan.",
+      "Menjana idea dengan mencadangkan contoh pembangunan yang boleh dimajukan di kawasan yang ditafsir berdasarkan pandang darat fizikal dan pandang darat budaya dalam peta topografi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "GEOGRAFI FIZIKAL: CUACA DAN IKLIM",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pengaruh Pergerakan Bumi Terhadap Cuaca dan Iklim",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti dua cara pergerakan bumi.",
+       "bbm": "glob dan lampu suluh"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menerangkan tentang putaran bumi dan peredaran bumi.",
+       "bbm": "model sistem suria"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menunjukkan kesan putaran bumi.",
+       "bbm": "glob dan lampu suluh"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menunjukkan kesan peredaran bumi.",
+       "bbm": "rajah peredaran bumi"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Membahaskan kesan pergerakan bumi terhadap cuaca dan iklim.",
+       "bbm": "video pergerakan bumi"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara pergerakan bumi.",
+      "Menjelaskan putaran bumi dan peredaran bumi.",
+      "Menunjuk cara salah satu kesan yang berlaku apabila bumi bergerak.",
+      "Membezakan kesan putaran bumi dan kesan peredaran bumi.",
+      "Menilai kesan putaran bumi dan kesan peredaran bumi terhadap cuaca dan iklim.",
+      "Mempersembahkan idea yang kreatif dan menunjukkan keaslian tentang kesan pergerakan bumi terhadap cuaca dan iklim."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Cuaca dan Iklim di Malaysia",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti jenis dan ciri iklim di Malaysia.",
+       "bbm": "peta iklim Malaysia"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelaskan ciri iklim khatulistiwa di Malaysia.",
+       "bbm": "carta suhu dan hujan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menghuraikan pengaruh cuaca dan iklim terhadap kegiatan manusia di Malaysia.",
+       "bbm": "gambar kegiatan manusia"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menilai kesan kegiatan manusia terhadap cuaca dan iklim di Malaysia.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Merumuskan perubahan cuaca dan iklim di Malaysia.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Menyatakan iklim di Malaysia.",
+      "Menerangkan ciri iklim Khatulistiwa di Malaysia.",
+      "Menyesuaikan pengaruh cuaca setempat di Malaysia dengan aktiviti harian manusia.",
+      "Menjelaskan melalui contoh hubung kait iklim Khatulistiwa dengan kegiatan manusia di Malaysia.",
+      "Membahaskan kesan kegiatan manusia terhadap cuaca dan iklim di Malaysia.",
+      "Mencadangkan langkah-langkah untuk mengurangkan kesan perubahan cuaca dan iklim di Malaysia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "GEOGRAFI MANUSIA: PENGANGKUTAN DAN TELEKOMUNIKASI",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pengangkutan di Malaysia",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pasti jaringan jalan raya dan jaringan landasan kereta api di Malaysia.",
+       "bbm": "peta jaringan pengangkutan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengenal pasti lapangan terbang antarabangsa dan pelabuhan utama di Malaysia.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Memberi contoh pengangkutan awam di Malaysia.",
+       "bbm": "gambar pengangkutan awam"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menghuraikan faktor-faktor yang mempengaruhi jaringan pengangkutan di Malaysia.",
+       "bbm": "peta bentuk muka bumi"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Membezakan kepentingan pengangkutan darat, udara dan air di Malaysia.",
+       "bbm": "carta perbandingan"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menilai kepentingan pengangkutan awam di Malaysia.",
+       "bbm": "video pengangkutan awam"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Mencadangkan amalan pengangkutan dan perjalanan lestari.",
+       "bbm": "poster perjalanan lestari"
+      }
+     ],
+     "tp": [
+      "Menamakan salah satu contoh lebuh raya, landasan kereta api, lapangan terbang antarabangsa dan pelabuhan.",
+      "Menjelaskan salah satu faktor yang mempengaruhi jaringan pengangkutan di Malaysia.",
+      "Menggunakan maklumat berkaitan jaringan pengangkutan untuk ke sesuatu tempat.",
+      "Menjelaskan melalui contoh kepentingan pengangkutan di kawasan setempat.",
+      "Membahaskan langkah untuk meningkatkan perkhidmatan pengangkutan awam di Malaysia.",
+      "Menghasilkan idea yang kreatif dan inovatif berkaitan pengangkutan yang memberi kesan yang minimum kepada alam sekitar."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Telekomunikasi di Malaysia",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Mengenal pasti alat telekomunikasi di Malaysia.",
+       "bbm": "gambar alat telekomunikasi"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menerangkan kemajuan alat telekomunikasi di Malaysia.",
+       "bbm": "garis masa telekomunikasi"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membahaskan kepentingan telekomunikasi di Malaysia.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menilai kesan telekomunikasi terhadap pembangunan negara di Malaysia.",
+       "bbm": "video pembangunan digital"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Menentukan penggunaan alat telekomunikasi secara beretika.",
+       "bbm": "poster etika digital"
+      }
+     ],
+     "tp": [
+      "Menyatakan alat telekomunikasi di Malaysia.",
+      "Menjelaskan kemajuan alat telekomunikasi di Malaysia.",
+      "Menunjukkan kepentingan alat telekomunikasi dalam kehidupan seharian manusia.",
+      "Menjelaskan melalui contoh kesan telekomunikasi di Malaysia.",
+      "Membahaskan penggunaan perkhidmatan alat telekomunikasi secara beretika.",
+      "Mencadangkan idea yang kreatif dan inovasi alat telekomunikasi yang dapat memacu pembangunan negara pada masa hadapan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "GEOGRAFI KAWASAN: ASIA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Kepelbagaian Iklim dan Pengaruhnya Terhadap Kegiatan Manusia di Asia",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengenal pasti kepelbagaian iklim di Asia.",
+       "bbm": "peta iklim Asia"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menerangkan ciri iklim di zon iklim panas, zon iklim panas sederhana, zon iklim sejuk dan zon iklim sejuk sederhana di Asia.",
+       "bbm": "atlas dunia"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menunjukkan negara di Asia yang mengalami iklim di zon iklim panas, zon iklim panas sederhana, zon iklim sejuk dan zon iklim sejuk sederhana.",
+       "bbm": "peta buta Asia"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Membandingkan pengaruh iklim terhadap kegiatan manusia di Asia.",
+       "bbm": "gambar kegiatan manusia"
+      }
+     ],
+     "tp": [
+      "Menyatakan sekurang-kurangnya dua jenis iklim di Asia.",
+      "Menjelaskan jenis iklim dan negara yang mengalaminya di setiap zon iklim di Asia.",
+      "Menyesuaikan kepelbagaian iklim dengan kegiatan manusia di Asia.",
+      "Menjelaskan melalui contoh kegiatan manusia di mana-mana negara Asia berdasarkan kepelbagaian iklim.",
+      "Menentukan kegiatan manusia yang boleh dijalankan di empat buah negara Asia di zon iklim yang berbeza.",
+      "Menghasilkan idea yang kreatif dan inovatif berkaitan pengaruh iklim terhadap kegiatan manusia di salah sebuah negara Asia."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Jenis dan Kemajuan Pengangkutan di Asia",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Mengenal pasti jaringan landasan kereta api, lapangan terbang antarabangsa dan pelabuhan utama di Asia.",
+       "bbm": "peta pengangkutan Asia"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menghuraikan kemajuan pengangkutan di Asia.",
+       "bbm": "video kereta api laju"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menilai kesan pengangkutan terhadap masyarakat, ekonomi dan alam sekitar di Asia.",
+       "bbm": "keratan akhbar"
+      }
+     ],
+     "tp": [
+      "Menamakan salah satu jaringan landasan kereta api, lapangan terbang antarabangsa dan pelabuhan utama di mana-mana negara Asia.",
+      "Menjelaskan kemajuan salah satu jenis pengangkutan di mana-mana negara Asia.",
+      "Menunjukkan kesan kemajuan pengangkutan terhadap masyarakat dan ekonomi di salah sebuah negara Asia.",
+      "Membandingkan kesan kemajuan pengangkutan terhadap alam sekitar di negara Asia.",
+      "Menentukan kemajuan pengangkutan di Asia pada masa hadapan.",
+      "Menghasilkan idea yang kreatif dan inovatif berkaitan kemajuan pengangkutan di Asia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ISU DAN PENGURUSAN ALAM SEKITAR",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Pemanasan Global",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan konsep pemanasan global.",
+       "bbm": "rajah kesan rumah hijau"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Memberi contoh faktor yang menyebabkan pemanasan global.",
+       "bbm": "gambar sumber pencemaran"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menghuraikan aktiviti manusia yang menyebabkan pemanasan global.",
+       "bbm": "video pembakaran hutan"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menghuraikan faktor semula jadi yang menyebabkan pemanasan global.",
+       "bbm": "rajah letusan gunung berapi"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menilai kesan pemanasan global.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Membahaskan langkah-langkah mengurangkan pemanasan global.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Memberitahu maksud pemanasan global.",
+      "Menjelaskan punca pemanasan global.",
+      "Menunjukkan langkah untuk mengurangkan pemanasan global.",
+      "Memaparkan maklumat tentang kesan pemanasan global.",
+      "Menilai keberkesanan langkah mengurangkan kesan pemanasan global.",
+      "Mencadangkan idea yang kreatif dan inovatif untuk mengurangkan pemanasan global."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Teknologi Hijau",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menyatakan konsep teknologi hijau.",
+       "bbm": "logo teknologi hijau"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menerangkan ciri-ciri produk teknologi hijau.",
+       "bbm": "contoh produk hijau"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menunjukkan contoh produk teknologi hijau.",
+       "bbm": "gambar produk hijau"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Membahaskan kepentingan teknologi hijau.",
+       "bbm": "video teknologi hijau"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Mencadangkan amalan berkonsepkan teknologi hijau.",
+       "bbm": "poster amalan hijau"
+      }
+     ],
+     "tp": [
+      "Memberitahu maksud teknologi hijau.",
+      "Menjelaskan ciri-ciri produk teknologi hijau.",
+      "Menunjuk cara amalan berkonsepkan teknologi hijau.",
+      "Memaparkan maklumat tentang kepentingan teknologi hijau.",
+      "Menilai keberkesanan amalan berkonsepkan teknologi hijau dalam kehidupan.",
+      "Menghasilkan alat atau mempersembahkan idea berkaitan teknologi hijau yang kreatif dan inovatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

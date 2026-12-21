@@ -1,0 +1,377 @@
+{
+ "subjek": "BAHASA INGGERIS",
+ "label": "TAHUN",
+ "tahun": 4,
+ "sumber": "Tahun 4 - Bahasa Inggeris - SK.pdf",
+ "rujukan": "Buku teks Bahasa Inggeris Tahun 4",
+ "nilai": "Hormat-menghormati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "LISTENING",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Recognise and reproduce target language sounds",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Recognise and reproduce with support a wide range of target language phonemes.",
+       "bbm": "phonics cards"
+      }
+     ],
+     "tp": [
+      "Can recognise and reproduce minimal target language phonemes after repeated listening with a lot of support. Can display minimal understanding of the main idea, specific information and details of longer simple texts, short simple narratives, longer questions and classroom instructions with a lot of support. Can guess meaning of a few unfamiliar words with a lot of support.",
+      "Can recognise and reproduce some target language phonemes with a lot of support. Can display some understanding of the main idea, specific information and details of longer simple texts, narratives, longer questions and classroom instructions with a lot of support. Can guess meaning of some unfamiliar words with a lot of support.",
+      "Can recognise and reproduce a wide range of target language phonemes with support. Can display understanding of the main idea, specific information and details of longer simple texts, short simple narratives, longer questions and classroom instructions with support. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes with occasional support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks at times. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes easily with occasional support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks most of the time. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes easily with little or no support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks easily. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic. Can guide others in a given task."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Understand meaning in a variety of familiar contexts",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Understand with support the main idea of longer simple texts.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Understand with support specific information and details of longer simple texts.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Understand with support short simple narratives on a range of familiar topics.",
+       "bbm": "picture storybook"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Understand longer supported classroom instructions.",
+       "bbm": "instruction cards"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Understand longer supported questions.",
+       "bbm": "question cards"
+      }
+     ],
+     "tp": [
+      "Can recognise and reproduce minimal target language phonemes after repeated listening with a lot of support. Can display minimal understanding of the main idea, specific information and details of longer simple texts, short simple narratives, longer questions and classroom instructions with a lot of support. Can guess meaning of a few unfamiliar words with a lot of support.",
+      "Can recognise and reproduce some target language phonemes with a lot of support. Can display some understanding of the main idea, specific information and details of longer simple texts, narratives, longer questions and classroom instructions with a lot of support. Can guess meaning of some unfamiliar words with a lot of support.",
+      "Can recognise and reproduce a wide range of target language phonemes with support. Can display understanding of the main idea, specific information and details of longer simple texts, short simple narratives, longer questions and classroom instructions with support. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes with occasional support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks at times. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes easily with occasional support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks most of the time. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes easily with little or no support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks easily. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic. Can guide others in a given task."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Use appropriate listening strategies in a variety of contexts",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Guess the meaning of unfamiliar words from clues provided by knowledge of the topic.",
+       "bbm": "word cards"
+      }
+     ],
+     "tp": [
+      "Can recognise and reproduce minimal target language phonemes after repeated listening with a lot of support. Can display minimal understanding of the main idea, specific information and details of longer simple texts, short simple narratives, longer questions and classroom instructions with a lot of support. Can guess meaning of a few unfamiliar words with a lot of support.",
+      "Can recognise and reproduce some target language phonemes with a lot of support. Can display some understanding of the main idea, specific information and details of longer simple texts, narratives, longer questions and classroom instructions with a lot of support. Can guess meaning of some unfamiliar words with a lot of support.",
+      "Can recognise and reproduce a wide range of target language phonemes with support. Can display understanding of the main idea, specific information and details of longer simple texts, short simple narratives, longer questions and classroom instructions with support. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes with occasional support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks at times. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes easily with occasional support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks most of the time. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic.",
+      "Can recognise and reproduce a wide range of target language phonemes easily with little or no support. Can understand the main idea, specific information and details of simple texts and narratives, longer questions and classroom instructions with support by responding to given tasks easily. Can guess meaning of unfamiliar words from clues provided by knowledge of the topic. Can guide others in a given task."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SPEAKING",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Communicate simple information intelligibly",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Explain and give reasons for basic opinions.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Find out about and describe experiences in the past.",
+       "bbm": "picture cards"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Give a longer sequence of basic instructions or directions.",
+       "bbm": "simple map"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Give reasons for simple predictions.",
+       "bbm": "picture sequence cards"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Describe people, and objects using suitable statements.",
+       "bbm": "picture cards"
+      }
+     ],
+     "tp": [
+      "Can communicate simple information using fixed phrases with a lot of support. Can manage interaction and classroom task by providing short and simple responses with a lot of support. Can describe people and objects using fixed phrases with a lot of support. Can narrate short basic stories with difficulty even with a lot of support.",
+      "Can communicate simple information with a lot of support. Can manage interaction and classroom task appropriately with a lot of support. Can describe people and objects using basic statements with a lot of support. Can narrate short basic stories with a lot of support.",
+      "Can communicate simple information clearly. Can manage interaction and classroom task appropriately. Can describe people and things using suitable statements adequately. Can narrate short basic stories adequately.",
+      "Can communicate simple information clearly by providing some relevant details. Can manage interaction and classroom task appropriately by sustaining communication at times. Can describe people and things clearly using suitable statements with very few relevant details. Can narrate short basic stories clearly at an appropriate pace.",
+      "Can communicate simple information clearly by providing a lot of relevant details. Can manage interaction and classroom task appropriately by sustaining communication most of the time. Can describe people and things clearly using suitable statements with some relevant details. Can narrate short basic stories with clear diction and articulation.",
+      "Can communicate simple information with a lot of relevant details clearly and confidently. Can manage interaction and classroom task appropriately by sustaining communication naturally. Can describe people and things creatively using suitable statements. Can narrate short basic stories creatively with clear diction and articulation. Can display exemplary model of language use and guide others."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Use appropriate communication strategies",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Keep interaction going in short exchanges by using suitable words: (i) to show understanding; (ii) to ask for clarification.",
+       "bbm": "role-play cards"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Check steps needed to complete short classroom tasks.",
+       "bbm": "picture cards"
+      }
+     ],
+     "tp": [
+      "Can communicate simple information using fixed phrases with a lot of support. Can manage interaction and classroom task by providing short and simple responses with a lot of support. Can describe people and objects using fixed phrases with a lot of support. Can narrate short basic stories with difficulty even with a lot of support.",
+      "Can communicate simple information with a lot of support. Can manage interaction and classroom task appropriately with a lot of support. Can describe people and objects using basic statements with a lot of support. Can narrate short basic stories with a lot of support.",
+      "Can communicate simple information clearly. Can manage interaction and classroom task appropriately. Can describe people and things using suitable statements adequately. Can narrate short basic stories adequately.",
+      "Can communicate simple information clearly by providing some relevant details. Can manage interaction and classroom task appropriately by sustaining communication at times. Can describe people and things clearly using suitable statements with very few relevant details. Can narrate short basic stories clearly at an appropriate pace.",
+      "Can communicate simple information clearly by providing a lot of relevant details. Can manage interaction and classroom task appropriately by sustaining communication most of the time. Can describe people and things clearly using suitable statements with some relevant details. Can narrate short basic stories with clear diction and articulation.",
+      "Can communicate simple information with a lot of relevant details clearly and confidently. Can manage interaction and classroom task appropriately by sustaining communication naturally. Can describe people and things creatively using suitable statements. Can narrate short basic stories creatively with clear diction and articulation. Can display exemplary model of language use and guide others."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Communicate appropriately to a small or large group",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Narrate short basic stories.",
+       "bbm": "picture storybook"
+      }
+     ],
+     "tp": [
+      "Can communicate simple information using fixed phrases with a lot of support. Can manage interaction and classroom task by providing short and simple responses with a lot of support. Can describe people and objects using fixed phrases with a lot of support. Can narrate short basic stories with difficulty even with a lot of support.",
+      "Can communicate simple information with a lot of support. Can manage interaction and classroom task appropriately with a lot of support. Can describe people and objects using basic statements with a lot of support. Can narrate short basic stories with a lot of support.",
+      "Can communicate simple information clearly. Can manage interaction and classroom task appropriately. Can describe people and things using suitable statements adequately. Can narrate short basic stories adequately.",
+      "Can communicate simple information clearly by providing some relevant details. Can manage interaction and classroom task appropriately by sustaining communication at times. Can describe people and things clearly using suitable statements with very few relevant details. Can narrate short basic stories clearly at an appropriate pace.",
+      "Can communicate simple information clearly by providing a lot of relevant details. Can manage interaction and classroom task appropriately by sustaining communication most of the time. Can describe people and things clearly using suitable statements with some relevant details. Can narrate short basic stories with clear diction and articulation.",
+      "Can communicate simple information with a lot of relevant details clearly and confidently. Can manage interaction and classroom task appropriately by sustaining communication naturally. Can describe people and things creatively using suitable statements. Can narrate short basic stories creatively with clear diction and articulation. Can display exemplary model of language use and guide others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "READING",
+   "sk": [
+    {
+     "kod": "3.2",
+     "teks": "Understand a variety of linear and non-linear print and digital texts by using appropriate reading strategies",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Understand the main idea of simple texts of one or two paragraphs.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Understand specific information and details of simple texts of one or two paragraphs.",
+       "bbm": "short reading texts"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Guess the meaning of unfamiliar words from clues provided by title and topic.",
+       "bbm": "word cards"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Recognise and use with little or no support key features of a simple monolingual dictionary.",
+       "bbm": "picture dictionary"
+      }
+     ],
+     "tp": [
+      "Can display minimal understanding of the main idea, specific information and details of simple texts of one or two paragraphs with a lot of support. Can guess meaning of very few unfamiliar words from clues provided by title and topic as well as use a limited range of dictionary skills with a lot of support. Can read A1 fiction or non-fiction print and digital texts of interest haltingly with a lot of support.",
+      "Can display some understanding of the main idea, specific information and details of simple texts of one or two paragraphs with a lot of support. Can guess meaning of some unfamiliar words from clues provided by title and topic as well as use limited range of dictionary skills with a lot of support. Can read A1 fiction or non-fiction print and digital texts of interest at a slower pace with a lot of support.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding adequately to given tasks. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills adequately. Can read and understand a range of A1 fiction or non-fiction print and digital texts of interest by responding adequately to given tasks.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding clearly to given tasks most of the time. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills according to given tasks. Can read and understand a range of A1 fiction or non-fiction print and digital texts of interest by responding clearly to given tasks most of the time.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding clearly to given tasks with ease. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills according to given tasks with ease. Can read and understand a range of A1 fiction or non-fiction print and digital texts of interest by responding clearly to given tasks with ease.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding creatively to given tasks. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills effectively. Can read fluently and understand a range of A1 fiction or non-fiction print and digital texts of interest. Can guide others in a given task."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Read independently for information and enjoyment",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Read and enjoy A1 fiction/non-fiction print and digital texts of interest.",
+       "bbm": "graded readers"
+      }
+     ],
+     "tp": [
+      "Can display minimal understanding of the main idea, specific information and details of simple texts of one or two paragraphs with a lot of support. Can guess meaning of very few unfamiliar words from clues provided by title and topic as well as use a limited range of dictionary skills with a lot of support. Can read A1 fiction or non-fiction print and digital texts of interest haltingly with a lot of support.",
+      "Can display some understanding of the main idea, specific information and details of simple texts of one or two paragraphs with a lot of support. Can guess meaning of some unfamiliar words from clues provided by title and topic as well as use limited range of dictionary skills with a lot of support. Can read A1 fiction or non-fiction print and digital texts of interest at a slower pace with a lot of support.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding adequately to given tasks. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills adequately. Can read and understand a range of A1 fiction or non-fiction print and digital texts of interest by responding adequately to given tasks.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding clearly to given tasks most of the time. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills according to given tasks. Can read and understand a range of A1 fiction or non-fiction print and digital texts of interest by responding clearly to given tasks most of the time.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding clearly to given tasks with ease. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills according to given tasks with ease. Can read and understand a range of A1 fiction or non-fiction print and digital texts of interest by responding clearly to given tasks with ease.",
+      "Can understand the main idea, specific information and details of simple texts of one or two paragraphs by responding creatively to given tasks. Can guess the meaning of unfamiliar words from the clues provided by title and topic as well as use dictionary skills effectively. Can read fluently and understand a range of A1 fiction or non-fiction print and digital texts of interest. Can guide others in a given task."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "WRITING",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Form letters and words in neat legible print using cursive writing",
+     "sp": [
+      {
+       "kod": "4.1.2",
+       "teks": "Use cursive writing in written work.",
+       "bbm": "cursive writing worksheet"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to use cursive writing with a lot of support. Can communicate basic and personal information as well as describe people and objects using fixed phrases with a lot of support. Can display minimal ability to spell words and use punctuations in guided writing as well as connect sentences into a paragraph with a lot of support. Can display minimal ability to produce and modify a plan or draft of a paragraph in response to feedback.",
+      "Can display ability to use cursive writing with a lot of support. Can communicate basic and personal information as well as describe people and objects using basic statements with a lot of support. Can spell words and use punctuations in guided writing as well as connect sentences into a paragraph with a lot of support. Can produce and modify a plan or draft of a paragraph in response to feedback with a lot of support.",
+      "Can display adequate ability to use cursive writing. Can communicate basic and personal information as well as describe people and objects using suitable statements adequately. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph. Can produce and modify a plan or draft of a paragraph in response to feedback.",
+      "Can display ability to use cursive writing. Can communicate basic and personal information as well as describe people and objects using suitable statements with very few relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph with very few relevant details. Can produce and modify a plan or draft of a paragraph in response to feedback with very few relevant details.",
+      "Can display ability to use cursive writing legibly. Can communicate basic and personal information as well as describe people and objects using suitable statements with some relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph with some relevant details. Can produce and modify a plan or draft of a paragraph in response to feedback with some relevant details.",
+      "Can display ability to use cursive writing legibly and neatly. Can communicate basic and personal information as well as describe people and objects with a variety of relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph creatively. Can produce and modify a plan or draft of a paragraph in response to feedback with a variety of relevant details. Can display exemplary model of language use and guide others."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Communicate basic information intelligibly for a range of purposes in print and digital media",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Explain and give reasons for simple opinions.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Make and respond to simple offers and invitations.",
+       "bbm": "writing worksheet"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Describe basic everyday routines.",
+       "bbm": "daily routine pictures"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Describe people and objects using suitable statements.",
+       "bbm": "picture cards"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Connect sentences into a coherent paragraph using basic coordinating conjunctions and reference pronouns.",
+       "bbm": "sentence strips"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to use cursive writing with a lot of support. Can communicate basic and personal information as well as describe people and objects using fixed phrases with a lot of support. Can display minimal ability to spell words and use punctuations in guided writing as well as connect sentences into a paragraph with a lot of support. Can display minimal ability to produce and modify a plan or draft of a paragraph in response to feedback.",
+      "Can display ability to use cursive writing with a lot of support. Can communicate basic and personal information as well as describe people and objects using basic statements with a lot of support. Can spell words and use punctuations in guided writing as well as connect sentences into a paragraph with a lot of support. Can produce and modify a plan or draft of a paragraph in response to feedback with a lot of support.",
+      "Can display adequate ability to use cursive writing. Can communicate basic and personal information as well as describe people and objects using suitable statements adequately. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph. Can produce and modify a plan or draft of a paragraph in response to feedback.",
+      "Can display ability to use cursive writing. Can communicate basic and personal information as well as describe people and objects using suitable statements with very few relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph with very few relevant details. Can produce and modify a plan or draft of a paragraph in response to feedback with very few relevant details.",
+      "Can display ability to use cursive writing legibly. Can communicate basic and personal information as well as describe people and objects using suitable statements with some relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph with some relevant details. Can produce and modify a plan or draft of a paragraph in response to feedback with some relevant details.",
+      "Can display ability to use cursive writing legibly and neatly. Can communicate basic and personal information as well as describe people and objects with a variety of relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph creatively. Can produce and modify a plan or draft of a paragraph in response to feedback with a variety of relevant details. Can display exemplary model of language use and guide others."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Communicate with appropriate language form and style for a range of purposes in print and digital media",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Use capital letters, full stops, question marks and commas in lists appropriately in guided writing at discourse level.",
+       "bbm": "punctuation worksheet"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Spell most high frequency words accurately in guided writing.",
+       "bbm": "spelling word cards"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Produce a plan or draft of one paragraph for a familiar topic and modify this appropriately in response to feedback.",
+       "bbm": "writing worksheet"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to use cursive writing with a lot of support. Can communicate basic and personal information as well as describe people and objects using fixed phrases with a lot of support. Can display minimal ability to spell words and use punctuations in guided writing as well as connect sentences into a paragraph with a lot of support. Can display minimal ability to produce and modify a plan or draft of a paragraph in response to feedback.",
+      "Can display ability to use cursive writing with a lot of support. Can communicate basic and personal information as well as describe people and objects using basic statements with a lot of support. Can spell words and use punctuations in guided writing as well as connect sentences into a paragraph with a lot of support. Can produce and modify a plan or draft of a paragraph in response to feedback with a lot of support.",
+      "Can display adequate ability to use cursive writing. Can communicate basic and personal information as well as describe people and objects using suitable statements adequately. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph. Can produce and modify a plan or draft of a paragraph in response to feedback.",
+      "Can display ability to use cursive writing. Can communicate basic and personal information as well as describe people and objects using suitable statements with very few relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph with very few relevant details. Can produce and modify a plan or draft of a paragraph in response to feedback with very few relevant details.",
+      "Can display ability to use cursive writing legibly. Can communicate basic and personal information as well as describe people and objects using suitable statements with some relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph with some relevant details. Can produce and modify a plan or draft of a paragraph in response to feedback with some relevant details.",
+      "Can display ability to use cursive writing legibly and neatly. Can communicate basic and personal information as well as describe people and objects with a variety of relevant details. Can spell words accurately and use punctuations in guided writing as well as connect sentences into a coherent paragraph creatively. Can produce and modify a plan or draft of a paragraph in response to feedback with a variety of relevant details. Can display exemplary model of language use and guide others."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "LANGUAGE ARTS",
+   "sk": [
+    {
+     "kod": "5.2",
+     "teks": "Express personal responses to literary texts",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Say in simple words and phrases how a text makes them feel.",
+       "bbm": "word cards"
+      }
+     ],
+     "tp": [
+      "Pupil displays minimal ability to achieve the curriculum target.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations for the curriculum target.",
+      "Pupil works towards exceeding expectations for the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Express an imaginative response to literary texts",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Respond imaginatively and intelligibly through creating simple picture stories, simple poems and cartoon stories; Other imaginative responses as appropriate.",
+       "bbm": "poem and song lyrics"
+      }
+     ],
+     "tp": [
+      "Pupil displays minimal ability to achieve the curriculum target.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations for the curriculum target.",
+      "Pupil works towards exceeding expectations for the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "subjek": "REKA BENTUK DAN TEKNOLOGI",
+ "label": "TAHUN",
+ "tahun": 6,
+ "sumber": "Tahun 6 - Reka Bentuk dan Teknologi - SK.pdf",
+ "rujukan": "Buku teks Reka Bentuk dan Teknologi Tahun 6",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "5.0",
+   "tajuk": "APLIKASI REKA BENTUK TEKNOLOGI KEJURUTERAAN",
+   "sk": [
+    {
+     "kod": "5.2",
+     "teks": "Reka bentuk produk elektromekanikal",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menyatakan elemen elektromekanikal.",
+       "bbm": "carta elemen reka bentuk"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menerangkan elemen elektromekanikal.",
+       "bbm": "carta elemen reka bentuk"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Melakar reka bentuk produk eletromekanikal yang akan dihasilkan.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Menilai lakaran yang dipilih untuk membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Membuat produk berdasarkan lakaran dengan menggunakan bahan dan peralatan yang sesuai.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Membentangkan produk yang dihasilkan.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti elemen elektromekanikal.",
+      "Menjelaskan elemen elektromekanikal.",
+      "Menghasilkan lakaran bermaklumat produk elektromekanikal yang akan dihasilkan.",
+      "Menganalisis lakaran bermaklumat dan membuat penambahbaikan.",
+      "Membina produk berfungsi berdasarkan lakaran yang dipilih.",
+      "Membina produk berfungsi secara sistematik, kemas dan boleh dicontohi serta membuat membuat persembahan secara kreatif dan bertanggungjawab."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "REKA BENTUK PENGATURCARAAN",
+   "sk": [
+    {
+     "kod": "6.5",
+     "teks": "Pengenalan asas sistem robotik",
+     "sp": [
+      {
+       "kod": "6.5.1",
+       "teks": "Menyatakan elemen sistem robotik.",
+       "bbm": "carta elemen reka bentuk"
+      },
+      {
+       "kod": "6.5.2",
+       "teks": "Menghuraikan elemen sistem robotik yang terdapat pada robot.",
+       "bbm": "carta elemen reka bentuk"
+      },
+      {
+       "kod": "6.5.3",
+       "teks": "Menjelaskan pemasangan perkakasan pada reka bentuk sebuah robot.",
+       "bbm": "kit robotik"
+      },
+      {
+       "kod": "6.5.4",
+       "teks": "Melakar reka bentuk produk yang mempunyai elemen sistem robotik.",
+       "bbm": "carta elemen reka bentuk"
+      },
+      {
+       "kod": "6.5.5",
+       "teks": "Menilai lakaran yang dipilih untuk membuat penambahbaikan.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "6.5.6",
+       "teks": "Menghasilkan carta alir sebuah robot yang akan dibina.",
+       "bbm": "kit robotik"
+      },
+      {
+       "kod": "6.5.7",
+       "teks": "Menghasilkan atur cara yang dikehendaki berpandukan carta alir yang dibuat.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "6.5.8",
+       "teks": "Membina reka bentuk produk dan penyambungan perkakasan berdasarkan lakaran yang dibuat menggunakan peralatan yang sesuai.",
+       "bbm": "mikropengawal, LED"
+      },
+      {
+       "kod": "6.5.9",
+       "teks": "Memindahkan atur cara yang telah dihasilkan pada perkakasan dan menguji kefungsiannya.",
+       "bbm": "mikropengawal, LED"
+      },
+      {
+       "kod": "6.5.10",
+       "teks": "Membuat rumusan dan membentangkan produk yang telah dibina.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti elemen sistem robotik.",
+      "Menerangkan elemen sistem robotik.",
+      "Menghasilkan lakaran bermaklumat reka bentuk produk yang mempunyai elemen sistem robotik.",
+      "Menganalisis atur cara yang telah dibuat.",
+      "Membina reka bentuk produk berdasarkan lakaran yang dipilih.",
+      "Membina reka bentuk produk secara sistematik, kemas dan boleh dicontohi serta membuat persembahan secara kreatif dan bertanggungjawab."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "PEMBANGUNAN PRODUK",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Penghasilan produk",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menyatakan produk yang hendak dibina berdasarkan situasi.",
+       "bbm": "contoh produk sedia ada"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menghuraikan gabungan asas teknologi yang sesuai digunakan dengan reka bentuk produk yang akan dibina.",
+       "bbm": "video teknologi"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Melakar reka bentuk produk yang hendak dibina.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Menilai dan membuat penambahbaikan pada lakaran yang dipilih.",
+       "bbm": "borang penilaian"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Menyediakan senarai peralatan, bahan, anggaran kos dan jadual kerja.",
+       "bbm": "templat anggaran kos"
+      },
+      {
+       "kod": "8.1.6",
+       "teks": "Membina produk berfungsi berdasarkan lakaran yang dibuat.",
+       "bbm": "bahan dan alatan bengkel"
+      },
+      {
+       "kod": "8.1.7",
+       "teks": "Membuat dokumentasi mudah proses penghasilan produk dan pembentangan secara kreatif menggunakan pelbagai media.",
+       "bbm": "slaid pembentangan"
+      }
+     ],
+     "tp": [
+      "Menerangkan produk yang dibina dan kepentingannya.",
+      "Menerangkan gabungan teknologi yang sesuai digunakan dalam pembinaan produk.",
+      "Menghasilkan lakaran bermaklumat reka bentuk produk yang akan dibina.",
+      "Menganalisis dan membuat penambahbaikan lakaran yang dipilih.",
+      "Membina reka bentuk produk berdasarkan lakaran yang dipilih.",
+      "Membina reka bentuk produk secara sistematik, kemas dan boleh dicontohi serta membuat pembentangan secara kreatif dan bertanggungjawab."
+     ]
+    }
+   ]
+  }
+ ]
+}

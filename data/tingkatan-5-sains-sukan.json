@@ -1,0 +1,684 @@
+{
+ "subjek": "SAINS SUKAN",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 5 - Sains Sukan - SMK.pdf",
+ "rujukan": "Buku teks Sains Sukan Tingkatan 5",
+ "nilai": "Semangat kesukanan",
+ "bidang": [
+  {
+   "kod": "4.0",
+   "tajuk": "KECERGASAN DAN PERSEDIAAN FIZIKAL",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Pengenalan Kecergasan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menerangkan konsep asas kesejahteraan.",
+       "bbm": "carta pengenalan kecergasan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menerangkan perkaitan antara kecergasan fizikal, mental, sosial, emosi, dan rohani untuk mencapai kesejahteraan.",
+       "bbm": "carta pengenalan kecergasan"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menjelaskan komponen kecergasan fizikal berdasarkan kesihatan dan lakuan motor.",
+       "bbm": "carta pengenalan kecergasan"
+      }
+     ],
+     "tp": [
+      "Menerangkan komponen kecergasan fizikal berdasarkan kesihatan, lakuan motor dan prinsip-prinsip latihan fizikal.",
+      "Menjelaskan ujian-ujian untuk mengukur komponen kecergasan fizikal. Menerangkan perbezaan antara keletihan dengan kelesuan otot.",
+      "Mencadang strategi mengurangkan keletihan dan kelesuan otot berdasarkan aktiviti yang dilakukan. Menyenaraikan latihan fizikal berdasarkan peningkatan sistem tenaga aerobik, sistem tenaga anaerobik dan sistem otot rangka.",
+      "Menghitung beban latihan berdasarkan isipadu dan intensiti latihan. Menyediakan prosedur ujian kecergasan fizikal.",
+      "Merancang dan melaksanakan satu sesi latihan yang meningkatkan kecekapan sistem tenaga aerobik dan anaerobik atau kecekapan otot rangka serta satu sesi latihan sukan secara sistematik. Merancang dan melaksanakan ujian kecergasan fizikal secara sistematik.",
+      "Mencadangkan penambahbaikan perancangan dan pelaksanaan latihan fizikal dan pengukuran kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Pengukuran Kecergasan Fizikal",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Memerihal ujian untuk mengukur komponen kecergasan fizikal berdasarkan kesihatan.",
+       "bbm": "carta pengukuran kecergasan fizikal"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Memerihal ujian untuk mengukur komponen kecergasan fizikal berdasarkan lakuan motor.",
+       "bbm": "carta pengukuran kecergasan fizikal"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Merancang dan melaksanakan ujian kecergasan fizikal.",
+       "bbm": "carta pengukuran kecergasan fizikal"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Mentafsir keputusan ujian kecergasan fizikal berdasarkan norma.",
+       "bbm": "carta pengukuran kecergasan fizikal"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Menghasilkan laporan ujian kecergasan fizikal.",
+       "bbm": "bahan projek pengukuran kecergasan fizikal"
+      }
+     ],
+     "tp": [
+      "Menerangkan komponen kecergasan fizikal berdasarkan kesihatan, lakuan motor dan prinsip-prinsip latihan fizikal.",
+      "Menjelaskan ujian-ujian untuk mengukur komponen kecergasan fizikal. Menerangkan perbezaan antara keletihan dengan kelesuan otot.",
+      "Mencadang strategi mengurangkan keletihan dan kelesuan otot berdasarkan aktiviti yang dilakukan. Menyenaraikan latihan fizikal berdasarkan peningkatan sistem tenaga aerobik, sistem tenaga anaerobik dan sistem otot rangka.",
+      "Menghitung beban latihan berdasarkan isipadu dan intensiti latihan. Menyediakan prosedur ujian kecergasan fizikal.",
+      "Merancang dan melaksanakan satu sesi latihan yang meningkatkan kecekapan sistem tenaga aerobik dan anaerobik atau kecekapan otot rangka serta satu sesi latihan sukan secara sistematik. Merancang dan melaksanakan ujian kecergasan fizikal secara sistematik.",
+      "Mencadangkan penambahbaikan perancangan dan pelaksanaan latihan fizikal dan pengukuran kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Prinsip Latihan Fizikal",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menerangkan prinsip latihan fizikal.",
+       "bbm": "carta prinsip latihan fizikal"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menerangkan contoh aplikasi prinsip latihan dalam latihan fizikal.",
+       "bbm": "carta prinsip latihan fizikal"
+      }
+     ],
+     "tp": [
+      "Menerangkan komponen kecergasan fizikal berdasarkan kesihatan, lakuan motor dan prinsip-prinsip latihan fizikal.",
+      "Menjelaskan ujian-ujian untuk mengukur komponen kecergasan fizikal. Menerangkan perbezaan antara keletihan dengan kelesuan otot.",
+      "Mencadang strategi mengurangkan keletihan dan kelesuan otot berdasarkan aktiviti yang dilakukan. Menyenaraikan latihan fizikal berdasarkan peningkatan sistem tenaga aerobik, sistem tenaga anaerobik dan sistem otot rangka.",
+      "Menghitung beban latihan berdasarkan isipadu dan intensiti latihan. Menyediakan prosedur ujian kecergasan fizikal.",
+      "Merancang dan melaksanakan satu sesi latihan yang meningkatkan kecekapan sistem tenaga aerobik dan anaerobik atau kecekapan otot rangka serta satu sesi latihan sukan secara sistematik. Merancang dan melaksanakan ujian kecergasan fizikal secara sistematik.",
+      "Mencadangkan penambahbaikan perancangan dan pelaksanaan latihan fizikal dan pengukuran kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Kaedah Latihan Fizikal",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menyenarai latihan yang meningkatkan kecekapan sistem tenaga aerobik dan anaerobik.",
+       "bbm": "carta kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Menyenarai latihan yang meningkatkan kecekapan sistem otot rangka.",
+       "bbm": "carta kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Memerihal isipadu dan intensiti latihan sebagai pemboleh ubah dalam latihan.",
+       "bbm": "carta kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Merancang dan melaksanakan latihan meningkatkan kecekapan sistem tenaga aerobik dan anaerobik.",
+       "bbm": "carta kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Merancang dan melaksanakan latihan yang meningkatkan kecekapan sistem otot rangka.",
+       "bbm": "carta kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.6",
+       "teks": "Menghitung beban latihan selepas melakukan latihan jarak jauh perlahan (Long Slow Distance - LSD) dan sebelum latihan jeda berdasarkan intensiti dan isipadu latihan.",
+       "bbm": "lembaran kerja kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.7",
+       "teks": "Merancang dan melaksanakan satu sesi latihan fizikal bagi sukan yang dipilih.",
+       "bbm": "carta kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.8",
+       "teks": "Menerangkan perbezaan antara keletihan dengan kelesuan otot.",
+       "bbm": "carta kaedah latihan fizikal"
+      },
+      {
+       "kod": "4.4.9",
+       "teks": "Merancang strategi mengurangkan keletihan dan kelesuan otot semasa melakukan latihan fizikal.",
+       "bbm": "carta kaedah latihan fizikal"
+      }
+     ],
+     "tp": [
+      "Menerangkan komponen kecergasan fizikal berdasarkan kesihatan, lakuan motor dan prinsip-prinsip latihan fizikal.",
+      "Menjelaskan ujian-ujian untuk mengukur komponen kecergasan fizikal. Menerangkan perbezaan antara keletihan dengan kelesuan otot.",
+      "Mencadang strategi mengurangkan keletihan dan kelesuan otot berdasarkan aktiviti yang dilakukan. Menyenaraikan latihan fizikal berdasarkan peningkatan sistem tenaga aerobik, sistem tenaga anaerobik dan sistem otot rangka.",
+      "Menghitung beban latihan berdasarkan isipadu dan intensiti latihan. Menyediakan prosedur ujian kecergasan fizikal.",
+      "Merancang dan melaksanakan satu sesi latihan yang meningkatkan kecekapan sistem tenaga aerobik dan anaerobik atau kecekapan otot rangka serta satu sesi latihan sukan secara sistematik. Merancang dan melaksanakan ujian kecergasan fizikal secara sistematik.",
+      "Mencadangkan penambahbaikan perancangan dan pelaksanaan latihan fizikal dan pengukuran kecergasan fizikal."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PEMAKANAN SUKAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Pengenalan Pemakanan Sukan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Membezakan antara pemakanan dengan pemakanan sukan.",
+       "bbm": "jadual perbandingan pengenalan pemakanan sukan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membincangkan kepentingan pemakanan seimbang untuk kesihatan dan prestasi atlet.",
+       "bbm": "carta pengenalan pemakanan sukan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Membandingkan kesan pengambilan makanan berdasarkan piramid makanan dengan piramid makanan atlet terhadap prestasi atlet.",
+       "bbm": "jadual perbandingan pengenalan pemakanan sukan"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Mencerakin punca dan kesan malnutrisi terhadap prestasi atlet.",
+       "bbm": "carta pengenalan pemakanan sukan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan pemakanan sukan, piramid pemakanan sukan, tenaga daripada sumber makanan, keperluan cecair dan elekrolit serta bantuan ergogenik pemakanan.",
+      "Menggunakan istilah pemakanan sukan secara konsisten semasa berkomunikasi. Membentang dan membahaskan kesan pengambilan makanan berdasarkan piramid pemakanan atlet, malnutrisi, bantuan ergogenik pemakanan serta kesannya kepada kesihatan, prestasi dan pematuhan WADA.",
+      "Mengaplikasi pengetahuan berkaitan sumber tenaga eksogenus atau endogenus serta sistem Pertukaran Makanan yang sesuai untuk pemakanan sukan berdasarkan intensiti dan jangka masa. Menggunakan pengetahuan berkaitan bendalir tubuh, elektrolit, dan pentermokawalaturan untuk mengekalkan keseimbangan bendalir tubuh badan sebelum, semasa, dan selepas bersukan.",
+      "Menggunakan pengetahuan tentang carta urin dan bendalir tubuh untuk menjelaskan status hidrasi sebelum dan selepas bersukan. Menggunakan pengetahuan piramid pemakanan atlet dan Sistem Pertukaran Makanan untuk menentukan menu yang sesuai bagi sarapan, makan tengahari atau makan malam untuk atlet mengikut jenis sukan.",
+      "Merancang kuantiti minuman yang perlu diambil oleh seorang atlet sebelum, semasa, dan selepas bersukan berdasarkan jangka masa aktiviti. Merancang dan membentangkan pemakanan yang sesuai untuk seorang atlet untuk menghadapi latihan atau pertandingan mengikut sukan yang dipilih.",
+      "Membuat refleksi dan penambahbaikan berdasarkan strategi pengambilan air dan pemakanan atlet yang telah dirancang."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Keperluan Tenaga dan Sumber Tenaga dalam Pemakanan Sukan",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menghuraikan tenaga daripada sumber makanan.",
+       "bbm": "carta keperluan tenaga"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Membezakan sumber tenaga eksogenus dan endogenus untuk aktiviti sukan yang berbeza dari segi intensiti dan jangka masa.",
+       "bbm": "jadual perbandingan keperluan tenaga"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Mengguna pakai Sistem Pertukaran Makanan (Food Exchange System) untuk menganalisis makanan yang setara dari segi kalori dan kandungan nutrien.",
+       "bbm": "carta keperluan tenaga"
+      }
+     ],
+     "tp": [
+      "Menjelaskan pemakanan sukan, piramid pemakanan sukan, tenaga daripada sumber makanan, keperluan cecair dan elekrolit serta bantuan ergogenik pemakanan.",
+      "Menggunakan istilah pemakanan sukan secara konsisten semasa berkomunikasi. Membentang dan membahaskan kesan pengambilan makanan berdasarkan piramid pemakanan atlet, malnutrisi, bantuan ergogenik pemakanan serta kesannya kepada kesihatan, prestasi dan pematuhan WADA.",
+      "Mengaplikasi pengetahuan berkaitan sumber tenaga eksogenus atau endogenus serta sistem Pertukaran Makanan yang sesuai untuk pemakanan sukan berdasarkan intensiti dan jangka masa. Menggunakan pengetahuan berkaitan bendalir tubuh, elektrolit, dan pentermokawalaturan untuk mengekalkan keseimbangan bendalir tubuh badan sebelum, semasa, dan selepas bersukan.",
+      "Menggunakan pengetahuan tentang carta urin dan bendalir tubuh untuk menjelaskan status hidrasi sebelum dan selepas bersukan. Menggunakan pengetahuan piramid pemakanan atlet dan Sistem Pertukaran Makanan untuk menentukan menu yang sesuai bagi sarapan, makan tengahari atau makan malam untuk atlet mengikut jenis sukan.",
+      "Merancang kuantiti minuman yang perlu diambil oleh seorang atlet sebelum, semasa, dan selepas bersukan berdasarkan jangka masa aktiviti. Merancang dan membentangkan pemakanan yang sesuai untuk seorang atlet untuk menghadapi latihan atau pertandingan mengikut sukan yang dipilih.",
+      "Membuat refleksi dan penambahbaikan berdasarkan strategi pengambilan air dan pemakanan atlet yang telah dirancang."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Bendalir Tubuh, Elektrolit, dan Pentermokawalaturan",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menjelaskan bendalir tubuh, elektrolit, dan pentermokawalaturan.",
+       "bbm": "carta bendalir tubuh"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menjelaskan keperluan pengambilan cecair dan elektrolit sebelum, semasa, dan selepas bersukan.",
+       "bbm": "carta bendalir tubuh"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Merancang kuantiti minuman yang perlu diambil sebelum, semasa, dan selepas bersukan berdasarkan jangka masa aktiviti.",
+       "bbm": "carta bendalir tubuh"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Membuat justifikasi status hidrasi berdasarkan warna urin sebelum dan selepas bersukan.",
+       "bbm": "carta bendalir tubuh"
+      }
+     ],
+     "tp": [
+      "Menjelaskan pemakanan sukan, piramid pemakanan sukan, tenaga daripada sumber makanan, keperluan cecair dan elekrolit serta bantuan ergogenik pemakanan.",
+      "Menggunakan istilah pemakanan sukan secara konsisten semasa berkomunikasi. Membentang dan membahaskan kesan pengambilan makanan berdasarkan piramid pemakanan atlet, malnutrisi, bantuan ergogenik pemakanan serta kesannya kepada kesihatan, prestasi dan pematuhan WADA.",
+      "Mengaplikasi pengetahuan berkaitan sumber tenaga eksogenus atau endogenus serta sistem Pertukaran Makanan yang sesuai untuk pemakanan sukan berdasarkan intensiti dan jangka masa. Menggunakan pengetahuan berkaitan bendalir tubuh, elektrolit, dan pentermokawalaturan untuk mengekalkan keseimbangan bendalir tubuh badan sebelum, semasa, dan selepas bersukan.",
+      "Menggunakan pengetahuan tentang carta urin dan bendalir tubuh untuk menjelaskan status hidrasi sebelum dan selepas bersukan. Menggunakan pengetahuan piramid pemakanan atlet dan Sistem Pertukaran Makanan untuk menentukan menu yang sesuai bagi sarapan, makan tengahari atau makan malam untuk atlet mengikut jenis sukan.",
+      "Merancang kuantiti minuman yang perlu diambil oleh seorang atlet sebelum, semasa, dan selepas bersukan berdasarkan jangka masa aktiviti. Merancang dan membentangkan pemakanan yang sesuai untuk seorang atlet untuk menghadapi latihan atau pertandingan mengikut sukan yang dipilih.",
+      "Membuat refleksi dan penambahbaikan berdasarkan strategi pengambilan air dan pemakanan atlet yang telah dirancang."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Bantuan Ergogenik Pemakanan",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Menghuraikan bantuan ergogenik pemakanan.",
+       "bbm": "carta bantuan ergogenik pemakanan"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Membahaskan peranan dan kesan penyalahgunaan bantuan ergogenik pemakanan seperti kafein, kreatin, bikarbonat, whey protein, dan tokokan karbohidrat kepada kesihatan, prestasi atlet dan pematuhan World Anti Doping Agency (WADA).",
+       "bbm": "kad isu perbincangan bantuan ergogenik"
+      }
+     ],
+     "tp": [
+      "Menjelaskan pemakanan sukan, piramid pemakanan sukan, tenaga daripada sumber makanan, keperluan cecair dan elekrolit serta bantuan ergogenik pemakanan.",
+      "Menggunakan istilah pemakanan sukan secara konsisten semasa berkomunikasi. Membentang dan membahaskan kesan pengambilan makanan berdasarkan piramid pemakanan atlet, malnutrisi, bantuan ergogenik pemakanan serta kesannya kepada kesihatan, prestasi dan pematuhan WADA.",
+      "Mengaplikasi pengetahuan berkaitan sumber tenaga eksogenus atau endogenus serta sistem Pertukaran Makanan yang sesuai untuk pemakanan sukan berdasarkan intensiti dan jangka masa. Menggunakan pengetahuan berkaitan bendalir tubuh, elektrolit, dan pentermokawalaturan untuk mengekalkan keseimbangan bendalir tubuh badan sebelum, semasa, dan selepas bersukan.",
+      "Menggunakan pengetahuan tentang carta urin dan bendalir tubuh untuk menjelaskan status hidrasi sebelum dan selepas bersukan. Menggunakan pengetahuan piramid pemakanan atlet dan Sistem Pertukaran Makanan untuk menentukan menu yang sesuai bagi sarapan, makan tengahari atau makan malam untuk atlet mengikut jenis sukan.",
+      "Merancang kuantiti minuman yang perlu diambil oleh seorang atlet sebelum, semasa, dan selepas bersukan berdasarkan jangka masa aktiviti. Merancang dan membentangkan pemakanan yang sesuai untuk seorang atlet untuk menghadapi latihan atau pertandingan mengikut sukan yang dipilih.",
+      "Membuat refleksi dan penambahbaikan berdasarkan strategi pengambilan air dan pemakanan atlet yang telah dirancang."
+     ]
+    },
+    {
+     "kod": "5.5",
+     "teks": "Strategi Pemakanan Sukan",
+     "sp": [
+      {
+       "kod": "5.5.1",
+       "teks": "Menerangkan strategi pemakanan yang sesuai sebelum, semasa, dan selepas latihan dan pertandingan berdasarkan jenis dan kuantiti nutrien serta masa pengambilannya.",
+       "bbm": "carta strategi pemakanan sukan"
+      },
+      {
+       "kod": "5.5.2",
+       "teks": "Merancang pemakanan yang sesuai untuk seorang atlet bagi memenuhi keperluan latihan atau pertandingan mengikut jenis sukan.",
+       "bbm": "carta strategi pemakanan sukan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan pemakanan sukan, piramid pemakanan sukan, tenaga daripada sumber makanan, keperluan cecair dan elekrolit serta bantuan ergogenik pemakanan.",
+      "Menggunakan istilah pemakanan sukan secara konsisten semasa berkomunikasi. Membentang dan membahaskan kesan pengambilan makanan berdasarkan piramid pemakanan atlet, malnutrisi, bantuan ergogenik pemakanan serta kesannya kepada kesihatan, prestasi dan pematuhan WADA.",
+      "Mengaplikasi pengetahuan berkaitan sumber tenaga eksogenus atau endogenus serta sistem Pertukaran Makanan yang sesuai untuk pemakanan sukan berdasarkan intensiti dan jangka masa. Menggunakan pengetahuan berkaitan bendalir tubuh, elektrolit, dan pentermokawalaturan untuk mengekalkan keseimbangan bendalir tubuh badan sebelum, semasa, dan selepas bersukan.",
+      "Menggunakan pengetahuan tentang carta urin dan bendalir tubuh untuk menjelaskan status hidrasi sebelum dan selepas bersukan. Menggunakan pengetahuan piramid pemakanan atlet dan Sistem Pertukaran Makanan untuk menentukan menu yang sesuai bagi sarapan, makan tengahari atau makan malam untuk atlet mengikut jenis sukan.",
+      "Merancang kuantiti minuman yang perlu diambil oleh seorang atlet sebelum, semasa, dan selepas bersukan berdasarkan jangka masa aktiviti. Merancang dan membentangkan pemakanan yang sesuai untuk seorang atlet untuk menghadapi latihan atau pertandingan mengikut sukan yang dipilih.",
+      "Membuat refleksi dan penambahbaikan berdasarkan strategi pengambilan air dan pemakanan atlet yang telah dirancang."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "ASAS PSIKOLOGI SUKAN DAN SOSIOLOGI SUKAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Asas Psikologi dalam Sukan",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menjelaskan Psikologi Sukan.",
+       "bbm": "carta asas psikologi"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menerangkan peranan dan etika psikologis sukan serta bidang kepakarannya.",
+       "bbm": "carta asas psikologi"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menghuraikan interaksi antara emosi, kognitif, dan fizikal terhadap prestasi atlet.",
+       "bbm": "carta asas psikologi"
+      }
+     ],
+     "tp": [
+      "Menjelaskan motivasi, penetapan matlamat, keagresifan dan kebimbangan dalam konteks psikologi sukan serta sosiolisasi dalam sukan. Membezakan antara main, sukan, rekreasi, dan Pendidikan Jasmani.",
+      "Membincangkan faktor penyebab kebimbangan dan keagresifan dalam sukan serta kesan ganjaran terhadap prestasi atlet. Membincangkan kesan penglibatan individu dan negara dalam sukan.",
+      "Membezakan antara penetapan matlamat berdasarkan matlamat hasil, prestasi, dan proses mengikut jangka masa dan sumber motivasi intrinsik dan ekstrinsik serta kebimbangan tret dengan seketika. Menyediakan penetapan matlamat jangka masa pendek, sederhana dan panjang mengikut sukan yang dipilih.",
+      "Menggunakan pengetahuan berkaitan keagresifan untuk menganalisis jenis dan faktor penyebab keagresifan dalam sukan yang ditonton. Menyediakan prosedur kemahiran psikologi sukan seperti kaedah pernafasan, relaksasi otot progresif, dan imageri.",
+      "Merancang dan melaksanakan satu kemahiran psikologi sukan yang sesuai dengan situasi dan jenis sukan. Membentangkan analisis dapatan kesan penyertaan dan penganjuran sukan kepada negara berdasarkan satu contoh penganjuran sukan.",
+      "Membuat justifikasi memilih kemahiran psikologi sukan yang dirancang dan membuat cadangan penambahbaikan untuk meningkatkan prestasi atlet. Membuat refleksi pembentangan dan mengemukakan cadangan penyertaan dan penganjuran sukan yang memberi impak kepada negara."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Motivasi dan Penetapan Matlamat",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menjelaskan motivasi dalam sukan.",
+       "bbm": "carta motivasi dan penetapan"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Mengenal pasti sumber motivasi intrinsik dan ekstrinsik.",
+       "bbm": "kad maklumat motivasi dan penetapan"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Membahaskan kesan ganjaran kepada atlet.",
+       "bbm": "kad isu perbincangan motivasi"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menerangkan kepentingan penetapan matlamat kepada atlet.",
+       "bbm": "carta motivasi dan penetapan"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Membandingkan penetapan matlamat proses, matlamat hasil, dan matlamat prestasi kepada prestasi atlet.",
+       "bbm": "jadual perbandingan motivasi dan penetapan"
+      },
+      {
+       "kod": "6.2.6",
+       "teks": "Menjelaskan tahap penetapan matlamat jangka pendek, jangka sederhana, dan jangka panjang.",
+       "bbm": "carta motivasi dan penetapan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan motivasi, penetapan matlamat, keagresifan dan kebimbangan dalam konteks psikologi sukan serta sosiolisasi dalam sukan. Membezakan antara main, sukan, rekreasi, dan Pendidikan Jasmani.",
+      "Membincangkan faktor penyebab kebimbangan dan keagresifan dalam sukan serta kesan ganjaran terhadap prestasi atlet. Membincangkan kesan penglibatan individu dan negara dalam sukan.",
+      "Membezakan antara penetapan matlamat berdasarkan matlamat hasil, prestasi, dan proses mengikut jangka masa dan sumber motivasi intrinsik dan ekstrinsik serta kebimbangan tret dengan seketika. Menyediakan penetapan matlamat jangka masa pendek, sederhana dan panjang mengikut sukan yang dipilih.",
+      "Menggunakan pengetahuan berkaitan keagresifan untuk menganalisis jenis dan faktor penyebab keagresifan dalam sukan yang ditonton. Menyediakan prosedur kemahiran psikologi sukan seperti kaedah pernafasan, relaksasi otot progresif, dan imageri.",
+      "Merancang dan melaksanakan satu kemahiran psikologi sukan yang sesuai dengan situasi dan jenis sukan. Membentangkan analisis dapatan kesan penyertaan dan penganjuran sukan kepada negara berdasarkan satu contoh penganjuran sukan.",
+      "Membuat justifikasi memilih kemahiran psikologi sukan yang dirancang dan membuat cadangan penambahbaikan untuk meningkatkan prestasi atlet. Membuat refleksi pembentangan dan mengemukakan cadangan penyertaan dan penganjuran sukan yang memberi impak kepada negara."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Keagresifan dalam Sukan",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menjelaskan keagresifan dalam sukan.",
+       "bbm": "carta keagresifan dalam sukan"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Membezakan keagresifan ketara, keagresifan instrumental, dan perlakuan asertif.",
+       "bbm": "jadual perbandingan keagresifan dalam sukan"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menganalisis dan mengenal pasti faktor-faktor yang mempengaruhi keagresifan dalam sukan.",
+       "bbm": "kad maklumat keagresifan dalam sukan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan motivasi, penetapan matlamat, keagresifan dan kebimbangan dalam konteks psikologi sukan serta sosiolisasi dalam sukan. Membezakan antara main, sukan, rekreasi, dan Pendidikan Jasmani.",
+      "Membincangkan faktor penyebab kebimbangan dan keagresifan dalam sukan serta kesan ganjaran terhadap prestasi atlet. Membincangkan kesan penglibatan individu dan negara dalam sukan.",
+      "Membezakan antara penetapan matlamat berdasarkan matlamat hasil, prestasi, dan proses mengikut jangka masa dan sumber motivasi intrinsik dan ekstrinsik serta kebimbangan tret dengan seketika. Menyediakan penetapan matlamat jangka masa pendek, sederhana dan panjang mengikut sukan yang dipilih.",
+      "Menggunakan pengetahuan berkaitan keagresifan untuk menganalisis jenis dan faktor penyebab keagresifan dalam sukan yang ditonton. Menyediakan prosedur kemahiran psikologi sukan seperti kaedah pernafasan, relaksasi otot progresif, dan imageri.",
+      "Merancang dan melaksanakan satu kemahiran psikologi sukan yang sesuai dengan situasi dan jenis sukan. Membentangkan analisis dapatan kesan penyertaan dan penganjuran sukan kepada negara berdasarkan satu contoh penganjuran sukan.",
+      "Membuat justifikasi memilih kemahiran psikologi sukan yang dirancang dan membuat cadangan penambahbaikan untuk meningkatkan prestasi atlet. Membuat refleksi pembentangan dan mengemukakan cadangan penyertaan dan penganjuran sukan yang memberi impak kepada negara."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Kebimbangan dan Kemahiran Psikologi Sukan",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menjelaskan kebimbangan dalam sukan.",
+       "bbm": "carta kebimbangan dan kemahiran"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Mengenal pasti faktor penyebab kebimbangan.",
+       "bbm": "kad maklumat kebimbangan dan kemahiran"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Membezakan antara kebimbangan tret dengan kebimbangan seketika.",
+       "bbm": "jadual perbandingan kebimbangan dan kemahiran"
+      },
+      {
+       "kod": "6.4.4",
+       "teks": "Melakukan kemahiran psikologi sukan dengan menggunakan kaedah pernafasan, relaksasi otot progresif, imageri, dan kata rangsangan kendiri bagi meningkatkan prestasi dalam sukan.",
+       "bbm": "carta kebimbangan dan kemahiran"
+      },
+      {
+       "kod": "6.4.5",
+       "teks": "Memilih kemahiran psikologi yang sesuai mengikut situasi dan individu untuk meningkatkan prestasi dalam sukan.",
+       "bbm": "carta kebimbangan dan kemahiran"
+      }
+     ],
+     "tp": [
+      "Menjelaskan motivasi, penetapan matlamat, keagresifan dan kebimbangan dalam konteks psikologi sukan serta sosiolisasi dalam sukan. Membezakan antara main, sukan, rekreasi, dan Pendidikan Jasmani.",
+      "Membincangkan faktor penyebab kebimbangan dan keagresifan dalam sukan serta kesan ganjaran terhadap prestasi atlet. Membincangkan kesan penglibatan individu dan negara dalam sukan.",
+      "Membezakan antara penetapan matlamat berdasarkan matlamat hasil, prestasi, dan proses mengikut jangka masa dan sumber motivasi intrinsik dan ekstrinsik serta kebimbangan tret dengan seketika. Menyediakan penetapan matlamat jangka masa pendek, sederhana dan panjang mengikut sukan yang dipilih.",
+      "Menggunakan pengetahuan berkaitan keagresifan untuk menganalisis jenis dan faktor penyebab keagresifan dalam sukan yang ditonton. Menyediakan prosedur kemahiran psikologi sukan seperti kaedah pernafasan, relaksasi otot progresif, dan imageri.",
+      "Merancang dan melaksanakan satu kemahiran psikologi sukan yang sesuai dengan situasi dan jenis sukan. Membentangkan analisis dapatan kesan penyertaan dan penganjuran sukan kepada negara berdasarkan satu contoh penganjuran sukan.",
+      "Membuat justifikasi memilih kemahiran psikologi sukan yang dirancang dan membuat cadangan penambahbaikan untuk meningkatkan prestasi atlet. Membuat refleksi pembentangan dan mengemukakan cadangan penyertaan dan penganjuran sukan yang memberi impak kepada negara."
+     ]
+    },
+    {
+     "kod": "6.5",
+     "teks": "Pengenalan Sosiologi Sukan",
+     "sp": [
+      {
+       "kod": "6.5.1",
+       "teks": "Menjelaskan Sosiologi Sukan.",
+       "bbm": "carta pengenalan sosiologi sukan"
+      },
+      {
+       "kod": "6.5.2",
+       "teks": "Membezakan antara main, sukan, rekreasi, dan Pendidikan Jasmani.",
+       "bbm": "jadual perbandingan pengenalan sosiologi sukan"
+      },
+      {
+       "kod": "6.5.3",
+       "teks": "Membandingkan antara proses sosialisasi ke dalam sukan dengan sosialisasi menerusi sukan.",
+       "bbm": "jadual perbandingan pengenalan sosiologi sukan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan motivasi, penetapan matlamat, keagresifan dan kebimbangan dalam konteks psikologi sukan serta sosiolisasi dalam sukan. Membezakan antara main, sukan, rekreasi, dan Pendidikan Jasmani.",
+      "Membincangkan faktor penyebab kebimbangan dan keagresifan dalam sukan serta kesan ganjaran terhadap prestasi atlet. Membincangkan kesan penglibatan individu dan negara dalam sukan.",
+      "Membezakan antara penetapan matlamat berdasarkan matlamat hasil, prestasi, dan proses mengikut jangka masa dan sumber motivasi intrinsik dan ekstrinsik serta kebimbangan tret dengan seketika. Menyediakan penetapan matlamat jangka masa pendek, sederhana dan panjang mengikut sukan yang dipilih.",
+      "Menggunakan pengetahuan berkaitan keagresifan untuk menganalisis jenis dan faktor penyebab keagresifan dalam sukan yang ditonton. Menyediakan prosedur kemahiran psikologi sukan seperti kaedah pernafasan, relaksasi otot progresif, dan imageri.",
+      "Merancang dan melaksanakan satu kemahiran psikologi sukan yang sesuai dengan situasi dan jenis sukan. Membentangkan analisis dapatan kesan penyertaan dan penganjuran sukan kepada negara berdasarkan satu contoh penganjuran sukan.",
+      "Membuat justifikasi memilih kemahiran psikologi sukan yang dirancang dan membuat cadangan penambahbaikan untuk meningkatkan prestasi atlet. Membuat refleksi pembentangan dan mengemukakan cadangan penyertaan dan penganjuran sukan yang memberi impak kepada negara."
+     ]
+    },
+    {
+     "kod": "6.6",
+     "teks": "Kesan Penglibatan dalam Sukan",
+     "sp": [
+      {
+       "kod": "6.6.1",
+       "teks": "Membahaskan kesan pelibatan individu dalam sukan.",
+       "bbm": "kad isu perbincangan kesan penglibatan"
+      },
+      {
+       "kod": "6.6.2",
+       "teks": "Menganalisis kesan penyertaan dan penganjuran sukan kepada negara dalam kontek sosial, ekonomi, politik, dan patriotisme berdasarkan satu contoh penganjuran sukan.",
+       "bbm": "carta kesan penglibatan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan motivasi, penetapan matlamat, keagresifan dan kebimbangan dalam konteks psikologi sukan serta sosiolisasi dalam sukan. Membezakan antara main, sukan, rekreasi, dan Pendidikan Jasmani.",
+      "Membincangkan faktor penyebab kebimbangan dan keagresifan dalam sukan serta kesan ganjaran terhadap prestasi atlet. Membincangkan kesan penglibatan individu dan negara dalam sukan.",
+      "Membezakan antara penetapan matlamat berdasarkan matlamat hasil, prestasi, dan proses mengikut jangka masa dan sumber motivasi intrinsik dan ekstrinsik serta kebimbangan tret dengan seketika. Menyediakan penetapan matlamat jangka masa pendek, sederhana dan panjang mengikut sukan yang dipilih.",
+      "Menggunakan pengetahuan berkaitan keagresifan untuk menganalisis jenis dan faktor penyebab keagresifan dalam sukan yang ditonton. Menyediakan prosedur kemahiran psikologi sukan seperti kaedah pernafasan, relaksasi otot progresif, dan imageri.",
+      "Merancang dan melaksanakan satu kemahiran psikologi sukan yang sesuai dengan situasi dan jenis sukan. Membentangkan analisis dapatan kesan penyertaan dan penganjuran sukan kepada negara berdasarkan satu contoh penganjuran sukan.",
+      "Membuat justifikasi memilih kemahiran psikologi sukan yang dirancang dan membuat cadangan penambahbaikan untuk meningkatkan prestasi atlet. Membuat refleksi pembentangan dan mengemukakan cadangan penyertaan dan penganjuran sukan yang memberi impak kepada negara."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "KECEDERAAN SUKAN DAN LANGKAH PENCEGAHAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Pengenalan Kecederaan Sukan",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menjelaskan punca kecederaan sukan berdasarkan faktor kendiri, pihak ketiga, peralatan, dan persekitaran.",
+       "bbm": "carta pengenalan kecederaan sukan"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menerangkan langkah-langkah pencegahan kecederaan sukan dari segi pakaian, peralatan sukan, peralatan perlindungan, dan persekitaran.",
+       "bbm": "carta pengenalan kecederaan sukan"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menerangkan peralatan perlindungan yang digunakan dalam sukan untuk mencegah kecederaan.",
+       "bbm": "carta pengenalan kecederaan sukan"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menghasilkan alat ganti peralatan perlindungan yang boleh digunakan dalam sukan.",
+       "bbm": "bahan projek pengenalan kecederaan sukan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan punca kecederaan sukan, jenis kecederaan, stres haba dan langkah pencegahan kecederaan sukan.",
+      "Menerangkan kepentingan rehabilitasi sukan dan peringkat-peringkat rehabilitasi sukan. Menjelaskan pengurusan kecederaan sukan seperti TOTAPS, RICER, dan DRABC.",
+      "Menyediakan prosedur pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan serta balutan, splinting dan taping.",
+      "Melaksanakan pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan dan balutan, splinting dan taping berdasarkan simulasi kecederaan sukan. Menilai keberkesanan kemahiran pengurusan kecederaan sukan yang telah dilakukan.",
+      "Mencadangkan strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang sesuai dengan kecederaan. Mereka cipta alat reka ganti peralatan perlindungan sukan dan alatan untuk balutan, splinting dan taping.",
+      "Membuat refleksi dan penambahbaikan terhadap alat reka ganti peralatan perlindungan sukan dan alat untuk balutan, splinting dan taping yang telah dihasilkan. Membuat refleksi dan penambahbaikan terhadap strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang telah dicadangkan."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Jenis-jenis Kecederaan Sukan",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menghuraikan jenis kecederaan sukan yang melibatkan tisu lembut dan tisu keras.",
+       "bbm": "carta jenis-jenis kecederaan sukan"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Mengenal pasti tanda dan simptom pelbagai kecederaan sukan.",
+       "bbm": "kad maklumat jenis-jenis kecederaan sukan"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Membezakan kecederaan akut dan kecederaan kronik.",
+       "bbm": "jadual perbandingan jenis-jenis kecederaan sukan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan punca kecederaan sukan, jenis kecederaan, stres haba dan langkah pencegahan kecederaan sukan.",
+      "Menerangkan kepentingan rehabilitasi sukan dan peringkat-peringkat rehabilitasi sukan. Menjelaskan pengurusan kecederaan sukan seperti TOTAPS, RICER, dan DRABC.",
+      "Menyediakan prosedur pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan serta balutan, splinting dan taping.",
+      "Melaksanakan pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan dan balutan, splinting dan taping berdasarkan simulasi kecederaan sukan. Menilai keberkesanan kemahiran pengurusan kecederaan sukan yang telah dilakukan.",
+      "Mencadangkan strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang sesuai dengan kecederaan. Mereka cipta alat reka ganti peralatan perlindungan sukan dan alatan untuk balutan, splinting dan taping.",
+      "Membuat refleksi dan penambahbaikan terhadap alat reka ganti peralatan perlindungan sukan dan alat untuk balutan, splinting dan taping yang telah dihasilkan. Membuat refleksi dan penambahbaikan terhadap strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang telah dicadangkan."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Pengurusan Kecederaan Sukan",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menjelaskan pengurusan kecederaan yang melibatkan Talk, Observe, Touch, Active Movement, Passive Movement, dan Skill Test (TOTAPS), Rest, Ice, Compression, Elevation, dan Refer (RICER), Danger, Respons, Airway, Breathing, dan Circulation (DRABC), dan posisi pemulihan.",
+       "bbm": "carta pengurusan kecederaan sukan"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Menunjuk cara pengurusan kecederaan yang melibatkan TOTAPS, RICER, DRABC, dan posisi pemulihan.",
+       "bbm": "carta pengurusan kecederaan sukan"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menerangkan fungsi balutan, splinting, dan taping.",
+       "bbm": "carta pengurusan kecederaan sukan"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Melakukan teknik balutan, splinting, dan taping.",
+       "bbm": "carta pengurusan kecederaan sukan"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Menghasilkan alat ganti bagi alatan balutan, splinting, dan taping.",
+       "bbm": "bahan projek pengurusan kecederaan sukan"
+      }
+     ],
+     "tp": [
+      "Menjelaskan punca kecederaan sukan, jenis kecederaan, stres haba dan langkah pencegahan kecederaan sukan.",
+      "Menerangkan kepentingan rehabilitasi sukan dan peringkat-peringkat rehabilitasi sukan. Menjelaskan pengurusan kecederaan sukan seperti TOTAPS, RICER, dan DRABC.",
+      "Menyediakan prosedur pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan serta balutan, splinting dan taping.",
+      "Melaksanakan pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan dan balutan, splinting dan taping berdasarkan simulasi kecederaan sukan. Menilai keberkesanan kemahiran pengurusan kecederaan sukan yang telah dilakukan.",
+      "Mencadangkan strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang sesuai dengan kecederaan. Mereka cipta alat reka ganti peralatan perlindungan sukan dan alatan untuk balutan, splinting dan taping.",
+      "Membuat refleksi dan penambahbaikan terhadap alat reka ganti peralatan perlindungan sukan dan alat untuk balutan, splinting dan taping yang telah dihasilkan. Membuat refleksi dan penambahbaikan terhadap strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang telah dicadangkan."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Terapi dan Rehabilitasi Sukan",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Menerangkan rehabilitasi sukan dan kepentingan rehabilitasi sukan.",
+       "bbm": "carta terapi dan rehabilitasi"
+      },
+      {
+       "kod": "7.4.2",
+       "teks": "Mencadangkan terapi yang sesuai berdasarkan jenis kecederaan sukan.",
+       "bbm": "carta terapi dan rehabilitasi"
+      },
+      {
+       "kod": "7.4.3",
+       "teks": "Menerangkan peringkat-peringkat rehabilitasi sukan.",
+       "bbm": "carta terapi dan rehabilitasi"
+      }
+     ],
+     "tp": [
+      "Menjelaskan punca kecederaan sukan, jenis kecederaan, stres haba dan langkah pencegahan kecederaan sukan.",
+      "Menerangkan kepentingan rehabilitasi sukan dan peringkat-peringkat rehabilitasi sukan. Menjelaskan pengurusan kecederaan sukan seperti TOTAPS, RICER, dan DRABC.",
+      "Menyediakan prosedur pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan serta balutan, splinting dan taping.",
+      "Melaksanakan pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan dan balutan, splinting dan taping berdasarkan simulasi kecederaan sukan. Menilai keberkesanan kemahiran pengurusan kecederaan sukan yang telah dilakukan.",
+      "Mencadangkan strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang sesuai dengan kecederaan. Mereka cipta alat reka ganti peralatan perlindungan sukan dan alatan untuk balutan, splinting dan taping.",
+      "Membuat refleksi dan penambahbaikan terhadap alat reka ganti peralatan perlindungan sukan dan alat untuk balutan, splinting dan taping yang telah dihasilkan. Membuat refleksi dan penambahbaikan terhadap strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang telah dicadangkan."
+     ]
+    },
+    {
+     "kod": "7.5",
+     "teks": "Stres Haba",
+     "sp": [
+      {
+       "kod": "7.5.1",
+       "teks": "Menjelaskan stres haba dan punca stres haba.",
+       "bbm": "carta stres haba"
+      },
+      {
+       "kod": "7.5.2",
+       "teks": "Menjelaskan kecederaan yang disebabkan oleh stress haba.",
+       "bbm": "carta stres haba"
+      },
+      {
+       "kod": "7.5.3",
+       "teks": "Mencadangkan strategi mengurangkan risiko stres haba.",
+       "bbm": "carta stres haba"
+      }
+     ],
+     "tp": [
+      "Menjelaskan punca kecederaan sukan, jenis kecederaan, stres haba dan langkah pencegahan kecederaan sukan.",
+      "Menerangkan kepentingan rehabilitasi sukan dan peringkat-peringkat rehabilitasi sukan. Menjelaskan pengurusan kecederaan sukan seperti TOTAPS, RICER, dan DRABC.",
+      "Menyediakan prosedur pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan serta balutan, splinting dan taping.",
+      "Melaksanakan pengurusan kecederaan seperti TOTAPS, RICER, DRABC, posisi pemulihan dan balutan, splinting dan taping berdasarkan simulasi kecederaan sukan. Menilai keberkesanan kemahiran pengurusan kecederaan sukan yang telah dilakukan.",
+      "Mencadangkan strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang sesuai dengan kecederaan. Mereka cipta alat reka ganti peralatan perlindungan sukan dan alatan untuk balutan, splinting dan taping.",
+      "Membuat refleksi dan penambahbaikan terhadap alat reka ganti peralatan perlindungan sukan dan alat untuk balutan, splinting dan taping yang telah dihasilkan. Membuat refleksi dan penambahbaikan terhadap strategi mengurangkan risiko stress haba dan terapi dalam rehabilitasi sukan yang telah dicadangkan."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "subjek": "PENDIDIKAN MUZIK",
+ "label": "TAHUN",
+ "tahun": 3,
+ "sumber": "Tahun 3 - Pendidikan Muzik - SK.pdf",
+ "rujukan": "Buku teks Pendidikan Muzik Tahun 3",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "MODUL BAHASA MUZIK",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Elemen muzik",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal dan membezakan tekstur tebal dan nipis.",
+       "bbm": "rakaman lagu berlapis"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mengaplikasikan pemahaman tekstur tebal dan nipis dalam aktiviti muzik.",
+       "bbm": "rakaman lagu berlapis"
+      }
+     ],
+     "tp": [
+      "Mengenal elemen muzik dan notasi muzik dengan bimbingan. Mengajuk semula pic dan corak irama yang didengar serta meniru pergerakan dengan bimbingan.",
+      "Memahami elemen muzik dan notasi muzik. Mengajuk semula melodi dan corak irama yang didengar serta meniru pergerakan.",
+      "Mengaplikasikan pengetahuan dan kemahiran bahasa muzik dalam aktiviti muzik.",
+      "Mempamerkan kemahiran permainan alat perkusi atau permainan rekoder atau kemahiran nyanyian atau bergerak mengikut muzik dengan ketepatan yang tinggi.",
+      "Mempamerkan kemahiran permainan alat perkusi atau oermainan rekoder atau kemahiran menyanyi mengikut muzik dengan ketepatan yang tinggi secara konsisten.",
+      "Menghasilkan persembahan muzik secara kreatif, ekspresif, konsisten dan natural."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Notasi muzik",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Membaca not pada baluk: (i) not G, A dan B. (ii) [simbol not: semibrif, minim, krocet].",
+       "bbm": "kad not dan baluk"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mengaplikasikan pengetahuan notasi muzik dalam aktiviti permainan rekoder.",
+       "bbm": "rekoder"
+      }
+     ],
+     "tp": [
+      "Mengenal elemen muzik dan notasi muzik dengan bimbingan. Mengajuk semula pic dan corak irama yang didengar serta meniru pergerakan dengan bimbingan.",
+      "Memahami elemen muzik dan notasi muzik. Mengajuk semula melodi dan corak irama yang didengar serta meniru pergerakan.",
+      "Mengaplikasikan pengetahuan dan kemahiran bahasa muzik dalam aktiviti muzik.",
+      "Mempamerkan kemahiran permainan alat perkusi atau permainan rekoder atau kemahiran nyanyian atau bergerak mengikut muzik dengan ketepatan yang tinggi.",
+      "Mempamerkan kemahiran permainan alat perkusi atau oermainan rekoder atau kemahiran menyanyi mengikut muzik dengan ketepatan yang tinggi secara konsisten.",
+      "Menghasilkan persembahan muzik secara kreatif, ekspresif, konsisten dan natural."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "MODUL KEMAHIRAN MUZIK",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Nyanyian",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Bernyanyi dengan teknik pernafasan yang betul.",
+       "bbm": "latihan pernafasan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Bernyanyi dengan pic yang betul.",
+       "bbm": "garpu tala"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Bernyanyi mengikut tempo.",
+       "bbm": "metronom"
+      }
+     ],
+     "tp": [
+      "Mengenal elemen muzik dan notasi muzik dengan bimbingan. Mengajuk semula pic dan corak irama yang didengar serta meniru pergerakan dengan bimbingan.",
+      "Memahami elemen muzik dan notasi muzik. Mengajuk semula melodi dan corak irama yang didengar serta meniru pergerakan.",
+      "Mengaplikasikan pengetahuan dan kemahiran bahasa muzik dalam aktiviti muzik.",
+      "Mempamerkan kemahiran permainan alat perkusi atau permainan rekoder atau kemahiran nyanyian atau bergerak mengikut muzik dengan ketepatan yang tinggi.",
+      "Mempamerkan kemahiran permainan alat perkusi atau oermainan rekoder atau kemahiran menyanyi mengikut muzik dengan ketepatan yang tinggi secara konsisten.",
+      "Menghasilkan persembahan muzik secara kreatif, ekspresif, konsisten dan natural."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Permainan alat perkusi",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Memainkan alat perkusi mengikut tempo.",
+       "bbm": "alat perkusi kompang"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Memainkan alat perkusi mengikut corak irama berdasarkan skor ikon yang mewakili nilai not [simbol not: semibrif, minim, krocet].",
+       "bbm": "kad ikon nilai not"
+      }
+     ],
+     "tp": [
+      "Mengenal elemen muzik dan notasi muzik dengan bimbingan. Mengajuk semula pic dan corak irama yang didengar serta meniru pergerakan dengan bimbingan.",
+      "Memahami elemen muzik dan notasi muzik. Mengajuk semula melodi dan corak irama yang didengar serta meniru pergerakan.",
+      "Mengaplikasikan pengetahuan dan kemahiran bahasa muzik dalam aktiviti muzik.",
+      "Mempamerkan kemahiran permainan alat perkusi atau permainan rekoder atau kemahiran nyanyian atau bergerak mengikut muzik dengan ketepatan yang tinggi.",
+      "Mempamerkan kemahiran permainan alat perkusi atau oermainan rekoder atau kemahiran menyanyi mengikut muzik dengan ketepatan yang tinggi secara konsisten.",
+      "Menghasilkan persembahan muzik secara kreatif, ekspresif, konsisten dan natural."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Bergerak mengikut muzik",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Membuat pergerakan berdasarkan corak irama dari muzik yang didengar.",
+       "bbm": "rakaman muzik dan ruang lapang"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Membuat pergerakan berdasarkan tempo.",
+       "bbm": "rakaman muzik dan ruang lapang"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Merancang pergerakan berdasarkan muzik yang didengar: (i) corak irama lagu (ii) tempo.",
+       "bbm": "rakaman muzik dan ruang lapang"
+      }
+     ],
+     "tp": [
+      "Mengenal elemen muzik dan notasi muzik dengan bimbingan. Mengajuk semula pic dan corak irama yang didengar serta meniru pergerakan dengan bimbingan.",
+      "Memahami elemen muzik dan notasi muzik. Mengajuk semula melodi dan corak irama yang didengar serta meniru pergerakan.",
+      "Mengaplikasikan pengetahuan dan kemahiran bahasa muzik dalam aktiviti muzik.",
+      "Mempamerkan kemahiran permainan alat perkusi atau permainan rekoder atau kemahiran nyanyian atau bergerak mengikut muzik dengan ketepatan yang tinggi.",
+      "Mempamerkan kemahiran permainan alat perkusi atau oermainan rekoder atau kemahiran menyanyi mengikut muzik dengan ketepatan yang tinggi secara konsisten.",
+      "Menghasilkan persembahan muzik secara kreatif, ekspresif, konsisten dan natural."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Rekoder",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Mengenal dan memahami: (i) bahagian rekoder. (ii) cara menjaga rekoder. (iii) penjarian asas rekoder.",
+       "bbm": "rekoder"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Memainkan rekoder mengikut tempo dengan ton yang baik: (i) dengan penjarian not B, A dan G. (ii) menggunakan jenis not [simbol not: semibrif, minim, krocet]. (iii) pernafasan yang betul. (iv) perlidahan yang betul. (v) Embouchure yang betul. (vi) postur yang betul.",
+       "bbm": "rekoder"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Memainkan rekoder dengan mengaplikasikan pembacaan skor muzik.",
+       "bbm": "rekoder"
+      }
+     ],
+     "tp": [
+      "Mengenal elemen muzik dan notasi muzik dengan bimbingan. Mengajuk semula pic dan corak irama yang didengar serta meniru pergerakan dengan bimbingan.",
+      "Memahami elemen muzik dan notasi muzik. Mengajuk semula melodi dan corak irama yang didengar serta meniru pergerakan.",
+      "Mengaplikasikan pengetahuan dan kemahiran bahasa muzik dalam aktiviti muzik.",
+      "Mempamerkan kemahiran permainan alat perkusi atau permainan rekoder atau kemahiran nyanyian atau bergerak mengikut muzik dengan ketepatan yang tinggi.",
+      "Mempamerkan kemahiran permainan alat perkusi atau oermainan rekoder atau kemahiran menyanyi mengikut muzik dengan ketepatan yang tinggi secara konsisten.",
+      "Menghasilkan persembahan muzik secara kreatif, ekspresif, konsisten dan natural."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MODUL KREATIVITI MUZIK",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pengkaryaan muzik",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menghasilkan kesan bunyi untuk mengiringi persembahan.",
+       "bbm": "alat improvisasi"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mencipta corak irama mudah menggunakan ikon mewakili nilai not [simbol not: semibrif, minim, krocet].",
+       "bbm": "kad ikon nilai not"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mempersembahkan hasil ciptaan.",
+       "bbm": "kad ikon nilai not"
+      }
+     ],
+     "tp": [
+      "Mengenal bunyi atau corak irama yang didengar.",
+      "Mengajuk bunyi atau corak irama dan melodi yang didengar.",
+      "Mengaplikasi pengetahuan dan kemahiran muzik untuk menghasilkan kesan bunyi dan corak irama mudah.",
+      "Menentukan medium yang sesuai untuk mencipta kesan bunyi dan corak irama mudah.",
+      "Mengimprovisasi idea muzik dalam penciptaan kesan bunyi dan corak irama mudah.",
+      "Mencipta dan mempersembahkan hasil ciptaan kesan bunyi dan corak irama mudah."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "MODUL APRESIASI MUZIK",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Penghayatan karya muzik",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Membuat ulasan terhadap Muzik Popular yang didengar daripada aspek: (i) jenis muzik (ii) nama penyanyi atau kumpulan.",
+       "bbm": "rakaman muzik popular"
+      }
+     ],
+     "tp": [
+      "Mengenal jenis muzik yang didengar.",
+      "Mengecam dan menyatakan jenis muzik.",
+      "Menjelaskan tentang muzik dengan mengaplikasi pengetahuan dan kemahiran muzik.",
+      "Membuat ulasan muzik pilihan sendiri menggunakan pengetahuan dan kemahiran muzik dengan bimbingan.",
+      "Membuat ulasan muzik pilihan sendiri menggunakan pengetahuan dan kemahiran muzik.",
+      "Membuat perbandingan dua jenis muzik pilihan sendiri dengan menggunakan pengetahuan dan kemahiran muzik."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PROJEK SENI MUZIK",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Persembahan muzik",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Merancang persembahan muzik.",
+       "bbm": "lembaran perancangan persembahan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Membuat persembahan muzik.",
+       "bbm": "pentas dan kostum ringkas"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Mengamalkan nilai murni dalam aktiviti muzik.",
+       "bbm": "kad nilai murni"
+      }
+     ],
+     "tp": [
+      "Mengetahui pengetahuan asas dan kemahiran asas muzik.",
+      "Memahami pengetahuan asas dan kemahiran asas muzik.",
+      "Mengaplikasikan pengetahuan dan kemahiran dalam aktiviti muzik.",
+      "Menganalisis karya menggunakan pengetahuan dan kemahiran muzik.",
+      "Menilai karya menggunakan pengetahuan dan kemahiran muzik.",
+      "Menjana idea kreatif dalam pengkaryaan muzik."
+     ]
+    }
+   ]
+  }
+ ]
+}

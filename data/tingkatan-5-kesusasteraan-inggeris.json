@@ -1,0 +1,142 @@
+{
+ "subjek": "KESUSASTERAAN INGGERIS",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Kesusasteraan Inggeris - SMK.pdf",
+ "rujukan": "Buku teks Kesusasteraan Inggeris Tingkatan 5",
+ "nilai": "Menghargai",
+ "bidang": [
+  {
+   "kod": "2.0",
+   "tajuk": "POETRY",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Read and interpret literary texts of different forms, periods and cultures",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Identify, describe and analyse the setting.",
+       "bbm": "setting map"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Recognise the literal meanings of the poem.",
+       "bbm": "poem text, dictionary"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Infer the underlying meanings in the poem.",
+       "bbm": "poem text, mind map"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Identify, describe and discuss the persona / speakers in the poem.",
+       "bbm": "character profile chart"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Analyse and examine interactions and relationships.",
+       "bbm": "relationship web chart"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Identify and examine the themes, messages and issues in the poem.",
+       "bbm": "theme graphic organiser"
+      }
+     ],
+     "tp": [
+      "Show very limited understanding in interpreting and analysing poem. State positive or negative response to text. Produce creative works with full guidance.",
+      "Show limited understanding in interpreting and analysing poem. Communicate personal responses with hardly any reference to text. Produce creative works with some guidance.",
+      "Show sufficient understanding in interpreting and analysing poem. Provide a relevant personal response with some reference to text. Produce creative works with limited textual evidence.",
+      "Show good understanding in interpreting and analysing poems. Provide a reasonably developed personal response with reference to text. Produce creative works with sufficient textual evidence.",
+      "Show critical understanding in interpreting and analysing poem. Communicate a perceptive personal response with reference to text. Produce creative works independently with relevant textual evidence.",
+      "Show in-depth understanding in interpreting and analysing poem. Show individuality and insight through a perceptive personal response with reference to text. Produce well planned creative works independently with precise textual evidence."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Communicate informed personal responses with reference to texts",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Relate themes and issues in the poem to pupil’s own experiences.",
+       "bbm": "theme graphic organiser"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Convey informed and sensitive personal responses in relation to the poem.",
+       "bbm": "character profile chart"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Explore and evaluate universal issues in relation to the poem.",
+       "bbm": "news articles"
+      }
+     ],
+     "tp": [
+      "Show very limited understanding in interpreting and analysing poem. State positive or negative response to text. Produce creative works with full guidance.",
+      "Show limited understanding in interpreting and analysing poem. Communicate personal responses with hardly any reference to text. Produce creative works with some guidance.",
+      "Show sufficient understanding in interpreting and analysing poem. Provide a relevant personal response with some reference to text. Produce creative works with limited textual evidence.",
+      "Show good understanding in interpreting and analysing poems. Provide a reasonably developed personal response with reference to text. Produce creative works with sufficient textual evidence.",
+      "Show critical understanding in interpreting and analysing poem. Communicate a perceptive personal response with reference to text. Produce creative works independently with relevant textual evidence.",
+      "Show in-depth understanding in interpreting and analysing poem. Show individuality and insight through a perceptive personal response with reference to text. Produce well planned creative works independently with precise textual evidence."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Understand, analyse and appreciate different ways writers/ poets/ playwrights use language and styles to achieve their effects",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Recognise and identify the form and structure of the poem.",
+       "bbm": "text extracts"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Examine and explain the effects of language and style in the poem.",
+       "bbm": "annotated text extract"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Identify, analyse and explain poetic devices that the poet uses to achieve effects in the poem.",
+       "bbm": "literary devices chart"
+      }
+     ],
+     "tp": [
+      "Show very limited understanding in interpreting and analysing poem. State positive or negative response to text. Produce creative works with full guidance.",
+      "Show limited understanding in interpreting and analysing poem. Communicate personal responses with hardly any reference to text. Produce creative works with some guidance.",
+      "Show sufficient understanding in interpreting and analysing poem. Provide a relevant personal response with some reference to text. Produce creative works with limited textual evidence.",
+      "Show good understanding in interpreting and analysing poems. Provide a reasonably developed personal response with reference to text. Produce creative works with sufficient textual evidence.",
+      "Show critical understanding in interpreting and analysing poem. Communicate a perceptive personal response with reference to text. Produce creative works independently with relevant textual evidence.",
+      "Show in-depth understanding in interpreting and analysing poem. Show individuality and insight through a perceptive personal response with reference to text. Produce well planned creative works independently with precise textual evidence."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Produce creative works with reference to literary texts",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Plan and present ideas to a specific audience in written, oral or digital forms.",
+       "bbm": "storyboard template"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Use language, gestures, movements and emotions to convey meaning in creative works.",
+       "bbm": "props, video recorder"
+      }
+     ],
+     "tp": [
+      "Show very limited understanding in interpreting and analysing poem. State positive or negative response to text. Produce creative works with full guidance.",
+      "Show limited understanding in interpreting and analysing poem. Communicate personal responses with hardly any reference to text. Produce creative works with some guidance.",
+      "Show sufficient understanding in interpreting and analysing poem. Provide a relevant personal response with some reference to text. Produce creative works with limited textual evidence.",
+      "Show good understanding in interpreting and analysing poems. Provide a reasonably developed personal response with reference to text. Produce creative works with sufficient textual evidence.",
+      "Show critical understanding in interpreting and analysing poem. Communicate a perceptive personal response with reference to text. Produce creative works independently with relevant textual evidence.",
+      "Show in-depth understanding in interpreting and analysing poem. Show individuality and insight through a perceptive personal response with reference to text. Produce well planned creative works independently with precise textual evidence."
+     ]
+    }
+   ]
+  }
+ ]
+}

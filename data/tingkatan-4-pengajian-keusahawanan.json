@@ -1,0 +1,497 @@
+{
+ "subjek": "PENGAJIAN KEUSAHAWANAN",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Pengajian Keusahawanan - SMK.pdf",
+ "rujukan": "Buku teks Pengajian Keusahawanan Tingkatan 4",
+ "nilai": "Rajin",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN KEUSAHAWANAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Sejarah dan perkembangan keusahawanan di Malaysia",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Memerihalkan sejarah keusahawanan di Malaysia.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menghuraikan perkembangan keusahawanan di Malaysia sebelum, semasa, selepas Dasar Ekonomi Baru (DEB) dan semasa Dasar Pembangunan Negara (DPN).",
+       "bbm": "kajian kes usahawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi usahawan, peniaga dan sumber keusahawanan.",
+      "Menerangkan perkembangan keusahawanan di Malaysia, keusahawanan dari perspektif Islam dan perbezaan usahawan dan peniaga.",
+      "Mengaplikasikan unsur dalam konsep keusahawanan bagi suatu situasi perniagaan.",
+      "Menganalisis sumber keusahawanan dalam suatu situasi perniagaan.",
+      "Membahaskan persamaan dan perbezaan antara usahawan dan peniaga.",
+      "Menghubungkaitkan unsur dalam konsep keusahawanan dengan mencipta suatu jenis perniagaan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Konsep keusahawanan",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menyatakan definisi usahawan dan peniaga.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Membezakan usahawan dan peniaga.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menghuraikan konsep keusahawanan dan perniagaan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Membezakan keusahawanan dan perniagaan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.2.5",
+       "teks": "Menjelaskan keusahawanan dari pelbagai perspektif.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.2.6",
+       "teks": "Menghuraikan unsur dalam konsep keusahawanan bagi suatu situasi perniagaan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.2.7",
+       "teks": "Menganalisis unsur dalam konsep keusahawanan bagi suatu situasi perniagaan.",
+       "bbm": "kajian kes usahawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi usahawan, peniaga dan sumber keusahawanan.",
+      "Menerangkan perkembangan keusahawanan di Malaysia, keusahawanan dari perspektif Islam dan perbezaan usahawan dan peniaga.",
+      "Mengaplikasikan unsur dalam konsep keusahawanan bagi suatu situasi perniagaan.",
+      "Menganalisis sumber keusahawanan dalam suatu situasi perniagaan.",
+      "Membahaskan persamaan dan perbezaan antara usahawan dan peniaga.",
+      "Menghubungkaitkan unsur dalam konsep keusahawanan dengan mencipta suatu jenis perniagaan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Sumber keusahawanan",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menyatakan definisi sumber keusahawanan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Mengenal pasti sumber keusahawanan fizikal dan bukan fizikal.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menganalisis sumber keusahawanan dalam sesuatu entiti perniagaan.",
+       "bbm": "kajian kes usahawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi usahawan, peniaga dan sumber keusahawanan.",
+      "Menerangkan perkembangan keusahawanan di Malaysia, keusahawanan dari perspektif Islam dan perbezaan usahawan dan peniaga.",
+      "Mengaplikasikan unsur dalam konsep keusahawanan bagi suatu situasi perniagaan.",
+      "Menganalisis sumber keusahawanan dalam suatu situasi perniagaan.",
+      "Membahaskan persamaan dan perbezaan antara usahawan dan peniaga.",
+      "Menghubungkaitkan unsur dalam konsep keusahawanan dengan mencipta suatu jenis perniagaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PEMBANGUNAN KEUSAHAWANAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Peranan keusahawanan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menghuraikan peranan keusahawanan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menganalisis peranan keusahawanan dalam suatu situasi perniagaan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Membincangkan kelebihan keusahawanan sebagai kerjaya.",
+       "bbm": "iklan jawatan kosong"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan peranan kerajaan dan bukan kerajaan bagi menggalakkan pembangunan keusahawanan.",
+      "Menghuraikan peranan kerajaan dan bukan kerajaan bagi menggalakkan pembangunan keusahawanan.",
+      "Menyediakan profil tokoh usahawan dalam negara terkini.",
+      "Menganalisis peranan yang dimainkan oleh agensi kerajaan dan bukan kerajaan terhadap perniagaan.",
+      "Membincangkan ciri dan profil tokoh usahawan serta kelebihan keusahawanan sebagai kerjaya.",
+      "Mencadangkan peranan kerajaan dan bukan kerajaan dalam perancangan perniagaan baharu."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Profil tokoh usahawan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menerangkan ciri utama usahawan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menerangkan profil usahawan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menyediakan profil tokoh usahawan dalam negara.",
+       "bbm": "kajian kes usahawan"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan peranan kerajaan dan bukan kerajaan bagi menggalakkan pembangunan keusahawanan.",
+      "Menghuraikan peranan kerajaan dan bukan kerajaan bagi menggalakkan pembangunan keusahawanan.",
+      "Menyediakan profil tokoh usahawan dalam negara terkini.",
+      "Menganalisis peranan yang dimainkan oleh agensi kerajaan dan bukan kerajaan terhadap perniagaan.",
+      "Membincangkan ciri dan profil tokoh usahawan serta kelebihan keusahawanan sebagai kerjaya.",
+      "Mencadangkan peranan kerajaan dan bukan kerajaan dalam perancangan perniagaan baharu."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Peranan kerajaan dan bukan kerajaan dalam pembangunan keusahawanan",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menghuraikan peranan kerajaan dan bukan kerajaan bagi menggalakkan pembangunan keusahawanan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mengenal pasti peranan agensi kerajaan dan bukan kerajaan dalam suatu perniagaan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Merancang perniagaan baharu dan mengenal pasti agensi kerajaan dan bukan kerajaan yang boleh dilibatkan.",
+       "bbm": "keratan akhbar belanjawan"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan peranan kerajaan dan bukan kerajaan bagi menggalakkan pembangunan keusahawanan.",
+      "Menghuraikan peranan kerajaan dan bukan kerajaan bagi menggalakkan pembangunan keusahawanan.",
+      "Menyediakan profil tokoh usahawan dalam negara terkini.",
+      "Menganalisis peranan yang dimainkan oleh agensi kerajaan dan bukan kerajaan terhadap perniagaan.",
+      "Membincangkan ciri dan profil tokoh usahawan serta kelebihan keusahawanan sebagai kerjaya.",
+      "Mencadangkan peranan kerajaan dan bukan kerajaan dalam perancangan perniagaan baharu."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PEMBENTUKAN KEPERIBADIAN USAHAWAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pembangunan diri usahawan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan definisi visi, misi dan objektif.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menghuraikan visi, misi dan objektif yang telah ditetapkan.",
+       "bbm": "contoh pernyataan visi misi"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Mengenal pasti kekuatan, kelemahan, peluang dan ancaman (SWOT) kepada diri sebagai bakal usahawan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mengaplikasikan analisis SWOT/ TOWS untuk membentuk strategi pembangunan diri.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menyedia dan membentang rancangan pembangunan diri sebagai bakal usahawan.",
+       "bbm": "kajian kes usahawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kemahiran asas keusahawanan dan pengurusan kewangan.",
+      "Menghuraikan kemahiran asas keusahawanan dan kepentingan pengurusan kewangan.",
+      "Mengaplikasikan kemahiran asas keusahawanan dalam sesuatu situasi yang diberikan.",
+      "Menganalisis kekuatan, kelemahan, peluang dan ancaman (SWOT) kepada usahawan serta kemahiran asas keusahawanan berdasarkan situasi.",
+      "Menentukan visi, misi dan objektif sebagai seorang usahawan. Membuat justifikasi terhadap situasi yang diberi menggunakan kemahiran asas keusahawanan.",
+      "Menghasilkan pelan perancangan kewangan usahawan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kemahiran asas keusahawanan",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan kemahiran asas keusahawanan individu dan hubungan manusia.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menghurai kemahiran asas keusahawanan individu dan hubungan manusia.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Mengaplikasikan kemahiran asas keusahawanan dalam suatu situasi.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menganalisis dan menjustifikasi suatu situasi yang diberi berdasarkan kemahiran asas keusahawanan.",
+       "bbm": "kajian kes usahawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan kemahiran asas keusahawanan dan pengurusan kewangan.",
+      "Menghuraikan kemahiran asas keusahawanan dan kepentingan pengurusan kewangan.",
+      "Mengaplikasikan kemahiran asas keusahawanan dalam sesuatu situasi yang diberikan.",
+      "Menganalisis kekuatan, kelemahan, peluang dan ancaman (SWOT) kepada usahawan serta kemahiran asas keusahawanan berdasarkan situasi.",
+      "Menentukan visi, misi dan objektif sebagai seorang usahawan. Membuat justifikasi terhadap situasi yang diberi menggunakan kemahiran asas keusahawanan.",
+      "Menghasilkan pelan perancangan kewangan usahawan."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Asas pengurusan kewangan usahawan",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menyatakan definisi pengurusan kewangan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menerangkan kepentingan pengurusan kewangan yang cekap.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menghuraikan implikasi pengurusan kewangan yang lemah terhadap usahawan.",
+       "bbm": "carta organisasi syarikat"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menghuraikan pengurusan kredit dan hutang serta pelan perancangan kewangan.",
+       "bbm": "contoh perjanjian kredit"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Menyediakan pelan perancangan kewangan usahawan daripada maklumat yang diberi.",
+       "bbm": "risalah pembiayaan bank"
+      }
+     ],
+     "tp": [
+      "Menyatakan kemahiran asas keusahawanan dan pengurusan kewangan.",
+      "Menghuraikan kemahiran asas keusahawanan dan kepentingan pengurusan kewangan.",
+      "Mengaplikasikan kemahiran asas keusahawanan dalam sesuatu situasi yang diberikan.",
+      "Menganalisis kekuatan, kelemahan, peluang dan ancaman (SWOT) kepada usahawan serta kemahiran asas keusahawanan berdasarkan situasi.",
+      "Menentukan visi, misi dan objektif sebagai seorang usahawan. Membuat justifikasi terhadap situasi yang diberi menggunakan kemahiran asas keusahawanan.",
+      "Menghasilkan pelan perancangan kewangan usahawan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "ETIKA KEUSAHAWANAN DAN PERUNDANGAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Etika keusahawanan",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menyatakan definisi etika keusahawanan.",
+       "bbm": "kajian kes etika"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menghuraikan etika keusahawanan dalam aktiviti perniagaan.",
+       "bbm": "kajian kes etika"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mengaplikasi amalan etika keusahawanan dalam aktiviti perniagaan.",
+       "bbm": "kajian kes etika"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menganalisis sesuatu isu berkaitan amalan etika keusahawanan dalam aktiviti perniagaan.",
+       "bbm": "kajian kes etika"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Menilai amalan etika keusahawanan dalam aktiviti perniagaan.",
+       "bbm": "kajian kes etika"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Mencadangkan tindakan yang perlu diambil oleh usahawan bagi penambahbaikan amalan etika keusahawanan.",
+       "bbm": "kajian kes etika"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi etika keusahawanan. Menyenaraikan akta-akta, lesen dan permit yang terlibat dalam aktiviti perniagaan.",
+      "Menjelaskan tujuan perundangan perniagaan dalam aktiviti perniagaan.",
+      "Mengaplikasi amalan etika keusahawanan dalam suatu situasi.",
+      "Menganalisis sesuatu isu terhadap amalan etika keusahawanan dalam aktiviti perniagaan.",
+      "Menilai amalan etika keusahawanan dalam situasi perniagaan.",
+      "Merumuskan cadangan tindakan yang perlu diambil oleh usahawan bagi penambahbaikan amalan etika keusahawanan."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Perundangan perniagaan",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Mengenal pasti akta-akta yang terlibat dalam aktiviti perniagaan.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menerangkan tujuan perundangan perniagaan dalam aktiviti keusahawanan berdasarkan akta yang diwujudkan.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menyenaraikan lesen, permit dan sijil berkaitan dengan aktiviti perniagaan.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menghuraikan kepentingan lesen, permit dan sijil dalam aktiviti perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi etika keusahawanan. Menyenaraikan akta-akta, lesen dan permit yang terlibat dalam aktiviti perniagaan.",
+      "Menjelaskan tujuan perundangan perniagaan dalam aktiviti perniagaan.",
+      "Mengaplikasi amalan etika keusahawanan dalam suatu situasi.",
+      "Menganalisis sesuatu isu terhadap amalan etika keusahawanan dalam aktiviti perniagaan.",
+      "Menilai amalan etika keusahawanan dalam situasi perniagaan.",
+      "Merumuskan cadangan tindakan yang perlu diambil oleh usahawan bagi penambahbaikan amalan etika keusahawanan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "STRATEGI DAN PERSEKITARAN KEUSAHAWANAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Strategi keusahawanan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan definisi strategi keusahawanan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menerangkan jenis strategi keusahawanan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menerangkan kepentingan strategi keusahawanan.",
+       "bbm": "kajian kes usahawan"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menerangkan Kitaran Hayat Perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Menghubung kait strategi keusahawanan yang dikenal pasti dalam Kitaran Hayat Perniagaan.",
+       "bbm": "kajian kes usahawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi strategi keusahawanan.",
+      "Menjelaskan kepentingan strategi keusahawanan. Menghuraikan setiap unsur persekitaran dalaman dan luaran.",
+      "Mengaplikasi strategi keusahawanan dalam situasi Kitaran Hayat Perniagaan.",
+      "Menganalisis strategi keusahawanan yang dikenal pasti dalam Kitaran Hayat Perniagaan.",
+      "Menilai kesan perubahan persekitaran dalaman dan luaran ke atas perniagaan.",
+      "Mencadangkan solusi terhadap kesan perubahan persekitaran dalaman dan luaran serta strategi keusahawanan ke atas perniagaan."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Persekitaran perniagaan",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menyatakan unsur persekitaran dalaman dan luaran.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menghuraikan setiap unsur persekitaran dalaman dan luaran.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menganalisis unsur persekitaran dalaman dan luaran berdasarkan suatu situasi perniagaan.",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Menilai kesan perubahan unsur persekitaran dalaman dan luaran ke atas perniagaan.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Mencadangkan penyelesaian terhadap kesan perubahan persekitaran dalaman dan luaran ke atas perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan definisi strategi keusahawanan.",
+      "Menjelaskan kepentingan strategi keusahawanan. Menghuraikan setiap unsur persekitaran dalaman dan luaran.",
+      "Mengaplikasi strategi keusahawanan dalam situasi Kitaran Hayat Perniagaan.",
+      "Menganalisis strategi keusahawanan yang dikenal pasti dalam Kitaran Hayat Perniagaan.",
+      "Menilai kesan perubahan persekitaran dalaman dan luaran ke atas perniagaan.",
+      "Mencadangkan solusi terhadap kesan perubahan persekitaran dalaman dan luaran serta strategi keusahawanan ke atas perniagaan."
+     ]
+    }
+   ]
+  }
+ ]
+}

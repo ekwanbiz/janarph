@@ -1,0 +1,330 @@
+{
+ "subjek": "EKONOMI",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 5 - Ekonomi - SMK.pdf",
+ "rujukan": "Buku teks Ekonomi Tingkatan 5",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "5.0",
+   "tajuk": "EKONOMI DAN KERAJAAN",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Peranan kerajaan dalam ekonomi",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menjelaskan peranan kerajaan sebagai pengeluar dan majikan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menjelaskan peranan kerajaan untuk mencapai objektif makro ekonomi negara iaitu guna tenaga penuh, kestabilan harga, pertumbuhan ekonomi dan kestabilan imbangan pembayaran.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menjelaskan peranan kerajaan dalam mengawal selia pengeluar dan eksternaliti negatif.",
+       "bbm": "keratan akhbar alam sekitar"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menganalisis dan menghubungkait ketiga-tiga peranan kerajaan dalam menjaga kebajikan masyarakat dan meningkatkan kemakmuran negara.",
+       "bbm": "keratan akhbar belanjawan"
+      }
+     ],
+     "tp": [
+      "Menyatakan tiga peranan kerajaan dalam ekonomi.",
+      "Menghuraikan tiga peranan kerajaan dalam ekonomi",
+      "Menjelaskan tiga peranan kerajaan dalam ekonomi dan memberi contoh dasar, program dan alat yang berkaitan dengan peranan tersebut.",
+      "Menganalisis dan menghubungkait ketiga-tiga peranan kerajaan dengan tujuan menjaga kebajikan masyarakat dan meningkatkan kemakmuran negara.",
+      "Meramalkan apa yang akan berlaku kepada ekonomi negara tanpa peranan kerajaan.",
+      "Menganalisis ketiga-tiga peranan kerajaan dan memberi cadangan skop peranannya."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Penunjuk ekonomi",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menjelaskan Indeks Harga Pengguna (IHP) sebagai alat ukuran inflasi.",
+       "bbm": "data IHP terkini"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menerangkan jenis inflasi.",
+       "bbm": "data IHP terkini"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menganalisis kesan inflasi ke atas harga, tabungan, pendapatan, pengangguran, eksport dan kadar faedah.",
+       "bbm": "data IHP terkini"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Mendefinisikan pengangguran.",
+       "bbm": "data tenaga buruh"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Menganalisis jenis pengangguran iaitu kitaran, berstruktur dan geseran.",
+       "bbm": "data tenaga buruh"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Mendefinisikan Keluaran Dalam Negara Kasar (KDNK).",
+       "bbm": "data KDNK Malaysia"
+      },
+      {
+       "kod": "5.2.7",
+       "teks": "Menjelaskan KDNK sebagai ukuran kadar pertumbuhan ekonomi Malaysia berdasarkan data.",
+       "bbm": "data KDNK Malaysia"
+      },
+      {
+       "kod": "5.2.8",
+       "teks": "Menerangkan sebab dan akibat pertumbuhan ekonomi.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan penunjuk yang digunakan untuk mengukur prestasi ekonomi sesebuah negara.",
+      "Menerangkan maksud inflasi, pengangguran dan KDNK.",
+      "Menjelaskan perubahan corak inflasi, kadar pengangguran dan pertumbuhan ekonomi dalam satu jangka masa berdasarkan data sebenar.",
+      "Menganalisis sebab dan akibat inflasi, pengangguran dan pertumbuhan ekonomi di Malaysia.",
+      "Membandingkan kadar pertumbuhan ekonomi, kadar inflasi dan kadar penganguran Malaysia antara beberapa tahun dan membuat kesimpulan dan memberi justifikasi mengenai corak penunjuk ekonomi tersebut.",
+      "Mencadangkan tindakan oleh masyarakat/individu menangani kesan inflasi dan pengangguran serta cara menggalakkan petumbuhan ekonomi."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Alat dasar ekonomi",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menjelaskan maksud dasar fiskal.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Mengklasifikasi dan menjelaskan jenis hasil kerajaan iaitu cukai langsung, cukai tidak langsung dan hasil bukan cukai.",
+       "bbm": "borang cukai contoh"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Menganalisis kesan cukai regresif, progresif dan berkadar malar ke atas agihan pendapatan.",
+       "bbm": "borang cukai contoh"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Menjelaskan jenis perbelanjaan kerajaan iaitu perbelanjaan mengurus dan perbelanjaan pembangunan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "5.3.5",
+       "teks": "Menganalisis kesan belanjawan defisit dan belanjawan lebihan terhadap ekonomi negara.",
+       "bbm": "templat belanjawan peribadi"
+      },
+      {
+       "kod": "5.3.6",
+       "teks": "Menjelaskan maksud dasar kewangan.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "5.3.7",
+       "teks": "Menjelaskan alat dasar kewangan yang digunakan oleh bank pusat untuk mengawal ekonomi.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "5.3.8",
+       "teks": "Menganalisis kesan penggunaan kadar faedah sebagai alat dasar kewangan ke atas ekonomi.",
+       "bbm": "jadual nisbah kewangan"
+      },
+      {
+       "kod": "5.3.9",
+       "teks": "Menilai kesan yang berbeza ke atas objektif makro ekonomi negara dengan penggunaan alat-alat dasar ekonomi.",
+       "bbm": "kajian kes ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud dasar fiskal dan dasar kewangan serta menyenaraikan alat yang digunakan untuk setiap dasar tersebut.",
+      "Menghuraikan dasar fiskal dan dasar kewangan.",
+      "Mengkategorikan komponen alat dasar fiskal dan alat dasar kewangan berdasarkan data dari laporan ekonomi.",
+      "Menganalsisis pelbagai kesan dasar fiskal dan dasar kewangan negara dalam mengawal ekonomi.",
+      "Menilai kesan yang berbeza ke atas objektif makro ekonomi negara dengan penggunaan alat-alat dasar ekonomi berdasarkan situasi.",
+      "Membandingkan bajet negara antara dua tahun yang berlainan dan menghasilkan bajet baru sebagai cadangan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "MALAYSIA DAN EKONOMI GLOBAL",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Globalisasi",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menerangkan maksud globalisasi.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menerangkan operasi syarikat multinasional.",
+       "bbm": "prospektus syarikat"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menganalisis faktor penggalak globalisasi dalam ekonomi dari aspek peranan kerajaan serta peranan teknologi komunikasi maklumat, pengangkutan dan pelancongan.",
+       "bbm": "keratan akhbar belanjawan"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menilai kesan pelaburan langsung asing ke atas ekonomi negara.",
+       "bbm": "risalah pelaburan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud globalisasi.",
+      "Menerangkan faktor penggalak globalisasi.",
+      "Mengemukakan bukti kewujudan globalisasi di Malaysia dari aspek pengoperasian syarikat multinasional dan pelaburan langsung asing.",
+      "Menganalisis faktor penggalak globalisasi di Malaysia berdasarkan contoh.",
+      "Menilai kesan pelaburan langsung asing ke atas ekonomi negara.",
+      "Mencadangkan cara individu dan masyarakat boleh menafaatkan faktor penggalak globalisasi."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Perdagangan antarabangsa",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menjelaskan konsep perdagangan antarabangsa.",
+       "bbm": "data perdagangan Malaysia"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menjelaskan kepentingan perdagangan antarabangsa kepada ekonomi Malaysia.",
+       "bbm": "data perdagangan Malaysia"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menghuraikan bentuk dan tujuan sekatan perdagangan antarabangsa.",
+       "bbm": "data perdagangan Malaysia"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menganalisis kesan tarif, subsidi dan kuota ke atas perdagangan antarabangsa.",
+       "bbm": "data perdagangan Malaysia"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Menilai kebaikan dan keburukan sekatan perdagangan antarabangsa dan liberalisasi perdagangan.",
+       "bbm": "data perdagangan Malaysia"
+      },
+      {
+       "kod": "6.2.6",
+       "teks": "Menjelaskan beberapa contoh blok ekonomi dan perjanjian perdagangan (trade agreement).",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "6.2.7",
+       "teks": "Menjelaskan kesan blok ekonomi dan perjanjian perdagangan ke atas negara ahli dan negara bukan ahli.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud perdagangan antarabangsa.",
+      "Menerangkan kepentingan perdagangan antarabangsa dan tujuan sekatannya.",
+      "Mengenal pasti bentuk dan tujuan sekatan perdagangan antarabangsa berdasarkan contoh.",
+      "Menganalisis kesan tarif, subsidi dan kuota ke atas perdagangan antarabangsa.",
+      "Menilai kebaikan dan keburukan sekatan perdagangan antarabangsa dan liberalisasi berdasarkan situasi.",
+      "Menilai kewajaran kewujudan perjanjian perdagangan dan blok ekonomi atas negara ahli, negara bukan ahli dan perdagangan dunia."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Imbangan pembayaran",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Mengenal pasti komposisi dagangan dan arah aliran perdagangan Malaysia.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menerangkan maksud imbangan pembayaran.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menjelaskan struktur akaun semasa dalam imbangan pembayaran Malaysia.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Menjelaskan konsep defisit dan lebihan dalam akaun semasa.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.3.5",
+       "teks": "Menganalisis sebab dan implikasi defisit dan lebihan dalam akaun semasa.",
+       "bbm": "jadual nisbah kewangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud imbangan pembayaran dan imbangan dagangan.",
+      "Menerangkan struktur akaun semasa dan komposisi perdagangan Malaysia",
+      "Membuat kesimpulan mengenai imbangan akaun semasa dari data yang diberi.",
+      "Menganalisis sebab dan implikasi defisit dan lebihan dalam akaun semasa.",
+      "Menilai melalui analisis kedudukan akaun semasa negara defisit untuk satu tahun dan menilai sebab dan implikasinya.",
+      "Mencadangkan cara memperbaiki imbangan pembayaran defisit."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Kadar pertukaran asing",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Mendefinisikan kadar pertukaran asing.",
+       "bbm": "data perdagangan Malaysia"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Mengira kadar pertukaran asing berdasarkan harga jualan dan harga belian mata wang asing.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Menjelaskan faktor yang mempengaruhi permintaan dan penawaran mata wang asing.",
+       "bbm": "gambar mata wang"
+      },
+      {
+       "kod": "6.4.4",
+       "teks": "Menganalisis penentuan dan perubahan kadar pertukaran asing menggunakan gambar rajah permintaan dan penawaran.",
+       "bbm": "kertas graf, gambar rajah"
+      },
+      {
+       "kod": "6.4.5",
+       "teks": "Menerangkan kesan perubahan kadar pertukaran asing ke atas harga eksport dan import.",
+       "bbm": "data perdagangan Malaysia"
+      }
+     ],
+     "tp": [
+      "Mendefinisikan kadar pertukaran asing.",
+      "Mengira kadar pertukaran asing berdasarkan harga belian dan harga jualan Menerangkan penentuan kadar pertukaran asing.",
+      "Menjelaskan faktor yang mempengaruhi permintaan dan penawaran mata wang asing.",
+      "Menganalisis penentuan dan perubahan kadar pertukaran asing menggunakan gambar rajah permintaan dan penawaran.",
+      "Menilai kesan penurunan kadar pertukaran asing ke atas harga barang import dan eksport Malaysia.",
+      "Membuat generalisasi antara hubungan kadar pertukaran asing dan imbangan pembayaran dan seterusnya implikasi kepada ekonomi negara."
+     ]
+    }
+   ]
+  }
+ ]
+}

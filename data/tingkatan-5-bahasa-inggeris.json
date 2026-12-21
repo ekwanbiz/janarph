@@ -1,0 +1,406 @@
+{
+ "subjek": "BAHASA INGGERIS",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 5 - Bahasa Inggeris - SMK.pdf",
+ "rujukan": "Buku teks Bahasa Inggeris Tingkatan 5",
+ "nilai": "Hormat-menghormati",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "LISTENING SKILLS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Understand meaning in a variety of familiar contexts",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Understand independently the main ideas in extended texts on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "audio clips"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Understand independently specific information and details in extended texts on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "audio clips"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Recognise independently attitudes or opinions in extended texts on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Understand independently longer more complex narratives on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "short story audio"
+      }
+     ],
+     "tp": [
+      "Can display minimal understanding of the main ideas, specific details and attitudes or opinions in extended texts after repeated listening with a lot of support. Can display minimal understanding of longer more complex narratives after repeated listening and guess the meaning of very few unfamiliar words with a lot of support. Can recognise minimal typical features at word, sentence and text levels of a range of spoken genres with a lot of support..",
+      "Can display some understanding of the main ideas, specific details and attitudes or opinions in extended texts with a lot of support. Can display some understanding of longer more complex narratives and guess the meaning of some unfamiliar words with a lot of support. Can recognise some typical features at word, sentence and text levels of a range of spoken genres with a lot of support.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts. Can understand longer more complex narratives and guess the meaning of unfamiliar words adequately. Can recognise typical features at word, sentence and text levels of a range of spoken genres with little or no support.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding clearly to given tasks at times. Can understand longer more complex narratives by responding to given tasks in own words at times and guess the meaning of unfamiliar words. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding clearly to given tasks most of the time. Can understand longer more complex narratives by responding to given tasks in own words most of the time and guess the meaning of unfamiliar words. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding spontaneously and clearly to given tasks with ease. Can understand longer more complex narratives on a wide range of familiar topics by responding to given tasks in own words at all times and guess the meaning of unfamiliar words effectively. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently with ease. Can guide others in a given task."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Use appropriate listening strategies in a variety of contexts",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Guess the meaning of unfamiliar words from clues provided by other words and by context on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "context clue cards"
+      }
+     ],
+     "tp": [
+      "Can display minimal understanding of the main ideas, specific details and attitudes or opinions in extended texts after repeated listening with a lot of support. Can display minimal understanding of longer more complex narratives after repeated listening and guess the meaning of very few unfamiliar words with a lot of support. Can recognise minimal typical features at word, sentence and text levels of a range of spoken genres with a lot of support..",
+      "Can display some understanding of the main ideas, specific details and attitudes or opinions in extended texts with a lot of support. Can display some understanding of longer more complex narratives and guess the meaning of some unfamiliar words with a lot of support. Can recognise some typical features at word, sentence and text levels of a range of spoken genres with a lot of support.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts. Can understand longer more complex narratives and guess the meaning of unfamiliar words adequately. Can recognise typical features at word, sentence and text levels of a range of spoken genres with little or no support.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding clearly to given tasks at times. Can understand longer more complex narratives by responding to given tasks in own words at times and guess the meaning of unfamiliar words. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding clearly to given tasks most of the time. Can understand longer more complex narratives by responding to given tasks in own words most of the time and guess the meaning of unfamiliar words. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding spontaneously and clearly to given tasks with ease. Can understand longer more complex narratives on a wide range of familiar topics by responding to given tasks in own words at all times and guess the meaning of unfamiliar words effectively. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently with ease. Can guide others in a given task."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Recognise features of spoken genres on familiar topics",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Recognise with little or no support typical features at word, sentence and text levels of a range of spoken genres.",
+       "bbm": "sample text genres"
+      }
+     ],
+     "tp": [
+      "Can display minimal understanding of the main ideas, specific details and attitudes or opinions in extended texts after repeated listening with a lot of support. Can display minimal understanding of longer more complex narratives after repeated listening and guess the meaning of very few unfamiliar words with a lot of support. Can recognise minimal typical features at word, sentence and text levels of a range of spoken genres with a lot of support..",
+      "Can display some understanding of the main ideas, specific details and attitudes or opinions in extended texts with a lot of support. Can display some understanding of longer more complex narratives and guess the meaning of some unfamiliar words with a lot of support. Can recognise some typical features at word, sentence and text levels of a range of spoken genres with a lot of support.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts. Can understand longer more complex narratives and guess the meaning of unfamiliar words adequately. Can recognise typical features at word, sentence and text levels of a range of spoken genres with little or no support.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding clearly to given tasks at times. Can understand longer more complex narratives by responding to given tasks in own words at times and guess the meaning of unfamiliar words. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding clearly to given tasks most of the time. Can understand longer more complex narratives by responding to given tasks in own words most of the time and guess the meaning of unfamiliar words. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently.",
+      "Can understand the main ideas, specific details and attitudes or opinions independently in extended texts by responding spontaneously and clearly to given tasks with ease. Can understand longer more complex narratives on a wide range of familiar topics by responding to given tasks in own words at all times and guess the meaning of unfamiliar words effectively. Can recognise typical features at word, sentence and text levels of a range of spoken genres independently with ease. Can guide others in a given task."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "SPEAKING SKILLS",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Communicate information, ideas, opinions and feelings intelligibly on familiar topics",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Explain information on familiar topics from diagrams, charts, tables, graphs or other visuals.",
+       "bbm": "charts and infographics"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Ask about and explain advantages and disadvantages of ideas, plans, arrangements.",
+       "bbm": "discussion prompt cards"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Explain and justify plans and ambitions.",
+       "bbm": "discussion prompt cards"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Explain and justify the point of view of classmates or others.",
+       "bbm": "discussion prompt cards"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Explain and justify own feelings or those of others.",
+       "bbm": "opinion prompt cards"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to ask about and communicate information with a lot of support. Can display minimal ability to manage interaction and use registers with a lot of support. Can display minimal ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can display some ability to ask about and communicate information with a lot of support. Can display some ability to manage interaction and use registers with a lot of support. Can display some ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can ask about and communicate information adequately. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately. Can explain and justify a point of view, feelings, plans and ambitions.",
+      "Can ask about and communicate information by providing some relevant details. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately by sustaining communication occasionally Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication occasionally.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication most of the time. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication most of the time.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details with ease. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication at all times. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication at all times. Can display exemplary model of language use and guide others in a given task."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Use register appropriately",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Use formal and informal registers appropriately in most familiar and some unfamiliar contexts.",
+       "bbm": "role-play cards"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to ask about and communicate information with a lot of support. Can display minimal ability to manage interaction and use registers with a lot of support. Can display minimal ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can display some ability to ask about and communicate information with a lot of support. Can display some ability to manage interaction and use registers with a lot of support. Can display some ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can ask about and communicate information adequately. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately. Can explain and justify a point of view, feelings, plans and ambitions.",
+      "Can ask about and communicate information by providing some relevant details. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately by sustaining communication occasionally Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication occasionally.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication most of the time. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication most of the time.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details with ease. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication at all times. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication at all times. Can display exemplary model of language use and guide others in a given task."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Use appropriate communication strategies",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Keep interaction going in discourse-level exchanges by paraphrasing and rephrasing appropriately.",
+       "bbm": "speaking prompt cards"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to ask about and communicate information with a lot of support. Can display minimal ability to manage interaction and use registers with a lot of support. Can display minimal ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can display some ability to ask about and communicate information with a lot of support. Can display some ability to manage interaction and use registers with a lot of support. Can display some ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can ask about and communicate information adequately. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately. Can explain and justify a point of view, feelings, plans and ambitions.",
+      "Can ask about and communicate information by providing some relevant details. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately by sustaining communication occasionally Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication occasionally.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication most of the time. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication most of the time.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details with ease. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication at all times. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication at all times. Can display exemplary model of language use and guide others in a given task."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Communicate appropriately to small or large group on familiar topics",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Explain the main points of an idea or argument.",
+       "bbm": "discussion prompt cards"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to ask about and communicate information with a lot of support. Can display minimal ability to manage interaction and use registers with a lot of support. Can display minimal ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can display some ability to ask about and communicate information with a lot of support. Can display some ability to manage interaction and use registers with a lot of support. Can display some ability to explain a point of view, feelings, plans and ambitions with a lot of support.",
+      "Can ask about and communicate information adequately. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately. Can explain and justify a point of view, feelings, plans and ambitions.",
+      "Can ask about and communicate information by providing some relevant details. Can manage interaction by paraphrasing and rephrasing as well as use registers appropriately by sustaining communication occasionally Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication occasionally.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication most of the time. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication most of the time.",
+      "Can ask about and communicate information clearly by providing a lot of relevant details with ease. Can manage interaction by paraphrasing as well as rephrasing and use registers appropriately by sustaining communication at all times. Can explain and justify a point of view, feelings, plans and ambitions by sustaining communication at all times. Can display exemplary model of language use and guide others in a given task."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "READING SKILLS",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Understand a variety of texts by using a range of appropriate reading strategies to construct meaning",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Understand the main points in extended texts on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "reading texts"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Understand specific details and information in extended texts on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "reading texts"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Guess the meaning of unfamiliar words from clues provided by other words and by context on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "context clue cards"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Use independently a range of familiar print and digital resources and some unfamiliar resources to check meaning and extend understanding.",
+       "bbm": "dictionaries, online resources"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Recognise independently the attitude or opinion of the writer in extended texts on a wide range of familiar topics and some unfamiliar topics.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Recognise with little or no support typical features at word, sentence and text levels of a wide range of genres.",
+       "bbm": "sample text genres"
+      }
+     ],
+     "tp": [
+      "Can display minimal understanding of the main ideas, specific details and information in extended texts with a lot of support. Can display minimal ability to use dictionary skills and guess the meaning of very few unfamiliar words with a lot of support. Can display minimal ability to investigate global issues, recognise attitude or opinion of the writer and typical features of texts with a lot of support.",
+      "Can display some understanding of the main ideas, specific details and information in extended texts with a lot of support. Can display some ability to use dictionary skills and guess the meaning of some unfamiliar words with a lot of support. Can display some ability to investigate global issues, recognise attitude or opinion of the writer and typical features of texts with a lot of support.",
+      "Can understand the main ideas, specific details and information in extended texts adequately. Can independently use dictionary skills and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts adequately.",
+      "Can understand the main ideas, specific details and information in extended texts by responding clearly to given tasks most of the time. Can independently use dictionary skills appropriately and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts by responding clearly to given tasks most of the time.",
+      "Can understand the main ideas, specific details and information in extended texts by responding clearly to given tasks at all times. Can independently use dictionary skills appropriately and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts by responding clearly to given tasks at all times.",
+      "Can understand the main ideas, specific details and information in extended texts by responding effectively to given tasks. Can independently use dictionary skills effectively and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts by responding effectively.. Can guide others in a given task."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Explore and expand ideas for personal development by reading independently and widely",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Read a variety of suitable print and digital texts to investigate and analyse global issues.",
+       "bbm": "news articles"
+      }
+     ],
+     "tp": [
+      "Can display minimal understanding of the main ideas, specific details and information in extended texts with a lot of support. Can display minimal ability to use dictionary skills and guess the meaning of very few unfamiliar words with a lot of support. Can display minimal ability to investigate global issues, recognise attitude or opinion of the writer and typical features of texts with a lot of support.",
+      "Can display some understanding of the main ideas, specific details and information in extended texts with a lot of support. Can display some ability to use dictionary skills and guess the meaning of some unfamiliar words with a lot of support. Can display some ability to investigate global issues, recognise attitude or opinion of the writer and typical features of texts with a lot of support.",
+      "Can understand the main ideas, specific details and information in extended texts adequately. Can independently use dictionary skills and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts adequately.",
+      "Can understand the main ideas, specific details and information in extended texts by responding clearly to given tasks most of the time. Can independently use dictionary skills appropriately and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts by responding clearly to given tasks most of the time.",
+      "Can understand the main ideas, specific details and information in extended texts by responding clearly to given tasks at all times. Can independently use dictionary skills appropriately and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts by responding clearly to given tasks at all times.",
+      "Can understand the main ideas, specific details and information in extended texts by responding effectively to given tasks. Can independently use dictionary skills effectively and guess the meaning of unfamiliar words. Can investigate and analyse global issues, recognise attitude or opinion of the writer and typical features of texts by responding effectively.. Can guide others in a given task."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "WRITING SKILLS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Communicate intelligibly through print and digital media on familiar topics",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain and evaluate (i) visual (ii) read (iii) heard information.",
+       "bbm": "charts and infographics"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Explain advantages and disadvantages of (i) ideas (ii) plans or (iii) arrangements.",
+       "bbm": "discussion prompt cards"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Explain the main points for and against an idea or argument.",
+       "bbm": "discussion prompt cards"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Express and respond to real or imagined opinions and feelings.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Organise, sequence and develop ideas within a text of several paragraphs on familiar topics and some unfamiliar topics.",
+       "bbm": "paragraph organiser"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to communicate information, ideas, feelings and opinions as well as organise information with a lot of support. Can display minimal ability to produce a plan or draft and modify this in response to feedback with a lot of support. Can display minimal ability to use registers, punctuations and spell with a lot of support.",
+      "Can display some ability to communicate information, ideas, feelings and opinions as well as organise information with a lot of support. Can display some ability to produce a plan or draft and modify this in response to feedback with a lot of support. Can display some ability to use registers, punctuations and spell with a lot of support.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently. Can produce a plan or draft and modify this appropriately independently. Can use registers appropriately as well as punctuate and spell with reasonable accuracy.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently with very few relevant details. Can produce a plan or draft and modify this appropriately independently. Can use registers appropriately as well as punctuate and spell with reasonable accuracy.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently with some relevant details. Can produce a plan or draft and modify this appropriately independently with some relevant details. Can use registers appropriately as well as punctuate and spell with reasonable accuracy.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently using a variety of relevant details. Can produce a plan or draft and modify this appropriately independently with a variety of relevant details. Can use registers appropriately as well as punctuate and spell with reasonable accuracy. Can display exemplary model of language use and guide others in a given task"
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Communicate with appropriate language, form and style",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Punctuate written work on a range of text types with reasonable accuracy.",
+       "bbm": "editing worksheet"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Spell written work on a range of text types with reasonable accuracy.",
+       "bbm": "editing worksheet"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Produce a plan or draft and modify this appropriately independently.",
+       "bbm": "writing planner template"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Use formal and informal registers appropriate to the target audience in most familiar and some unfamiliar situations.",
+       "bbm": "role-play cards"
+      }
+     ],
+     "tp": [
+      "Can display minimal ability to communicate information, ideas, feelings and opinions as well as organise information with a lot of support. Can display minimal ability to produce a plan or draft and modify this in response to feedback with a lot of support. Can display minimal ability to use registers, punctuations and spell with a lot of support.",
+      "Can display some ability to communicate information, ideas, feelings and opinions as well as organise information with a lot of support. Can display some ability to produce a plan or draft and modify this in response to feedback with a lot of support. Can display some ability to use registers, punctuations and spell with a lot of support.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently. Can produce a plan or draft and modify this appropriately independently. Can use registers appropriately as well as punctuate and spell with reasonable accuracy.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently with very few relevant details. Can produce a plan or draft and modify this appropriately independently. Can use registers appropriately as well as punctuate and spell with reasonable accuracy.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently with some relevant details. Can produce a plan or draft and modify this appropriately independently with some relevant details. Can use registers appropriately as well as punctuate and spell with reasonable accuracy.",
+      "Can communicate information, ideas, feelings and opinions clearly as well as organise information coherently using a variety of relevant details. Can produce a plan or draft and modify this appropriately independently with a variety of relevant details. Can use registers appropriately as well as punctuate and spell with reasonable accuracy. Can display exemplary model of language use and guide others in a given task"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "LITERATURE IN ACTION",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Engage with, respond to and interpret a variety of literary text types",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Explain in detail the feelings and opinions a text provokes in them.",
+       "bbm": "opinion prompt cards"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Compare and contrast the way in which different literary extracts treat the same theme.",
+       "bbm": "literary text extracts"
+      }
+     ],
+     "tp": [
+      "Pupil displays minimal ability to achieve the curriculum target.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations of the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Analyse and evaluate a variety of literary text types",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Evaluate and explain in detail stylistic features an author uses to show character, events or place.",
+       "bbm": "literary text extracts"
+      }
+     ],
+     "tp": [
+      "Pupil displays minimal ability to achieve the curriculum target.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations of the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Express an imaginative response to literary texts",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Respond imaginatively and intelligibly through live performance of stage plays. Other imaginative responses as appropriate.",
+       "bbm": "play script, props"
+      }
+     ],
+     "tp": [
+      "Pupil displays minimal ability to achieve the curriculum target.",
+      "Pupil is on track to achieve the curriculum target.",
+      "Pupil achieves expectations of the curriculum target.",
+      "Pupil works towards exceeding expectations of the curriculum target.",
+      "Pupil is on track to exceed expectations of the curriculum target.",
+      "Pupil exceeds expectations of the curriculum target."
+     ]
+    }
+   ]
+  }
+ ]
+}

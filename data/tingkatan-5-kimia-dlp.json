@@ -1,0 +1,643 @@
+{
+ "subjek": "KIMIA (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Kimia - DLP.pdf",
+ "rujukan": "Textbook Chemistry Form 5",
+ "nilai": "Berhati-hati",
+ "bidang": [
+  {
+   "kod": "9.0",
+   "tajuk": "REDOX REACTION",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Oxidation and reduction",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Describe redox reactions through activities.",
+       "bbm": "chart oxidation and reduction"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Explain redox reaction based on the change in oxidation number through activities.",
+       "bbm": "chart oxidation and reduction"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Investigate displacement reaction as a redox reaction through activites.",
+       "bbm": "apparatus for oxidation and reduction"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on oxidation and reduction concept.",
+      "Understand redox reaction and explain the understanding using examples.",
+      "Apply knowledge on redox reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on redox reaction in the context of problem solving on the natural occurrences or phenomena.",
+      "Evaluate knowledge on redox reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively by applying the knowledge on redox reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Standard electrode potential",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Describe the standard electrode potential.",
+       "bbm": "chart standard electrode potential"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Determine oxidising agent and reducing agent based on their value of standard electrode potentials.",
+       "bbm": "worksheet standard electrode potential"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on oxidation and reduction concept.",
+      "Understand redox reaction and explain the understanding using examples.",
+      "Apply knowledge on redox reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on redox reaction in the context of problem solving on the natural occurrences or phenomena.",
+      "Evaluate knowledge on redox reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively by applying the knowledge on redox reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Voltaic cell",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Explain redox reaction in voltaic cell through experiment.",
+       "bbm": "apparatus for voltaic cell"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on oxidation and reduction concept.",
+      "Understand redox reaction and explain the understanding using examples.",
+      "Apply knowledge on redox reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on redox reaction in the context of problem solving on the natural occurrences or phenomena.",
+      "Evaluate knowledge on redox reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively by applying the knowledge on redox reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Electrolytic cell",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Describe electrolysis.",
+       "bbm": "chart electrolytic cell"
+      },
+      {
+       "kod": "9.4.2",
+       "teks": "Describe electrolysis of molten compound through activities.",
+       "bbm": "chart electrolytic cell"
+      },
+      {
+       "kod": "9.4.3",
+       "teks": "Explain factors that affect electrolysis of aqueous solution through experiment.",
+       "bbm": "apparatus for electrolytic cell"
+      },
+      {
+       "kod": "9.4.4",
+       "teks": "Compare voltaic cell and electrolytic cell.",
+       "bbm": "comparison table electrolytic cell"
+      },
+      {
+       "kod": "9.4.5",
+       "teks": "Describe electroplating and purification of metal by electrolysis through activities.",
+       "bbm": "chart electrolytic cell"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on oxidation and reduction concept.",
+      "Understand redox reaction and explain the understanding using examples.",
+      "Apply knowledge on redox reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on redox reaction in the context of problem solving on the natural occurrences or phenomena.",
+      "Evaluate knowledge on redox reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively by applying the knowledge on redox reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "9.5",
+     "teks": "Extraction of metal from its ore",
+     "sp": [
+      {
+       "kod": "9.5.1",
+       "teks": "Explain extraction of metal from its ore through electrolysis process.",
+       "bbm": "chart extraction of metal"
+      },
+      {
+       "kod": "9.5.2",
+       "teks": "Explain metal extraction from its ore through reduction process by carbon.",
+       "bbm": "chart extraction of metal"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on oxidation and reduction concept.",
+      "Understand redox reaction and explain the understanding using examples.",
+      "Apply knowledge on redox reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on redox reaction in the context of problem solving on the natural occurrences or phenomena.",
+      "Evaluate knowledge on redox reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively by applying the knowledge on redox reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "9.6",
+     "teks": "Rusting",
+     "sp": [
+      {
+       "kod": "9.6.1",
+       "teks": "Describe metal corrosion process as redox reaction through activities.",
+       "bbm": "chart rusting"
+      },
+      {
+       "kod": "9.6.2",
+       "teks": "Experiment to prevent rusting.",
+       "bbm": "apparatus for rusting"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on oxidation and reduction concept.",
+      "Understand redox reaction and explain the understanding using examples.",
+      "Apply knowledge on redox reaction to explain the natural occurrences or phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on redox reaction in the context of problem solving on the natural occurrences or phenomena.",
+      "Evaluate knowledge on redox reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively by applying the knowledge on redox reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "CARBON COMPOUND",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Types of carbon compound",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Understand carbon compound.",
+       "bbm": "chart types of carbon"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Explain sources of hydrocarbon.",
+       "bbm": "chart types of carbon"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about carbon compound.",
+      "Understand and explain carbon compound with examples.",
+      "Apply knowledge on carbon compounds to explain the natural occurrences and phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on carbon compound in the context of problem solving about natural occurrences and phenomena.",
+      "Evaluate knowledge on carbon compound in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively or innovatively by applying knowledge on carbon compound in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Homologous series",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Explain homologous series.",
+       "bbm": "chart homologous series"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Construct molecular formulae and structural formulae, and name the members of the homologous series.",
+       "bbm": "project materials homologous series"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Describe physical properties of the compounds in a homologous series.",
+       "bbm": "chart homologous series"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about carbon compound.",
+      "Understand and explain carbon compound with examples.",
+      "Apply knowledge on carbon compounds to explain the natural occurrences and phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on carbon compound in the context of problem solving about natural occurrences and phenomena.",
+      "Evaluate knowledge on carbon compound in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively or innovatively by applying knowledge on carbon compound in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Chemical properties and interconversion between homologous series",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Describe the chemical properties of each homologous series through activities.",
+       "bbm": "chart chemical properties"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Understand ester through activity.",
+       "bbm": "chart chemical properties"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about carbon compound.",
+      "Understand and explain carbon compound with examples.",
+      "Apply knowledge on carbon compounds to explain the natural occurrences and phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on carbon compound in the context of problem solving about natural occurrences and phenomena.",
+      "Evaluate knowledge on carbon compound in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively or innovatively by applying knowledge on carbon compound in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "10.4",
+     "teks": "Isomer and naming according to IUPAC nomenclature",
+     "sp": [
+      {
+       "kod": "10.4.1",
+       "teks": "Describe structural isomerism.",
+       "bbm": "chart isomer and naming"
+      },
+      {
+       "kod": "10.4.2",
+       "teks": "Construct structure of isomers.",
+       "bbm": "project materials isomer and naming"
+      },
+      {
+       "kod": "10.4.3",
+       "teks": "Explain with examples the uses of each homologous series in daily life.",
+       "bbm": "chart isomer and naming"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about carbon compound.",
+      "Understand and explain carbon compound with examples.",
+      "Apply knowledge on carbon compounds to explain the natural occurrences and phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on carbon compound in the context of problem solving about natural occurrences and phenomena.",
+      "Evaluate knowledge on carbon compound in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively or innovatively by applying knowledge on carbon compound in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "THERMOCHEMISTRY",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Heat change in reactions",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Deduce exothermic and endothermic reactions through activities.",
+       "bbm": "chart heat change"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Interpret energy level diagram.",
+       "bbm": "chart heat change"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about heat change.",
+      "Understand and explain heat of reaction with examples.",
+      "Apply knowledge on heat of reaction to explain the natural occurrences and phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on heat of reaction in the context of problem solving about natural occurrences and phenomena.",
+      "Evaluate knowledge on heat of reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively or innovatively by applying knowledge on heat of reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Heat of reaction",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Determine heat of precipitation through activity.",
+       "bbm": "worksheet heat of reaction"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Determine heat of displacement through activity.",
+       "bbm": "worksheet heat of reaction"
+      },
+      {
+       "kod": "11.2.3",
+       "teks": "Compare heat of neutralisation through experiments for reactions between Item: (a) strong acid and strong alkali, (b) weak acid and strong alkali, (c) strong acid and weak alkali, (d) weak acid and weak alkali.",
+       "bbm": "apparatus for heat of reaction"
+      },
+      {
+       "kod": "11.2.4",
+       "teks": "Compare heat of combustion for various types of alcohol through experiment.",
+       "bbm": "apparatus for heat of reaction"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about heat change.",
+      "Understand and explain heat of reaction with examples.",
+      "Apply knowledge on heat of reaction to explain the natural occurrences and phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on heat of reaction in the context of problem solving about natural occurrences and phenomena.",
+      "Evaluate knowledge on heat of reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively or innovatively by applying knowledge on heat of reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Application of endothermic and exothermic reactions in daily life",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "State a few examples of application of exothermic and endothermic reactions in daily life.",
+       "bbm": "info cards application of endothermic"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Analyse fuel value.",
+       "bbm": "chart application of endothermic"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills about heat change.",
+      "Understand and explain heat of reaction with examples.",
+      "Apply knowledge on heat of reaction to explain the natural occurrences and phenomena and be able to carry out simple tasks.",
+      "Analyse knowledge on heat of reaction in the context of problem solving about natural occurrences and phenomena.",
+      "Evaluate knowledge on heat of reaction in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively or innovatively by applying knowledge on heat of reaction in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "POLYMER CHEMISTRY",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Polymer",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Explain polymer.",
+       "bbm": "chart polymer"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Explain polymerisation reaction through activities.",
+       "bbm": "chart polymer"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Justify the use of polymers in daily life.",
+       "bbm": "discussion cards polymer"
+      }
+     ],
+     "tp": [
+      "Recall basic knowledge and skills on polymer.",
+      "Understand and explain polymer.",
+      "Apply knowledge on polymer to explain natural occurrences or phenomena and carry out a simple task.",
+      "Analyse knowledge on polymer in the context of problem solving about natural occurrences or phenomena.",
+      "Evaluate knowledge on polymer in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively using knowledge on polymers in the context of problem solving and decision-making or in carrying out activities/ tasks in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Natural rubber",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Explain on natural rubber in terms of naming, structural formula and its properties.",
+       "bbm": "chart natural rubber"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Experiment on latex coagulation.",
+       "bbm": "apparatus for natural rubber"
+      },
+      {
+       "kod": "12.2.3",
+       "teks": "Explain the vulcanisation process using sulphur through an activity.",
+       "bbm": "chart natural rubber"
+      },
+      {
+       "kod": "12.2.4",
+       "teks": "Study the elasticity of vulcanised rubber and unvulcanised rubber through experiments.",
+       "bbm": "apparatus for natural rubber"
+      }
+     ],
+     "tp": [
+      "Recall basic knowledge and skills on polymer.",
+      "Understand and explain polymer.",
+      "Apply knowledge on polymer to explain natural occurrences or phenomena and carry out a simple task.",
+      "Analyse knowledge on polymer in the context of problem solving about natural occurrences or phenomena.",
+      "Evaluate knowledge on polymer in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively using knowledge on polymers in the context of problem solving and decision-making or in carrying out activities/ tasks in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Synthetic rubber",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Explain synthetic rubber.",
+       "bbm": "chart synthetic rubber"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Justify the use of natural rubber and synthetic rubber.",
+       "bbm": "discussion cards synthetic rubber"
+      }
+     ],
+     "tp": [
+      "Recall basic knowledge and skills on polymer.",
+      "Understand and explain polymer.",
+      "Apply knowledge on polymer to explain natural occurrences or phenomena and carry out a simple task.",
+      "Analyse knowledge on polymer in the context of problem solving about natural occurrences or phenomena.",
+      "Evaluate knowledge on polymer in the context of problem solving and decision-making to carry out a task.",
+      "Invent creatively and innovatively using knowledge on polymers in the context of problem solving and decision-making or in carrying out activities/ tasks in new situations; giving due considerations to social/ economic/ cultural values of the community."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "CONSUMER AND INDUSTRIAL CHEMISTRY",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Oils and Fats",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Compare and contrast oils and fats.",
+       "bbm": "comparison table oils and fats"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Explain the conversion process of unsaturated fats to saturated fats.",
+       "bbm": "chart oils and fats"
+      },
+      {
+       "kod": "13.1.3",
+       "teks": "Justify the use of oils and fats in daily life.",
+       "bbm": "discussion cards oils and fats"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on consumer and industrial chemistry.",
+      "Understand and explain consumer and industrial chemistry.",
+      "Apply knowledge of consumer and industrial chemistry to explain the natural occurrences and phenomena and carry out a simple task.",
+      "Analyse knowledge on consumer and industrial chemistry in the context of problem solving on the natural occurrences and phenomena.",
+      "Evaluate knowledge on consumer and industrial chemistry in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively and innovatively by applying knowledge on consumer and industrial chemistry in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of a community."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Cleaning agents",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Describe soap and detergent.",
+       "bbm": "chart cleaning agents"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Describe soap preparation process through an activity.",
+       "bbm": "chart cleaning agents"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Compare the cleansing action of soap and detergent through experiments.",
+       "bbm": "apparatus for cleaning agents"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on consumer and industrial chemistry.",
+      "Understand and explain consumer and industrial chemistry.",
+      "Apply knowledge of consumer and industrial chemistry to explain the natural occurrences and phenomena and carry out a simple task.",
+      "Analyse knowledge on consumer and industrial chemistry in the context of problem solving on the natural occurrences and phenomena.",
+      "Evaluate knowledge on consumer and industrial chemistry in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively and innovatively by applying knowledge on consumer and industrial chemistry in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of a community."
+     ]
+    },
+    {
+     "kod": "13.3",
+     "teks": "Food Additives",
+     "sp": [
+      {
+       "kod": "13.3.1",
+       "teks": "Describe with examples the types of food additives and their functions.",
+       "bbm": "chart food additives"
+      },
+      {
+       "kod": "13.3.2",
+       "teks": "Justify the usage of food additives.",
+       "bbm": "discussion cards food additives"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on consumer and industrial chemistry.",
+      "Understand and explain consumer and industrial chemistry.",
+      "Apply knowledge of consumer and industrial chemistry to explain the natural occurrences and phenomena and carry out a simple task.",
+      "Analyse knowledge on consumer and industrial chemistry in the context of problem solving on the natural occurrences and phenomena.",
+      "Evaluate knowledge on consumer and industrial chemistry in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively and innovatively by applying knowledge on consumer and industrial chemistry in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of a community."
+     ]
+    },
+    {
+     "kod": "13.4",
+     "teks": "Medicines and cosmetics",
+     "sp": [
+      {
+       "kod": "13.4.1",
+       "teks": "Explain with examples types of medicine, their functions and side effects.",
+       "bbm": "chart medicines and cosmetics"
+      },
+      {
+       "kod": "13.4.2",
+       "teks": "Justify the usage of medicines.",
+       "bbm": "discussion cards medicines and cosmetics"
+      },
+      {
+       "kod": "13.4.3",
+       "teks": "Explain cosmetics with examples.",
+       "bbm": "chart medicines and cosmetics"
+      },
+      {
+       "kod": "13.4.4",
+       "teks": "Justify the usage of cosmetics.",
+       "bbm": "discussion cards medicines and cosmetics"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on consumer and industrial chemistry.",
+      "Understand and explain consumer and industrial chemistry.",
+      "Apply knowledge of consumer and industrial chemistry to explain the natural occurrences and phenomena and carry out a simple task.",
+      "Analyse knowledge on consumer and industrial chemistry in the context of problem solving on the natural occurrences and phenomena.",
+      "Evaluate knowledge on consumer and industrial chemistry in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively and innovatively by applying knowledge on consumer and industrial chemistry in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of a community."
+     ]
+    },
+    {
+     "kod": "13.5",
+     "teks": "Application of nanotechnology in industry",
+     "sp": [
+      {
+       "kod": "13.5.1",
+       "teks": "Explain the meaning of nanotechnology.",
+       "bbm": "chart application of nanotechnology"
+      },
+      {
+       "kod": "13.5.2",
+       "teks": "Describe nanotechnology with examples and its application in daily life.",
+       "bbm": "chart application of nanotechnology"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on consumer and industrial chemistry.",
+      "Understand and explain consumer and industrial chemistry.",
+      "Apply knowledge of consumer and industrial chemistry to explain the natural occurrences and phenomena and carry out a simple task.",
+      "Analyse knowledge on consumer and industrial chemistry in the context of problem solving on the natural occurrences and phenomena.",
+      "Evaluate knowledge on consumer and industrial chemistry in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively and innovatively by applying knowledge on consumer and industrial chemistry in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of a community."
+     ]
+    },
+    {
+     "kod": "13.6",
+     "teks": "Application of green technology in industrial waste management",
+     "sp": [
+      {
+       "kod": "13.6.1",
+       "teks": "Explain green technology with examples.",
+       "bbm": "chart application of green"
+      },
+      {
+       "kod": "13.6.2",
+       "teks": "Describe application of Green Technology in the sectors of waste management and industrial waste water.",
+       "bbm": "chart application of green"
+      },
+      {
+       "kod": "13.6.3",
+       "teks": "Justify the application of Green Technology in daily life.",
+       "bbm": "discussion cards application of green"
+      }
+     ],
+     "tp": [
+      "Recall knowledge and basic skills on consumer and industrial chemistry.",
+      "Understand and explain consumer and industrial chemistry.",
+      "Apply knowledge of consumer and industrial chemistry to explain the natural occurrences and phenomena and carry out a simple task.",
+      "Analyse knowledge on consumer and industrial chemistry in the context of problem solving on the natural occurrences and phenomena.",
+      "Evaluate knowledge on consumer and industrial chemistry in the context of problem solving and decision-making to perform a task.",
+      "Invent creatively and innovatively by applying knowledge on consumer and industrial chemistry in the context of problem solving and decision-making or in carrying out an activity/ task in new situations; giving due considerations to the social/ economic/ cultural values of a community."
+     ]
+    }
+   ]
+  }
+ ]
+}

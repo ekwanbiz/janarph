@@ -1,0 +1,1093 @@
+{
+ "subjek": "MATEMATIK (DLP)",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Matematik - DLP.pdf",
+ "rujukan": "Textbook Mathematics Form 2",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PATTERNS AND SEQUENCES",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Patterns",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Recognise and describe patterns of various number sets and objects based on real life situations, and hence make generalisation on patterns.",
+       "bbm": "number pattern cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sequences.",
+      "Demonstrate the understanding of patterns and sequences.",
+      "Apply the understanding of patterns and sequences to perform simple tasks.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Sequences",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Explain the meaning of sequence.",
+       "bbm": "number sequence cards"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Identify and describe the pattern of a sequence, and hence complete and extend the sequence.",
+       "bbm": "number sequence cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sequences.",
+      "Demonstrate the understanding of patterns and sequences.",
+      "Apply the understanding of patterns and sequences to perform simple tasks.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Patterns and sequences",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Make generalisation about the pattern of a sequence using numbers, words and algebraic expressions.",
+       "bbm": "sequence term table"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Determine specific terms of a sequence.",
+       "bbm": "sequence term table"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Solve problems involving sequences.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sequences.",
+      "Demonstrate the understanding of patterns and sequences.",
+      "Apply the understanding of patterns and sequences to perform simple tasks.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of patterns and sequences in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "FACTORISATION AND ALGEBRAIC FRACTIONS",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Expansion",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Explain the meaning of the expansion of two algebraic expressions.",
+       "bbm": "algebra tiles"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Expand two algebraic expressions.",
+       "bbm": "algebra tiles"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Simplify algebraic expressions involving combined operations, including expansion.",
+       "bbm": "algebra tiles"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Solve problems involving expansion of two algebraic expressions.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of factors.",
+      "Demonstrate the understanding of the concept of expansion and factorisation.",
+      "Apply the understanding of expansion and factorisation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Factorisation",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Relate the multiplication of algebraic expressions to the concept of factors and factorisation, and hence list out the factors of the product of the algebraic expressions.",
+       "bbm": "algebra tiles"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Factorise algebraic expressions using various methods.",
+       "bbm": "algebra tiles"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Solve problems involving factorisation.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of factors.",
+      "Demonstrate the understanding of the concept of expansion and factorisation.",
+      "Apply the understanding of expansion and factorisation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Algebraic expressions and laws of basic arithmetic operations",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Perform addition and subtraction of algebraic expressions involving expansion and factorisation.",
+       "bbm": "algebraic expression cards"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Perform multiplication and division of algebraic expressions involving expansion and factorisation.",
+       "bbm": "algebraic expression cards"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Perform combined operations of algebraic expressions involving expansion and factorisation.",
+       "bbm": "algebraic expression cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of factors.",
+      "Demonstrate the understanding of the concept of expansion and factorisation.",
+      "Apply the understanding of expansion and factorisation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of expansion and factorisation in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "ALGEBRAIC FORMULAE",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Algebraic formulae",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Write a formula based on a situation.",
+       "bbm": "formula situation cards"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Change the subject of formula of an algebraic equation.",
+       "bbm": "formula situation cards"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Determine the value of a variable when the value of another variable is given.",
+       "bbm": "formula situation cards"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Solve problems involving formulae.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of formulae.",
+      "Demonstrate the understanding of formulae.",
+      "Apply the understanding of formulae to perform simple tasks.",
+      "Apply appropriate knowledge and skills of formulae in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of formulae in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of formulae in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "POLYGONS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Regular polygons",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Describe the geometric properties of regular polygons using various representations.",
+       "bbm": "compasses and protractor"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Construct regular polygons using various methods and explain the rationales for the steps of construction.",
+       "bbm": "compasses and protractor"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of regular and irregular polygons.",
+      "Demonstrate the understanding of the construction of regular polygons.",
+      "Apply the understanding of interior angles, exterior angles and number of sides of a polygon to perform simple tasks.",
+      "Apply appropriate knowledge and skills of polygons in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of polygons in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of polygons in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Interior angles and exterior angles of polygons",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Derive the formula for the sum of interior angles of a polygon.",
+       "bbm": "paper polygon models"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Make and verify conjectures about the sum of exterior angles of a polygon.",
+       "bbm": "paper polygon models"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Determine the values of interior angles, exterior angles and the number of sides of a polygon.",
+       "bbm": "paper polygon models"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Solve problems involving polygons.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of regular and irregular polygons.",
+      "Demonstrate the understanding of the construction of regular polygons.",
+      "Apply the understanding of interior angles, exterior angles and number of sides of a polygon to perform simple tasks.",
+      "Apply appropriate knowledge and skills of polygons in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of polygons in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of polygons in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "CIRCLES",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Properties of circles",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Recognise parts of a circle and explain the properties of a circle. .",
+       "bbm": "labelled circle model"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Construct a circle and parts of the circle based on the conditions given.",
+       "bbm": "labelled circle model"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of circles.",
+      "Demonstrate the understanding of circles.",
+      "Apply the understanding of circles to perform simple tasks.",
+      "Apply appropriate knowledge and skills of circles in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of circles in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of circles in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Symmetrical properties of chords",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Verify and explain that (i) diameter of a circle is an axis of symmetry of the circle; (ii) a radius that is perpendicular to a chord bisects the chord and vice versa; (iii) perpendicular bisectors of two chords intersect at the centre; (iv) chords that are equal in length produce arcs of the same length and vice versa; (v) chords that are equal in length are equidistant from the centre of the circle and vice versa.",
+       "bbm": "circle paper folding"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Determine the centre and radius of a circle by geometrical construction.",
+       "bbm": "circle paper folding"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Solve problems involving symmetrical properties of chords.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of circles.",
+      "Demonstrate the understanding of circles.",
+      "Apply the understanding of circles to perform simple tasks.",
+      "Apply appropriate knowledge and skills of circles in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of circles in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of circles in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Circumference and area of a circle",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Determine the relationship between circumference and diameter of a circle, and hence define π and derive the circumference formula.",
+       "bbm": "string and round objects"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Derive the formula for the area of a circle.",
+       "bbm": "string and round objects"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Determine the circumference, area of a circle, length of arc, area of a sector and other related measurements.",
+       "bbm": "string and round objects"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Solve problems involving circles.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of circles.",
+      "Demonstrate the understanding of circles.",
+      "Apply the understanding of circles to perform simple tasks.",
+      "Apply appropriate knowledge and skills of circles in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of circles in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of circles in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "THREE-DIMENSIONAL GEOMETRICAL SHAPES",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Geometric properties of three-dimensional shapes",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Compare, contrast and classify three-dimensional shapes including prisms, pyramids, cylinders, cones and spheres, and hence describe the geometric properties of prisms, pyramids, cylinders, cones and spheres.",
+       "bbm": "geometric solid models"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of three-dimensional shapes.",
+      "Demonstrate the understanding of the geometric properties of three-dimensional shapes.",
+      "Apply the understanding of nets, surface areas and volumes of three-dimensional shapes to perform simple tasks.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of in the context of three-dimensional shapes of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Nets of three-dimensional shapes",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Analyse various nets including pyramids, prisms, cylinders and cones, and hence draw nets and build models.",
+       "bbm": "manila card nets"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of three-dimensional shapes.",
+      "Demonstrate the understanding of the geometric properties of three-dimensional shapes.",
+      "Apply the understanding of nets, surface areas and volumes of three-dimensional shapes to perform simple tasks.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of in the context of three-dimensional shapes of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Surface area of three-dimensional shapes",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Derive the formulae of the surface areas of cubes, cuboids, pyramids, prisms, cylinders and cones,and hence determine the surface areas of the shapes.",
+       "bbm": "3D shape nets"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Determine the surface area of spheres using formula.",
+       "bbm": "3D shape nets"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Solve problems involving the surface area of three-dimensional shapes.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of three-dimensional shapes.",
+      "Demonstrate the understanding of the geometric properties of three-dimensional shapes.",
+      "Apply the understanding of nets, surface areas and volumes of three-dimensional shapes to perform simple tasks.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of in the context of three-dimensional shapes of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Volume of three-dimensional shapes",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Derive the formulae of the volumes of prisms and cylinders, and hence derive the formulae of pyramids and cones.",
+       "bbm": "volume containers and sand"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Determine the volume of prisms, cylinders, cones, pyramids and spheres using formulae.",
+       "bbm": "volume containers and sand"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Solve problems involving the volume of three-dimensional shapes.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of three-dimensional shapes.",
+      "Demonstrate the understanding of the geometric properties of three-dimensional shapes.",
+      "Apply the understanding of nets, surface areas and volumes of three-dimensional shapes to perform simple tasks.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of in the context of three-dimensional shapes of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of three-dimensional shapes in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "COORDINATES",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Distance in the Cartesian coordinate system",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Explain the meaning of distance between two points on the Cartesian plane.",
+       "bbm": "Cartesian plane graph paper"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Derive the formula of the distance between two points on the Cartesian plane.",
+       "bbm": "Cartesian plane graph paper"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Determine the distance between two points on the Cartesian plane.",
+       "bbm": "Cartesian plane graph paper"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Solve problems involving the distance between two points in the Cartesian coordinate system.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of distance and midpoint on the Cartesian plane.",
+      "Demonstrate the understanding of distance and midpoint on the Cartesian plane.",
+      "Apply the understanding of distance and midpoint on the Cartesian plane to perform simple tasks.",
+      "Apply appropriate knowledge and skills of distance and midpoint on the Cartesian plane in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of distance and midpoint on the Cartesian plane in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of the Cartesian coordinate system in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Midpoint in the Cartesian coordinate system",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Explain the meaning of midpoint between two points on the Cartesian plane.",
+       "bbm": "Cartesian plane graph paper"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Derive the formula of the midpoint between two points on the Cartesian plane.",
+       "bbm": "Cartesian plane graph paper"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Determine the coordinates of midpoint between two points on the Cartesian plane.",
+       "bbm": "Cartesian plane graph paper"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Solve problems involving midpoint in the Cartesian coordinate system.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of distance and midpoint on the Cartesian plane.",
+      "Demonstrate the understanding of distance and midpoint on the Cartesian plane.",
+      "Apply the understanding of distance and midpoint on the Cartesian plane to perform simple tasks.",
+      "Apply appropriate knowledge and skills of distance and midpoint on the Cartesian plane in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of distance and midpoint on the Cartesian plane in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of the Cartesian coordinate system in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "The Cartesian coordinate system",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Solve problems involving the Cartesian coordinate system.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of distance and midpoint on the Cartesian plane.",
+      "Demonstrate the understanding of distance and midpoint on the Cartesian plane.",
+      "Apply the understanding of distance and midpoint on the Cartesian plane to perform simple tasks.",
+      "Apply appropriate knowledge and skills of distance and midpoint on the Cartesian plane in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of distance and midpoint on the Cartesian plane in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of the Cartesian coordinate system in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "GRAPHS OF FUNCTIONS",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Functions",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Explain the meaning of functions.",
+       "bbm": "arrow diagrams"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Identify functions and provide justifications based on function representations in the form of ordered pairs, tables, graphs and equations.",
+       "bbm": "arrow diagrams"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of functions.",
+      "Demonstrate the understanding of graphs of functions.",
+      "Apply the understanding of graphs of functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of graphsof functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of graphs of functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of graphs of functions in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Graphs of functions",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Construct tables of values for linear and non-linear functions, and hence draw the graphs using the scale given.",
+       "bbm": "graph paper and GeoGebra"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Interpret graphs of functions.",
+       "bbm": "graph paper and GeoGebra"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Solve problems involving graphs of functions.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of functions.",
+      "Demonstrate the understanding of graphs of functions.",
+      "Apply the understanding of graphs of functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills of graphsof functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of graphs of functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of graphs of functions in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "SPEED AND ACCELERATION",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Speed",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Explain the meaning of speed as a rate involving distance and time.",
+       "bbm": "stopwatch and measuring tape"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Describe the differences between uniform and non-uniform speed.",
+       "bbm": "stopwatch and measuring tape"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Perform calculation involving speed and average speed including unit conversion.",
+       "bbm": "stopwatch and measuring tape"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Solve problems involving speed.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of speed and acceleration.",
+      "Demonstrate the understanding of speed and acceleration.",
+      "Apply the understanding of speed and acceleration to perform calculations.",
+      "Apply appropriate knowledge and skills of speed and acceleration in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of speed and acceleration in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of speed and acceleration in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Acceleration",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Explain the meaning of acceleration and deceleration as a rate involving speed and time.",
+       "bbm": "speed-time graph"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Perform calculations involving acceleration including unit conversion.",
+       "bbm": "speed-time graph"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Solve problems involving acceleration.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of speed and acceleration.",
+      "Demonstrate the understanding of speed and acceleration.",
+      "Apply the understanding of speed and acceleration to perform calculations.",
+      "Apply appropriate knowledge and skills of speed and acceleration in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of speed and acceleration in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of speed and acceleration in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "GRADIENT OF A STRAIGHT LINE",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Gradient",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Describe gradient and direction of inclination based on real life situations, and then explain the meaning of gradient as a ratio of vertical distance to horizontal distance.",
+       "bbm": "inclined plane model"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Derive the formulae for gradient of a straight line in the Cartesian plane.",
+       "bbm": "inclined plane model"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Make generalisation for the gradient of a straight line.",
+       "bbm": "inclined plane model"
+      },
+      {
+       "kod": "10.1.4",
+       "teks": "Determine the gradient of a straight line.",
+       "bbm": "inclined plane model"
+      },
+      {
+       "kod": "10.1.5",
+       "teks": "Solve problems involving the gradient of a straight line.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of the gradient of a straight line.",
+      "Demonstrate the understanding of the gradient of a straight line.",
+      "Apply the understanding of the gradient of a straight line to perform simple tasks.",
+      "Apply appropriate knowledge and skills of the gradient of a straight line in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of the gradient of a straight line in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of the gradient of a straight line in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "ISOMETRIC TRANSFORMATIONS",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Transformations",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Describe the changes of shapes, sizes, directions and orientations of an object under a transformation, and hence explain the idea of one-to-one correspondence between points in a transformation.",
+       "bbm": "tracing paper"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Explain the idea of congruency in transformations.",
+       "bbm": "tracing paper"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of translation, reflection and rotation.",
+      "Demonstrate the understanding of translation, reflection and rotation.",
+      "Apply the understanding of translation, reflection and rotation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Translation",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Recognise a translation.",
+       "bbm": "grid paper and vectors"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Describe translation by using various representations including vector form.",
+       "bbm": "grid paper and vectors"
+      },
+      {
+       "kod": "11.2.3",
+       "teks": "Determine the image and object under a translation.",
+       "bbm": "grid paper and vectors"
+      },
+      {
+       "kod": "11.2.4",
+       "teks": "Solve problems involving translation.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of translation, reflection and rotation.",
+      "Demonstrate the understanding of translation, reflection and rotation.",
+      "Apply the understanding of translation, reflection and rotation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Reflection",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Recognise a reflection.",
+       "bbm": "plane mirror"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Describe reflection using various representations.",
+       "bbm": "plane mirror"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Determine the image and object under a reflection.",
+       "bbm": "plane mirror"
+      },
+      {
+       "kod": "11.3.4",
+       "teks": "Solve problems involving reflection.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of translation, reflection and rotation.",
+      "Demonstrate the understanding of translation, reflection and rotation.",
+      "Apply the understanding of translation, reflection and rotation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "11.4",
+     "teks": "Rotation",
+     "sp": [
+      {
+       "kod": "11.4.1",
+       "teks": "Recognise a rotation.",
+       "bbm": "tracing paper and pin"
+      },
+      {
+       "kod": "11.4.2",
+       "teks": "Describe rotation using various representations.",
+       "bbm": "tracing paper and pin"
+      },
+      {
+       "kod": "11.4.3",
+       "teks": "Determine the image and object under a rotation.",
+       "bbm": "tracing paper and pin"
+      },
+      {
+       "kod": "11.4.4",
+       "teks": "Solve problems involving rotation.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of translation, reflection and rotation.",
+      "Demonstrate the understanding of translation, reflection and rotation.",
+      "Apply the understanding of translation, reflection and rotation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "11.5",
+     "teks": "Translation, reflection and rotation as an isometry",
+     "sp": [
+      {
+       "kod": "11.5.1",
+       "teks": "Investigate the relationship between the effects of translation, reflection and rotation and the distance between two points on an object and image, and hence explain isometry.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "11.5.2",
+       "teks": "Explain the relationship between isometry and congruency.",
+       "bbm": "GeoGebra software"
+      },
+      {
+       "kod": "11.5.3",
+       "teks": "Solve problems involving isometry and congruency.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of translation, reflection and rotation.",
+      "Demonstrate the understanding of translation, reflection and rotation.",
+      "Apply the understanding of translation, reflection and rotation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "11.6",
+     "teks": "Rotational symmetry",
+     "sp": [
+      {
+       "kod": "11.6.1",
+       "teks": "Explain rotational symmetry.",
+       "bbm": "symmetry pattern cards"
+      },
+      {
+       "kod": "11.6.2",
+       "teks": "Determine the order of rotational symmetry of an object.",
+       "bbm": "symmetry pattern cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of translation, reflection and rotation.",
+      "Demonstrate the understanding of translation, reflection and rotation.",
+      "Apply the understanding of translation, reflection and rotation to perform simple tasks.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of translation, reflection and rotation in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "MEASURES OF CENTRAL TENDENCIES",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Measures of central tendencies",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Determine the mode, mean and median of a set of ungrouped data.",
+       "bbm": "class data set"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Make conclusions about the effect of changes in a set of data to the value of mode, mean and median.",
+       "bbm": "class data set"
+      },
+      {
+       "kod": "12.1.3",
+       "teks": "Collect data, construct and interpret the frequency table for grouped data.",
+       "bbm": "class data set"
+      },
+      {
+       "kod": "12.1.4",
+       "teks": "Determine the modal class and mean of a set of grouped data.",
+       "bbm": "class data set"
+      },
+      {
+       "kod": "12.1.5",
+       "teks": "Choose and justify the appropriate measures of central tendencies to describe the distribution of a set of data, including those with extreme values.",
+       "bbm": "class data set"
+      },
+      {
+       "kod": "12.1.6",
+       "teks": "Determine mode, mean and median from data representations.",
+       "bbm": "class data set"
+      },
+      {
+       "kod": "12.1.7",
+       "teks": "Apply the understanding of measures of central tendencies to make predictions, form convincing arguments and make conclusions.",
+       "bbm": "class data set"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of mode, mean and median.",
+      "Demonstrate the understanding of mode, mean and median.",
+      "Apply the understanding of mode, mean and median to perform simple tasks.",
+      "Apply appropriate knowledge and skills of mode, mean and median in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of in the context of mode, mean and median of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of mode, mean and median in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "SIMPLE PROBABILITY",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Experimental probability",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Perform simple probability experiments, and hence state the ratio (frequency of an event / number of trials) as the experimental probability of an event.",
+       "bbm": "coins and dice"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Make conclusions about the experimental probability of an event when the number of trials are large enough.",
+       "bbm": "coins and dice"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sample space and events.",
+      "Demonstrate the understanding of the relationship between sample space and events with simple probability.",
+      "Apply the understanding of simple probability to perform simple tasks.",
+      "Apply appropriate knowledge and skills of simple probability in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of non-routine problem solving in a creative manner. This curriculum document is published in Bahasa Melayu and English language. If there is any conflict or inconsistency between the Bahasa Melayu version and the English version, the Bahasa Melayu version shall, to the extent of the conflict or inconsistency, prevail."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Probability theory involving equally likely outcomes",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Determine the sample space and events of an experiment.",
+       "bbm": "tree diagrams"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Construct probability models for an event, and hence make connection between theoretical probability and experimental probability.",
+       "bbm": "tree diagrams"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Determine the probability of an event.",
+       "bbm": "tree diagrams"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sample space and events.",
+      "Demonstrate the understanding of the relationship between sample space and events with simple probability.",
+      "Apply the understanding of simple probability to perform simple tasks.",
+      "Apply appropriate knowledge and skills of simple probability in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of non-routine problem solving in a creative manner. This curriculum document is published in Bahasa Melayu and English language. If there is any conflict or inconsistency between the Bahasa Melayu version and the English version, the Bahasa Melayu version shall, to the extent of the conflict or inconsistency, prevail."
+     ]
+    },
+    {
+     "kod": "13.3",
+     "teks": "Probability of the complement of an event",
+     "sp": [
+      {
+       "kod": "13.3.1",
+       "teks": "Describe the complement of an event in words and by using set notations.",
+       "bbm": "Venn diagrams"
+      },
+      {
+       "kod": "13.3.2",
+       "teks": "Determine the probability of the complement of an event.",
+       "bbm": "Venn diagrams"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sample space and events.",
+      "Demonstrate the understanding of the relationship between sample space and events with simple probability.",
+      "Apply the understanding of simple probability to perform simple tasks.",
+      "Apply appropriate knowledge and skills of simple probability in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of non-routine problem solving in a creative manner. This curriculum document is published in Bahasa Melayu and English language. If there is any conflict or inconsistency between the Bahasa Melayu version and the English version, the Bahasa Melayu version shall, to the extent of the conflict or inconsistency, prevail."
+     ]
+    },
+    {
+     "kod": "13.4",
+     "teks": "Simple probability",
+     "sp": [
+      {
+       "kod": "13.4.1",
+       "teks": "Solve problems involving the probability of an event.",
+       "bbm": "problem-solving worksheet"
+      }
+     ],
+     "tp": [
+      "Demonstrate the basic knowledge of sample space and events.",
+      "Demonstrate the understanding of the relationship between sample space and events with simple probability.",
+      "Apply the understanding of simple probability to perform simple tasks.",
+      "Apply appropriate knowledge and skills of simple probability in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of simple probability in the context of non-routine problem solving in a creative manner. This curriculum document is published in Bahasa Melayu and English language. If there is any conflict or inconsistency between the Bahasa Melayu version and the English version, the Bahasa Melayu version shall, to the extent of the conflict or inconsistency, prevail."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "subjek": "MATEMATIK (DLP)",
+ "sumber": "Tingkatan 4-5 - Matematik - DLP.pdf",
+ "rujukan": "Textbook Mathematics Form 5",
+ "nilai": "Bekerjasama",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "VARIATION",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Direct variation",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Explain the meaning of direct variation.",
+       "bbm": "table of values, calculator"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Determine the relation between two variables for a direct variation.",
+       "bbm": "table of values, calculator"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Determine the relation between three or more variables for a given joint variation.",
+       "bbm": "table of values, calculator"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Solve problems involving direct variation.",
+       "bbm": "table of values, calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of variation.",
+      "Demonstrate understanding of variation.",
+      "Apply the understanding of variation to carry out simple tasks.",
+      "Apply appropriate knowledge and skills of variations in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of variation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of variation in the context of non-routine problem solving."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Inverse variation",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Explain the meaning of inverse variation.",
+       "bbm": "table of values, calculator"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Determine the relation between two variables for an inverse variation.",
+       "bbm": "table of values, calculator"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Solve problems involving inverse variation.",
+       "bbm": "table of values, calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of variation.",
+      "Demonstrate understanding of variation.",
+      "Apply the understanding of variation to carry out simple tasks.",
+      "Apply appropriate knowledge and skills of variations in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of variation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of variation in the context of non-routine problem solving."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Combined variation",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Determine the relation between three or more variables for a combined variation.",
+       "bbm": "table of values, calculator"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Solve problems involving combined variation.",
+       "bbm": "table of values, calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of variation.",
+      "Demonstrate understanding of variation.",
+      "Apply the understanding of variation to carry out simple tasks.",
+      "Apply appropriate knowledge and skills of variations in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of variation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of variation in the context of non-routine problem solving."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "MATRICES",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Matrices",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Represent information from real situations in the form of matrices.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Determine the order of a matrix, hence identify certain elements in a matrix.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Determine whether two matrices are equal.",
+       "bbm": "matrix cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge about matrices.",
+      "Demonstrate understanding of matrices.",
+      "Apply understanding of matrices to carry out simple tasks.",
+      "Apply appropriate knowledge and skills of matrices in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of matrices in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of matrices in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Basic operation on matrices",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Add and subtract matrices.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Multiply a matrix by a number.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Multiply two matrices.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Explain the characteristics of identity matrix.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Explain the meaning of inverse matrix and hence determine the inverse matrix for a 2 × 2 matrix.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Use the matrix method to solve simultaneous linear equations.",
+       "bbm": "matrix cards"
+      },
+      {
+       "kod": "2.2.7",
+       "teks": "Solve problems involving matrices.",
+       "bbm": "matrix cards"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge about matrices.",
+      "Demonstrate understanding of matrices.",
+      "Apply understanding of matrices to carry out simple tasks.",
+      "Apply appropriate knowledge and skills of matrices in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of matrices in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of matrices in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "CONSUMER MATHEMATICS: INSURANCE",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Risk and insurance coverage",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Explain the meaning of risk and the importance of insurance coverage, hence determine the types of life insurance and general insurance for protecting a variety of risks.",
+       "bbm": "sample insurance policy"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Investigate, interpret and perform calculations involving insurance rates and premiums.",
+       "bbm": "sample insurance policy"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Solve problems involving insurance including deductible and co-insurance.",
+       "bbm": "sample insurance policy"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of insurance.",
+      "Demonstrate understanding of insurance.",
+      "Apply the understanding of insurance to carry out simple tasks.",
+      "Apply appropriate knowledge and skills of insurance in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of insurance in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills of insurance in the context of complex non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "CONSUMER MATHEMATICS: TAXATION",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Taxation",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Explain the purpose of taxation.",
+       "bbm": "sample tax forms"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Describe various taxes, hence the consequences of tax evasion from legal and financial aspects.",
+       "bbm": "financial plan template"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Investigate, interpret and perform calculations involving various taxes.",
+       "bbm": "sample tax forms"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Solve problems involving taxation.",
+       "bbm": "sample tax forms"
+      }
+     ],
+     "tp": [
+      "Demostrate basic knowledge of taxation.",
+      "Demostrate understanding of taxation.",
+      "Apply the understanding of taxation to perform simple tasks.",
+      "Apply appropriate knowledge and skills on taxation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills on taxation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills on taxation in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "CONGRUENCY, ENLARGEMENT AND COMBINED TRANSFORMATIONS",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Congruency",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Differentiate between congruent and non-congruent shapes based on sides and angles.",
+       "bbm": "triangle cut-outs"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Make and verify the conjecture of triangles congruency based on sides and angles.",
+       "bbm": "triangle cut-outs"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Solve problems involving congruency.",
+       "bbm": "triangle cut-outs"
+      }
+     ],
+     "tp": [
+      "Demostrate the basic knowledge of congruency, enlargement and combined transformation.",
+      "Demostrate the understanding of congruency, enlargement and combined transformation.",
+      "Apply the understanding of congruency, enlargement and combined transformation to perform simple tasks.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Enlargement",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Explain the meaning of similarity of geometric objects.",
+       "bbm": "grid paper"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Make a connection between similarity and enlargement, hence describe enlargement using various representations.",
+       "bbm": "grid paper"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Determine the image and object of an enlargement.",
+       "bbm": "grid paper"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Make and verify conjecture on the relation between area of the image and area of the object of an enlargement.",
+       "bbm": "grid paper"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Solve problems involving enlargement.",
+       "bbm": "grid paper"
+      }
+     ],
+     "tp": [
+      "Demostrate the basic knowledge of congruency, enlargement and combined transformation.",
+      "Demostrate the understanding of congruency, enlargement and combined transformation.",
+      "Apply the understanding of congruency, enlargement and combined transformation to perform simple tasks.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Combined transformation",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Determine the image and object of a combined transformation.",
+       "bbm": "grid paper, mirror"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Make and verify the conjecture about commutative law in combined transformation.",
+       "bbm": "grid paper, mirror"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Describe combined transformation.",
+       "bbm": "grid paper, mirror"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Solve problems involving combined transformation.",
+       "bbm": "grid paper, mirror"
+      }
+     ],
+     "tp": [
+      "Demostrate the basic knowledge of congruency, enlargement and combined transformation.",
+      "Demostrate the understanding of congruency, enlargement and combined transformation.",
+      "Apply the understanding of congruency, enlargement and combined transformation to perform simple tasks.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Tessellation",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Explain the meaning of tessellation.",
+       "bbm": "tessellation tiles"
+      },
+      {
+       "kod": "5.4.2",
+       "teks": "Design tessellation involving isometric transformation.",
+       "bbm": "tessellation tiles"
+      }
+     ],
+     "tp": [
+      "Demostrate the basic knowledge of congruency, enlargement and combined transformation.",
+      "Demostrate the understanding of congruency, enlargement and combined transformation.",
+      "Apply the understanding of congruency, enlargement and combined transformation to perform simple tasks.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills on congruency, enlargement and combined transformation in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "RATIOS AND GRAPHS OF TRIGONOMETRIC FUNCTIONS",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "The value of sine, cosine and tangent for angle θ, 0° ≤ θ ≤ 360°",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Make and verify conjecture about the value of sine, cosine and tangent for angles in quadrants II, III and IV with the corresponding reference angle.",
+       "bbm": "unit circle, GeoGebra"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Determine the value of sine, cosine and tangent for angles in quadrants II, III and IV based on the corresponding reference angle.",
+       "bbm": "unit circle, GeoGebra"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Determine the angle when the value of sine, cosine and tangent are given.",
+       "bbm": "unit circle, GeoGebra"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Solve problems involving sine, cosine and tangent.",
+       "bbm": "unit circle, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of trigonometric ratios and graphs.",
+      "Demonstrate the understanding of trigonometric ratios and graphs.",
+      "Apply the understanding of ratios and graphs of trigonometric functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills about ratios and graphs of trigonometric functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of ratios and graphs of trigonometric functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills about ratios and graphs of trigonometric functions in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "The graphs of sine, cosine and tangent functions",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Draw graphs of trigonometric functions y = sin x, y = cos x dan y = tan x for 0° ≤ x ≤ 360°, hence compare and contrast the characteristics of the graphs.",
+       "bbm": "unit circle, GeoGebra"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Investigate and make generalisations about the effects of changes in constants a, b and c on the graphs of trigonometric functions: (i) y = a sin bx + c (ii) y = a cos bx + c (iii) y = a tan bx + c for a > 0, b > 0.",
+       "bbm": "unit circle, GeoGebra"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Solve problems involving graphs of sine, cosine and tangent functions.",
+       "bbm": "unit circle, GeoGebra"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of trigonometric ratios and graphs.",
+      "Demonstrate the understanding of trigonometric ratios and graphs.",
+      "Apply the understanding of ratios and graphs of trigonometric functions to perform simple tasks.",
+      "Apply appropriate knowledge and skills about ratios and graphs of trigonometric functions in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills of ratios and graphs of trigonometric functions in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills about ratios and graphs of trigonometric functions in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "MEASURES OF DISPERSION FOR GROUPED DATA",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Dispersion",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Construct histogram and frequency polygon for a set of grouped data.",
+       "bbm": "graph paper, data set"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Compare and interpret the dispersions of two or more sets of grouped data based on histogram and frequency polygon, hence make conclusion.",
+       "bbm": "graph paper, data set"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Construct an ogive for a set of grouped data and determine the quartiles.",
+       "bbm": "graph paper, data set"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of dispersion and measures of dispersion of grouped data.",
+      "Demonstrate the understanding of dispersion and measures of dispersion of grouped data.",
+      "Apply the understanding of dispersion and measures of dispersion of grouped data to perform simple tasks.",
+      "Apply appropriate knowledge and skills about measures of dispersion of grouped data in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills to the measures of dispersion of grouped data in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills to the measures of dispersion of grouped data in the context of non-routine problem solving in a creative manner."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Measures of dispersion",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Determine range, interquartile range, variance and standard deviation as a measure to describe dispersion for grouped data.",
+       "bbm": "data set, scientific calculator"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Construct and interpret a box plot for a set of grouped data.",
+       "bbm": "data set, scientific calculator"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Compare and interpret two or more sets of grouped data, based on measures of dispersion hence make conclusion.",
+       "bbm": "data set, scientific calculator"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Solve problems involving measures of dispersion for grouped data.",
+       "bbm": "data set, scientific calculator"
+      },
+      {
+       "kod": "7.2.5",
+       "teks": "Design and conduct a mini-project involving statistical investigations based on measures of central tendency and measures of dispersion and hence interpret and communicate research findings.",
+       "bbm": "data set, scientific calculator"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of dispersion and measures of dispersion of grouped data.",
+      "Demonstrate the understanding of dispersion and measures of dispersion of grouped data.",
+      "Apply the understanding of dispersion and measures of dispersion of grouped data to perform simple tasks.",
+      "Apply appropriate knowledge and skills about measures of dispersion of grouped data in the context of simple routine problem solving.",
+      "Apply appropriate knowledge and skills to the measures of dispersion of grouped data in the context of complex routine problem solving.",
+      "Apply appropriate knowledge and skills to the measures of dispersion of grouped data in the context of non-routine problem solving in a creative manner."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "MATHEMATICAL MODELING",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Mathematical modeling",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Explain Mathematical Modeling.",
+       "bbm": "real-life data"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Solve real life problems through mathematical modeling which involves the following functions: (i) Linear (ii) Quadratic (iii) Exponential and communicate the mathematical modeling process implemented.",
+       "bbm": "GeoGebra software"
+      }
+     ],
+     "tp": [
+      "Demonstrate basic knowledge of mathematical modeling.",
+      "Demonstrate the understanding of mathematical modeling.",
+      "Apply the understanding of mathematical modeling to perform simple tasks.",
+      "Apply the knowledge and skills of mathematical modeling in the context of solving real-life problems involving linear functions.",
+      "Apply the knowledge and skills of mathematical modeling in the context of solving real-life problems involving quadratic and exponential functions.",
+      "Apply the knowledge and skills of mathematical modeling in the context of solving real-life problems involving quadratic and exponential functions in a creative manner."
+     ]
+    }
+   ]
+  }
+ ]
+}

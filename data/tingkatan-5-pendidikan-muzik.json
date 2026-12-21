@@ -1,0 +1,275 @@
+{
+ "subjek": "PENDIDIKAN MUZIK",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Pendidikan Muzik - SMK.pdf",
+ "rujukan": "Buku teks Pendidikan Muzik Tingkatan 5",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "BIDANG ENSEMBEL NYANYIAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Bernyanyi secara ensembel",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Bernyanyi lagu tiga lapisan suara dengan: (i) pic yang betul; (ii) dinamik yang betul; (iii) tempo yang betul; (iv) keseimbangan suara yang sesuai.",
+       "bbm": "skor lagu ensembel"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menyanyikan lagu secara ensembel dengan teknik yang betul.",
+       "bbm": "skor lagu ensembel"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Membuat persembahan ensembel nyanyian dengan: (i) teknik yang betul; (ii) mengaplikasikan elemen muzik yang sesuai.",
+       "bbm": "skor lagu ensembel"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membuat persembahan ensembel nyanyian dengan mengaplikasikan elemen muzik yang sesuai.",
+       "bbm": "skor lagu ensembel"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Mengamalkan etika persembahan dan nilai murni dalam persembahan ensembel nyanyian: (i) sebelum, semasa dan selepas latihan; (ii) sebelum, semasa dan selepas persembahan.",
+       "bbm": "senarai semak etika"
+      }
+     ],
+     "tp": [
+      "Memahami pengetahuan dan kemahiran asas nyanyian.",
+      "Mempamerkan pengetahuan dan kemahiran asas nyanyian.",
+      "Mengaplikasikan pengetahuan dan kemahiran nyanyian semasa bernyanyi.",
+      "Menganalisis teknik nyanyian dan menzahirkannya dalam persembahan nyanyian. Mempamerkan etika persembahan dan nilai murni dalam aktiviti muzik.",
+      "Menentukan penggunaan elemen muzik yang sesuai dalam persembahan nyanyian. Mengamalkan etika persembahan dan nilai murni dalam aktiviti muzik.",
+      "Menjana idea kreatif dalam persembahan nyanyian nyanyian. Mengamalkan etika persembahan dan nilai murni dalam aktiviti muzik serta boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "BIDANG ENSEMBEL ALAT MUZIK",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Bermain alat muzik secara ensembel",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Memainkan alat muzik berdasarkan skor dengan: (i) pic yang betul; (ii) ton yang sesuai; (iii) irama yang betul; (iv) tempo yang betul.",
+       "bbm": "alat muzik ensembel"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Memainkan alat muzik secara ensembel dengan teknik yang betul.",
+       "bbm": "alat muzik ensembel"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Membuat persembahan ensembel alat muzik dengan: (i) mengapllikasikan pembacaan skor muzik; (ii) teknik yang betul; (iii) mengaplikasikan elemen muzik yang sesuai.",
+       "bbm": "alat muzik ensembel"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Mengamalkan etika persembahan dan nilai murni dalam aktiviti ensembel alat muzik. (i) Sebelum, semasa dan selepas latihan; (ii) Sebelum, semasa dan selepas persembahan.",
+       "bbm": "senarai semak etika"
+      }
+     ],
+     "tp": [
+      "Memahami pengetahuan dan kemahiran asas bermain alat muzik.",
+      "Mempamerkan pengetahuan dan kemahiran asas bermain alat muzik.",
+      "Mengaplikasikan pengetahuan dan kemahiran muzik semasa bermain alat muzik.",
+      "Menganalisis teknik bermain alat muzik dan menzahirkannya dalam persembahan. Mempamerkan etika persembahan dan nilai murni dalam aktiviti muzik.",
+      "Menentukan penggunaan elemen muzik yang sesuai semasa bermain alat muzik. Mengamalkan etika persembahan dan nilai murni dalam aktiviti muzik.",
+      "Menjana idea kreatif semasa bermain alat muzik. Mengamalkan etika persembahan dan nilai murni dalam aktiviti muzik serta boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "BIDANG MEMBACA DAN MENULIS NOTASI MUZIK",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Notasi muzik",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Membaca dan menulis not triplet. (i) not triplet kuaver; (ii) not triplet krocet.",
+       "bbm": "kad nilai not"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Memahami, menulis dan menerangkan maksud meter: (i) common time; (ii) cut time.",
+       "bbm": "kad nilai not"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Memahami, menulis dan menerangkan maksud terminologi dan simbol muzik: (i) Diminuendo; (ii) Ritardando; (iii) Accelerando; (iv) Maelzel’s Metronome (M.M = 100); (v) Maestoso; (vi) tekanan; (vii) staccato.",
+       "bbm": "kad terminologi muzik"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Membaca dan menulis not dalam klef trebel dan klef bes sehingga dua garisan leger.",
+       "bbm": "kad nilai not"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Menulis dan menganalisis skel dalam klef trebel secara menaik dan menurun dalam: (i) A major (1 oktaf); (ii) Eb major (1 oktaf); (iii) F# minor harmonik (1 oktaf); (iv) C minor harmonik (1 oktaf).",
+       "bbm": "keyboard dan kertas baluk"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Membezakan skel major dan minor.",
+       "bbm": "keyboard dan kertas baluk"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Menulis dan menganalisis kord primer dalam klef trebel pada kedudukan perdu bagi nada: (i) A major; (ii) Eb major; (iii) F# minor; (iv) C minor.",
+       "bbm": "keyboard dan kertas baluk"
+      },
+      {
+       "kod": "3.1.8",
+       "teks": "Membezakan pembinaan kord major dan minor dalam kedudukan perdu: (i) Antara C major dan C minor; (ii) Antara G major dan G minor; (iii) Antara A major dan A minor.",
+       "bbm": "keyboard dan kertas baluk"
+      },
+      {
+       "kod": "3.1.9",
+       "teks": "Menganalisis keratan skor muzik.",
+       "bbm": "keratan skor muzik"
+      },
+      {
+       "kod": "3.1.10",
+       "teks": "Mengaplikasikan kemahiran membaca dan menulis notasi dalam aktiviti muzik.",
+       "bbm": "kad nilai not"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkara asas membaca dan menulis notasi muzik.",
+      "Menerangkan perkara asas membaca dan menulis notasi muzik.",
+      "Mengaplikasikan pengetahuan dan kemahiran membaca dan menulis notasi muzik dalam aktiviti muzik.",
+      "Menganalisis keratan skor muzik dengan menggunakan pengetahuan dan kemahiran notasi muzik.",
+      "Menilai keratan skor muzik dengan menggunakan pengetahuan dan kemahiran notasi muzik.",
+      "Mencipta cara belajar untuk memahami notasi muzik dengan mengaplikasikan pada alat muzik."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "BIDANG PENGHASILAN MUZIK",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Pengkaryaan muzik",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menyatakan maksud melodi.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menghuraikan maksud melodi.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menyatakan elemen muzik utama yang terdapat dalam melodi. (i) pic; (ii) irama.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menghuraikan maksud aliran melodi. (i) bertangga; (ii) melompat; (iii) mendatar.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Membuat improvisasi melodi terhadap melodi yang diberi.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Mencipta irama sepanjang 8 bar menggunakan: (i) meter 3/4, 4/4; (ii) not semibrif, minim, minim bertitik, krocet bertitik, krocet, kuaver bertitik dan semi kuaver serta tanda rehat.",
+       "bbm": "kad nilai not"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Meletakkan pic pada irama yang telah dicipta.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.8",
+       "teks": "Menganalisis melodi yang telah dicipta dari aspek: (i) aliran melodi; (ii) irama.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.9",
+       "teks": "Mempersembahkan hasil ciptaan melodi.",
+       "bbm": "pentas persembahan kelas"
+      },
+      {
+       "kod": "4.1.11",
+       "teks": "Membuat pembentangan hasil ciptaan melodi.",
+       "bbm": "perisian notasi muzik"
+      },
+      {
+       "kod": "4.1.12",
+       "teks": "Mengamalkan nilai murni dalam penghasilan karya.",
+       "bbm": "senarai semak etika"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkara asas pengkaryaan muzik.",
+      "Menerangkan pengetahuan dan kefahaman asas pengkaryaan muzik.",
+      "Mengaplikasi pengetahuan dan kemahiran penciptaan untuk menghasilkan karya muzik.",
+      "Mengimprovisasi idea dalam penghasilan karya muzik. Mempamerkan nilai murni dalam penghasilan karya.",
+      "Menilai karya sedia ada berdasarkan pengetahuan dan kemahiran muzik. Mengamalkan nilai murni dalam penghasilan karya.",
+      "Mempersembahkan dan memberi penerangan hasil karya muzik kreatif ciptaan sendiri. Mengamalkan nilai murni dalam penghasilan karya serta boleh dicontohi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "BIDANG APRESIASI MUZIK",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Penghayatan pelbagai genre muzik",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menganalisis muzik Klasik Barat yang didengar atau ditonton meliputi aspek berikut: (i) era muzik; (ii) latar belakang muzik; (iii) alat muzik; (iv) fungsi muzik; (v) bentuk muzik; (vi) cara persembahan.",
+       "bbm": "rakaman muzik Klasik Barat"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menulis ulasan muzik Klasik Barat yang didengar atau ditonton meliputi aspek berikut: (i) era muzik; (ii) latar belakang muzik; (iii) alat muzik; (iv) fungsi muzik; (v) bentuk muzik; (vi) cara persembahan.",
+       "bbm": "rakaman muzik Klasik Barat"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Membentangkan dapatan analisis muzik Klasik Barat.",
+       "bbm": "rakaman muzik Klasik Barat"
+      }
+     ],
+     "tp": [
+      "Menyatakan perkara asas tentang muzik yang didengar atau ditonton.",
+      "Menerangkan kefahaman menerusi penulisan tentang muzik yang didengar atau ditonton.",
+      "Mengaplikasi pengetahuan dan kemahiran muzik dalam mengulas karya.",
+      "Menganalisis sesuatu karya menggunakan pengetahuan dan kemahiran muzik.",
+      "Menilai sesuatu karya menggunakan pengetahuan dan kemahiran muzik.",
+      "Menghasilkan dan membentangkan dapatan analisis karya muzik secara kritis dan kreatif serta boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "subjek": "SEJARAH",
+ "label": "TAHUN",
+ "tahun": 5,
+ "sumber": "Tahun 5 - Sejarah - SK.pdf",
+ "rujukan": "Buku teks Sejarah Tahun 5",
+ "nilai": "Cinta akan negara",
+ "bidang": [
+  {
+   "kod": "6.0",
+   "tajuk": "WARISAN NEGARA KITA",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Institusi raja",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan pengertian raja dan kerajaan.",
+       "bbm": "gambar institusi raja"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menerangkan konsep waadat antara raja dengan rakyat.",
+       "bbm": "gambar institusi raja"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menjelaskan makna daulat dan derhaka.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Membandingkan kedudukan serta peranan Raja-raja Melayu dahulu dan kini.",
+       "bbm": "gambar institusi raja"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Menghuraikan negara yang mengamalkan sistem pemerintahan beraja pada masa kini.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "K6.1.6",
+       "teks": "Menyatakan kepentingan menghargai institusi raja.",
+       "bbm": "gambar institusi raja"
+      },
+      {
+       "kod": "K6.1.7",
+       "teks": "Menerangkan kepentingan sikap taat setia terhadap institusi raja.",
+       "bbm": "gambar institusi raja"
+      },
+      {
+       "kod": "K6.1.8",
+       "teks": "Menghuraikan kepentingan mempertahankan kedaulatan institusi raja.",
+       "bbm": "gambar institusi raja"
+      }
+     ],
+     "tp": [
+      "Menyatakan institusi raja sebagai warisan negara.",
+      "Menerangkan institusi raja sebagai warisan negara.",
+      "Menjelaskan institusi raja sebagai warisan negara dengan contoh.",
+      "Menganalisis institusi raja sebagai warisan negara.",
+      "Menilai kepentingan institusi raja sebagai warisan negara.",
+      "Menjana idea mendaulatkan institusi raja sebagai warisan negara."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Agama Islam",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Memerihalkan latar belakang agama dan kepercayaan masyarakat di Tanah Melayu.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menyatakan sejarah kedatangan agama Islam dalam Kesultanan Melayu Melaka.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menerangkan kedudukan agama Islam dalam pentadbiran negeri-negeri Melayu sehingga merdeka.",
+       "bbm": "peta Malaysia"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menjelaskan kedudukan agama Islam sebagai agama Persekutuan.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Menghuraikan peranan agama Islam dalam membentuk perpaduan.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "K6.2.6",
+       "teks": "Menyatakan nilai-nilai keagamaan yang diamalkan ke arah masyarakat harmoni.",
+       "bbm": "buku teks, garis masa"
+      },
+      {
+       "kod": "K6.2.7",
+       "teks": "Menerangkan kepentingan mendaulatkan agama Islam sebagai agama Persekutuan.",
+       "bbm": "gambar rumah ibadat"
+      },
+      {
+       "kod": "K6.2.8",
+       "teks": "Menjelaskan kepentingan membenarkan agama lain diamalkan dengan aman dan damai.",
+       "bbm": "gambar rumah ibadat"
+      }
+     ],
+     "tp": [
+      "Memerihalkan kewujudan agama Islam sebagai warisan negara.",
+      "Menjelaskan kedudukan agama Islam sebagai warisan negara dengan contoh.",
+      "Menunjukkan kedudukan agama Islam sebagai warisan negara.",
+      "Menganalisis peranan agama Islam sebagai warisan negara.",
+      "Menilai kepentingan agama Islam sebagai warisan negara.",
+      "Menjana idea mendaulatkan agama Islam sebagai agama Persekutuan."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Bahasa Melayu",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Menyatakan susur galur bahasa Melayu.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menerangkan wilayah penutur bahasa Melayu di dunia.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menjelaskan peranan bahasa Melayu dahulu dan kini.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "K6.3.4",
+       "teks": "Menyatakan kepentingan bahasa Melayu sebagai warisan negara yang dibanggakan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "K6.3.5",
+       "teks": "Menerangkan kepentingan bahasa Melayu sebagai bahasa perpaduan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "K6.3.6",
+       "teks": "Menjelaskan kepentingan bahasa Melayu sebagai bahasa ilmu.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "K6.3.7",
+       "teks": "Menghuraikan kepentingan mengekalkan penggunaan bahasa ibunda.",
+       "bbm": "peta minda bahasa Melayu"
+      }
+     ],
+     "tp": [
+      "Memerihalkan kewujudan bahasa Melayu sebagai warisan negara.",
+      "Menjelaskan kedudukan bahasa Melayu sebagai warisan negara dengan contoh.",
+      "Menunjukkan kedudukan bahasa Melayu sebagai warisan negara.",
+      "Menganalisis peranan bahasa Melayu sebagai warisan negara.",
+      "Menilai kepentingan bahasa Melayu sebagai warisan negara.",
+      "Menjana idea memartabatkan bahasa Melayu sebagai warisan negara."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "PERJUANGAN KEMERDEKAAN NEGARA",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Campur tangan dan penjajahan kuasa asing",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyatakan istilah campur tangan, penjajahan dan naungan.",
+       "bbm": "peta penjajahan"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menyenaraikan kuasa asing yang campur tangan dan menjajah di negara kita.",
+       "bbm": "peta penjajahan"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menyatakan faktor kedatangan kuasa asing ke negara kita.",
+       "bbm": "peta penjajahan"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menyatakan kesan campur tangan dan penjajahan kuasa asing terhadap pentadbiran dan sosioekonomi.",
+       "bbm": "peta penjajahan"
+      },
+      {
+       "kod": "K7.1.5",
+       "teks": "Menyatakan kepentingan jati diri yang tinggi dalam kalangan generasi muda.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "K7.1.6",
+       "teks": "Menerangkan kepentingan semangat patriotisme dalam mempertahankan kedaulatan negara.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "K7.1.7",
+       "teks": "Menghuraikan kepentingan mengekalkan kedaulatan dan kemakmuran negara kita.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep campur tangan dan penjajahan kuasa asing di negara kita.",
+      "Menerangkan campur tangan dan penjajahan kuasa asing di negara kita dengan contoh.",
+      "Menghubungkait campur tangan dan penjajahan kuasa asing di negara kita.",
+      "Menganalisis maklumat campur tangan dan penjajahan kuasa asing di negara kita.",
+      "Menilai campur tangan dan penjajahan kuasa asing di negara kita.",
+      "Menjana idea mengekang campur tangan dan penjajahan kuasa asing di negara kita."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Perjuangan menentang campur tangan dan penjajahan",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menyenaraikan tokoh tempatan yang menentang campur tangan dan penjajahan kuasa asing.",
+       "bbm": "gambar tokoh sejarah"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menyatakan sebab penentangan tokoh tempatan terhadap campur tangan dan penjajahan kuasa asing.",
+       "bbm": "gambar tokoh sejarah"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menerangkan peristiwa penentangan tokoh terhadap campur tangan dan penjajahan kuasa asing.",
+       "bbm": "gambar tokoh sejarah"
+      },
+      {
+       "kod": "K7.2.4",
+       "teks": "Menyatakan iktibar yang diperoleh daripada perjuangan tokoh terdahulu.",
+       "bbm": "gambar tokoh sejarah"
+      },
+      {
+       "kod": "K7.2.5",
+       "teks": "Menjelaskan kepentingan menghargai perjuangan pemimpin terdahulu.",
+       "bbm": "gambar tokoh pemimpin"
+      },
+      {
+       "kod": "K7.2.6",
+       "teks": "Menghuraikan kepentingan mempertahankan kedaulatan negara.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Menyatakan perjuangan menentang campur tangan dan penjajahan kuasa asing.",
+      "Menerangkan perjuangan menentang campur tangan dan penjajahan kuasa asing.",
+      "Menjelaskan perjuangan menentang campur tangan dan penjajahan kuasa asing dengan contoh.",
+      "Menganalisis perjuangan menentang campur tangan dan penjajahan kuasa asing.",
+      "Menilai kepentingan perjuangan menentang campur tangan dan penjajahan kuasa asing.",
+      "Menjana idea menyemarakkan semangat perjuangan menentang campur tangan dan penjajahan pada masa kini."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Sejarah kemerdekaan 1957",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menamakan tokoh yang berjuang ke arah kemerdekaan.",
+       "bbm": "video detik kemerdekaan"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Menyatakan usaha-usaha ke arah kemerdekaan.",
+       "bbm": "video detik kemerdekaan"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menerangkan detik-detik pengisytiharan kemerdekaan.",
+       "bbm": "video detik kemerdekaan"
+      },
+      {
+       "kod": "K7.3.4",
+       "teks": "Menyatakan pengorbanan tokoh pejuang kemerdekaan yang boleh dicontohi.",
+       "bbm": "video detik kemerdekaan"
+      },
+      {
+       "kod": "K7.3.5",
+       "teks": "Menjelaskan kepentingan permuafakatan dalam perjuangan menuntut kemerdekaan.",
+       "bbm": "video detik kemerdekaan"
+      },
+      {
+       "kod": "K7.3.6",
+       "teks": "Menghuraikan kepentingan mempertahankan kemerdekaan negara.",
+       "bbm": "video detik kemerdekaan"
+      }
+     ],
+     "tp": [
+      "Memerihalkan sejarah kemerdekaan negara 1957.",
+      "Menjelaskan sejarah kemerdekaan negara 1957.",
+      "Membuat urutan sejarah kemerdekaan negara 1957.",
+      "Menganalisis sejarah kemerdekaan negara 1957.",
+      "Menilai sejarah kemerdekaan negara 1957 dalam konteks perjuangan tokoh.",
+      "Menjana idea untuk mengekalkan kemerdekaan negara kepada generasi muda."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "YANG DI-PERTUAN AGONG",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Institusi Yang di-Pertuan Agong",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menyatakan kedudukan Yang di-Pertuan Agong sebagai Ketua Utama Negara.",
+       "bbm": "gambar Yang di-Pertuan Agong"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menyatakan peranan Majlis Raja-Raja dalam pemilihan Yang di-Pertuan Agong.",
+       "bbm": "gambar institusi raja"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menyatakan istiadat pertabalan Yang di-Pertuan Agong.",
+       "bbm": "video istiadat pertabalan"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Menyenaraikan bidang kuasa Yang di-Pertuan Agong.",
+       "bbm": "gambar Yang di-Pertuan Agong"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Menyenaraikan alat-alat kebesaran Yang di-Pertuan Agong dan Raja Permaisuri Agong.",
+       "bbm": "gambar alat kebesaran diraja"
+      },
+      {
+       "kod": "K8.1.6",
+       "teks": "Menyatakan kepentingan menghargai Yang di-Pertuan Agong sebagai tonggak perpaduan.",
+       "bbm": "gambar Yang di-Pertuan Agong"
+      },
+      {
+       "kod": "K8.1.7",
+       "teks": "Menerangkan kepentingan mengekalkan institusi Yang di-Pertuan Agong.",
+       "bbm": "gambar Yang di-Pertuan Agong"
+      },
+      {
+       "kod": "K8.1.8",
+       "teks": "Menghuraikan kepentingan taat setia kepada raja dan negara.",
+       "bbm": "gambar institusi raja"
+      }
+     ],
+     "tp": [
+      "Memerihalkan tentang institusi Yang di-Pertuan Agong.",
+      "Menerangkan tentang institusi Yang di-Pertuan Agong.",
+      "Menjelaskan tentang institusi Yang di-Pertuan Agong dengan contoh.",
+      "Membuat urutan pertabalan Yang di-Pertuan Agong.",
+      "Menilai Institusi Yang di-Pertuan Agong dalam konteks persekutuan.",
+      "Menjana idea mengekalkan institusi Yang di-Pertuan Agong."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "IDENTITI NEGARA KITA",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Jata Negara",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menyatakan sejarah Jata Negara.",
+       "bbm": "gambar Jata Negara"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menyenaraikan lambang pada Jata Negara.",
+       "bbm": "gambar Jata Negara"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menerangkan makna lambang pada Jata Negara.",
+       "bbm": "gambar Jata Negara"
+      },
+      {
+       "kod": "K9.1.4",
+       "teks": "Menyatakan kepentingan menghormati Jata Negara.",
+       "bbm": "gambar Jata Negara"
+      },
+      {
+       "kod": "K9.1.5",
+       "teks": "Menerangkan kepentingan Jata Negara sebagai identiti negara.",
+       "bbm": "gambar Jata Negara"
+      },
+      {
+       "kod": "K9.1.6",
+       "teks": "Menjelaskan kepentingan menghayati dan mengamalkan cogan kata Jata Negara.",
+       "bbm": "gambar Jata Negara"
+      }
+     ],
+     "tp": [
+      "Memerihalkan Jata Negara sebagai identiti negara.",
+      "Menerangkan Jata Negara sebagai identiti negara dengan contoh.",
+      "Membincangkan Jata Negara sebagai identiti negara.",
+      "Memperincikan Jata Negara sebagai identiti negara.",
+      "Menilai kepentingan Jata Negara sebagai identiti negara.",
+      "Menjana idea memartabatkan Jata Negara sebagai identiti negara."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Bendera kebangsaan",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menyatakan sejarah bendera kebangsaan.",
+       "bbm": "bendera Malaysia"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menyatakan nama bendera kebangsaan.",
+       "bbm": "bendera Malaysia"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menerangkan makna warna dan lambang pada bendera kebangsaan.",
+       "bbm": "bendera Malaysia"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Menjelaskan etika penggunaan bendera kebangsaan.",
+       "bbm": "bendera Malaysia"
+      },
+      {
+       "kod": "K9.2.5",
+       "teks": "Menyatakan kepentingan bendera kebangsaan dikibarkan.",
+       "bbm": "bendera Malaysia"
+      },
+      {
+       "kod": "K9.2.6",
+       "teks": "Menjelaskan kepentingan menghormati bendera kebangsaan.",
+       "bbm": "bendera Malaysia"
+      },
+      {
+       "kod": "K9.2.7",
+       "teks": "Menghuraikan kepentingan bendera kebangsaan sebagai simbol perpaduan.",
+       "bbm": "bendera Malaysia"
+      }
+     ],
+     "tp": [
+      "Memerihalkan bendera kebangsaan sebagai identiti negara.",
+      "Menerangkan bendera kebangsaan sebagai identiti negara dengan contoh.",
+      "Membincangkan bendera kebangsaan sebagai identiti negara.",
+      "Memperincikan bendera kebangsaan sebagai identiti negara.",
+      "Menilai kepentingan bendera kebangsaan sebagai identiti negara.",
+      "Menjana idea memartabatkan bendera kebangsaan sebagai identiti negara."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Lagu kebangsaan",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Menyatakan sejarah penciptaan lagu kebangsaan Malaysia.",
+       "bbm": "rakaman lagu Negaraku"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Menyatakan nama lagu kebangsaan Malaysia.",
+       "bbm": "rakaman lagu Negaraku"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Menerangkan lirik dan maksud lagu Negaraku.",
+       "bbm": "rakaman lagu Negaraku"
+      },
+      {
+       "kod": "9.3.4",
+       "teks": "Menjelaskan etika menyanyikan dan mendengar lagu kebangsaan.",
+       "bbm": "rakaman lagu Negaraku"
+      },
+      {
+       "kod": "9.3.5",
+       "teks": "Menghuraikan peranan lagu kebangsaan dalam membentuk jati diri.",
+       "bbm": "rakaman lagu Negaraku"
+      },
+      {
+       "kod": "K9.3.6",
+       "teks": "Menyatakan kepentingan etika ketika menyanyi dan mendengar lagu kebangsaan Malaysia.",
+       "bbm": "rakaman lagu Negaraku"
+      },
+      {
+       "kod": "K9.3.7",
+       "teks": "Menjelaskan kepentingan menghayati dan menjiwai lagu kebangsaan Malaysia.",
+       "bbm": "rakaman lagu Negaraku"
+      },
+      {
+       "kod": "K9.3.8",
+       "teks": "Menghuraikan kepentingan lagu kebangsaan Malaysia sebagai simbol perpaduan.",
+       "bbm": "rakaman lagu Negaraku"
+      }
+     ],
+     "tp": [
+      "Memerihalkan lagu kebangsaan sebagai identiti negara.",
+      "Menerangkan lagu kebangsaan sebagai identiti negara dengan contoh.",
+      "Membincangkan lagu kebangsaan sebagai identiti negara.",
+      "Memperincikan lagu kebangsaan sebagai identiti negara.",
+      "Menilai kepentingan lagu kebangsaan sebagai identiti negara.",
+      "Menjana idea memartabatkan lagu kebangsaan sebagai identiti negara."
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Bahasa kebangsaan",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Menyatakan kedudukan bahasa kebangsaan dan bahasa lain dalam Perlembagaan Persekutuan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "9.4.2",
+       "teks": "Menerangkan peranan bahasa kebangsaan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "9.4.3",
+       "teks": "Menjelaskan institusi yang terlibat dalam mempertahankan kedudukan bahasa kebangsaan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "9.4.4",
+       "teks": "Menghuraikan cabaran penggunaan bahasa Melayu sebagai bahasa kebangsaan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "K9.4.5",
+       "teks": "Menyatakan kepentingan memartabatkan bahasa kebangsaan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "K9.4.6",
+       "teks": "Menerangkan kepentingan menggunakan bahasa kebangsaan dengan betul dalam pertuturan dan penulisan.",
+       "bbm": "peta minda bahasa Melayu"
+      },
+      {
+       "kod": "K9.4.7",
+       "teks": "Menghuraikan kepentingan menghayati dan menjiwai bahasa kebangsaan.",
+       "bbm": "peta minda bahasa Melayu"
+      }
+     ],
+     "tp": [
+      "Memerihalkan bahasa kebangsaan sebagai identiti negara.",
+      "Menerangkan bahasa kebangsaan sebagai identiti negara dengan contoh.",
+      "Membincangkan bahasa kebangsaan sebagai identiti negara.",
+      "Memperincikan bahasa kebangsaan sebagai identiti negara.",
+      "Menilai kepentingan bahasa kebangsaan sebagai identiti negara.",
+      "Menjana idea memartabatkan bahasa kebangsaan sebagai identiti negara."
+     ]
+    },
+    {
+     "kod": "9.5",
+     "teks": "Bunga kebangsaan",
+     "sp": [
+      {
+       "kod": "9.5.1",
+       "teks": "Menyatakan latar belakang pemilihan bunga raya sebagai bunga kebangsaan.",
+       "bbm": "gambar bunga raya"
+      },
+      {
+       "kod": "9.5.2",
+       "teks": "Menyatakan nama dan makna warna merah bunga kebangsaan negara kita.",
+       "bbm": "gambar bunga raya"
+      },
+      {
+       "kod": "9.5.3",
+       "teks": "Menjelaskan perlambangan kelopak bunga kebangsaan dengan prinsip-prinsip Rukun Negara.",
+       "bbm": "gambar bunga raya"
+      },
+      {
+       "kod": "K9.5.4",
+       "teks": "Menyatakan kepentingan bunga raya sebagai bunga kebangsaan.",
+       "bbm": "gambar bunga raya"
+      },
+      {
+       "kod": "K9.5.5",
+       "teks": "Menerangkan kepentingan bunga kebangsaan sebagai lambang perpaduan.",
+       "bbm": "gambar bunga raya"
+      },
+      {
+       "kod": "K9.5.6",
+       "teks": "Menjelaskan kepentingan penggunaan simbol bunga kebangsaan dijadikan lambang dalam setiap aktiviti negara.",
+       "bbm": "gambar bunga raya"
+      }
+     ],
+     "tp": [
+      "Memerihalkan bunga kebangsaan sebagai identiti negara.",
+      "Menerangkan bunga kebangsaan sebagai identiti negara dengan contoh.",
+      "Membincangkan bunga kebangsaan sebagai identiti negara.",
+      "Memperincikan bunga kebangsaan sebagai identiti negara.",
+      "Menilai kepentingan bunga kebangsaan sebagai identiti negara.",
+      "Menjana idea memartabatkan bunga kebangsaan sebagai identiti negara."
+     ]
+    }
+   ]
+  }
+ ]
+}

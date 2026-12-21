@@ -1,0 +1,428 @@
+{
+ "subjek": "REKA BENTUK DAN TEKNOLOGI",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Reka Bentuk dan Teknologi - SMK.pdf",
+ "rujukan": "Buku teks Reka Bentuk dan Teknologi Tingkatan 2",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENYELESAIAN MASALAH SECARA INVENTIF",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Pengenalpastian masalah",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti masalah: (i) bukan inventif; (ii) inventif.",
+       "bbm": "contoh produk harian"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menerangkan proses penyelesaian masalah bukan inventif dan inventif.",
+       "bbm": "video penyelesaian masalah"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud masalah bukan inventif dan inventif dengan membuat hubungkait antara produk dengan objek dari segi fungsinya.",
+      "Menerangkan proses penyelesaian masalah inventif.",
+      "Membina model fungsi menggunakan lukisan sistem fungsi dan membuat rumusan dengan memberi satu contoh percanggahan fizikal.",
+      "Menganalisis percanggahan fizikal pemisahan ruang dan masa.",
+      "Menjustifikasikan cadangan perubahan reka bentuk dalam bentuk jadual.",
+      "Menghasilkan lakaran perubahan produk berdasarkan masalah inventif secara kreatif."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Analisis fungsi",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Membuat hubungkait antara produk dengan objek dari segi fungsinya.",
+       "bbm": "produk dan objek sebenar"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Melukis sistem fungsi.",
+       "bbm": "kertas lukisan sistem"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Membina model fungsi dengan menggunakan garisan interaksi.",
+       "bbm": "carta garisan interaksi"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud masalah bukan inventif dan inventif dengan membuat hubungkait antara produk dengan objek dari segi fungsinya.",
+      "Menerangkan proses penyelesaian masalah inventif.",
+      "Membina model fungsi menggunakan lukisan sistem fungsi dan membuat rumusan dengan memberi satu contoh percanggahan fizikal.",
+      "Menganalisis percanggahan fizikal pemisahan ruang dan masa.",
+      "Menjustifikasikan cadangan perubahan reka bentuk dalam bentuk jadual.",
+      "Menghasilkan lakaran perubahan produk berdasarkan masalah inventif secara kreatif."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Percanggahan fizikal",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengenal pasti dan menganalisis percanggahan fizikal.",
+       "bbm": "contoh kaki meja"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Mencadangkan pemilihan prinsip inventif.",
+       "bbm": "kad prinsip inventif"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menjustifikasikan cadangan perubahan reka bentuk berdasarkan pemilihan prinsip inventif.",
+       "bbm": "jadual justifikasi reka bentuk"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Menghasilkan lakaran produk berfokuskan bahagian yang mempunyai masalah inventif.",
+       "bbm": "kertas lakaran, pensel"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud masalah bukan inventif dan inventif dengan membuat hubungkait antara produk dengan objek dari segi fungsinya.",
+      "Menerangkan proses penyelesaian masalah inventif.",
+      "Membina model fungsi menggunakan lukisan sistem fungsi dan membuat rumusan dengan memberi satu contoh percanggahan fizikal.",
+      "Menganalisis percanggahan fizikal pemisahan ruang dan masa.",
+      "Menjustifikasikan cadangan perubahan reka bentuk dalam bentuk jadual.",
+      "Menghasilkan lakaran perubahan produk berdasarkan masalah inventif secara kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "APLIKASI TEKNOLOGI",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Teknologi pembuatan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti teknologi pembuatan produk.",
+       "bbm": "video teknologi pembuatan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menghuraikan proses pembuatan produk berdasarkan teknologi pembuatan konvensional dengan pembuatan moden.",
+       "bbm": "carta alir proses pembuatan"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Membanding beza teknologi pembuatan konvensional dengan pembuatan moden dalam proses penghasilan produk.",
+       "bbm": "jadual banding beza"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Membuat lakaran model 3D bermaklumat.",
+       "bbm": "kertas lakaran isometrik"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menganalisis lakaran model 3D.",
+       "bbm": "senarai semak lakaran"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Membuat acuan model 3D.",
+       "bbm": "bahan acuan silikon"
+      },
+      {
+       "kod": "2.1.7",
+       "teks": "Membuat model 3D berdasarkan proses kerja: (i) Secara acuan; (ii) Menggunakan pen 3D.",
+       "bbm": "pen 3D, acuan"
+      },
+      {
+       "kod": "2.1.8",
+       "teks": "Membuat kemasan model 3D menggunakan electrostatic dan electroplating.",
+       "bbm": "kit penyaduran elektrik"
+      },
+      {
+       "kod": "2.1.9",
+       "teks": "Menilai model 3D yang telah dihasilkan.",
+       "bbm": "borang penilaian model"
+      },
+      {
+       "kod": "2.1.10",
+       "teks": "Menjana idea untuk penghasilan reka bentuk produk yang lebih efisien.",
+       "bbm": "peta minda idea"
+      }
+     ],
+     "tp": [
+      "Menyatakan teknologi yang digunakan dalam reka bentuk pembuatan.",
+      "Menjelaskan proses pembuatan produk.",
+      "Menghasilkan lakaran 3D dan model yang mempunyai maklumat yang lengkap iaitu dari segi prinsip, elemen, bahan dan ukuran.",
+      "Menganalisis bahan yang sesuai dan lakaran untuk membuat model 3D.",
+      "Menjustifikasi prinsip dan elemen reka bentuk model 3D.",
+      "Membuat kemasan model 3D dan memperinci ujian bagi mengukur tahap keberkesanan model yang dibina dan menjana idea untuk produk yang lebih efisien."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Reka bentuk mekanikal",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti komponen mekanikal.",
+       "bbm": "gear, tuil, takal"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelaskan bagaimana sistem mekanikal berfungsi pada produk yang dipilih.",
+       "bbm": "produk mekanikal sebenar"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menghasilkan lakaran 3D reka bentuk gajet yang menggunakan komponen sistem mekanikal yang dipilih.",
+       "bbm": "kertas lakaran 3D"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Menganalisis kesesuaian komponen yang digunakan untuk membina gajet.",
+       "bbm": "komponen mekanikal"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Membuat rumusan kekuatan dan kelemahan komponen sistem mekanikal yang dipilih untuk membina gajet.",
+       "bbm": "jadual kekuatan kelemahan"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Membina gajet mekanikal berfungsi.",
+       "bbm": "kit gajet mekanikal"
+      },
+      {
+       "kod": "2.2.7",
+       "teks": "Memberi cadangan untuk penambahbaikan kepada sistem tersebut berdasarkan pandangan murid.",
+       "bbm": "borang cadangan penambahbaikan"
+      }
+     ],
+     "tp": [
+      "Mengetahui nama komponen mekanikal dan fungsinya yang terdapat dalam sesuatu produk.",
+      "Menerangkan sistem mekanikal yang terdapat dalam gajet yang dipilih.",
+      "Memberi contoh bagaimana komponen dalam sistem mekanikal berfungsi berdasarkan kepada produk yang dipilih.",
+      "Menganalisis fungsi komponen sistem mekanikal pada sesuatu produk.",
+      "Memberi justifikasi kepada komponen sistem mekanikal yang dipilih.",
+      "Membina gajet mekanikal berfungsi dan mencadangkan penambahbaikan setelah pengujian ke atas kefungsian dibuat."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Reka bentuk elektrik",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Mengenal pasti dan menjelaskan elemen sistem elektrik iaitu sumber, medium, beban dan kawalan.",
+       "bbm": "bateri, wayar, mentol"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menunjuk cara reka bentuk litar peralatan elektrik: (i) Keselamatan; (ii) Kedudukan peranti dalam litar; (iii) Sambungan litar.",
+       "bbm": "papan litar, multimeter"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Membuat pengiraan parameter elektrik dalam reka bentuk litar.",
+       "bbm": "kalkulator, Hukum Ohm"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menghasilkan lakaran reka bentuk litar elektrik yang akan dibuat.",
+       "bbm": "kertas lakaran litar"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Menganalisis elemen sistem elektrik pada gajet yang akan dihasilkan.",
+       "bbm": "gambar rajah litar"
+      },
+      {
+       "kod": "2.3.6",
+       "teks": "Membina gajet elektrik berfungsi.",
+       "bbm": "kit gajet elektrik"
+      },
+      {
+       "kod": "2.3.7",
+       "teks": "Membuat pengujian dan penilaian kefungsian gajet.",
+       "bbm": "multimeter"
+      },
+      {
+       "kod": "2.3.8",
+       "teks": "Mencadang penambahbaikan ke atas reka bentuk gajet yang telah dibina.",
+       "bbm": "borang penilaian gajet"
+      }
+     ],
+     "tp": [
+      "Menyatakan elemen yang terdapat dalam sistem elektrik.",
+      "Menerangkan fungsi setiap elemen sistem elektrik.",
+      "Membuat pengiraan parameter elektrik bagi memastikan sumber, medium, beban dan kawalan sesuai digunakan dalam reka bentuk gajet yang dihasilkan.",
+      "Menganalisis parameter voltan, arus, rintangan dan kuasa pada satu gajet elektrik.",
+      "Memberi justifikasi kepada produk sistem elektrik yang dipilih dari sudut kesesuaian reka bentuk dan keselamatan.",
+      "Membina gajet yang berfungsi dan memenuhi kriteria reka bentuk litar elektrik."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Reka bentuk elektronik",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menyatakan maksud mikropengawal (microcontroller) dan mikropemproses (microprocessor).",
+       "bbm": "papan mikropengawal"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menjelaskan bahagian-bahagian yang terdapat dalam mikropengawal (microcontroller).",
+       "bbm": "carta bahagian mikropengawal"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menghasilkan lakaran reka bentuk litar elektronik.",
+       "bbm": "kertas lakaran litar"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Membina litar simulasi yang berfungsi dengan perisian khas.",
+       "bbm": "perisian simulasi litar"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Membuat penyambungan litar input dan litar output kepada mikropengawal (microcontroller).",
+       "bbm": "mikropengawal, papan reka"
+      },
+      {
+       "kod": "2.4.6",
+       "teks": "Menulis pengaturcaraan mudah berdasarkan penyambungan litar input dan litar output.",
+       "bbm": "komputer, perisian pengaturcaraan"
+      },
+      {
+       "kod": "2.4.7",
+       "teks": "Membuat pengujian dan penilaian kefungsian litar elektronik.",
+       "bbm": "multimeter, litar elektronik"
+      },
+      {
+       "kod": "2.4.8",
+       "teks": "Mencadangkan penambahbaikan ke atas reka bentuk litar elektronik.",
+       "bbm": "borang penambahbaikan litar"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud dan bahagian-bahagian yang terdapat dalam mikropengawal (microcontroller).",
+      "Menerangkan fungsi peranti yang terdapat dalam litar mikropengawal (microcontroller).",
+      "Melakar reka bentuk litar elektronik menggunakan mikropengawal (microcontroller).",
+      "Menguji kefungsian litar yang menggunakan mikropengawal (microcontroller).",
+      "Membuat justifikasi kawalan atur cara input dan output bagi menyelesaikan masalah.",
+      "Membina litar elektronik kawalan mikropengawal (microcontroller) yang berfungsi."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Reka bentuk akuaponik",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Menyatakan maksud dan menerangkan reka bentuk akuaponik.",
+       "bbm": "video sistem akuaponik"
+      },
+      {
+       "kod": "2.5.2",
+       "teks": "Menjelaskan kelebihan reka bentuk akuaponik.",
+       "bbm": "carta kelebihan akuaponik"
+      },
+      {
+       "kod": "2.5.3",
+       "teks": "Mengenal pasti komponen akuaponik.",
+       "bbm": "gambar komponen akuaponik"
+      },
+      {
+       "kod": "2.5.4",
+       "teks": "Melakar reka bentuk sistem akuaponik bermaklumat.",
+       "bbm": "kertas lakaran, pensel"
+      },
+      {
+       "kod": "2.5.5",
+       "teks": "Menganalisis lakaran reka bentuk sistem akuaponik.",
+       "bbm": "senarai semak lakaran"
+      },
+      {
+       "kod": "2.5.6",
+       "teks": "Membina model reka bentuk sistem akuaponik.",
+       "bbm": "pam air, bekas, paip"
+      },
+      {
+       "kod": "2.5.7",
+       "teks": "Menilai model reka bentuk sistem akuaponik.",
+       "bbm": "borang penilaian model"
+      },
+      {
+       "kod": "2.5.8",
+       "teks": "Mencadangkan penambahbaikan reka bentuk sistem akuaponik yang lebih efisien.",
+       "bbm": "peta minda penambahbaikan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud reka bentuk sistem akuaponik.",
+      "Menerangkan kelebihan reka bentuk sistem akuaponik.",
+      "Membuat lakaran dan membina model reka bentuk sistem akuaponik.",
+      "Menganalisis model reka bentuk sistem akuaponik selepas pengujian dibuat.",
+      "Memberi justifikasi model reka bentuk akuaponik berdasarkan elemen dan prinsip reka bentuk.",
+      "Menghasilkan laporan lengkap model reka bentuk sistem akuaponik."
+     ]
+    },
+    {
+     "kod": "2.6",
+     "teks": "Reka bentuk makanan",
+     "sp": [
+      {
+       "kod": "2.6.1",
+       "teks": "Mentakrifkan reka bentuk makanan.",
+       "bbm": "gambar reka bentuk makanan"
+      },
+      {
+       "kod": "2.6.2",
+       "teks": "Menjelaskan kepentingan reka bentuk makanan.",
+       "bbm": "video reka bentuk makanan"
+      },
+      {
+       "kod": "2.6.3",
+       "teks": "Mengaplikasikan penggunaan alatan dan perkakasan dalam proses penyediaan reka bentuk makanan.",
+       "bbm": "alatan dapur, acuan"
+      },
+      {
+       "kod": "2.6.4",
+       "teks": "Melakar serta menjustifikasikan reka bentuk dan pembungkusan makanan.",
+       "bbm": "kertas lakaran pembungkusan"
+      },
+      {
+       "kod": "2.6.5",
+       "teks": "Menghasilkan reka bentuk dan pembungkus makanan.",
+       "bbm": "bahan makanan, pembungkus"
+      },
+      {
+       "kod": "2.6.6",
+       "teks": "Menilai reka bentuk makanan yang dihasilkan.",
+       "bbm": "borang penilaian produk"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud dan kepentingan reka bentuk makanan.",
+      "Menerangkan kategori alat dan perkakasan dalam proses reka bentuk makanan.",
+      "Melakar reka bentuk dan pembungkusan makanan.",
+      "Menganalisis kesesuaian elemen dan prinsip dalam lakaran reka bentuk makanan.",
+      "Menjustifikasikan pemilihan elemen dan prinsip dalam reka bentuk makanan.",
+      "Menghasilkan reka bentuk dan pembungkusan makanan."
+     ]
+    }
+   ]
+  }
+ ]
+}

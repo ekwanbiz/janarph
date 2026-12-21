@@ -1,0 +1,562 @@
+{
+ "subjek": "PENDIDIKAN MORAL",
+ "label": "TAHUN",
+ "tahun": 4,
+ "sumber": "Tahun 4 - Pendidikan Moral - SK.pdf",
+ "rujukan": "Buku teks Pendidikan Moral Tahun 4",
+ "nilai": "Hormat",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "SAYA DAN JIRAN",
+   "sk": [
+    {
+     "kod": "1.0",
+     "teks": "Amalan ajaran agama atau kepercayaan mengeratkan hubungan sesama jiran",
+     "sp": [
+      {
+       "kod": "1.1",
+       "teks": "Memberikan contoh amalan agama atau kepercayaan yang dianuti oleh jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "1.2",
+       "teks": "Memerihalkan amalan ajaran agama atau kepercayaan yang dapat mengeratkan hubungan sesama jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "1.3",
+       "teks": "Menghuraikan kepentingan menghormati amalan ajaran agama atau kepercayaan jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan ajaran agama atau kepercayaan jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "1.5",
+       "teks": "Mengamalkan sikap menghormati amalan ajaran agama atau kepercayaan jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan amalan agama atau kepercayaan yang dianuti oleh jiran.",
+      "Menerangkan amalan ajaran agama atau kepercayaan yang dapat mengeratkan hubungan sesama jiran.",
+      "Menghubungkait sikap menghormati amalan ajaran agama atau kepercayaan jiran dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan ajaran agama atau kepercayaan jiran.",
+      "Menghayati dan melaksanakan sikap menghormati amalan ajaran agama atau kepercayaan jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menghormati amalan ajaran agama atau kepercayaan jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "2.0",
+     "teks": "Prihatin terhadap keperluan dan kebajikan jiran",
+     "sp": [
+      {
+       "kod": "2.1",
+       "teks": "Memberikan contoh prihatin terhadap keperluan dan kebajikan jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "2.2",
+       "teks": "Menjelaskan cara bersikap prihatin terhadap keperluan dan kebajikan jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "2.3",
+       "teks": "Menghuraikan kepentingan bersikap prihatin terhadap keperluan dan kebajikan jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "2.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan bersikap prihatin terhadap keperluan dan kebajikan jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "2.5",
+       "teks": "Mengamalkan sikap prihatin terhadap keperluan dan kebajikan jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh prihatin terhadap keperluan dan kebajikan jiran.",
+      "Menerangkan cara bersikap prihatin terhadap keperluan dan kebajikan jiran.",
+      "Menghubungkait sikap prihatin terhadap keperluan dan kebajikan jiran dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan bersikap prihatin terhadap keperluan dan kebajikan jiran.",
+      "Menghayati dan melaksanakan sikap prihatin terhadap keperluan dan kebajikan jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap prihatin terhadap keperluan dan kebajikan jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "3.0",
+     "teks": "Tanggungjawab terhadap jiran",
+     "sp": [
+      {
+       "kod": "3.1",
+       "teks": "Memberikan contoh situasi bertanggungjawab terhadap jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "3.2",
+       "teks": "Menghuraikan cara menjalankan tanggungjawab terhadap jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "3.3",
+       "teks": "Mengkaji kepentingan melaksanakan tanggungjawab terhadap jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "3.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap bertanggungjawab terhadap jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "3.5",
+       "teks": "Mengamalkan sikap bertanggungjawab terhadap jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh situasi bertanggungjawab terhadap jiran.",
+      "Menerangkan cara menjalankan tanggungjawab terhadap jiran.",
+      "Menghubungkait tanggungjawab terhadap jiran dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap bertanggungjawab terhadap jiran.",
+      "Menghayati dan melaksanakan sikap bertanggungjawab terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bertanggungjawab terhadap jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "4.0",
+     "teks": "Berterima kasih terhadap jiran",
+     "sp": [
+      {
+       "kod": "4.1",
+       "teks": "Menyenaraikan cara berterima kasih terhadap jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "4.2",
+       "teks": "Menjelaskan kepentingan sikap berterima kasih terhadap jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "4.3",
+       "teks": "Meramalkan kesan pengabaian sikap berterima kasih terhadap jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap berterima kasih terhadap jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "4.5",
+       "teks": "Mengamalkan sikap berterima kasih terhadap jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan cara berterima kasih terhadap jiran.",
+      "Menerangkan kepentingan sikap berterima kasih terhadap jiran.",
+      "Menghubungkait pengabaian sikap berterima kasih terhadap jiran dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap berterima kasih terhadap jiran.",
+      "Menghayati dan melaksanakan sikap berterima kasih terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap berterima kasih terhadap jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "5.0",
+     "teks": "Beradab sopan dan berbudi pekerti mulia terhadap jiran",
+     "sp": [
+      {
+       "kod": "5.1",
+       "teks": "Memberikan contoh amalan beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "5.2",
+       "teks": "Menjelaskan cara beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "5.3",
+       "teks": "Menaakul kepentingan beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "5.5",
+       "teks": "Mengamalkan perlakuan beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh perlakuan beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+      "Menerangkan cara beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+      "Menghubungkait amalan beradab sopan dan berbudi pekerti mulia terhadap jiran dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan beradab sopan dan berbudi pekerti mulia terhadap jiran.",
+      "Menghayati dan melaksanakan sikap beradab sopan dan berbudi pekerti mulia terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap beradab sopan dan berbudi pekerti mulia terhadap jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "6.0",
+     "teks": "Hormati jiran",
+     "sp": [
+      {
+       "kod": "6.1",
+       "teks": "Memberikan contoh perlakuan menghormati jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "6.2",
+       "teks": "Menghuraikan cara menghormati jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "6.3",
+       "teks": "Mengkaji kelebihan amalan menghormati jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "6.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap menghormati jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "6.5",
+       "teks": "Mengamalkan sikap menghormati jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh perlakuan menghormati jiran.",
+      "Menerangkan cara menghormati jiran.",
+      "Menghubungkait amalan menghormati jiran dengan kelebihannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap menghormati jiran.",
+      "Menghayati dan melaksanakan sikap menghormati jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menghormati jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "7.0",
+     "teks": "Sayangi jiran",
+     "sp": [
+      {
+       "kod": "7.1",
+       "teks": "Memberikan contoh perlakuan menyayangi jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "7.2",
+       "teks": "Menghuraikan cara menyayangi jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "7.3",
+       "teks": "Merumuskan kebaikan menyayangi jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "7.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap menyayangi jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "7.5",
+       "teks": "Mengamalkan sikap menyayangi jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh perlakuan menyayangi jiran.",
+      "Menerangkan cara menyayangi jiran.",
+      "Menghubungkait amalan menyayangi jiran dengan kebaikannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap menyayangi jiran.",
+      "Menghayati dan melaksanakan sikap menyayangi jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap menyayangi jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "8.0",
+     "teks": "Tindakan yang adil terhadap jiran",
+     "sp": [
+      {
+       "kod": "8.1",
+       "teks": "Memberikan contoh tindakan yang adil terhadap jiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "8.2",
+       "teks": "Menjelaskan kebaikan bersikap adil terhadap jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "8.3",
+       "teks": "Menghuraikan kesan jika tidak bertindak adil terhadap jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "8.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan tindakan yang adil terhadap jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "8.5",
+       "teks": "Mengamalkan tindakan yang adil terhadap jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh tindakan yang adil terhadap jiran.",
+      "Menerangkan kebaikan bersikap adil terhadap jiran.",
+      "Menghubungkait amalan tidak bertindak adil terhadap jiran dengan kesannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan tindakan yang adil terhadap jiran.",
+      "Menghayati dan melaksanakan tindakan yang adil terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan tindakan yang adil terhadap jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "9.0",
+     "teks": "Berani terhadap jiran demi kesejahteraan bersama",
+     "sp": [
+      {
+       "kod": "9.1",
+       "teks": "Memberikan contoh sikap berani terhadap jiran demi kesejahteraan bersama.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "9.2",
+       "teks": "Menghuraikan cabaran yang dihadapi ketika bertindak berani terhadap jiran demi kesejahteraan bersama.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "9.3",
+       "teks": "Menaakul kepentingan bersikap berani terhadap jiran demi kesejahteraan bersama.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "9.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap berani terhadap jiran demi kesejahteraan bersama.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "9.5",
+       "teks": "Mengamalkan sikap berani terhadap jiran demi kesejahteraan bersama.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh sikap berani terhadap jiran demi kesejahteraan bersama.",
+      "Menerangkan cabaran yang dihadapi ketika bertindak berani terhadap jiran demi kesejahteraan bersama.",
+      "Menghubungkait sikap berani terhadap jiran demi kesejahteraan bersama dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap berani terhadap jiran demi kesejahteraan bersama.",
+      "Menghayati dan melaksanakan sikap berani terhadap jiran demi kesejahteraan bersama dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap berani terhadap jiran demi kesejahteraan bersama secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "10.0",
+     "teks": "Amalan jujur dalam hidup berjiran",
+     "sp": [
+      {
+       "kod": "10.1",
+       "teks": "Menyenaraikan ciri kejujuran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "10.2",
+       "teks": "Mengenal pasti situasi bersikap jujur terhadap jiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "10.3",
+       "teks": "Menghuraikan manfaat bersikap jujur terhadap jiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "10.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap jujur terhadap jiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "10.5",
+       "teks": "Mengamalkan sikap jujur terhadap jiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri kejujuran.",
+      "Menerangkan situasi bersikap jujur terhadap jiran.",
+      "Menghubungkait sikap jujur terhadap jiran dengan manfaatnya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap jujur terhadap jiran.",
+      "Menghayati dan melaksanakan sikap jujur terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap jujur terhadap jiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "11.0",
+     "teks": "Amalan rajin dalam hidup berjiran",
+     "sp": [
+      {
+       "kod": "11.1",
+       "teks": "Memberikan contoh amalan rajin dalam hidup berjiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "11.2",
+       "teks": "Menjelaskan cara bersikap rajin dalam hidup berjiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "11.3",
+       "teks": "Mengenal pasti kepentingan amalan rajin dalam hidup berjiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "11.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan sikap rajin dalam hidup berjiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "11.5",
+       "teks": "Mengamalkan sikap rajin dalam hidup berjiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan rajin dalam hidup berjiran.",
+      "Menerangkan cara bersikap rajin dalam hidup berjiran.",
+      "Menghubungkait amalan rajin dalam hidup berjiran dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan sikap rajin dalam hidup berjiran.",
+      "Menghayati dan melaksanakan sikap rajin terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap rajin dalam hidup berjiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "12.0",
+     "teks": "Amalan kerjasama dalam hidup berjiran",
+     "sp": [
+      {
+       "kod": "12.1",
+       "teks": "Memberikan contoh amalan kerjasama dalam hidup berjiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "12.2",
+       "teks": "Menjelaskan cara mengekalkan amalan kerjasama dalam hidup berjiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "12.3",
+       "teks": "Menghuraikan kebaikan amalan kerjasama dalam hidup berjiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "12.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan kerjasama dalam hidup berjiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "12.5",
+       "teks": "Mengamalkan sikap bekerjasama dalam hidup berjiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan kerjasama dalam hidup berjiran.",
+      "Menerangkan cara mengekalkan amalan kerjasama dalam hidup berjiran.",
+      "Menghubungkait amalan kerjasama dalam hidup berjiran dengan kebaikannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan kerjasama dalam hidup berjiran.",
+      "Menghayati dan melaksanakan sikap bekerjasama terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bekerjasama dalam hidup berjiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "13.0",
+     "teks": "Amalan kesederhanaan dalam hidup berjiran",
+     "sp": [
+      {
+       "kod": "13.1",
+       "teks": "Memberikan contoh amalan kesederhanaan dalam hidup berjiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "13.2",
+       "teks": "Memerihalkan cara bersikap sederhana dalam hidup berjiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "13.3",
+       "teks": "Mengenal pasti kelebihan amalan kesederhanaan dalam hidup berjiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "13.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan sederhana dalam hidup berjiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "13.5",
+       "teks": "Mengamalkan sikap sederhana dalam hidup berjiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan contoh amalan kesederhanaan dalam hidup berjiran.",
+      "Menerangkan cara bersikap sederhana dalam hidup berjiran.",
+      "Menghubungkait amalan kesederhanaan dalam hidup berjiran dengan kelebihannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan sederhana dalam hidup berjiran.",
+      "Menghayati dan melaksanakan sikap sederhana terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap sederhana dalam hidup berjiran secara tekal serta boleh dicontohi."
+     ]
+    },
+    {
+     "kod": "14.0",
+     "teks": "Amalan toleransi dalam hidup berjiran",
+     "sp": [
+      {
+       "kod": "14.1",
+       "teks": "Memberikan contoh amalan toleransi dalam hidup berjiran.",
+       "bbm": "kad gambar situasi"
+      },
+      {
+       "kod": "14.2",
+       "teks": "Menghuraikan cara memupuk amalan toleransi dalam hidup berjiran.",
+       "bbm": "peta bulatan"
+      },
+      {
+       "kod": "14.3",
+       "teks": "Mengkaji kepentingan amalan toleransi dalam hidup berjiran.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "14.4",
+       "teks": "Mengekspresikan perasaan berkaitan dengan amalan toleransi dalam hidup berjiran.",
+       "bbm": "jurnal perasaan"
+      },
+      {
+       "kod": "14.5",
+       "teks": "Mengamalkan sikap bertoleransi dalam hidup berjiran.",
+       "bbm": "main peranan"
+      }
+     ],
+     "tp": [
+      "Menyatakan amalan toleransi dalam hidup berjiran.",
+      "Menerangkan cara memupuk amalan toleransi dalam hidup berjiran.",
+      "Menghubungkait amalan toleransi dalam hidup berjiran dengan kepentingannya.",
+      "Mengenal pasti dan mempamerkan perasaan berkaitan dengan amalan toleransi dalam hidup berjiran.",
+      "Menghayati dan melaksanakan sikap bertoleransi terhadap jiran dalam kehidupan harian.",
+      "Menghayati dan mengamalkan sikap bertoleransi dalam hidup berjiran secara tekal serta boleh dicontohi."
+     ]
+    }
+   ]
+  }
+ ]
+}

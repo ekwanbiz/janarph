@@ -1,0 +1,263 @@
+{
+ "subjek": "BAHASA MELAYU (SJK)",
+ "label": "TAHUN",
+ "tahun": 1,
+ "sumber": "Tahun 1 - Bahasa Melayu - SJK KP2027.pdf",
+ "rujukan": "Buku teks Bahasa Melayu Tahun 1",
+ "nilai": "Kesopanan",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN MENDENGAR",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Mendengar dan memahami maklumat penting dengan telitinya.",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mendengar untuk mengecam nama pelbagai bunyi persekitaran melalui lagu dan permainan bahasa.",
+       "bbm": "rakaman bunyi persekitaran"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Mendengar untuk mengecam nama abjad dan bunyi suku kata melalui lagu yang berirama lagu kanak-kanak dan permainan bahasa.",
+       "bbm": "kad abjad"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Mendengar untuk mengecam sebutan perkataan, frasa dan ujaran dengan intonasi yang sesuai.",
+       "bbm": "rakaman audio"
+      }
+     ],
+     "tp": [
+      "Mendengar untuk memberikan respons yang sesuai terhadap pelbagai bunyi dan ujaran.",
+      "Mendengar dan memahami pelbagai ujaran, arahan dan pertanyaan berdasarkan situasi serta memberikan respons yang sesuai.",
+      "Mendengar untuk mendapatkan maklumat berdasarkan situasi harian serta memberikan respons secara sopan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Mendengar dan memberikan respons terhadap maklumat yang disaring secara sopan.",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mendengar untuk memberikan respons terhadap ujaran yang disampaikan secara sopan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Mendengar untuk memberikan respons terhadap ucapan yang sopan mengikut situasi; (i) ucapan selamat; (ii) ucapan penghargaan; (iii) permohonan maaf.",
+       "bbm": "kad situasi ucapan"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mendengar untuk memberikan respons terhadap arahan dan pertanyaan secara sopan mengikut situasi di sekolah.",
+       "bbm": "kad arahan bergambar"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Mendengar untuk memberikan respons terhadap arahan dan pertanyaan secara sopan mengikut situasi di rumah.",
+       "bbm": "kad arahan bergambar"
+      }
+     ],
+     "tp": [
+      "Mendengar untuk memberikan respons yang sesuai terhadap pelbagai bunyi dan ujaran.",
+      "Mendengar dan memahami pelbagai ujaran, arahan dan pertanyaan berdasarkan situasi serta memberikan respons yang sesuai.",
+      "Mendengar untuk mendapatkan maklumat berdasarkan situasi harian serta memberikan respons secara sopan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KEMAHIRAN BERTUTUR",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Bertutur berdasarkan maklumat penting secara sopan dalam pelbagai situasi.",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengajuk bunyi persekitaran melalui lagu dan permainan bahasa.",
+       "bbm": "rakaman bunyi persekitaran"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menyebut abjad dan bunyi suku kata dengan sebutan yang betul melalui lagu dan permainan bahasa.",
+       "bbm": "kad abjad"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menyebut perkataan, frasa, dan ujaran yang didengar dengan sebutan yang betul dan intonasi yang sesuai.",
+       "bbm": "kad perkataan"
+      }
+     ],
+     "tp": [
+      "Menyebut bunyi abjad, perkataan, frasa dan ujaran dengan betul.",
+      "Memerihalkan tentang diri dengan perkataan, frasa dan ayat menggunakan intonasi yang sesuai.",
+      "Menyampaikan sesuatu perkara berdasarkan konteks menggunakan sebutan yang betul dan intonasi yang sesuai serta sopan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Bertutur dan memberikan respons terhadap maklumat yang disaring secara berhemah.",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyebut dan menggunakan ujaran secara sopan mengikut situasi di sekolah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menyebut dan menggunakan ujaran secara sopan mengikut situasi di rumah.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyebut bunyi abjad, perkataan, frasa dan ujaran dengan betul.",
+      "Memerihalkan tentang diri dengan perkataan, frasa dan ayat menggunakan intonasi yang sesuai.",
+      "Menyampaikan sesuatu perkara berdasarkan konteks menggunakan sebutan yang betul dan intonasi yang sesuai serta sopan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Bertutur dan menyampaikan pelbagai maklumat secara berhemah.",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Bertutur tentang perihal diri dengan menggunakan perkataan, frasa dan ayat secara spontan dan sopan berdasarkan konteks.",
+       "bbm": "gambar diri dan keluarga"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Bercerita tentang cerita yang mengandungi nilai-nilai murni berdasarkan bahan.",
+       "bbm": "buku cerita bergambar"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Berlakon tentang cerita yang mengandungi nilai-nilai murni berdasarkan konteks.",
+       "bbm": "skrip dan prop lakonan"
+      }
+     ],
+     "tp": [
+      "Menyebut bunyi abjad, perkataan, frasa dan ujaran dengan betul.",
+      "Memerihalkan tentang diri dengan perkataan, frasa dan ayat menggunakan intonasi yang sesuai.",
+      "Menyampaikan sesuatu perkara berdasarkan konteks menggunakan sebutan yang betul dan intonasi yang sesuai serta sopan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KEMAHIRAN MEMBACA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Membaca pelbagai bahan dan mendapatkan maklumat penting.",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Membaca untuk mengenal, mengecam simbol dan abjad melalui lagu dan permainan bahasa.",
+       "bbm": "kad abjad"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Membaca suku kata dan perkataan melalui lagu dan permainan bahasa.",
+       "bbm": "kad suku kata"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Membaca perkataan, frasa dan ayat dengan sebutan yang betul.",
+       "bbm": "kad bacaan"
+      }
+     ],
+     "tp": [
+      "Mengenal, mengecam simbol dan abjad serta membaca suku kata, perkataan dan frasa ayat dengan sebutan yang betul.",
+      "Membaca dan memahami ayat dengan sebutan dan intonasi yang betul.",
+      "Membaca dan mengenal pasti maklumat daripada bahan berdasarkan konteks."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
+       "bbm": "kad bacaan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
+       "bbm": "petikan teks ringkas"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Mengenal, mengecam simbol dan abjad serta membaca suku kata, perkataan dan frasa ayat dengan sebutan yang betul.",
+      "Membaca dan memahami ayat dengan sebutan dan intonasi yang betul.",
+      "Membaca dan mengenal pasti maklumat daripada bahan berdasarkan konteks."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KEMAHIRAN MENULIS",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Melakar pelbagai bentuk atau corak yang sesuai.",
+       "bbm": "lembaran corak dan garisan"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Membentuk dan menekap abjad dengan betulnya.",
+       "bbm": "kad abjad"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menyalin abjad, suku kata, perkataan, frasa dan ayat.",
+       "bbm": "kad abjad"
+      }
+     ],
+     "tp": [
+      "Membentuk corak, menekap dan menyalin abjad, suku kata, perkataan dan frasa secara mekanis.",
+      "Menulis ayat mudah dengan betul.",
+      "Menulis ayat mudah tentang diri dengan betul."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Membina dan menulis ayat yang bermakna.",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menggabungkan dan membentuk suku kata, perkataan dan frasa.",
+       "bbm": "kad suku kata"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Membina dan menulis ayat dengan binaan ayat yang betul.",
+       "bbm": "kad jalur ayat"
+      }
+     ],
+     "tp": [
+      "Membentuk corak, menekap dan menyalin abjad, suku kata, perkataan dan frasa secara mekanis.",
+      "Menulis ayat mudah dengan betul.",
+      "Menulis ayat mudah tentang diri dengan betul."
+     ]
+    }
+   ]
+  }
+ ]
+}

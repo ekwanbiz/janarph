@@ -1,0 +1,259 @@
+{
+ "subjek": "ASAS SAINS KOMPUTER",
+ "label": "TINGKATAN",
+ "tahun": 3,
+ "sumber": "Tingkatan 3 - Asas Sains Komputer - SMK.pdf",
+ "rujukan": "Buku teks Asas Sains Komputer Tingkatan 3",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KONSEP ASAS PEMIKIRAN KOMPUTASIONAL",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Pembangunan Atur Cara (Projek)",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menggunakan konsep pemikiran komputasional dalam fasa pembangunan atur cara bagi membangunkan atur cara aritmetik: (i) Analisis masalah; (ii) Reka bentuk atur cara; (iii) Pengekodan; (iv) Pengujian dan penyahpepijatan; (v) Dokumentasi.",
+       "bbm": "carta fasa pembangunan"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Membuat pelaporan penggunaan teknik pemikiran komputasional bagi setiap fasa pembangunan atur cara.",
+       "bbm": "templat laporan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menghasilkan satu projek mini secara berkumpulan berdasarkan situasi dalam penyelesaian masalah berdasarkan fasa pembangunan atur cara.",
+       "bbm": "komputer dan IDE"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan teknik pemikiran komputasional yang terdapat dalam fasa pembangunan atur cara untuk menyelesaikan masalah.",
+      "Menerangkan sekurang-kurangnya satu teknik pemikiran komputasional dalam setiap fasa pembangunan atur cara dengan jelas.",
+      "Menggunakan lebih daripada satu teknik pemikiran komputasional dalam fasa pembangunan atur cara.",
+      "Membanding beza teknik pemikiran komputasional yang bersesuaian bagi setiap fasa pembangunan atur cara.",
+      "Membuat justifikasi penggunaan teknik pemikiran komputasional bagi setiap fasa pembangunan atur cara dalam bentuk dokumentasi.",
+      "Mencipta satu atur cara baharu yang lengkap berserta pelaporan yang menggabungkan teknik pemikiran komputasional dalam fasa pembangunan atur cara secara sistematik."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PERWAKILAN DATA",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Kriptografi Dalam Keselamatan Data",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menerangkan maksud dan kepentingan kriptografi dalam pengkomputeran.",
+       "bbm": "video kriptografi"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menunjuk cara langkah demi langkah proses sifer (cipher) yang melibatkan: (i) penyulitan (encryption); (ii) nyahsulit (decryption).",
+       "bbm": "kad mesej rahsia"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menghasil dan menterjemah mesej menggunakan kaedah sifer seperti berikut: (i) Reverse cipher; (ii) Substitution cipher (Caesar Cipher, Pigpen Cipher); (iii) Transposition ciphers.",
+       "bbm": "roda sifer Caesar"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Membanding beza kaedah sifer yang telah dipelajari.",
+       "bbm": "jadual perbandingan sifer"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Memilih kaedah sifer terbaik yang telah dipelajari berdasarkan situasi yang telah diberikan.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "2.1.6",
+       "teks": "Menghasilkan kaedah sifer bagi menyelesaikan masalah dalam kehidupan seharian.",
+       "bbm": "komputer dan IDE"
+      }
+     ],
+     "tp": [
+      "Menyatakan kepentingan kriptografi dalam pengkomputeran.",
+      "Menjelaskan kaedah sifer yang telah dipelajari.",
+      "Menterjemah mesej menggunakan kaedah sifer yang telah dipelajari.",
+      "Membandingkan kekuatan dan kelemahan kaedah sifer yang telah dipelajari.",
+      "Mencadangkan satu kaedah sifer selain yang telah dipelajari dan membuat pembentangan.",
+      "Mencipta satu kaedah sifer baharu yang boleh digunakan untuk menyelesaikan masalah dalam kehidupan seharian dan membentangkan hasil dapatan dalam bentuk folio digital."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "ALGORITMA",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Pembangunan Algoritma",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Mengenal pasti ciri-ciri search (linear, binary) dan sort (bubble, bucket).",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menulis pseudokod dan melukis carta alir yang menunjukkan: (i) linear search; (ii) binary search.",
+       "bbm": "templat carta alir"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menulis pseudokod dan melukis carta alir yang menunjukkan: (i) bubble sort; (ii) bucket sort.",
+       "bbm": "kad nombor bersiri"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mengesan dan membaiki ralat dalam pseudokod dan melukis carta alir bagi penyelesaian masalah yang melibatkan: (i) search; (ii) sort.",
+       "bbm": "pseudokod berralat"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Membandingkan algoritma search dan sort melalui pengecaman corak.",
+       "bbm": "carta perbandingan algoritma"
+      },
+      {
+       "kod": "3.1.6",
+       "teks": "Menghasilkan algoritma melibatkan gabungan teknik search dan sort.",
+       "bbm": "komputer dan IDE"
+      },
+      {
+       "kod": "3.1.7",
+       "teks": "Menghasilkan algoritma melibatkan gabungan teknik search atau sort.",
+       "bbm": "komputer dan IDE"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan ciri-ciri search dan sort yang digunakan dalam penyelesaian masalah.",
+      "Menjelaskan algoritma search dan algoritma sort dalam penyelesaian masalah.",
+      "Menggunakan search dan sort bagi menyelesaikan masalah dalam algoritma.",
+      "Mengesan dan membaiki ralat pseudokod dan carta alir dalam penyelesaian masalah.",
+      "Memilih teknik search dan sort yang sesuai bagi menyelesaikan masalah dan menambah baik algoritma.",
+      "Menghasilkan satu aplikasi yang menggunakan teknik search dan sort."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KOD ARAHAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Pangkalan Data dan SQL",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menerangkan maksud dan penggunaan: (i) Pangkalan Data; (ii) Structured Query Language (SQL).",
+       "bbm": "contoh pangkalan data"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menyenaraikan entiti dan atribut berdasarkan situasi dalam suatu masalah.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Mengenal pasti dan menerangkan kekunci primer dan kekunci asing.",
+       "bbm": "contoh jadual data"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Mengenal pasti dan menjelaskan kekardinalan (cardinality) antara entiti dalam hubungan: (i) one to one (1:1); (ii) one to many (1:M).",
+       "bbm": "rajah hubungan entiti"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Membina pangkalan data yang terdiri daripada: (i) entiti (table); (ii) atribut (field); (iii) hubungan.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Menghasilkan borang (form) dan memasukkan data dalam jadual melalui borang bagi pangkalan data yang telah dibina.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "4.1.7",
+       "teks": "Menggunakan arahan SQL yang melibatkan: (i) SELECT…; (ii) SELECT…WHERE; (iii) SELECT…ORDER BY.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "4.1.8",
+       "teks": "Menggunakan arahan SQL melibatkan ungkapan Boolean (i) Operator OR; (ii) Operator AND.",
+       "bbm": "perisian pangkalan data"
+      },
+      {
+       "kod": "4.1.9",
+       "teks": "Menjana laporan berdasarkan hasil pertanyaan (query).",
+       "bbm": "perisian pangkalan data"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti entiti dan atribut dalam penyelesaian masalah.",
+      "Menerangkan kegunaan kekunci primer dan kekunci asing.",
+      "Membina pangkalan data yang terdiri daripada entiti, atribut, borang dan menunjukkan hubungan antara entiti.",
+      "Mengesan dan membaiki ralat dalam pangkalan data.",
+      "Membuat justifikasi penggunaan arahan SQL yang digunakan dalam pertanyaan (query) dan menjana laporan.",
+      "Membangunkan satu pangkalan data yang boleh dijadikan contoh dan dikongsi bersama."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Struktur Kod Arahan",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menerangkan fungsi struktur berikut dalam atur cara: (i) function; (ii) procedure.",
+       "bbm": "contoh atur cara"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Memberi contoh penggunaan penyataan function: (i) dalaman (built-in); (ii) dihasilkan sendiri (user-defined).",
+       "bbm": "contoh kod function"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menulis pernyataan function dan procedure.",
+       "bbm": "komputer dan IDE"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menghasilkan atur cara yang melibatkan: (i) function; (ii) procedure.",
+       "bbm": "komputer dan IDE"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Menguji atur cara dan membaiki ralat pada atur cara yang dihasilkan.",
+       "bbm": "kod berralat"
+      },
+      {
+       "kod": "4.2.6",
+       "teks": "Menghasilkan atur cara yang melibatkan gabungan struktur kod arahan bagi menyelesaikan masalah dalam kehidupan seharian.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti struktur kod arahan dalam atur cara.",
+      "Memberi sekurang-kurangnya dua contoh penggunaan struktur kod arahan dalam menyelesaikan masalah.",
+      "Membina satu atur cara yang mengandungi penyataan function dan penyataan procedure untuk menyelesaikan masalah.",
+      "Mengesan ralat dalam atur cara.",
+      "Membaiki ralat dalam atur cara.",
+      "Mencipta atur cara melibatkan gabungan struktur kod arahan untuk menyelesaikan masalah berdasarkan situasi secara sistematik."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,887 @@
+{
+ "subjek": "FIZIK",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Fizik - SMK.pdf",
+ "rujukan": "Buku teks Fizik Tingkatan 5",
+ "nilai": "Jujur",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "DAYA DAN GERAKAN II",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Daya Paduan",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan maksud daya paduan.",
+       "bbm": "kad maklumat daya paduan"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menentukan daya paduan.",
+       "bbm": "lembaran kerja daya paduan"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Berkomunikasi tentang daya paduan, F apabila objek berada dalam keadaan: (i) pegun, F = 0 N (ii) bergerak dengan halaju seragam, F = 0 N (iii) bergerak dengan pecutan seragam, F≠ 0 N.",
+       "bbm": "persembahan multimedia daya paduan"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menyelesaikan masalah yang melibatkan daya paduan, jisim dan pecutan suatu objek.",
+       "bbm": "lembaran kerja daya paduan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Daya dan Gerakan II.",
+      "Memahami Daya dan Gerakan II serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Daya dan Gerakan II untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Leraian Daya",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Memerihalkan leraian daya.",
+       "bbm": "carta leraian daya"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menyelesaikan masalah melibatkan daya paduan dan leraian daya.",
+       "bbm": "lembaran kerja leraian daya"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Daya dan Gerakan II.",
+      "Memahami Daya dan Gerakan II serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Daya dan Gerakan II untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Keseimbangan Daya",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menerangkan maksud daya yang berada dalam keseimbangan.",
+       "bbm": "carta keseimbangan daya"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Melakar segi tiga daya bagi tiga daya yang berada dalam keseimbangan.",
+       "bbm": "gambar rajah berlabel keseimbangan daya"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Menyelesaikan masalah melibatkan keseimbangan daya.",
+       "bbm": "lembaran kerja keseimbangan daya"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Daya dan Gerakan II.",
+      "Memahami Daya dan Gerakan II serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Daya dan Gerakan II untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Kekenyalan",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Memerihalkan kekenyalan.",
+       "bbm": "carta kekenyalan"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Mengeksperimen untuk mencari hubungan antara daya, F dan pemanjangan spring, x.",
+       "bbm": "radas eksperimen kekenyalan"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Berkomunikasi tentang hukum yang berkaitan dengan daya, F dan pemanjangan spring, x.",
+       "bbm": "persembahan multimedia kekenyalan"
+      },
+      {
+       "kod": "1.4.4",
+       "teks": "Menyelesaikan masalah melibatkan daya dan pemanjangan spring.",
+       "bbm": "lembaran kerja kekenyalan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Daya dan Gerakan II.",
+      "Memahami Daya dan Gerakan II serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Daya dan Gerakan II untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Daya dan Gerakan II dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "TEKANAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Tekanan Cecair",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Berkomunikasi tentang konsep tekanan cecair P = h ρ g.",
+       "bbm": "persembahan multimedia tekanan cecair"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengeksperimen untuk mengkaji faktor yang mempengaruhi tekanan cecair.",
+       "bbm": "radas eksperimen tekanan cecair"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menyelesaikan masalah yang melibatkan tekanan cecair.",
+       "bbm": "lembaran kerja tekanan cecair"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Berkomunikasi tentang aplikasi tekanan cecair dalam kehidupan.",
+       "bbm": "persembahan multimedia tekanan cecair"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Tekanan.",
+      "Memahami Tekanan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Tekanan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Tekanan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Tekanan Atmosfera",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Memerihalkan tentang tekanan atmosfera.",
+       "bbm": "carta tekanan atmosfera"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Berkomunikasi tentang nilai tekanan atmosfera.",
+       "bbm": "persembahan multimedia tekanan atmosfera"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menyelesaikan masalah dalam kehidupan harian yang melibatkan pelbagai unit tekanan.",
+       "bbm": "lembaran kerja tekanan atmosfera"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Memerihalkan kesan tekanan atmosfera ke atas objek pada altitud tinggi dan aras kedalaman di bawah laut.",
+       "bbm": "carta tekanan atmosfera"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Tekanan.",
+      "Memahami Tekanan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Tekanan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Tekanan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Tekanan Gas",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menentukan tekanan gas dengan menggunakan manometer.",
+       "bbm": "lembaran kerja tekanan gas"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menyelesaikan masalah dalam kehidupan harian yang melibatkan tekanan gas.",
+       "bbm": "lembaran kerja tekanan gas"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Tekanan.",
+      "Memahami Tekanan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Tekanan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Tekanan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Prinsip Pascal",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Memerihalkan prinsip pemindahan tekanan dalam suatu bendalir yang tertutup.",
+       "bbm": "carta prinsip pascal"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Berkomunikasi mengenai sistem hidraulik sebagai satu sistem pengganda daya.",
+       "bbm": "persembahan multimedia prinsip pascal"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Berkomunikasi tentang aplikasi prinsip Pascal.",
+       "bbm": "persembahan multimedia prinsip pascal"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Menyelesaikan masalah dalam kehidupan harian yang melibatkan prinsip Pascal.",
+       "bbm": "lembaran kerja prinsip pascal"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Tekanan.",
+      "Memahami Tekanan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Tekanan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Tekanan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Prinsip Archimedes",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Memerihalkan perkaitan antara daya apungan dengan perbezaan tekanan cecair pada aras kedalaman yang berbeza bagi objek yang terendam.",
+       "bbm": "carta prinsip archimedes"
+      },
+      {
+       "kod": "2.5.2",
+       "teks": "Mengaitkan keseimbangan daya dengan keadaan keapungan suatu objek dalam bendalir.",
+       "bbm": "carta prinsip archimedes"
+      },
+      {
+       "kod": "2.5.3",
+       "teks": "Berkomunikasi tentang aplikasi prinsip Archimedes dalam kehidupan.",
+       "bbm": "persembahan multimedia prinsip archimedes"
+      },
+      {
+       "kod": "2.5.4",
+       "teks": "Menyelesaikan masalah yang melibatkan prinsip Archimedes dan keapungan.",
+       "bbm": "lembaran kerja prinsip archimedes"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Tekanan.",
+      "Memahami Tekanan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Tekanan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Tekanan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "2.6",
+     "teks": "Prinsip Bernoulli",
+     "sp": [
+      {
+       "kod": "2.6.1",
+       "teks": "Memerihalkan kesan halaju bendalir kepada tekanan.",
+       "bbm": "carta prinsip bernoulli"
+      },
+      {
+       "kod": "2.6.2",
+       "teks": "Menerangkan bahawa daya angkat terhasil akibat perbezaan tekanan disebabkan oleh halaju bendalir yang berbeza.",
+       "bbm": "carta prinsip bernoulli"
+      },
+      {
+       "kod": "2.6.3",
+       "teks": "Berkomunikasi tentang aplikasi prinsip Bernoulli dalam kehidupan.",
+       "bbm": "persembahan multimedia prinsip bernoulli"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Tekanan.",
+      "Memahami Tekanan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Tekanan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Tekanan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Tekanan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "ELEKTRIK",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Arus dan Beza Keupayaan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menerangkan maksud medan elektrik.",
+       "bbm": "carta arus dan beza"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Memerihalkan kekuatan medan elektrik, E.",
+       "bbm": "carta arus dan beza"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menerangkan kelakuan zarah bercas di dalam suatu medan elektrik.",
+       "bbm": "carta arus dan beza"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Mendefinisi arus elektrik.",
+       "bbm": "kad maklumat arus dan beza"
+      },
+      {
+       "kod": "3.1.5",
+       "teks": "Mendefinisi beza keupayaan, V.",
+       "bbm": "kad maklumat arus dan beza"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Elektrik.",
+      "Memahami Elektrik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Elektrik untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Elektrik dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Rintangan",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Membanding dan membeza konduktor Ohm dan konduktor bukan Ohm.",
+       "bbm": "jadual perbandingan rintangan"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menyelesaikan masalah bagi sambungan litar kombinasi bersiri dan selari.",
+       "bbm": "lembaran kerja rintangan"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menerangkan maksud kerintangan dawai, ρ.",
+       "bbm": "carta rintangan"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Memerihalkan faktor yang mempengaruhi rintangan dawai, melalui eksperimen dan merumuskan.",
+       "bbm": "radas eksperimen rintangan"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Berkomunikasi tentang aplikasi kerintangan dawai dalam kehidupan harian.",
+       "bbm": "persembahan multimedia rintangan"
+      },
+      {
+       "kod": "3.2.6",
+       "teks": "Menyelesaikan masalah melibatkan rumus rintangan dawai, R = ρℓ/A.",
+       "bbm": "lembaran kerja rintangan"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Elektrik.",
+      "Memahami Elektrik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Elektrik untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Elektrik dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Daya Gerak Elektrik (d.g.e.) dan Rintangan Dalam",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menerangkan daya gerak elektrik, Ɛ.",
+       "bbm": "carta daya gerak elektrik"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menerangkan rintangan dalam, r.",
+       "bbm": "carta daya gerak elektrik"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Mengeksperimen untuk menentukan d.g.e. dan rintangan dalam sel kering.",
+       "bbm": "radas eksperimen daya gerak elektrik"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menyelesaikan masalah melibatkan d.g.e. dan rintangan dalam sel kering.",
+       "bbm": "lembaran kerja daya gerak elektrik"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Elektrik.",
+      "Memahami Elektrik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Elektrik untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Elektrik dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Tenaga dan Kuasa Elektrik",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Merumuskan hubungan antara tenaga elektrik (E), voltan (V), arus (I) dan masa (t).",
+       "bbm": "carta tenaga dan kuasa"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Merumuskan hubungan antara kuasa (P), voltan (V) dan arus (I).",
+       "bbm": "carta tenaga dan kuasa"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menyelesaikan masalah dalam kehidupan harian yang melibatkan tenaga dan kuasa elektrik.",
+       "bbm": "lembaran kerja tenaga dan kuasa"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Membandingkan kuasa dan kadar penggunaan tenaga pelbagai alatan elektrik.",
+       "bbm": "jadual perbandingan tenaga dan kuasa"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Mencadangkan langkah penjimatan penggunaan tenaga elektrik di rumah.",
+       "bbm": "carta tenaga dan kuasa"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Elektrik.",
+      "Memahami Elektrik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Elektrik untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Elektrik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Elektrik dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "KEELEKTROMAGNETAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Daya ke atas Konduktor Pembawa Arus dalam Suatu Medan Magnet",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menghuraikan kesan suatu konduktor pembawa arus dalam suatu medan magnet.",
+       "bbm": "carta daya ke atas"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Melukis corak medan magnet paduan (medan lastik) untuk menentukan arah tindakan daya pada konduktor pembawa arus dalam suatu medan magnet.",
+       "bbm": "lembaran kerja daya ke atas"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menerangkan faktor yang mempengaruhi magnitud daya yang bertindak ke atas konduktor pembawa arus dalam suatu medan magnet.",
+       "bbm": "carta daya ke atas"
+      },
+      {
+       "kod": "4.1.4",
+       "teks": "Menghuraikan kesan gegelung pembawa arus dalam medan magnet.",
+       "bbm": "carta daya ke atas"
+      },
+      {
+       "kod": "4.1.5",
+       "teks": "Menghuraikan prinsip kerja motor arus terus.",
+       "bbm": "carta daya ke atas"
+      },
+      {
+       "kod": "4.1.6",
+       "teks": "Memerihalkan faktor yang mempengaruhi kelajuan putaran suatu motor elektrik.",
+       "bbm": "carta daya ke atas"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Keelektromagnetan.",
+      "Memahami Keelektromagnetan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Keelektromagnetan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Keelektromagnetan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Keelektromagnetan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Keelektromagnetan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Aruhan Elektromagnet",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menghuraikan aruhan elektromagnet dalam suatu: (i) dawai lurus (ii) solenoid.",
+       "bbm": "carta aruhan elektromagnet"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menerangkan faktor yang mempengaruhi magnitud d.g.e. aruhan.",
+       "bbm": "carta aruhan elektromagnet"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menentukan arah arus aruhan dalam: (i) dawai lurus (ii) solenoid.",
+       "bbm": "lembaran kerja aruhan elektromagnet"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Mereka bentuk penjana arus terus dan penjana arus ulang-alik.",
+       "bbm": "bahan projek aruhan elektromagnet"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Keelektromagnetan.",
+      "Memahami Keelektromagnetan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Keelektromagnetan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Keelektromagnetan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Keelektromagnetan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Keelektromagnetan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Transformer",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menghuraikan prinsip kerja transformer ringkas.",
+       "bbm": "carta transformer"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Menghuraikan maksud transformer unggul.",
+       "bbm": "carta transformer"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menghuraikan kehilangan tenaga dan cara untuk meningkatkan kecekapan transformer.",
+       "bbm": "carta transformer"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Berkomunikasi tentang kegunaan transformer dalam kehidupan harian.",
+       "bbm": "persembahan multimedia transformer"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Keelektromagnetan.",
+      "Memahami Keelektromagnetan serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Keelektromagnetan untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Keelektromagnetan dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Keelektromagnetan dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Keelektromagnetan dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ELEKTRONIK",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Elektron",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menerangkan pancaran termion dan sinar katod.",
+       "bbm": "carta elektron"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menerangkan kesan sinar katod di bawah pengaruh medan elektrik dan medan magnet.",
+       "bbm": "carta elektron"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menentukan halaju elektron dalam tiub sinar katod.",
+       "bbm": "lembaran kerja elektron"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Elektronik.",
+      "Memahami Elektronik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Elektronik untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Elektronik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Elektronik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Elektronik dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Diod Semi Konduktor",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menghuraikan fungsi diod semi konduktor.",
+       "bbm": "carta diod semi konduktor"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Berkomunikasi tentang kegunaan diod semi konduktor dan kapasitor sebagai rektifier.",
+       "bbm": "persembahan multimedia diod semi konduktor"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Elektronik.",
+      "Memahami Elektronik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Elektronik untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Elektronik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Elektronik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Elektronik dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Transistor",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menghuraikan fungsi dan kegunaan transistor sebagai amplifier arus.",
+       "bbm": "carta transistor"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Menghuraikan litar yang mengandungi transistor sebagai suis automatik.",
+       "bbm": "carta transistor"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Elektronik.",
+      "Memahami Elektronik serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Elektronik untuk menerangkan kejadian atau fenomena alam dan melaksanakan tugasan mudah.",
+      "Menganalisis pengetahuan mengenai Elektronik dalam konteks penyelesaian masalah mengenai kejadian atau fenomena alam.",
+      "Menilai pengetahuan mengenai Elektronik dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan satu tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Elektronik dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "FIZIK NUKLEAR",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Reputan Radioaktif",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menjelaskan dengan contoh persamaan reputan bagi: (i) reputan α, (ii) reputan β (iii) reputan γ.",
+       "bbm": "carta reputan radioaktif"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menjelaskan dengan contoh maksud separuh hayat.",
+       "bbm": "carta reputan radioaktif"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menentukan separuh hayat bahan sumber radioaktif daripada lengkung reputan.",
+       "bbm": "lembaran kerja reputan radioaktif"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menyelesaikan masalah kehidupan harian yang melibatkan separuh hayat.",
+       "bbm": "lembaran kerja reputan radioaktif"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Fizik Nuklear.",
+      "Memahami Fizik Nuklear serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Fizik Nuklear untuk menerangkan kepentingannya kepada kehidupan.",
+      "Menganalisis pengetahuan mengenai Fizik Nuklear dalam konteks penyelesaian masalah dan membuat keputusan dalam melaksanakan aktiviti/ tugasan.",
+      "Menilai pengetahuan mengenai Fizik Nuklear dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan aktiviti/ tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Fizik Nuklear dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Tenaga Nuklear",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Berkomunikasi tentang tindak balas nuklear: (i) pembelahan nukleus (ii) pelakuran nukleus.",
+       "bbm": "persembahan multimedia tenaga nuklear"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Memerihalkan hubungan antara tenaga yang dibebaskan semasa tindak balas nuklear dengan cacat jisim: E = mc2.",
+       "bbm": "carta tenaga nuklear"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menyelesaikan masalah yang melibatkan tenaga nuklear daripada reputan radioaktif dan tindak balas nuklear.",
+       "bbm": "lembaran kerja tenaga nuklear"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Memerihalkan penjanaan tenaga elektrik dalam reaktor nuklear.",
+       "bbm": "carta tenaga nuklear"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Mewajarkan penggunaan tenaga nuklear sebagai tenaga alternatif untuk menjana tenaga elektrik.",
+       "bbm": "kad isu perbincangan tenaga nuklear"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Fizik Nuklear.",
+      "Memahami Fizik Nuklear serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Fizik Nuklear untuk menerangkan kepentingannya kepada kehidupan.",
+      "Menganalisis pengetahuan mengenai Fizik Nuklear dalam konteks penyelesaian masalah dan membuat keputusan dalam melaksanakan aktiviti/ tugasan.",
+      "Menilai pengetahuan mengenai Fizik Nuklear dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan aktiviti/ tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Fizik Nuklear dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "FIZIK KUANTUM",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Teori Kuantum Cahaya",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menjelaskan latar belakang pencetusan idea teori kuantum.",
+       "bbm": "carta teori kuantum cahaya"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menyatakan maksud kuantum tenaga.",
+       "bbm": "kad maklumat teori kuantum cahaya"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menerangkan sifat kedualan gelombang-zarah.",
+       "bbm": "carta teori kuantum cahaya"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menerangkan konsep foton.",
+       "bbm": "carta teori kuantum cahaya"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Menyelesaikan masalah bagi (i) tenaga foton, E=hf (ii) kuasa, P=nhf; n ialah bilangan foton yang dipancarkan per saat.",
+       "bbm": "lembaran kerja teori kuantum cahaya"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Fizik Kuantum.",
+      "Memahami Fizik Kuantum serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Fizik Kuantum untuk menerangkan kepentingannya kepada kehidupan.",
+      "Menganalisis pengetahuan mengenai Fizik Kuantum dalam konteks penyelesaian masalah dan membuat keputusan dalam melaksanakan aktiviti/ tugasan.",
+      "Menilai pengetahuan mengenai Fizik Kuantum dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan aktiviti/ tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Fizik Kuantum dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Kesan Fotoelektrik",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menerangkan kesan fotoelektrik.",
+       "bbm": "carta kesan fotoelektrik"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Mengenal pasti empat ciri kesan fotoelektrik yang tidak dapat diterangkan menggunakan teori gelombang.",
+       "bbm": "kad maklumat kesan fotoelektrik"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Fizik Kuantum.",
+      "Memahami Fizik Kuantum serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Fizik Kuantum untuk menerangkan kepentingannya kepada kehidupan.",
+      "Menganalisis pengetahuan mengenai Fizik Kuantum dalam konteks penyelesaian masalah dan membuat keputusan dalam melaksanakan aktiviti/ tugasan.",
+      "Menilai pengetahuan mengenai Fizik Kuantum dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan aktiviti/ tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Fizik Kuantum dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Teori Fotoelektrik Einstein",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menyatakan fungsi kerja minimum yang diperlukan oleh suatu logam bagi memancarkan elektron melalui persamaan Einstein.",
+       "bbm": "kad maklumat teori fotoelektrik einstein"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Menerangkan frekuensi ambang, fo dan fungsi kerja, W.",
+       "bbm": "carta teori fotoelektrik einstein"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menentukan fungsi kerja logam berdasarkan rumus, W=hfo.",
+       "bbm": "lembaran kerja teori fotoelektrik einstein"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Menyelesaikan masalah melibatkan persamaan Einstein untuk kesan fotoelektrik hf = W + ½mv².",
+       "bbm": "lembaran kerja teori fotoelektrik einstein"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Menerangkan penghasilan arus fotoelektrik dalam sebuah litar sel foto.",
+       "bbm": "carta teori fotoelektrik einstein"
+      },
+      {
+       "kod": "7.3.6",
+       "teks": "Menghuraikan aplikasi kesan fotoelektrik.",
+       "bbm": "carta teori fotoelektrik einstein"
+      }
+     ],
+     "tp": [
+      "Mengingat kembali pengetahuan dan kemahiran asas sains mengenai Fizik Kuantum.",
+      "Memahami Fizik Kuantum serta dapat menjelaskan kefahaman tersebut.",
+      "Mengaplikasikan pengetahuan mengenai Fizik Kuantum untuk menerangkan kepentingannya kepada kehidupan.",
+      "Menganalisis pengetahuan mengenai Fizik Kuantum dalam konteks penyelesaian masalah dan membuat keputusan dalam melaksanakan aktiviti/ tugasan.",
+      "Menilai pengetahuan mengenai Fizik Kuantum dalam konteks penyelesaian masalah dan membuat keputusan untuk melaksanakan aktiviti/ tugasan.",
+      "Mereka cipta menggunakan pengetahuan dan kemahiran sains mengenai Fizik Kuantum dalam konteks penyelesaian masalah atau membuat keputusan dalam melaksanakan aktiviti/ tugasan dalam situasi baharu secara kreatif dan inovatif dengan mengambil kira nilai sosial/ ekonomi/ budaya masyarakat."
+     ]
+    }
+   ]
+  }
+ ]
+}

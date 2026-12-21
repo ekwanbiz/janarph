@@ -1,0 +1,568 @@
+{
+ "subjek": "GEOGRAFI",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4-5 - Geografi - SMK.pdf",
+ "rujukan": "Buku teks Geografi Tingkatan 4",
+ "nilai": "Mencintai alam sekitar",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN GEOGRAFI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Arah dan Kedudukan dalam Peta Topografi",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Mengenal pasti lapan arah mata angin utama.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menentukan arah sesuatu lokasi dalam peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menggunakan rujukan grid 4 angka dan 6 angka untuk menentukan kedudukan dalam peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Mengukur bearing grid sesuatu lokasi dalam peta topografi.",
+       "bbm": "peta topografi"
+      }
+     ],
+     "tp": [
+      "Menyatakan arah sesuatu lokasi berdasarkan peta topografi.",
+      "Menerangkan rujukan grid 4 angka dan 6 angka berdasarkan peta topografi.",
+      "Menggunakan rujukan grid 4 angka dan 6 angka bagi menentukan sesuatu lokasi dan objek dalam peta topografi.",
+      "Menganalisis arah dan kedudukan sesuatu lokasi dan objek dalam peta topografi.",
+      "Memilih arah dan kedudukan sesuatu lokasi untuk menentukan bearing grid dalam peta topografi.",
+      "Menjana idea menggunakan arah dan kedudukan dalam menyelesaikan masalah kehidupan seharian."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Skala, Jarak dan Luas dalam Peta Topografi",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menerangkan jenis skala dalam peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Membezakan skala penyata, skala lurus dan pecahan wakilan.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menunjuk cara mengukur jarak berdasarkan skala dalam peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menunjuk cara mengira keluasan berdasarkan skala dalam peta topografi.",
+       "bbm": "peta topografi"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis skala yang terdapat dalam peta topografi.",
+      "Menjelaskan jenis skala yang terdapat dalam peta topografi.",
+      "Menggunakan skala dalam peta topografi untuk menentukan jarak atau keluasan.",
+      "Menganalisis jarak antara dua lokasi berdasarkan skala dalam peta topografi.",
+      "Mentaksir keluasan sesuatu kawasan berdasarkan skala dalam peta topografi.",
+      "Merumuskan jarak sebenar antara dua tempat dan keluasan sebenar sesuatu kawasan dalam peta topografi."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Ketinggian dan Keratan Rentas dalam Peta Topografi",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Mengenal pasti ketinggian berdasarkan simbol dalam peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Melukis keratan rentas berdasarkan garisan kontur.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Membezakan bentuk muka bumi berdasarkan keratan rentas.",
+       "bbm": "peta topografi"
+      }
+     ],
+     "tp": [
+      "Menyatakan simbol ketinggian dalam peta topografi.",
+      "Menjelaskan ketinggian sesuatu lokasi berdasarkan simbol ketinggian dalam peta topografi.",
+      "Menggunakan simbol dan garisan kontur untuk mengenal pasti ketinggian dalam peta topografi.",
+      "Memaparkan keratan rentas yang dilukis berdasarkan garisan kontur dalam peta topografi.",
+      "Membuat justifikasi bentuk muka bumi yang terdapat dalam peta topografi berdasarkan keratan rentas.",
+      "Merumuskan bentuk muka bumi yang terdapat dalam peta topografi berdasarkan ketinggian dan keratan rentas."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Pandang Darat Fizikal dan Pandang Darat Budaya dalam Peta Topografi",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Mengenal pasti ciri pandang darat fizikal dan ciri padang darat budaya.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Menghuraikan ciri pandang darat fizikal dan ciri pandang darat budaya berdasarkan simbol dalam peta topografi.",
+       "bbm": "peta topografi"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Menganalisis hubung kait ciri pandang darat fizikal dengan ciri pandang darat budaya dalam peta topografi.",
+       "bbm": "peta topografi"
+      }
+     ],
+     "tp": [
+      "Menyatakan ciri pandang darat fizikal dan ciri pandang darat budaya.",
+      "Memberi contoh ciri pandang darat fizikal dan ciri pandang darat budaya berdasarkan simbol dalam peta topografi.",
+      "Menghubung kait ciri pandang darat fizikal dengan ciri pandang darat budaya dalam peta topografi.",
+      "Menjelaskan melalui contoh hubung kait antara ciri pandang darat fizikal dan ciri pandang darat budaya dalam peta topografi.",
+      "Membahaskan ciri pandang darat fizikal dan ciri pandang darat budaya dalam peta topografi.",
+      "Merumuskan pandang darat fizikal dan pandang darat budaya dalam peta topografi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "GEOGRAFI FIZIKAL: BENTUK MUKA BUMI DAN SALIRAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pergerakan Plat Tektonik",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Menjelaskan kerak bumi, mantel dan teras bumi dalam struktur bumi.",
+       "bbm": "peta dunia"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menerangkan sempadan plat tektonik dunia.",
+       "bbm": "video bencana alam"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menghuraikan kesan pergerakan plat tektonik.",
+       "bbm": "video bencana alam"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menganalisis kesan tsunami, gempa bumi dan letusan gunung berapi terhadap manusia dan alam sekitar.",
+       "bbm": "video bencana alam"
+      },
+      {
+       "kod": "2.1.5",
+       "teks": "Menghuraikan langkah-langkah yang dilaksanakan bagi mengurangkan risiko bencana tsunami, gempa bumi dan letusan gunung berapi.",
+       "bbm": "video bencana alam"
+      }
+     ],
+     "tp": [
+      "Menamakan struktur bumi.",
+      "Memberi contoh sempadan plat tektonik.",
+      "Menjelaskan dengan contoh bentuk muka bumi dan lokasi hasil pergerakan plat tektonik.",
+      "Menilai kesan tsunami, gempa bumi atau letusan gunung berapi terhadap manusia dan alam sekitar.",
+      "Membahaskan langkah-langkah bagi mengurangkan risiko bencana akibat pergerakan plat tektonik.",
+      "Menjana idea bagi mengurangkan risiko bencana akibat pergerakan plat tektonik terhadap manusia dan alam sekitar."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Pembentukan dan Kepentingan Batuan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti batuan igneus, batuan enapan dan batuan metamorfosis.",
+       "bbm": "sampel batuan"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menjelaskan pembentukan batuan igneus, batuan enapan dan batuan metamorfosis.",
+       "bbm": "sampel batuan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menerangkan taburan batuan igneus, batuan enapan dan batuan metamorfosis di Malaysia.",
+       "bbm": "sampel batuan"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Membuat justifikasi kepentingan batuan igneus, batuan enapan dan batuan metamorfosis.",
+       "bbm": "sampel batuan"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis batuan.",
+      "Memberi contoh batuan mengikut jenis.",
+      "Menghubung kait jenis dan taburan batuan di Malaysia.",
+      "Membezakan pembentukan batuan.",
+      "Membahaskan kepentingan batuan kepada manusia.",
+      "Mencadangkan idea kepelbagaian penggunaan batuan pada masa hadapan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Proses dan Kesan Luluhawa",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menjelaskan konsep dan jenis luluhawa.",
+       "bbm": "gambar foto bentuk muka bumi"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menghuraikan faktor yang mempengaruhi luluhawa.",
+       "bbm": "gambar foto bentuk muka bumi"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menghuraikan proses luluhawa fizikal, luluhawa kimia dan luluhawa biologi.",
+       "bbm": "gambar foto bentuk muka bumi"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menjelaskan melalui contoh kesan luluhawa terhadap pandang darat di kawasan Gurun Panas dan kawasan Tropika Lembap.",
+       "bbm": "gambar foto bentuk muka bumi"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis luluhawa.",
+      "Menjelaskan faktor yang mempengaruhi luluhawa.",
+      "Menghubung kait jenis dan faktor yang mempengaruhi luluhawa.",
+      "Membezakan proses luluhawa di kawasan Gurun Panas atau kawasan Tropika Lembap.",
+      "Menilai kesan luluhawa terhadap pandang darat di kawasan Gurun Panas atau kawasan Tropika Lembap.",
+      "Merumuskan proses dan kesan luluhawa di kawasan Gurun Panas dan kawasan Tropika Lembap."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Proses dan Kesan Gerakan Jisim",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menjelaskan konsep dan jenis gerakan jisim.",
+       "bbm": "gambar foto bentuk muka bumi"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menghuraikan faktor yang mempengaruhi gerakan jisim.",
+       "bbm": "gambar foto bentuk muka bumi"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menghuraikan proses kesotan tanih, aliran lumpur dan tanah runtuh.",
+       "bbm": "gambar foto bentuk muka bumi"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Menjelaskan melalui contoh kesan aliran lumpur dan tanah runtuh yang berlaku di kawasan Asia Tenggara.",
+       "bbm": "gambar foto bentuk muka bumi"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Membahaskan langkah-langkah bagi mengurangkan risiko berlakunya gerakan jisim.",
+       "bbm": "gambar foto bentuk muka bumi"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis gerakan jisim.",
+      "Menerangkan jenis gerakan jisim.",
+      "Menjelaskan dengan contoh faktor yang mempengaruhi gerakan jisim.",
+      "Membezakan proses kesotan tanih, aliran lumpur dan tanah runtuh.",
+      "Menilai kesan gerakan jisim.",
+      "Mencadangkan idea untuk mengurangkan risiko berlakunya gerakan jisim di sesuatu kawasan."
+     ]
+    },
+    {
+     "kod": "2.5",
+     "teks": "Pembentukan dan Kelestarian Sungai",
+     "sp": [
+      {
+       "kod": "2.5.1",
+       "teks": "Menjelaskan pembentukan sungai.",
+       "bbm": "model sungai"
+      },
+      {
+       "kod": "2.5.2",
+       "teks": "Menghuraikan tindakan air sungai melalui hakisan, pengangkutan dan pemendapan.",
+       "bbm": "model sungai"
+      },
+      {
+       "kod": "2.5.3",
+       "teks": "Membezakan bentuk muka bumi akibat tindakan air sungai di peringkat hulu, tengah dan hilir.",
+       "bbm": "model sungai"
+      },
+      {
+       "kod": "2.5.4",
+       "teks": "Menghuraikan punca kemerosotan kualiti air sungai.",
+       "bbm": "model sungai"
+      },
+      {
+       "kod": "2.5.5",
+       "teks": "Menjelaskan melalui contoh usaha-usaha yang boleh dilaksanakan untuk melestarikan sungai.",
+       "bbm": "model sungai"
+      }
+     ],
+     "tp": [
+      "Menyatakan punca pembentukan sungai.",
+      "Menerangkan hakisan, pengangkutan dan pemendapan sungai.",
+      "Menjelaskan dengan contoh bentuk muka bumi akibat tindakan air sungai di peringkat hulu, tengah dan hilir.",
+      "Membezakan jenis bentuk muka bumi akibat tindakan air sungai.",
+      "Membuat justifikasi punca kemerosotan kualiti air sungai.",
+      "Menjana idea untuk melestarikan sungai."
+     ]
+    },
+    {
+     "kod": "2.6",
+     "teks": "Tindakan Ombak di Pinggir Pantai",
+     "sp": [
+      {
+       "kod": "2.6.1",
+       "teks": "Mengenal pasti ombak pembina dan ombak pembinasa.",
+       "bbm": "gambar pinggir pantai"
+      },
+      {
+       "kod": "2.6.2",
+       "teks": "Menghuraikan tindakan ombak melalui hakisan, pengangkutan dan pemendapan.",
+       "bbm": "gambar pinggir pantai"
+      },
+      {
+       "kod": "2.6.3",
+       "teks": "Membezakan bentuk muka bumi akibat tindakan ombak di pinggir pantai.",
+       "bbm": "gambar pinggir pantai"
+      },
+      {
+       "kod": "2.6.4",
+       "teks": "Menghuraikan kesan kegiatan manusia di kawasan pinggir pantai.",
+       "bbm": "gambar pinggir pantai"
+      },
+      {
+       "kod": "2.6.5",
+       "teks": "Menjelaskan melalui contoh usaha-usaha yang boleh dilaksanakan untuk memelihara dan memulihara kawasan di pinggir pantai.",
+       "bbm": "gambar pinggir pantai"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis ombak.",
+      "Menjelaskan hakisan, pengangkutan dan pemendapan ombak.",
+      "Menjelaskan dengan contoh bentuk muka bumi akibat tindakan ombak di pinggir pantai.",
+      "Membezakan bentuk muka bumi akibat tindakan ombak.",
+      "Menilai kesan penerokaan pinggir pantai terhadap alam sekitar.",
+      "Menjana idea untuk melestarikan kawasan pinggir pantai."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "GEOGRAFI MANUSIA: PENDUDUK DAN PETEMPATAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Taburan Penduduk Dunia",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menjelaskan konsep taburan penduduk.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengenal pasti taburan penduduk padat, sederhana dan jarang di dunia.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menganalisis faktor-faktor yang mempengaruhi taburan penduduk di dunia.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menghuraikan kesan taburan penduduk padat dan jarang di dunia.",
+       "bbm": "data statistik penduduk"
+      }
+     ],
+     "tp": [
+      "Menyatakan taburan penduduk.",
+      "Menerangkan taburan penduduk.",
+      "Menjelaskan dengan contoh kawasan penduduk padat, sederhana dan jarang di dunia.",
+      "Menghuraikan faktor-faktor yang mempengaruhi taburan penduduk di dunia.",
+      "Menilai faktor-faktor yang mempengaruhi taburan penduduk padat dan jarang di dunia.",
+      "Merumuskan kesan taburan penduduk padat dan jarang di dunia."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Pertumbuhan Penduduk Dunia",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menjelaskan konsep pertumbuhan penduduk.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menentukan kadar pertumbuhan penduduk.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menghuraikan faktor-faktor yang mempengaruhi pertumbuhan penduduk.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Mentafsir struktur dan komposisi penduduk berdasarkan piramid penduduk.",
+       "bbm": "piramid penduduk"
+      },
+      {
+       "kod": "3.2.5",
+       "teks": "Merumuskan kesan struktur dan komposisi penduduk kepada pembangunan negara.",
+       "bbm": "data statistik penduduk"
+      }
+     ],
+     "tp": [
+      "Menyatakan pertumbuhan penduduk.",
+      "Menerangkan faktor-faktor yang mempengaruhi kadar pertumbuhan penduduk.",
+      "Mengira kadar pertumbuhan penduduk.",
+      "Menghuraikan struktur dan komposisi penduduk berdasarkan piramid penduduk.",
+      "Membuat justifikasi kesan struktur dan komposisi penduduk terhadap pembangunan negara berdasarkan bentuk piramid penduduk.",
+      "Merancang pembangunan negara berdasarkan bentuk piramid penduduk."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Migrasi Penduduk",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menjelaskan konsep migrasi penduduk.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Membezakan migrasi dalaman dengan migrasi antarabangsa.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.3.3",
+       "teks": "Menghuraikan faktor-faktor yang mempengaruhi migrasi dalaman dan migrasi antarabangsa.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.3.4",
+       "teks": "Menilai kesan migrasi terhadap sesebuah negara.",
+       "bbm": "data statistik penduduk"
+      },
+      {
+       "kod": "3.3.5",
+       "teks": "Membahaskan langkah-langkah untuk mengurangkan kesan migrasi di sesebuah negara.",
+       "bbm": "data statistik penduduk"
+      }
+     ],
+     "tp": [
+      "Menyatakan migrasi penduduk.",
+      "Menerangkan migrasi dalaman dan migrasi antarabangsa.",
+      "Menjelaskan dengan contoh migrasi dalaman dan migrasi antarabangsa.",
+      "Membandingkan faktor-faktor yang mempengaruhi migrasi dalaman dan migrasi antarabangsa.",
+      "Membuat justifikasi kesan migrasi terhadap sesebuah negara.",
+      "Mencadangkan idea untuk mengawal kesan migrasi di sesebuah negara."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Petempatan",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Menjelaskan jenis petempatan.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Menghuraikan hierarki petempatan.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.4.3",
+       "teks": "Menjelaskan dengan contoh pola petempatan.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.4.4",
+       "teks": "Menghuraikan faktor-faktor yang mempengaruhi pola petempatan.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.4.5",
+       "teks": "Menjelaskan melalui contoh fungsi petempatan bandar dan petempatan luar bandar.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.4.6",
+       "teks": "Membahaskan saling bergantung antara petempatan bandar dan petempatan luar bandar.",
+       "bbm": "peta petempatan"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis petempatan.",
+      "Menerangkan hierarki petempatan.",
+      "Menjelaskan dengan contoh faktor-faktor yang mempengaruhi pola petempatan.",
+      "Membanding fungsi petempatan bandar dan petempatan luar bandar.",
+      "Membuat justifikasi saling bergantung antara petempatan bandar dan petempatan luar bandar.",
+      "Merumuskan saling bergantung antara petempatan bandar dan petempatan luar bandar di sesuatu kawasan."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Urbanisasi",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Menjelaskan konsep dan proses urbanisasi.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.5.2",
+       "teks": "Menghuraikan faktor-faktor yang mempengaruhi proses urbanisasi.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.5.3",
+       "teks": "Membahaskan kesan urbanisasi.",
+       "bbm": "peta petempatan"
+      },
+      {
+       "kod": "3.5.4",
+       "teks": "Mencadangkan langkah-langkah mengurangkan masalah urbanisasi.",
+       "bbm": "peta petempatan"
+      }
+     ],
+     "tp": [
+      "Menyatakan urbanisasi.",
+      "Menerangkan proses urbanisasi.",
+      "Menjelaskan dengan contoh faktor-faktor yang mempengaruhi urbanisasi.",
+      "Menghuraikan kesan urbanisasi.",
+      "Menilai kesan urbanisasi di sesuatu kawasan.",
+      "Mencadangkan idea bagi mengurangkan masalah urbanisasi di sesuatu kawasan."
+     ]
+    }
+   ]
+  }
+ ]
+}

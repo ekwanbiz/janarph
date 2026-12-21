@@ -1,0 +1,578 @@
+{
+ "subjek": "GRAFIK KOMUNIKASI TEKNIKAL",
+ "sumber": "Tingkatan 5 - Grafik Komunikasi Teknikal - SMK.pdf",
+ "rujukan": "Buku teks Grafik Komunikasi Teknikal Tingkatan 5",
+ "nilai": "Ketekunan",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "bidang": [
+  {
+   "kod": "10.0",
+   "tajuk": "LUKISAN PERSPEKTIF",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Konsep dan jenis Lukisan Perspektif",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Menerangkan konsep Lukisan Perspektif.",
+       "bbm": "model bongkah, kertas lukisan"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Menghuraikan jenis Lukisan Perspektif iaitu: (i) Lukisan Perspektif Satu Titik (ii) Lukisan Perspektif Dua Titik (iii) Lukisan Perspektif Tiga Titik.",
+       "bbm": "model bongkah, kertas lukisan"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep, jenis dan elemen Lukisan Perspektif .",
+      "Menerangkan fungsi elemen Lukisan Perspektif.",
+      "Mengaplikasikan elemen Lukisan Perspektif dalam menghasilkan Lukisan Perspektif Satu Titik dan Dua Titik.",
+      "Membandingkan pengaplikasian elemen Lukisan Perspektif dalam Lukisan Perspektif Satu Titik dan Dua Titik.",
+      "Menentukan ketepatan kedudukan elemen dan jenis garisan dalam penghasilan Lukisan Perspektif.",
+      "Menghasilkan Lukisan Perspektif secara sistematik, tepat dan kemas sebagai komunikasi grafik yang jelas dan difahami."
+     ]
+    },
+    {
+     "kod": "10.2",
+     "teks": "Elemen Lukisan Perspektif",
+     "sp": [
+      {
+       "kod": "10.2.1",
+       "teks": "Mengenal pasti elemen Lukisan Perspektif iaitu: (i) Titik Stesen (TS), (ii) Garis Penglihatan (GP), (iii) Satah Gambar (SG), (iv) Garis Ufuk (GU), (v) Titik Lenyap (TL), (vi) Garis Bumi (GB), (vii) Garis Tinggi (GT).",
+       "bbm": "model bongkah, kertas lukisan"
+      },
+      {
+       "kod": "10.2.2",
+       "teks": "Menerangkan fungsi setiap elemen Lukisan Perspektif.",
+       "bbm": "model bongkah, kertas lukisan"
+      },
+      {
+       "kod": "10.2.3",
+       "teks": "Membandingkan pengaplikasian elemen Lukisan Perspektif dalam Lukisan Perspektif Satu Titik dan Dua Titik.",
+       "bbm": "model bongkah, kertas lukisan"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep, jenis dan elemen Lukisan Perspektif .",
+      "Menerangkan fungsi elemen Lukisan Perspektif.",
+      "Mengaplikasikan elemen Lukisan Perspektif dalam menghasilkan Lukisan Perspektif Satu Titik dan Dua Titik.",
+      "Membandingkan pengaplikasian elemen Lukisan Perspektif dalam Lukisan Perspektif Satu Titik dan Dua Titik.",
+      "Menentukan ketepatan kedudukan elemen dan jenis garisan dalam penghasilan Lukisan Perspektif.",
+      "Menghasilkan Lukisan Perspektif secara sistematik, tepat dan kemas sebagai komunikasi grafik yang jelas dan difahami."
+     ]
+    },
+    {
+     "kod": "10.3",
+     "teks": "Lukisan Perspektif bagi pelbagai bongkah",
+     "sp": [
+      {
+       "kod": "10.3.1",
+       "teks": "Melukis Lukisan Perspektif Satu Titik dan Dua Titik untuk bongkah: (i) permukaan rata (ii) gabungan permukaan rata dan condong (iii) gabungan permukaan rata, condong dan oblik.",
+       "bbm": "model bongkah, set sesiku"
+      },
+      {
+       "kod": "10.3.2",
+       "teks": "Menentukan ketepatan kedudukan elemen dan jenis garisan dalam penghasilan Lukisan Perspektif.",
+       "bbm": "model bongkah, kertas lukisan"
+      }
+     ],
+     "tp": [
+      "Menyatakan konsep, jenis dan elemen Lukisan Perspektif .",
+      "Menerangkan fungsi elemen Lukisan Perspektif.",
+      "Mengaplikasikan elemen Lukisan Perspektif dalam menghasilkan Lukisan Perspektif Satu Titik dan Dua Titik.",
+      "Membandingkan pengaplikasian elemen Lukisan Perspektif dalam Lukisan Perspektif Satu Titik dan Dua Titik.",
+      "Menentukan ketepatan kedudukan elemen dan jenis garisan dalam penghasilan Lukisan Perspektif.",
+      "Menghasilkan Lukisan Perspektif secara sistematik, tepat dan kemas sebagai komunikasi grafik yang jelas dan difahami."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "LUKISAN PENGORAKAN",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Konsep Lukisan pengorakan",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Mengenal pasti konsep Lukisan Pengorakan.",
+       "bbm": "kad manila, model pepejal"
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Mengenal pasti jenis Lukisan Pengorakan mengikut pengkelasan bongkah.",
+       "bbm": "kad manila, model pepejal"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Mengenal pasti komponen dalam Lukisan Pengorakan iaitu: (i) garisan elemen (ii) garisan bentangan (iii) garisan lipatan (iv) kelim (v) bentangan dalam.",
+       "bbm": "kad manila, model pepejal"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti konsep, jenis dan komponen yang digunakan dalam Lukisan Pengorakan.",
+      "Menerangkan proses pembinaan Lukisan Pengorakan kaedah selari dan jejari.",
+      "Mengelaskan jenis bongkah berdasarkan kaedah selari dan jejari.",
+      "Menganalisis pengaplikasian kaedah terbaik dalam menghasilkan Lukisan Pengorakan berdasarkan bongkah.",
+      "Menentukan kaedah yang akan digunakan dalam menghasilkan Lukisan Pengorakan berdasarkan analisis yang telah dilakukan.",
+      "Menghasilkan Lukisan Pengorakan secara sistematik, tepat dan kreatif."
+     ]
+    },
+    {
+     "kod": "11.2",
+     "teks": "Lukisan pengorakan kaedah selari",
+     "sp": [
+      {
+       "kod": "11.2.1",
+       "teks": "Menerangkan proses pembinaan Lukisan Pengorakan kaedah selari.",
+       "bbm": "kad manila, model pepejal"
+      },
+      {
+       "kod": "11.2.2",
+       "teks": "Menghasilkan Lukisan Pengorakan menggunakan kaedah selari bagi bongkah: (i) prisma tegak (ii) silinder tegak (iii) prisma tegak terpotong lurus (iv) prisma tegak terpotong melengkung (v) silinder tegak terpotong lurus (vi) silinder tegak terpotong melengkung (vii) gabungan prisma dan silinder tegak terpotong lurus (viii) gabungan prisma dan silinder tegak terpotong melengkung.",
+       "bbm": "kad manila, model pepejal"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti konsep, jenis dan komponen yang digunakan dalam Lukisan Pengorakan.",
+      "Menerangkan proses pembinaan Lukisan Pengorakan kaedah selari dan jejari.",
+      "Mengelaskan jenis bongkah berdasarkan kaedah selari dan jejari.",
+      "Menganalisis pengaplikasian kaedah terbaik dalam menghasilkan Lukisan Pengorakan berdasarkan bongkah.",
+      "Menentukan kaedah yang akan digunakan dalam menghasilkan Lukisan Pengorakan berdasarkan analisis yang telah dilakukan.",
+      "Menghasilkan Lukisan Pengorakan secara sistematik, tepat dan kreatif."
+     ]
+    },
+    {
+     "kod": "11.3",
+     "teks": "Lukisan pengorakan kaedah jejarian",
+     "sp": [
+      {
+       "kod": "11.3.1",
+       "teks": "Mengenal pasti konsep panjang sebenar dalam kaedah jejarian.",
+       "bbm": "kad manila, model pepejal"
+      },
+      {
+       "kod": "11.3.2",
+       "teks": "Menerangkan proses pembinaan lukisan pengorakan kaedah jejarian.",
+       "bbm": "kad manila, model pepejal"
+      },
+      {
+       "kod": "11.3.3",
+       "teks": "Menghasilkan Lukisan Pengorakan menggunakan kaedah jejarian bagi bongkah: (i) piramid tegak (ii) kon tegak (iii) piramid tegak terpotong lurus (iv) piramid tegak terpotong melengkung (v) kon tegak terpotong lurus (vi) kon tegak terpotong melengkung (vii) gabungan piramid dan kon tegak terpotong lurus (viii) gabungan piramid dan kon tegak terpotong melengkung.",
+       "bbm": "kad manila, model pepejal"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti konsep, jenis dan komponen yang digunakan dalam Lukisan Pengorakan.",
+      "Menerangkan proses pembinaan Lukisan Pengorakan kaedah selari dan jejari.",
+      "Mengelaskan jenis bongkah berdasarkan kaedah selari dan jejari.",
+      "Menganalisis pengaplikasian kaedah terbaik dalam menghasilkan Lukisan Pengorakan berdasarkan bongkah.",
+      "Menentukan kaedah yang akan digunakan dalam menghasilkan Lukisan Pengorakan berdasarkan analisis yang telah dilakukan.",
+      "Menghasilkan Lukisan Pengorakan secara sistematik, tepat dan kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "12.0",
+   "tajuk": "LUKISAN TERBANTU KOMPUTER (LTK)",
+   "sk": [
+    {
+     "kod": "12.1",
+     "teks": "Pengenalan kepada LTK",
+     "sp": [
+      {
+       "kod": "12.1.1",
+       "teks": "Menerangkan kepentingan LTK dalam lukisan teknikal dan industri.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.1.2",
+       "teks": "Menghuraikan penggunaan LTK dalam bidang teknikal dan industri.",
+       "bbm": "komputer, perisian CAD"
+      }
+     ],
+     "tp": [
+      "Menerangkan kepentingan LTK dalam lukisan teknikal dan industri",
+      "Menghuraikan penggunaan LTK dalam bidang teknikal dan industri",
+      "Menggunakan perintah kendalian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menganalisis perintah perisian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menentukan ketepatan, dimensi dan jenis garisan dalam penghasilan lukisan rajah satah mudah dan lukisan bongkah menggunakan perisian LTK.",
+      "Menghasilkan lukisan yang tepat dengan skala yang ditentukan, kreatif serta dicetak menggunakan perisian LTK."
+     ]
+    },
+    {
+     "kod": "12.2",
+     "teks": "Perintah kendalian perisian LTK",
+     "sp": [
+      {
+       "kod": "12.2.1",
+       "teks": "Mengenal pasti kegunaan tetingkap LTK seperti: (i) Pull Down Menu (ii) Standard Toolbars (iii) Object Properties Toolbar (iv) Modify dan Draw (v) Drawing Area (vi) Command Line (vii) Status Bar (viii) Icon UCS.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.2.2",
+       "teks": "Mengenal pasti perintah asas perisian dan ikon LTK bagi tujuan: (i) melukis (ii) mendimensi (iii) mengubahsuai (iv) melaras cetakan (v) memapar hasil.",
+       "bbm": "komputer, perisian CAD"
+      }
+     ],
+     "tp": [
+      "Menerangkan kepentingan LTK dalam lukisan teknikal dan industri",
+      "Menghuraikan penggunaan LTK dalam bidang teknikal dan industri",
+      "Menggunakan perintah kendalian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menganalisis perintah perisian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menentukan ketepatan, dimensi dan jenis garisan dalam penghasilan lukisan rajah satah mudah dan lukisan bongkah menggunakan perisian LTK.",
+      "Menghasilkan lukisan yang tepat dengan skala yang ditentukan, kreatif serta dicetak menggunakan perisian LTK."
+     ]
+    },
+    {
+     "kod": "12.3",
+     "teks": "Lukisan rajah satah mudah menggunakan perisian LTK",
+     "sp": [
+      {
+       "kod": "12.3.1",
+       "teks": "Mengenal pasti perintah kendalian LTK yang digunakan untuk melukis rajah satah mudah.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.3.2",
+       "teks": "Menghasilkan lukisan rajah satah mudah menggunakan perintah kendalian LTK.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.3.3",
+       "teks": "Menyunting rajah satah mudah menggunakan perintah kendalian LTK.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.3.4",
+       "teks": "Mendimensikan lukisan rajah satah mudah dengan tepat.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.3.5",
+       "teks": "Melukis ruang tajuk mengikut piawaian yang ditetapkan.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.3.6",
+       "teks": "Menetapkan skala lukisan rajah satah mudah bagi tujuan cetakan.",
+       "bbm": "komputer, perisian CAD"
+      }
+     ],
+     "tp": [
+      "Menerangkan kepentingan LTK dalam lukisan teknikal dan industri",
+      "Menghuraikan penggunaan LTK dalam bidang teknikal dan industri",
+      "Menggunakan perintah kendalian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menganalisis perintah perisian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menentukan ketepatan, dimensi dan jenis garisan dalam penghasilan lukisan rajah satah mudah dan lukisan bongkah menggunakan perisian LTK.",
+      "Menghasilkan lukisan yang tepat dengan skala yang ditentukan, kreatif serta dicetak menggunakan perisian LTK."
+     ]
+    },
+    {
+     "kod": "12.4",
+     "teks": "Lukisan rajah bongkah menggunakan perisian LTK",
+     "sp": [
+      {
+       "kod": "12.4.1",
+       "teks": "Mengenal pasti perintah kendalian LTK yang digunakan untuk melukis rajah bongkah iaitu Lukisan Ortografik dan Lukisan Isometri.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.4.2",
+       "teks": "Menghasilkan lukisan rajah bongkah iaitu Lukisan Ortografik dan Lukisan Isometri menggunakan perintah kendalian LTK.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.4.3",
+       "teks": "Menyunting rajah bongkah menggunakan perintah kendalian LTK.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.4.4",
+       "teks": "Mendimensikan lukisan rajah bongkah dengan tepat.",
+       "bbm": "komputer, perisian CAD"
+      },
+      {
+       "kod": "12.4.5",
+       "teks": "Menetapkan skala lukisan rajah bongkah bagi tujuan cetakan.",
+       "bbm": "komputer, perisian CAD"
+      }
+     ],
+     "tp": [
+      "Menerangkan kepentingan LTK dalam lukisan teknikal dan industri",
+      "Menghuraikan penggunaan LTK dalam bidang teknikal dan industri",
+      "Menggunakan perintah kendalian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menganalisis perintah perisian LTK untuk menghasilkan lukisan rajah satah mudah dan lukisan bongkah.",
+      "Menentukan ketepatan, dimensi dan jenis garisan dalam penghasilan lukisan rajah satah mudah dan lukisan bongkah menggunakan perisian LTK.",
+      "Menghasilkan lukisan yang tepat dengan skala yang ditentukan, kreatif serta dicetak menggunakan perisian LTK."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "13.0",
+   "tajuk": "LUKISAN BANGUNAN",
+   "sk": [
+    {
+     "kod": "13.1",
+     "teks": "Pengenalan Lukisan bangunan",
+     "sp": [
+      {
+       "kod": "13.1.1",
+       "teks": "Mengenal pasti elemen dalam Lukisan Bangunan iaitu: (i) Lukisan Pelan (ii) Lukisan Pandangan (iii) Lukisan Keratan.",
+       "bbm": "pelan rumah contoh"
+      },
+      {
+       "kod": "13.1.2",
+       "teks": "Mengenal pasti simbol piawai senibina dalam Lukisan Bangunan.",
+       "bbm": "pelan rumah contoh"
+      },
+      {
+       "kod": "13.1.3",
+       "teks": "Mengenal pasti jenis-jenis bumbung iaitu: (i) Tebeng Layar (ii) Limas (iii) Limas Belanda.",
+       "bbm": "pelan rumah contoh"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti elemen Lukisan Bangunan dan simbol piawai senibina dalam Lukisan Bangunan",
+      "Mengenal pasti elemen Lukisan Bangunan dan jenis bumbung",
+      "Menghasilkan lukisan pelan lantai bagi rumah kediaman setingkat",
+      "Menghasilkan lukisan pandangan berdasarkan lukisan pelan lantai rumah kediaman setingkat",
+      "Menjustifikasikan pemilihan simbol piawai bagi tingkap dan pintu dalam penghasilan lukisan pelan lantai rumah kediaman setingkat",
+      "Menghasilkan Lukisan Bangunan yang lengkap secara kemas dan kreatif."
+     ]
+    },
+    {
+     "kod": "13.2",
+     "teks": "Aplikasi Lukisan bangunan bagi rumah kediaman setingkat",
+     "sp": [
+      {
+       "kod": "13.2.1",
+       "teks": "Menghasilkan lukisan unjuran ortografik bagi rumah kediaman setingkat iaitu: (i) Lukisan Pelan a. Pelan lantai b. Garisan bumbung (ii) Lukisan Pandangan.",
+       "bbm": "pelan rumah contoh"
+      },
+      {
+       "kod": "13.2.2",
+       "teks": "Mengaplikasikan simbol piawai pintu dan tingkap pada lukisan pelan dan lukisan pandangan bagi rumah kediaman setingkat.",
+       "bbm": "pelan rumah contoh"
+      },
+      {
+       "kod": "13.2.3",
+       "teks": "Mereka bentuk pelan lantai bagi rumah kediaman setingkat.",
+       "bbm": "pelan rumah contoh"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti elemen Lukisan Bangunan dan simbol piawai senibina dalam Lukisan Bangunan",
+      "Mengenal pasti elemen Lukisan Bangunan dan jenis bumbung",
+      "Menghasilkan lukisan pelan lantai bagi rumah kediaman setingkat",
+      "Menghasilkan lukisan pandangan berdasarkan lukisan pelan lantai rumah kediaman setingkat",
+      "Menjustifikasikan pemilihan simbol piawai bagi tingkap dan pintu dalam penghasilan lukisan pelan lantai rumah kediaman setingkat",
+      "Menghasilkan Lukisan Bangunan yang lengkap secara kemas dan kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "14.0",
+   "tajuk": "LUKISAN PERPAIPAN",
+   "sk": [
+    {
+     "kod": "14.1",
+     "teks": "Pengenalan Lukisan perpaipan",
+     "sp": [
+      {
+       "kod": "14.1.1",
+       "teks": "Menerangkan sistem bekalan perpaipan domestik.",
+       "bbm": "carta simbol perpaipan"
+      },
+      {
+       "kod": "14.1.2",
+       "teks": "Mengenal pasti jenis lukisan perpaipan iaitu: (i) Lukisan Ortografik Perpaipan (ii) Lukisan Isometri Perpaipan.",
+       "bbm": "carta simbol perpaipan"
+      },
+      {
+       "kod": "14.1.3",
+       "teks": "Mengenal pasti simbol piawai perpaipan.",
+       "bbm": "carta simbol perpaipan"
+      },
+      {
+       "kod": "14.1.4",
+       "teks": "Menerangkan undang-undang kecil perpaipan yang perlu dipatuhi dalam menghasilkan lukisan perpaipan.",
+       "bbm": "carta simbol perpaipan"
+      }
+     ],
+     "tp": [
+      "Menerangkan sistem bekalan perpaipan domestik",
+      "Mengenal pasti jenis Lukisan Perpaipan",
+      "Mengaplikasikan undang-undang kecil perpaipan yang perlu dipatuhi dalam menghasilkan Lukisan Perpaipan",
+      "Menganalisis aliran turun naik air berdasarkan Lukisan Isometri Perpaipan",
+      "Menentukan simbol komponen paip berdasarkan analisis aliran turun naik air",
+      "Menghasilkan Lukisan Ortografik Perpaipan berdasarkan Lukisan Isometri Perpaipan bagi rumah kediaman setingkat menggunakan simbol piawai yang betul"
+     ]
+    },
+    {
+     "kod": "14.2",
+     "teks": "Aplikasi Lukisan perpaipan",
+     "sp": [
+      {
+       "kod": "14.2.1",
+       "teks": "Menghasilkan Lukisan Ortografik Perpaipan berdasarkan Lukisan Isometri Perpaipan bagi rumah kediaman setingkat menggunakan simbol piawai yang betul.",
+       "bbm": "carta simbol perpaipan"
+      }
+     ],
+     "tp": [
+      "Menerangkan sistem bekalan perpaipan domestik",
+      "Mengenal pasti jenis Lukisan Perpaipan",
+      "Mengaplikasikan undang-undang kecil perpaipan yang perlu dipatuhi dalam menghasilkan Lukisan Perpaipan",
+      "Menganalisis aliran turun naik air berdasarkan Lukisan Isometri Perpaipan",
+      "Menentukan simbol komponen paip berdasarkan analisis aliran turun naik air",
+      "Menghasilkan Lukisan Ortografik Perpaipan berdasarkan Lukisan Isometri Perpaipan bagi rumah kediaman setingkat menggunakan simbol piawai yang betul"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "15.0",
+   "tajuk": "LUKISAN ELEKTRIK",
+   "sk": [
+    {
+     "kod": "15.1",
+     "teks": "Pengenalan Lukisan elektrik",
+     "sp": [
+      {
+       "kod": "15.1.1",
+       "teks": "Mengenal pasti jenis Lukisan Elektrik (i) Gambar rajah a) Gambar rajah blok b) Gambar rajah skema c) Gambar rajah litar d) Gambar rajah pendawaian (ii) Pelan bentangan a) Domestik b) Industri.",
+       "bbm": "carta simbol elektrik"
+      },
+      {
+       "kod": "15.1.2",
+       "teks": "Mengenal pasti simbol piawai dan kegunaan bagi alat tambah dan alat lengkap.",
+       "bbm": "carta simbol elektrik"
+      },
+      {
+       "kod": "15.1.3",
+       "teks": "Mengenal pasti susun atur simbol bagi alat tambah dan alat lengkap dalam Lukisan Elektrik.",
+       "bbm": "carta simbol elektrik"
+      },
+      {
+       "kod": "15.1.4",
+       "teks": "Menerangkan peraturan dalam pemasangan alat tambah dan alat lengkap.",
+       "bbm": "carta simbol elektrik"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti jenis Lukisan Elektrik",
+      "Mengenal pasti simbol piawai elektrik alat tambah dan alat lengkap",
+      "Menyusun atur simbol bagi alat tambah dan alat lengkap bagi sesuatu ruang dalam rumah kediaman mengikut peraturan",
+      "Menganalisis susun atur alat tambah dan alat lengkap pada rumah kediaman setingkat",
+      "Menentukan simbol susun atur alat tambah dan alat lengkap pada rumah kediaman mengikut peraturan",
+      "Menghasilkan Lukisan Elektrik dengan menggunakan simbol piawai elektrik mengikut kedudukan dan perkadaran yang sesuai pada pelan bentangan domestik bagi rumah kediaman setingkat"
+     ]
+    },
+    {
+     "kod": "15.2",
+     "teks": "Aplikasi Lukisan elektrik",
+     "sp": [
+      {
+       "kod": "15.2.1",
+       "teks": "Menghasilkan Lukisan Elektrik dengan menggunakan simbol piawai elektrik alat tambah dan alat lengkap mengikut kedudukan dan perkadaran yang sesuai pada pelan bentangan domestik bagi rumah kediaman setingkat.",
+       "bbm": "carta simbol elektrik"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti jenis Lukisan Elektrik",
+      "Mengenal pasti simbol piawai elektrik alat tambah dan alat lengkap",
+      "Menyusun atur simbol bagi alat tambah dan alat lengkap bagi sesuatu ruang dalam rumah kediaman mengikut peraturan",
+      "Menganalisis susun atur alat tambah dan alat lengkap pada rumah kediaman setingkat",
+      "Menentukan simbol susun atur alat tambah dan alat lengkap pada rumah kediaman mengikut peraturan",
+      "Menghasilkan Lukisan Elektrik dengan menggunakan simbol piawai elektrik mengikut kedudukan dan perkadaran yang sesuai pada pelan bentangan domestik bagi rumah kediaman setingkat"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "16.0",
+   "tajuk": "REKA BENTUK DALAMAN KEDIAMAN",
+   "sk": [
+    {
+     "kod": "16.1",
+     "teks": "Pengenalan reka bentuk dalaman kediaman",
+     "sp": [
+      {
+       "kod": "16.1.1",
+       "teks": "Menyatakan definisi Reka Bentuk Dalaman Kediaman.",
+       "bbm": "pelan rumah contoh"
+      }
+     ],
+     "tp": [
+      "Menerangkan jenis, ciri dan fungsinya.ruang asas yang terdapat dalam rumah kediaman",
+      "Mengenal pasti simbol perabot dan alat kelengkapan ruang asas rumah kediaman",
+      "Menghasilkan Lukisan Pelan Lantai rumah kediaman",
+      "Menganalisis perabot dan alat kelengkapan yang terdapat dalam ruang rumah kediaman",
+      "Menentukan perabot dan alat kelengkapan yang terdapat dalam ruang rumah kediaman",
+      "Mereka bentuk satu ruang dalaman rumah kediaman dalam bentuk Lukisan Perspektif Satu Titik secara kreatif dan kemas"
+     ]
+    },
+    {
+     "kod": "16.2",
+     "teks": "Jenis ruang asas yang terdapat dalam rumah kediaman",
+     "sp": [
+      {
+       "kod": "16.2.1",
+       "teks": "Menyatakan jenis ruang asas yang terdapat dalam rumah kediaman iaitu: (i) Ruang tamu (ii) Ruang makan (iii) Ruang dapur (iv) Ruang tidur (v) Ruang mandi.",
+       "bbm": "pelan rumah contoh"
+      },
+      {
+       "kod": "16.2.2",
+       "teks": "Menerangkan ciri, fungsi, perabot dan alat kelengkapan yang terdapat dalam ruang asas rumah kediaman.",
+       "bbm": "pelan rumah contoh"
+      },
+      {
+       "kod": "16.2.3",
+       "teks": "Mengenal pasti simbol perabot dan alat kelengkapan ruang asas rumah kediaman.",
+       "bbm": "pelan rumah contoh"
+      }
+     ],
+     "tp": [
+      "Menerangkan jenis, ciri dan fungsinya.ruang asas yang terdapat dalam rumah kediaman",
+      "Mengenal pasti simbol perabot dan alat kelengkapan ruang asas rumah kediaman",
+      "Menghasilkan Lukisan Pelan Lantai rumah kediaman",
+      "Menganalisis perabot dan alat kelengkapan yang terdapat dalam ruang rumah kediaman",
+      "Menentukan perabot dan alat kelengkapan yang terdapat dalam ruang rumah kediaman",
+      "Mereka bentuk satu ruang dalaman rumah kediaman dalam bentuk Lukisan Perspektif Satu Titik secara kreatif dan kemas"
+     ]
+    },
+    {
+     "kod": "16.3",
+     "teks": "Reka bentuk ruang dalaman bagi rumah kediaman satu tingkat",
+     "sp": [
+      {
+       "kod": "16.3.1",
+       "teks": "Merekabentuk ruang dalaman bagi rumah kediaman satu tingkat dalam bentuk Lukisan Pelan Lantai.",
+       "bbm": "pelan rumah contoh"
+      },
+      {
+       "kod": "16.3.2",
+       "teks": "Merekabentuk ruang dalaman bagi rumah kediaman satu tingkat dalam bentuk Lukisan Perspektif Satu Titik.",
+       "bbm": "pelan rumah contoh"
+      }
+     ],
+     "tp": [
+      "Menerangkan jenis, ciri dan fungsinya.ruang asas yang terdapat dalam rumah kediaman",
+      "Mengenal pasti simbol perabot dan alat kelengkapan ruang asas rumah kediaman",
+      "Menghasilkan Lukisan Pelan Lantai rumah kediaman",
+      "Menganalisis perabot dan alat kelengkapan yang terdapat dalam ruang rumah kediaman",
+      "Menentukan perabot dan alat kelengkapan yang terdapat dalam ruang rumah kediaman",
+      "Mereka bentuk satu ruang dalaman rumah kediaman dalam bentuk Lukisan Perspektif Satu Titik secara kreatif dan kemas"
+     ]
+    }
+   ]
+  }
+ ]
+}

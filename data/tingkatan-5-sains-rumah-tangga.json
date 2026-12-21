@@ -1,0 +1,1057 @@
+{
+ "subjek": "SAINS RUMAH TANGGA",
+ "sumber": "Tingkatan 5 - Sains Rumah Tangga - SMK.pdf",
+ "rujukan": "Buku teks Sains Rumah Tangga Tingkatan 5",
+ "nilai": "Bertanggungjawab",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "bidang": [
+  {
+   "kod": "6.0",
+   "tajuk": "KESELAMATAN DI TEMPAT KERJA DALAM INDUSTRI HOSPITALITI",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Tanggungjawab mematuhi peraturan keselamatan di tempat kerja dalam industri hospitaliti",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyenaraikan jenis tempat kerja dalam industri hospitaliti.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menerangkan kepentingan menjaga keselamatan di tempat kerja dalam industri hospitaliti.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menghuraikan peraturan keselamatan dan garis panduan kesihatan mengikut Akta Keselamatan dan Kesihatan Pekerjaan 1994 (Akta 514).",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menama dan menjelaskan peranan agensi yang menguatkuasakan undang-undang dan peraturan keselamatan pekerjaan.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.1.5",
+       "teks": "Membuat kesimpulan kesan tidak mematuhi prosedur keselamatan di tempat kerja dalam industri hospitaliti.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.1.6",
+       "teks": "Mengesan kerosakan peralatan dan keadaan yang tidak selamat di tempat kerja dalam industri hospitaliti.",
+       "bbm": "set peralatan dapur"
+      },
+      {
+       "kod": "6.1.7",
+       "teks": "Menghuraikan tindakan untuk mengatasi masalah kerosakan peralatan dan keadaan yang tidak selamat di tempat kerja dalam industri hospitaliti.",
+       "bbm": "set peralatan dapur"
+      },
+      {
+       "kod": "6.1.8",
+       "teks": "Mematuhi peraturan keselamatan semasa berada di tempat kerja.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui kepentingan menjaga keselamatan di tempat kerja dalam industri hospitaliti.",
+      "Memahami peranan agensi yang bertanggungjawab dalam menguatkuasakan undang-undang dan peraturan keselamatan pekerjaan.",
+      "Mengaplikasi prosedur keselamatan di tempat kerja dalam industri hospitaliti.",
+      "Menganalisis kesan tidak mematuhi prosedur keselamatan di tempat kerja dalam industri hospitaliti.",
+      "Menentukan garis panduan keselamatan di tempat kerja dalam industri hospitaliti berdasarkan analisis yang telah dibuat.",
+      "Mencadangkan prosedur keselamatan di tempat kerja yang sesuai dan berkesan berdasarkan garis panduan keselamatan."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Persekitaran selamat dan ergonomik pergerakan di tempat kerja",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Memerihalkan persekitaran selamat di tempat kerja.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menerangkan punca kemalangan di tempat kerja.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Memberi justifikasi kepentingan persekitaran selamat di tempat kerja.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menerangkan maksud ergonomik pergerakan di tempat kerja.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Menerangkan kepentingan menilai beban, saiz dan risiko sebelum mengangkat objek.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.2.6",
+       "teks": "Mempertimbangkan aspek pergerakan sebelum mengangkat dan memindahkan objek: (i) keadaan dan bentuk beban (ii) menilai berat beban (iii) jarak lokasi pemindahan (iv) keperluan bantuan (v) menilai risiko.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.2.7",
+       "teks": "Menunjuk cara postur badan yang baik semasa mengangkat dan memindahkan objek berat.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "6.2.8",
+       "teks": "Merumuskan langkah pencegahan kemalangan yang efektif di tempat kerja.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui punca kemalangan di tempat kerja.",
+      "Menjelaskan langkah mencegah kemalangan di tempat kerja.",
+      "Mengaplikasi postur badan yang baik ketika bekerja.",
+      "Menganalisis persekitaran tempat kerja yang selamat.",
+      "Mencadangkan kaedah mengangkat objek yang betul berdasarkan ergonomik pergerakan di tempat kerja.",
+      "Menyediakan panduan mengangkat objek dengan mempertimbangkan aspek ergonomik pergerakan menggunakan pelbagai media."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Amalan keselamatan mencegah kebakaran dan rawatan awal kecederaan akibat kebakaran",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Mengenal pasti ruang tempat kerja yang berisiko tinggi kepada kebakaran.",
+       "bbm": "alat pemadam api, video"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menerangkan punca kebakaran di tempat kerja.",
+       "bbm": "alat pemadam api, video"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menjelaskan tindakan jika berlaku kebakaran: (i) membunyikan penggera (ii) membuat panggilan kecemasan (iii) menggunakan peralatan pemadam api (iv) pengungsian bangunan (v) prosedur pemindahan mangsa kebakaran (vi) mendaftar mangsa yang tercedera dan menentukan rawatan yang sesuai (vii) menyediakan maklum balas yang cepat dan tepat tentang mangsa.",
+       "bbm": "alat pemadam api, video"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Mengenal pasti rawatan awal kecederaan akibat kebakaran.",
+       "bbm": "alat pemadam api, video"
+      },
+      {
+       "kod": "6.3.5",
+       "teks": "Menunjukkan cara rawatan awal kecederaan akibat kebakaran mengikut prosedur yang betul.",
+       "bbm": "alat pemadam api, video"
+      },
+      {
+       "kod": "6.3.6",
+       "teks": "Mengkaji prosedur keselamatan di pelbagai institusi untuk mencegah kebakaran.",
+       "bbm": "alat pemadam api, video"
+      },
+      {
+       "kod": "6.3.7",
+       "teks": "Mencadangkan langkah pencegahan kebakaran di tempat kerja.",
+       "bbm": "alat pemadam api, video"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti ruang dan punca berlaku kebakaran di tempat kerja.",
+      "Menerangkan tindakan perlu diambil jika berlaku kebakaran.",
+      "Menunjuk cara rawatan awal kecederaan akibat kebakaran.",
+      "Membezakan jenis rawatan awal kecederaan akibat kebakaran.",
+      "Menilai prosedur keselamatan di pelbagai institusi untuk mencegah kebakaran.",
+      "Mencadangkan prosedur mencegah kebakaran bersesuaian dengan ruang tempat kerja."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "SANITASI DALAM PENYEDIAAN DAN PENYIMPANAN MAKANAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Amalan sanitasi dalam perkhidmatan penyediaan Makanan",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menyatakan maksud sanitasi dalam perkhidmatan penyediaan makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menerangkan kepentingan amalan sanitasi yang baik dalam pengendalian dan penyediaan makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menghuraikan prosedur dan peraturan yang ditetapkan oleh pihak berkuasa berkaitan sanitasi makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Mengkaji amalan pengendali makanan berdasarkan prosedur dan peraturan perkhidmatan penyediaan makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Menyediakan laporan kajian amalan pengendali makanan dalam perkhidmatan penyediaan makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Merumuskan amalan terbaik aspek sanitasi dalam perkhidmatan penyediaan makanan.",
+       "bbm": "carta sanitasi, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud sanitasi dalam perkhidmatan penyediaan makanan.",
+      "Memahami kepentingan amalan sanitasi yang baik dalam perkhidmatan penyediaan makanan.",
+      "Mengkaji amalan pengendali makanan berdasarkan prosedur dan peraturan perkhidmatan penyediaan makanan.",
+      "Menganalisis prosedur dan peraturan yang ditetapkan oleh pihak berkuasa berkaitan sanitasi makanan.",
+      "Menyediakan laporan hasil kajian amalan sanitasi dalam perkhidmatan penyediaan makanan di premis yang dipilih.",
+      "Merumuskan amalan terbaik aspek sanitasi dalam perkhidmatan penyediaan makanan berpandukan kajian."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Amalan kebersihan diri di tempat kerja",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menyatakan kepentingan menjaga kebersihan diri dalam bidang penyediaan makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menerangkan amalan kebersihan dan penampilan diri yang sesuai mengikut bidang kerja.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menjelaskan kepentingan pemilihan jenis pakaian, kasut dan penutup kepala yang sesuai dipakai pada setiap masa di tempat kerja.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Membanding dan menilai kelengkapan berpakaian yang dipakai oleh staf mengikut bidang kerja dalam penyediaan makanan.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "7.2.5",
+       "teks": "Mereka bentuk pakaian yang selamat dan sesuai mengikut bidang kerja.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      },
+      {
+       "kod": "7.2.6",
+       "teks": "Mengamalkan penampilan diri yang bersih serta berpakaian lengkap dan sesuai mengikut bidang kerja.",
+       "bbm": "pola kertas, fabrik, mesin jahit"
+      }
+     ],
+     "tp": [
+      "Mengetahui kepentingan kebersihan diri dalam bidang penyediaan makanan.",
+      "Menerangkan ciri penampilan diri yang positif dan amalan kebersihan yang sesuai mengikut bidang kerja.",
+      "Mengaplikasi kebersihan diri dengan memakai pakaian, kasut dan penutup kepala yang sesuai pada setiap masa di tempat kerja.",
+      "Mengenal pasti kepentingan pemilihan pakaian yang sesuai mengikut bidang kerja.",
+      "Menilai ciri penampilan diri yang positif dan amalan kebersihan yang sesuai mengikut bidang kerja.",
+      "Mencadangkan peningkatan penampilan diri yang positif dan amalan kebersihan yang sesuai mengikut bidang kerja."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Amalan menjaga kebersihan dan keselamatan Makanan",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menyatakan maksud pencemaran makanan, pencemaran silang dan keracunan makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Menerangkan perubahan fizikal pada makanan tercemar.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Mengklasifikasi jenis pencemaran makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Mengenal pasti punca pemcemaran makanan dan pencemaran silang.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Mengenal pasti jenis dan ciri mikroorganisma penyebab kerosakan makanan dan pembawa penyakit: (i) Bakteria (ii) Fungi (Kulat dan Yis) (iii) Virus.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.3.6",
+       "teks": "Menerangkan kepentingan kawalan suhu semasa penyediaan dan pengendalian makanan.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "7.3.7",
+       "teks": "Menghuraikan prosedur kawalan stok termasuk kuantiti, penghantaran, penyimpanan, pelabelan dan pergerakan stok.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.3.8",
+       "teks": "Mengkaji dan menilai prosedur pengendalian makanan yang selamat ketika penyediaan, penyimpanan dan pelupusan makanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "7.3.9",
+       "teks": "Menyediakan laporan kajian prosedur pengendalian makanan yang selamat.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "7.3.10",
+       "teks": "Merumuskan amalan terbaik aspek pengendalian makanan yang selamat dalam perkhidmatan penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud pencemaran makanan, pencemaran silang dan keracunan makanan.",
+      "Memahami punca perubahan fizikal pada makanan tercemar.",
+      "Mengkelasifikasikan makanan tercemar berdasarkan punca pencemaran.",
+      "Mengenal pasti jenis dan ciri mikroorganisma penyebab kerosakan makanan dan pembawa penyakit.",
+      "Mengkaji dan menilai prosedur pengendalian makanan yang selamat ketika penyediaan, penyimpanan dan pelupusan makanan.",
+      "Menyediakan laporan hasil kajian amalan aspek sanitasi dan keselamatan dalam perkhidmatan makanan di premis yang dipilih."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "PERALATAN PENYEDIAAN DAN PENYAJIAN MAKANAN",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Perabot dan kelengkapan dapur serta peranggu meja",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menamakan perabot dan kelengkapan ruang dapur.",
+       "bbm": "gambar susun atur rumah"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mengenal pasti jenis, teknik penggunaan dan kaedah penyenggaraan peralatan untuk proses penyediaan makanan.",
+       "bbm": "set peralatan dapur"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Mengenal pasti jenis, teknik penggunaan dan kaedah penyenggaraan peralatan untuk menghidang.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Menyediakan peranggu meja mengikut jenis sajian: (i) Melayu (ii) Cina (iii) India (iv) Barat.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "8.1.5",
+       "teks": "Menilai peralatan ruang dapur dari aspek bahan buatan, ketahanan, reka bentuk, harga, penyenggaraan dan penyimpanan.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "8.1.6",
+       "teks": "Menentukan peralatan ruang dapur untuk kegunaan domestik dan industri penyediaan makanan berdasarkan hasil penilaian.",
+       "bbm": "set peralatan dapur"
+      }
+     ],
+     "tp": [
+      "Mengetahui jenis perabot, kelengkapan dan peralatan ruang dapur dan peranggu meja.",
+      "Mengkategori jenis peralatan untuk proses penyediaan makanan dan peralatan untuk menghidang.",
+      "Memilih jenis peralatan yang betul dan menyediakan peranggu meja mengikut jenis sajian.",
+      "Mengkaji peralatan ruang dapur dari aspek bahan buatan, ketahanan, reka bentuk, harga, penyenggaraan dan penyimpanan.",
+      "Menyediakan laporan kajian pemilihan peralatan ruang dapur untuk kegunaan domestik dan industri penyediaan makanan.",
+      "Mencadangkan peralatan ruang dapur yang sesuai untuk kegunaan domestik dan industri penyediaan makanan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "PENGURUSAN DAN PENYEDIAAN MAKANAN",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Prinsip dan kaedah memasak",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menerangkan tujuan memasak makanan.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menerangkan kaedah memasak menggunakan: (i) Prinsip Haba Lembap (a) Mencelur (b) Mencarak (c) Merebus (d) Mereneh (e) Merendidih (f) Mengukus (g) Double-boiling (h) Braising and pot roasting (ii) Prinsip Haba Kering (a) Membakar (b) Menggril (c) Memanggang (d) Gratinating (e) Menggoreng (iii) Pancaran Gelombang Mikro.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Memasak bahan makanan menggunakan pelbagai kaedah mengikut prosidur yang betul dan selamat.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Membeza dan menilai hasil masakan menggunakan pelbagai kaedah memasak haba lembap, haba kering dan pancaran gelombang mikro dari aspek rupa, tekstur dan rasa.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Merumuskan kelebihan dan kekurangan menggunakan prinsip memasak haba lembap, haba kering dan pancaran gelombang mikro.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.1.6",
+       "teks": "Mencadangkan kaedah memasak yang sesuai bagi menu kumpulan individu tertentu.",
+       "bbm": "bahan masakan, resipi"
+      }
+     ],
+     "tp": [
+      "Mengetahui tujuan memasak makanan.",
+      "Memahami kaedah memasak prinsip haba lembap, haba kering dan pancaran gelombang mikro.",
+      "Memasak makanan mengikut prinsip haba lembap, haba kering dan pancaran gelombang mikro menggunakan bahan makanan yang sesuai.",
+      "Membanding hasil masakan dari aspek rupa, tekstur dan rasa.",
+      "Merumuskan kelebihan dan kekurangan hasil masakan menggunakan prinsip haba lembap dan haba kering.",
+      "Mencadangkan kaedah memasak makanan yang sesuai bagi menu mengikut kumpulan individu tertentu."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Hidangan berasaskan sayuran bagi sajian timur, Barat dan vegetarian",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Mengklasifikasi sayuran dan memberi contoh.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menerangkan cara pemilihan sayuran yang berkualiti.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menerangkan prosedur penyimpanan sayuran.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "9.2.4",
+       "teks": "Menjelaskan kaedah memasak yang sesuai bagi mengekalkan nutrien sayuran.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "9.2.5",
+       "teks": "Merancang menu dan memilih resipi berasaskan sayuran bagi sajian Timur, Barat dan Vegetarian.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.6",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.7",
+       "teks": "Memasak hidangan berasaskan sayuran bagi sajian Timur, Barat dan Vegetarian menggunakan peralatan yang betul.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.8",
+       "teks": "Menghias dan menghidang hidangan berasaskan sayuran menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.9",
+       "teks": "Menilai hidangan berasaskan sayuran berdasarkan kriteria ditetapkan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.10",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian hidangan berasaskan sayuran.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.11",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.2.12",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui klasifikasi dan contoh sayuran.",
+      "Memahami cara pemilihan, penyimpanan dan kaedah memasak yang sesuai bagi mengekalkan nutrien sayuran.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang sayuran menggunakan peralatan yang sesuai.",
+      "Menilai hidangan berasaskan sayuran mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan berasaskan sayuran.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.3",
+     "teks": "Hidangan berasaskan ikan dan karangan laut bagi sajian timur dan Barat",
+     "sp": [
+      {
+       "kod": "9.3.1",
+       "teks": "Mengklasifikasi ikan dan karangan laut dan memberi contoh.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.2",
+       "teks": "Menerangkan cara pemilihan ikan dan karangan laut yang berkualiti.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.3",
+       "teks": "Menerangkan prosedur penyimpanan ikan dan karangan laut.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "9.3.4",
+       "teks": "Menjelaskan kaedah memasak yang sesuai bagi mengekalkan nutrien ikan dan karangan laut.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "9.3.5",
+       "teks": "Merancang menu dan memilih resipi berasaskan ikan dan karangan laut untuk sajian Timur dan Barat.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.6",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.7",
+       "teks": "Memasak hidangan berasaskan ikan dan karangan laut bagi sajian Timur dan Barat menggunakan peralatan yang betul.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.8",
+       "teks": "Menghias dan menghidang hidangan berasaskan ikan dan karangan laut menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.9",
+       "teks": "Menilai hidangan ikan dan karangan laut berdasarkan kriteria ditetapkan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.10",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian hidangan berasaskan ikan dan karangan laut.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.11",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.3.12",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui klasifikasi serta contoh ikan dan karangan laut.",
+      "Memahami cara pemilihan, penyimpanan dan kaedah memasak yang sesuai bagi mengekalkan nutrien ikan dan karangan laut.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang ikan dan karangan laut menggunakan peralatan yang sesuai.",
+      "Menilai hidangan berasaskan ikan dan karangan laut mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan berasaskan ikan dan karangan laut.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.4",
+     "teks": "Hidangan berasaskan daging bagi sajian timur dan Barat",
+     "sp": [
+      {
+       "kod": "9.4.1",
+       "teks": "Menyatakan jenis serta bahagian potongan daging.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.2",
+       "teks": "Menerangkan cara pemilihan daging yang berkualiti.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.3",
+       "teks": "Menerangkan prosedur penyimpanan daging.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "9.4.4",
+       "teks": "Menjelaskan kaedah memasak yang sesuai bagi mengekalkan nutrien daging.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "9.4.5",
+       "teks": "Merancang menu dan memilih resipi berasaskan daging bagi sajian Timur dan Barat.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.6",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.7",
+       "teks": "Memasak hidangan berasaskan daging bagi sajian Timur dan Barat menggunakan peralatan yang betul.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.8",
+       "teks": "Menghias dan menghidang hidangan daging menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.9",
+       "teks": "Menilai hidangan berasaskan daging berdasarkan kriteria ditetapkan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.10",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian hidangan berasaskan daging.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.11",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.4.12",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui jenis serta bahagian potongan daging.",
+      "Memahami cara pemilihan, penyimpanan dan kaedah memasak yang sesuai bagi mengekalkan nutrien daging.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang daging menggunakan peralatan yang sesuai.",
+      "Menilai hidangan berasaskan daging mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan berasaskan daging.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.5",
+     "teks": "Sos bagi sajian timur dan Barat",
+     "sp": [
+      {
+       "kod": "9.5.1",
+       "teks": "Mengklasifikasi sos dan memberi contoh.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.5.2",
+       "teks": "Menyatakan kriteria pemilihan sos berdasarkan jenis hidangan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.5.3",
+       "teks": "Mengenal pasti bahan dan kaedah menyediakan sos.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.5.4",
+       "teks": "Menerangkan prosedur penyimpanan sos.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "9.5.5",
+       "teks": "Merancang menu dan memilih resipi berasaskan sos sajian Timur dan Barat.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.5.6",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.5.7",
+       "teks": "Memasak sos bagi sajian Timur dan Barat menggunakan peralatan yang betul.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.5.8",
+       "teks": "Menghias dan menghidang sos menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.5.9",
+       "teks": "Menilai hasil sos mengikut berdasarkan ditetapkan.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.5.10",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian hasil sos.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.5.11",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.5.12",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan. berdasarkan kriteria ditetapkan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui klasifikasi, contoh serta kriteria pemilihan sos berdasarkan jenis hidangan.",
+      "Mengenal pasti bahan dan kaedah penyediaan sos serta prosedur penyimpanannya.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang sos menggunakan peralatan yang sesuai.",
+      "Menilai hasil sos mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan sos.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.6",
+     "teks": "Hidangan berasaskan bijirin dan hasil bijirin bagi sajian timur dan Barat",
+     "sp": [
+      {
+       "kod": "9.6.1",
+       "teks": "Menamakan bijirin serta contoh hasil bijirin.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.2",
+       "teks": "Menerangkan cara pemilihan bijirin dan hasil bijirin.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.3",
+       "teks": "Menerangkan prosedur penyimpanan bijirin dan hasil bijirin.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "9.6.4",
+       "teks": "Menjelaskankan kaedah memasak yang sesuai bagi mengekalkan nutrien bijirin dan hasil bijirin.",
+       "bbm": "carta piramid makanan"
+      },
+      {
+       "kod": "9.6.5",
+       "teks": "Merancang menu dan memilih resipi berasaskan bijirin dan hasil bijirin bagi sajian Timur dan Barat.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.6",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.7",
+       "teks": "Memasak hidangan berasaskan bijirin dan hasil bijirin bagi sajian Timur dan Barat menggunakan peralatan yang betul.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.8",
+       "teks": "Menghias dan menghidang hidangan berasaskan bijirin dan hasil bijirin menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.9",
+       "teks": "Menilai hidangan berasaskan bijirin dan hasil bijirin berdasarkan kriteria yang ditetapkan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.10",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian hidangan berasaskan bijirin dan hasil bijirin.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.11",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.6.12",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui jenis bijirin serta hasil bijirin.",
+      "Memahami cara pemilihan, penyimpanan dan kaedah memasak yang sesuai bagi mengekalkan nutrien bijirin dan hasil bijirin.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang bijirin dan hasil bijirin menggunakan peralatan yang sesuai.",
+      "Menilai hidangan berasaskan bijirin dan hasil bijirin mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan bijirin dan hasil bijirin.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.7",
+     "teks": "Hidangan desert bagi sajian timur dan Barat",
+     "sp": [
+      {
+       "kod": "9.7.1",
+       "teks": "Menyatakan maksud serta kegunaan desert.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.2",
+       "teks": "Menamakan contoh desert Timur dan Barat.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.3",
+       "teks": "Mengenal pasti bahan serta kaedah memasak yang sesuai bagi penyediaan desert.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.7.4",
+       "teks": "Merancang menu dan memilih resipi desert sajian Timur dan Barat.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.5",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.6",
+       "teks": "Memasak hidangan desert bagi sajian Timur dan Barat menggunakan peralatan yang betul.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.7",
+       "teks": "Menghias dan menghidang desert menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.8",
+       "teks": "Menilai hidangan desert berdasarkan kriteria ditetapkan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.9",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian hidangan desert.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.10",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.7.11",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui maksud, kegunaan serta contoh hidangan desert.",
+      "Mengenal pasti bahan serta kaedah memasak yang sesuai bagi penyediaan desert.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang desert menggunakan peralatan yang sesuai.",
+      "Menilai hidangan desert mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan dessert.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.8",
+     "teks": "Hidangan roti dan masakan beryis",
+     "sp": [
+      {
+       "kod": "9.8.1",
+       "teks": "Mengklasifikasikan roti dan masakan beryis serta memberi contoh.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.8.2",
+       "teks": "Menerangkan prosedur penyimpanan roti dan masakan beryis.",
+       "bbm": "carta sanitasi, video"
+      },
+      {
+       "kod": "9.8.3",
+       "teks": "Mengenal pasti bahan dan kaedah membuat roti dan masakan beryis.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.8.5",
+       "teks": "Merancang menu dan memilih resipi roti dan masakan beryis.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.8.6",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.8.7",
+       "teks": "Memasak roti dan masakan beryis menggunakan peralatan yang betul.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.8.8",
+       "teks": "Menghias dan menghidang roti dan masakan beryis menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.8.9",
+       "teks": "Menilai hidangan berasaskan roti dan masakan beryis berdasarkan kriteria ditetapkan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.8.10",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian roti dan masakan beryis.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.8.11",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.8.12",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Menyatakan klasifikasi dan contoh roti serta masakan beryis.",
+      "Mengenal pasti bahan, kaedah membuat dan prosedur penyimpanan roti serta masakan beryis.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang roti serta masakan beryis menggunakan peralatan yang sesuai.",
+      "Menilai hidangan berasaskan roti dan masakan beryis mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.9",
+     "teks": "Hidangan pastri",
+     "sp": [
+      {
+       "kod": "9.9.1",
+       "teks": "Mengklasifikasikan pastri dan memberi contoh.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.9.2",
+       "teks": "Mengenal pasti bahan dan kaedah membuat pastri.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.9.3",
+       "teks": "Merancang menu dan memilih resipi pastri mengikut jenis sajian.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.9.4",
+       "teks": "Menyediakan mise en place berdasarkan menu yang telah ditentukan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.9.5",
+       "teks": "Memasak pastri menggunakan peralatan yang betul.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.9.6",
+       "teks": "Menghias dan menghidang pastri menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.9.7",
+       "teks": "Menilai pastri berdasarkan kriteria ditetapkan.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.9.8",
+       "teks": "Mengira kos dan menyediakan refleksi berdasarkan penilaian pastri.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.9.9",
+       "teks": "Menyediakan hidangan berdasarkan resipi baharu yang dicipta.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.9.10",
+       "teks": "Mengamalkan langkah keselamatan dan kebersihan dalam penyediaan makanan.",
+       "bbm": "carta keselamatan, video"
+      }
+     ],
+     "tp": [
+      "Mengetahui klasifikasi dan contoh pastri.",
+      "Mengenal pasti bahan utama serta kaedah membuat pastri.",
+      "Merancang menu, menyediakan mise en place, memasak dengan mengamalkan langkah keselamatan, menghias dan menghidang pastri menggunakan peralatan yang sesuai.",
+      "Menilai hidangan pastri mengikut kriteria ditetapkan.",
+      "Menyediakan refleksi berdasarkan penilaian hidangan pastri.",
+      "Mencipta, memasak, menambahbaik dan mendokumentasikan resipi baharu."
+     ]
+    },
+    {
+     "kod": "9.10",
+     "teks": "Masakan mengikut tema: (i) sajian keraian, dan (ii) projek keusahawanan",
+     "sp": [
+      {
+       "kod": "9.10.1",
+       "teks": "Merancang menu dan memilih resipi masakan mengikut tema.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.10.2",
+       "teks": "Menyediakan mise en place berdasarkan menu.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.10.3",
+       "teks": "Memasak dan menghias hidangan dengan mengamalkan langkah keselamatan dan kebersihan.",
+       "bbm": "carta keselamatan, video"
+      },
+      {
+       "kod": "9.10.4",
+       "teks": "Menghidang hasil masakan menggunakan peranggu meja yang sesuai.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.10.6",
+       "teks": "Menilai hasil masakan berdasarkan kriteria ditetapkan.",
+       "bbm": "bahan masakan, resipi"
+      },
+      {
+       "kod": "9.10.7",
+       "teks": "Merancang dan melaksanakan projek jualan makanan.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.10.8",
+       "teks": "Mengepek makanan yang dijual secara kreatif.",
+       "bbm": "set peralatan hidangan"
+      },
+      {
+       "kod": "9.10.9",
+       "teks": "Menyediakan laporan berdasarkan projek keusahawanan.",
+       "bbm": "contoh rancangan perniagaan"
+      }
+     ],
+     "tp": [
+      "Merancang menu dan resipi masakan mengikut tema.",
+      "Menyediakan mise en place berdasarkan menu.",
+      "Memasak, menghias, menghidang masakan atau mengepek bahan makanan dalam jangka masa yang ditetapkan dengan mengamalkan langkah keselamatan.",
+      "Menilai hasil masakan mengikut tema.",
+      "Memberi justifikasi dalam penulisan refleksi berdasarkan aktiviti dan projek yang dilaksanakan.",
+      "Menghasilkan laporan pelaksanaan projek keusahawanan."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1485 @@
+{
+ "subjek": "PRINSIP PERAKAUNAN",
+ "label": "TINGKATAN",
+ "tahun": 4,
+ "sumber": "Tingkatan 4 - Prinsip Perakaunan - SMK.pdf",
+ "rujukan": "Buku teks Prinsip Perakaunan Tingkatan 4",
+ "nilai": "Jujur",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "PENGENALAN KEPADA PERAKAUNAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Perakaunan, sub bidang perakaunan, kerjaya dan badan profesional",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan maksud perakaunan.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Membandingkan fungsi simpan kira dan perakaunan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menyatakan maksud Kitaran Perakaunan.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Melakar kitaran perakaunan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menerangkan setiap peringkat dalam Kitaran Perakaunan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Menerangkan sub bidang perakaunan: (i) perakaunan kewangan (ii) perakaunan pengurusan (iii) pengauditan (iv) percukaian.",
+       "bbm": "borang cukai contoh"
+      },
+      {
+       "kod": "1.1.7",
+       "teks": "Menghubung kait fungsi perakaunan kewangan dengan pengauditan dan percukaian.",
+       "bbm": "borang cukai contoh"
+      },
+      {
+       "kod": "1.1.8",
+       "teks": "Menyatakan maksud profesional.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "1.1.9",
+       "teks": "Menyenaraikan profesion perakaunan yang boleh diceburi.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "1.1.10",
+       "teks": "Menyenaraikan ciri-ciri akauntan sebagai pemimpin.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "1.1.11",
+       "teks": "Menyenaraikan kod etika profesion perakaunan.",
+       "bbm": "kajian kes etika"
+      },
+      {
+       "kod": "1.1.12",
+       "teks": "Membincangkan syarat kelayakan untuk menjadi seorang akauntan bertauliah di Malaysia.",
+       "bbm": "kertas mahjung, perbincangan"
+      },
+      {
+       "kod": "1.1.13",
+       "teks": "Mengkaji contoh kajian kes yang boleh dikaitkan dengan etika profesion perakaunan.",
+       "bbm": "kajian kes etika"
+      },
+      {
+       "kod": "1.1.14",
+       "teks": "Menerangkan latar belakang badan-badan profesional perakaunan di Malaysia.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.1.15",
+       "teks": "Menerangkan peranan utama Badan Kawal Selia: (i) Institut Akauntan Malaysia (ii) Badan Penggubal Piawaian (iii) Lembaga Piawaian Perakaunan Malaysia (iv) Badan Profesional.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan dan menyenaraikan bentuk dan ciri-ciri setiap entiti perniagaan",
+      "Menerangkan maksud perakaunan dan sub bidang perakaunan",
+      "Melengkapkan Kitaran Perakaunan.",
+      "Menganalisis penyata kewangan dari pelbagai sumber dan membanding beza item-item yang terdapat di dalamnya.",
+      "Menentukan Andaian, Prinsip dan Batasan dalam perakaunan yang dapat dikaitkan dengan sesuatu kes.",
+      "Menghasilkan jadual perbandingan ciri-ciri dari segi milikan, sumber modal dan liabiliti setiap entiti perniagaan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Sejarah perakaunan dan perkembangannya",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menerangkan sejarah perakaunan mengikut urutan bermula dari era Babylonia sehingga masa kini.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Menerangkan perkembangan proses perakaunan secara manual dan berkomputer.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Menerangkan perisian perakaunan berkomputer yang diguna pakai pada masa kini.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Menerangkan kepentingan sistem maklumat perakaunan kepada entiti perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan dan menyenaraikan bentuk dan ciri-ciri setiap entiti perniagaan",
+      "Menerangkan maksud perakaunan dan sub bidang perakaunan",
+      "Melengkapkan Kitaran Perakaunan.",
+      "Menganalisis penyata kewangan dari pelbagai sumber dan membanding beza item-item yang terdapat di dalamnya.",
+      "Menentukan Andaian, Prinsip dan Batasan dalam perakaunan yang dapat dikaitkan dengan sesuatu kes.",
+      "Menghasilkan jadual perbandingan ciri-ciri dari segi milikan, sumber modal dan liabiliti setiap entiti perniagaan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Penyata kewangan",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menyenaraikan jenis penyata yang terdapat dalam Penyata Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Menerangkan secara ringkas ciri kualitatif maklumat perakaunan: (i) ciri kualitatif asas (a) kerelevanan (b) perwakilan benar (ii) ciri kualitatif tertingkat (a) keboleh bandingan (b) keboleh fahaman (c) keboleh sahan (d) pemasaan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "1.3.3",
+       "teks": "Mencari Penyata Kewangan dari pelbagai sumber dan membanding beza item-item dalam komponen serta kegunaannya.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "1.3.4",
+       "teks": "Menamakan pihak yang menyediakan Penyata Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "1.3.5",
+       "teks": "Menamakan pihak yang bertanggung jawab ke atas Penyata Kewangan yang disediakan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "1.3.6",
+       "teks": "Menyenaraikan pengguna Penyata Kewangan.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan dan menyenaraikan bentuk dan ciri-ciri setiap entiti perniagaan",
+      "Menerangkan maksud perakaunan dan sub bidang perakaunan",
+      "Melengkapkan Kitaran Perakaunan.",
+      "Menganalisis penyata kewangan dari pelbagai sumber dan membanding beza item-item yang terdapat di dalamnya.",
+      "Menentukan Andaian, Prinsip dan Batasan dalam perakaunan yang dapat dikaitkan dengan sesuatu kes.",
+      "Menghasilkan jadual perbandingan ciri-ciri dari segi milikan, sumber modal dan liabiliti setiap entiti perniagaan."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Andaian, Prinsip dan Batasan dalam perakaunan",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Menerangkan Andaian dalam perakaunan: (i) Entiti Berasingan (ii) Usaha Berterusan (iii) Tempoh Perakaunan (iv) Wang Sebagai Ukuran.",
+       "bbm": "gambar mata wang"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Menerangkan Prinsip dalam perakaunan: (i) Ketekalan (ii) Prinsip Kos (iii) Pengiktirafan Hasil dan Belanja.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "1.4.3",
+       "teks": "Menerangkan Batasan dalam perakaunan: (i) Kos Manfaat.",
+       "bbm": "lembaran kerja kos"
+      },
+      {
+       "kod": "1.4.4",
+       "teks": "Menjelaskan Andaian, Prinsip dan Batasan dalam perakaunan yang dapat dikaitkan dengan sesuatu kes.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan dan menyenaraikan bentuk dan ciri-ciri setiap entiti perniagaan",
+      "Menerangkan maksud perakaunan dan sub bidang perakaunan",
+      "Melengkapkan Kitaran Perakaunan.",
+      "Menganalisis penyata kewangan dari pelbagai sumber dan membanding beza item-item yang terdapat di dalamnya.",
+      "Menentukan Andaian, Prinsip dan Batasan dalam perakaunan yang dapat dikaitkan dengan sesuatu kes.",
+      "Menghasilkan jadual perbandingan ciri-ciri dari segi milikan, sumber modal dan liabiliti setiap entiti perniagaan."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Entiti perniagaan",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Menyenaraikan ciri-ciri perniagaan Milikan Tunggal, Perkongsian, Syarikat Berhad dan Koperasi.",
+       "bbm": "perjanjian perkongsian contoh"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Membanding beza ciri-ciri setiap entiti perniagaan dari segi milikan, sumber modal dan liabiliti.",
+       "bbm": "risalah pembiayaan bank"
+      }
+     ],
+     "tp": [
+      "Menyatakan dan menyenaraikan bentuk dan ciri-ciri setiap entiti perniagaan",
+      "Menerangkan maksud perakaunan dan sub bidang perakaunan",
+      "Melengkapkan Kitaran Perakaunan.",
+      "Menganalisis penyata kewangan dari pelbagai sumber dan membanding beza item-item yang terdapat di dalamnya.",
+      "Menentukan Andaian, Prinsip dan Batasan dalam perakaunan yang dapat dikaitkan dengan sesuatu kes.",
+      "Menghasilkan jadual perbandingan ciri-ciri dari segi milikan, sumber modal dan liabiliti setiap entiti perniagaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KLASIFIKASI AKAUN DAN PERSAMAAN PERAKAUNAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Komponen penyata pendapatan dan penyata kedudukan kewangan",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti komponen dalam Penyata Pendapatan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengenal pasti komponen dalam Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menulis rumus Persamaan Perakaunan.",
+      "Menjelaskan maksud hasil, belanja, aset, liabiliti dan ekuiti pemilik",
+      "Menyediakan jadual Carta Akaun.",
+      "Mengenal pasti komponen Penyata Pendapatan dan Penyata Kedudukan Kewangan. Membezakan item hasil operasi, hasil bukan operasi, belanja operasi dan belanja bukan operasi antara perniagaan yang berorientasikan barang dan perkhidmatan.",
+      "Menentukan sebab sesuatu Aset Bukan Semasa boleh dikategorikan sebagai Aset Semasa dan Liabiliti Bukan Semasa boleh dikategorikan sebagai Liabiliti Semasa. Menentukan dan menunjukkan kesan setiap urus niaga terhadap Persamaan Perakaunan dengan mengambil kira hasil dan belanja. Membincangkan kesan sekiranya tidak dibuat Catatan Kontra terhadap akaun yang berkaitan.",
+      "Menyediakan Penyata Pendapatan dan Penyata Kedudukan Kewangan dalam bentuk “T” dan format penyata berdasarkan item yang diberikan. Merumuskan dan menunjukkan kesan ambilan barang niaga dan ambilan aset oleh pemilik terhadap Persamaan Perakaunan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Item setiap komponen penyata pendapatan dan penyata kedudukan kewangan",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Menyatakankan maksud hasil, belanja, aset, liabiliti dan ekuiti pemilik.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Membezakan hasil operasi dan hasil bukan operasi.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Mengklasifikasikan hasil kepada hasil operasi dan hasil bukan operasi.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Membezakan belanja operasi dan belanja bukan operasi.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "2.2.5",
+       "teks": "Mengklasifikasikan belanja kepada belanja operasi dan belanja bukan operasi.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "2.2.6",
+       "teks": "Membezakan hasil operasi, hasil bukan operasi, belanja operasi dan belanja bukan operasi antara perniagaan yang berorientasikan barang dan perkhidmatan.",
+       "bbm": "carta aliran operasi"
+      },
+      {
+       "kod": "2.2.7",
+       "teks": "Menjelaskan ciri-ciri Aset Semasa dan Aset Bukan Semasa.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.8",
+       "teks": "Mengklasifikasikan aset kepada Aset Semasa dan Aset Bukan Semasa.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.9",
+       "teks": "Menjelaskan sebab sesuatu Aset Bukan Semasa boleh dikategorikan sebagai Aset Semasa dalam perniagaan yang berbeza.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.10",
+       "teks": "Menjelaskan ciri-ciri Liabiliti Semasa dan Liabiliti Bukan Semasa.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.11",
+       "teks": "Mengklasifikasikan liabiliti kepada Liabiliti Semasa dan Liabiliti Bukan Semasa.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.12",
+       "teks": "Menjelaskan sebab sesuatu Liabiliti Bukan Semasa boleh dikategorikan sebagai Liabiliti Semasa dalam perniagaan yang sama dan berbeza.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.2.13",
+       "teks": "Menyenaraikan item dalam komponen Ekuiti Pemilik.",
+       "bbm": "kad istilah, peta minda"
+      }
+     ],
+     "tp": [
+      "Menulis rumus Persamaan Perakaunan.",
+      "Menjelaskan maksud hasil, belanja, aset, liabiliti dan ekuiti pemilik",
+      "Menyediakan jadual Carta Akaun.",
+      "Mengenal pasti komponen Penyata Pendapatan dan Penyata Kedudukan Kewangan. Membezakan item hasil operasi, hasil bukan operasi, belanja operasi dan belanja bukan operasi antara perniagaan yang berorientasikan barang dan perkhidmatan.",
+      "Menentukan sebab sesuatu Aset Bukan Semasa boleh dikategorikan sebagai Aset Semasa dan Liabiliti Bukan Semasa boleh dikategorikan sebagai Liabiliti Semasa. Menentukan dan menunjukkan kesan setiap urus niaga terhadap Persamaan Perakaunan dengan mengambil kira hasil dan belanja. Membincangkan kesan sekiranya tidak dibuat Catatan Kontra terhadap akaun yang berkaitan.",
+      "Menyediakan Penyata Pendapatan dan Penyata Kedudukan Kewangan dalam bentuk “T” dan format penyata berdasarkan item yang diberikan. Merumuskan dan menunjukkan kesan ambilan barang niaga dan ambilan aset oleh pemilik terhadap Persamaan Perakaunan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Persamaan perakaunan",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Menulis rumus Persamaan Perakaunan tanpa hasil dan belanja.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menghitung nilai aset, liabiliti atau ekuiti pemilik tanpa hasil dan belanja, menggunakan rumus Persamaan Perakaunan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Menunjukkan kesan setiap urus niaga terhadap Persamaan Perakaunan tanpa hasil dan belanja.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menulis rumus Persamaan Perakaunan dengan hasil dan belanja.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.3.5",
+       "teks": "Menghitung nilai aset, liabiliti dan ekuiti pemilik yang melibatkan hasil dan belanja menggunakan rumus Persamaan Perakaunan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "2.3.6",
+       "teks": "Menunjukkan kesan setiap urus niaga terhadap Persamaan Perakaunan dengan mengambil kira hasil dan belanja.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "2.3.7",
+       "teks": "Menunjukkan kesan ambilan barang niaga dan ambilan aset oleh pemilik terhadap Persamaan Perakaunan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menulis rumus Persamaan Perakaunan.",
+      "Menjelaskan maksud hasil, belanja, aset, liabiliti dan ekuiti pemilik",
+      "Menyediakan jadual Carta Akaun.",
+      "Mengenal pasti komponen Penyata Pendapatan dan Penyata Kedudukan Kewangan. Membezakan item hasil operasi, hasil bukan operasi, belanja operasi dan belanja bukan operasi antara perniagaan yang berorientasikan barang dan perkhidmatan.",
+      "Menentukan sebab sesuatu Aset Bukan Semasa boleh dikategorikan sebagai Aset Semasa dan Liabiliti Bukan Semasa boleh dikategorikan sebagai Liabiliti Semasa. Menentukan dan menunjukkan kesan setiap urus niaga terhadap Persamaan Perakaunan dengan mengambil kira hasil dan belanja. Membincangkan kesan sekiranya tidak dibuat Catatan Kontra terhadap akaun yang berkaitan.",
+      "Menyediakan Penyata Pendapatan dan Penyata Kedudukan Kewangan dalam bentuk “T” dan format penyata berdasarkan item yang diberikan. Merumuskan dan menunjukkan kesan ambilan barang niaga dan ambilan aset oleh pemilik terhadap Persamaan Perakaunan."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Catatan kontra dan carta akaun",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Menyatakan maksud Catatan Kontra.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "2.4.2",
+       "teks": "Menyenaraikan akaun yang boleh dikontrakan dengan akaun yang lain.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "2.4.3",
+       "teks": "Menerangkan dan menunjukkan kesan Catatan Kontra terhadap akaun yang berkaitan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.4.4",
+       "teks": "Menerangkan kesan sekiranya tidak dibuat Catatan Kontra tersebut terhadap akaun yang berkaitan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "2.4.5",
+       "teks": "Menjelaskan definisi Carta Akaun.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.4.6",
+       "teks": "Menjelaskan fungsi dan kegunaan Carta Akaun dalam perisian perakaunan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "2.4.7",
+       "teks": "Menyediakan jadual Carta Akaun.",
+       "bbm": "jadual data, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menulis rumus Persamaan Perakaunan.",
+      "Menjelaskan maksud hasil, belanja, aset, liabiliti dan ekuiti pemilik",
+      "Menyediakan jadual Carta Akaun.",
+      "Mengenal pasti komponen Penyata Pendapatan dan Penyata Kedudukan Kewangan. Membezakan item hasil operasi, hasil bukan operasi, belanja operasi dan belanja bukan operasi antara perniagaan yang berorientasikan barang dan perkhidmatan.",
+      "Menentukan sebab sesuatu Aset Bukan Semasa boleh dikategorikan sebagai Aset Semasa dan Liabiliti Bukan Semasa boleh dikategorikan sebagai Liabiliti Semasa. Menentukan dan menunjukkan kesan setiap urus niaga terhadap Persamaan Perakaunan dengan mengambil kira hasil dan belanja. Membincangkan kesan sekiranya tidak dibuat Catatan Kontra terhadap akaun yang berkaitan.",
+      "Menyediakan Penyata Pendapatan dan Penyata Kedudukan Kewangan dalam bentuk “T” dan format penyata berdasarkan item yang diberikan. Merumuskan dan menunjukkan kesan ambilan barang niaga dan ambilan aset oleh pemilik terhadap Persamaan Perakaunan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "DOKUMEN PERNIAGAAN SEBAGAI SUMBER MAKLUMAT",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Dokumen perniagaan",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menyatakan maksud dan kepentingan dokumen perniagaan.",
+       "bbm": "contoh dokumen perniagaan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Membezakan dokumen sumber dan dokumen bukan sumber dalam perniagaan.",
+       "bbm": "jadual perbandingan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menyediakan carta aliran dokumen antara pembeli dengan penjual mengikut urutan yang betul.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Menghubung kaitkan aliran dokumen perniagaan bagi urus niaga secara tunai dan secara kredit.",
+       "bbm": "contoh perjanjian kredit"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud dan kepentingan dokumen sumber perniagaan dan dokumen bukan sumber perniagaan Menyenaraikan dokumen sumber dan jenis diskaun.",
+      "Menerangkan fungsi dokumen sumber, dokumen bukan sumber, diskaun niaga dan diskaun tunai serta maksud Penyata Akaun dan Penyata Bank.",
+      "Menghitung diskaun niaga dan diskaun tunai. Melengkapkan maklumat penting dalam dokumen sumber perniagaan",
+      "Membanding beza Penyata Akaun dan Penyata Bank Mengenal pasti maklumat penting dalam dokumen sumber",
+      "Memadankan dokumen sumber dengan urus niaga. Menghubung kaitkan aliran dokumen perniagaan bagi urus niaga secara tunai dan secara kredit.",
+      "Mereka bentuk aliran dokumen antara pembeli dan penjual mengikut urutan yang betul."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Dokumen sumber",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menerangkan fungsi dokumen sumber perniagaan berikut: (i) Bil Tunai (ii) Resit (iii) Keratan Cek (iv) Baucar Pembayaran (v) Baucar Tunai Runcit (vi) Slip Daftar Tunai (vii) Slip Bank/ Slip Deposit Cek (viii) Slip Pindahan Wang (ix) Slip transaksi perbankan elektronik (x) Makluman Debit (xi) Maklumat Kredit (xii) Memo (xiii) Invois (xiv) Nota Debit (xv) Nota Kredit (xvi) Bil Bayaran (Kadar Bayaran) (xvii) Folio Pelanggan.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Memadankan dokumen sumber perniagaan dengan setiap urus niaga yang berkaitan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Melengkapkan maklumat penting dalam dokumen sumber perniagaan termasuk diskaun niaga dan diskaun tunai.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Menerangkan fungsi dan menghitung diskaun niaga dan diskaun tunai.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud dan kepentingan dokumen sumber perniagaan dan dokumen bukan sumber perniagaan Menyenaraikan dokumen sumber dan jenis diskaun.",
+      "Menerangkan fungsi dokumen sumber, dokumen bukan sumber, diskaun niaga dan diskaun tunai serta maksud Penyata Akaun dan Penyata Bank.",
+      "Menghitung diskaun niaga dan diskaun tunai. Melengkapkan maklumat penting dalam dokumen sumber perniagaan",
+      "Membanding beza Penyata Akaun dan Penyata Bank Mengenal pasti maklumat penting dalam dokumen sumber",
+      "Memadankan dokumen sumber dengan urus niaga. Menghubung kaitkan aliran dokumen perniagaan bagi urus niaga secara tunai dan secara kredit.",
+      "Mereka bentuk aliran dokumen antara pembeli dan penjual mengikut urutan yang betul."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Dokumen bukan sumber",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Menerangkan maksud dokumen bukan sumber perniagaan berikut: (i) Penyata Akaun (ii) Penyata Bank.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Menerangkan secara ringkas fungsi dokumen bukan sumber perniagaan.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud dan kepentingan dokumen sumber perniagaan dan dokumen bukan sumber perniagaan Menyenaraikan dokumen sumber dan jenis diskaun.",
+      "Menerangkan fungsi dokumen sumber, dokumen bukan sumber, diskaun niaga dan diskaun tunai serta maksud Penyata Akaun dan Penyata Bank.",
+      "Menghitung diskaun niaga dan diskaun tunai. Melengkapkan maklumat penting dalam dokumen sumber perniagaan",
+      "Membanding beza Penyata Akaun dan Penyata Bank Mengenal pasti maklumat penting dalam dokumen sumber",
+      "Memadankan dokumen sumber dengan urus niaga. Menghubung kaitkan aliran dokumen perniagaan bagi urus niaga secara tunai dan secara kredit.",
+      "Mereka bentuk aliran dokumen antara pembeli dan penjual mengikut urutan yang betul."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "BUKU CATATAN PERTAMA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Buku catatan pertama",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menjelaskan maksud Buku Catatan Pertama.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menyenaraikan jenis-jenis Buku Catatan Pertama.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menerangkan kegunaan Buku Catatan Pertama.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan Buku Catatan Pertama.",
+      "Menerangkan tujuan penyediaan Buku Catatan Pertama",
+      "Melakar format Buku Catatan Pertama dan menerangkan aturan merekod urus niaga",
+      "Mengenal pasti dan memadankan urus niaga bagi setiap Buku Catatan Pertama.",
+      "Merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber dalam Buku Catatan Pertama termasuk menulis keterangan ringkas dalam Jurnal Am secara manual. Menutup Jurnal Khas, menjumlah lajur-lajur diskaun dan mengimbangkan lajur Tunai dan Bank dalam Buku Tunai dan memjumlah lajur analisis, mengimbang Buku Tunai Runcit serta merekod rekupmen",
+      "Menghasilkan Buku Catatan Pertama dengan merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber menggunakan aplikasi TMK."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Jurnal Am",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Menjelaskan tujuan penyediaan Jurnal Am.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Melakar dan menerangkan format Jurnal Am termasuk lajur folio.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Mengenal pasti urus niaga catatan pembukaan, belian dan jualan aset bukan semasa secara kredit, ambilan barang niaga, modal tambahan selain tunai dan bank serta catatan penutup.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Merekod urus niaga secara manual atau menggunakan aplikasi TMK berdasarkan penyataan urus niaga dan dokumen sumber: (i) catatan pembukaan (ii) belian dan jualan aset bukan semasa secara kredit (iii) ambilan barang niaga dan aset bukan semasa (iv) modal tambahan selain tunai dan bank (v) catatan penutup (vi) catatan pelarasan (vii) pembetulan kesilapan (viii) realisasi.",
+       "bbm": "risalah produk bank"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan Buku Catatan Pertama.",
+      "Menerangkan tujuan penyediaan Buku Catatan Pertama",
+      "Melakar format Buku Catatan Pertama dan menerangkan aturan merekod urus niaga",
+      "Mengenal pasti dan memadankan urus niaga bagi setiap Buku Catatan Pertama.",
+      "Merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber dalam Buku Catatan Pertama termasuk menulis keterangan ringkas dalam Jurnal Am secara manual. Menutup Jurnal Khas, menjumlah lajur-lajur diskaun dan mengimbangkan lajur Tunai dan Bank dalam Buku Tunai dan memjumlah lajur analisis, mengimbang Buku Tunai Runcit serta merekod rekupmen",
+      "Menghasilkan Buku Catatan Pertama dengan merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber menggunakan aplikasi TMK."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Jurnal khas",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Menjelaskan tujuan penyediaan Jurnal Khas.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Melakar dan menerangkan format Jurnal Khas termasuk lajur folio.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "4.3.3",
+       "teks": "Menjelaskan fungsi setiap jenis Jurnal Khas berikut: (i) Jurnal Belian (ii) Jurnal Pulangan Belian (iii) Jurnal Jualan (iv) Jurnal Pulangan Jualan (v) Jurnal Penerimaan Tunai (vi) Jurnal Pembayaran Tunai.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "4.3.4",
+       "teks": "Merekod urus niaga berdasarkan maklumat pernyataan urus niaga dan dokumen sumber ke Jurnal Khas secara manual atau menggunakan aplikasi TMK.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "4.3.5",
+       "teks": "Menutup Jurnal Khas.",
+       "bbm": "buku jurnal contoh"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan Buku Catatan Pertama.",
+      "Menerangkan tujuan penyediaan Buku Catatan Pertama",
+      "Melakar format Buku Catatan Pertama dan menerangkan aturan merekod urus niaga",
+      "Mengenal pasti dan memadankan urus niaga bagi setiap Buku Catatan Pertama.",
+      "Merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber dalam Buku Catatan Pertama termasuk menulis keterangan ringkas dalam Jurnal Am secara manual. Menutup Jurnal Khas, menjumlah lajur-lajur diskaun dan mengimbangkan lajur Tunai dan Bank dalam Buku Tunai dan memjumlah lajur analisis, mengimbang Buku Tunai Runcit serta merekod rekupmen",
+      "Menghasilkan Buku Catatan Pertama dengan merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber menggunakan aplikasi TMK."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Buku tunai",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Menjelaskan tujuan penyediaan Buku Tunai.",
+       "bbm": "templat buku tunai"
+      },
+      {
+       "kod": "4.4.2",
+       "teks": "Melakar dan menerangkan format Buku Tunai tiga lajur termasuk lajur folio.",
+       "bbm": "templat buku tunai"
+      },
+      {
+       "kod": "4.4.3",
+       "teks": "Merekod urus niaga berdasarkan pernyataan urus niaga dan dokumen sumber secara manual atau menggunakan aplikasi TMK.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "4.4.4",
+       "teks": "Mengimbangkan Buku Tunai dan menyatakan kedudukan baki Tunai dan baki Bank.",
+       "bbm": "risalah produk bank"
+      },
+      {
+       "kod": "4.4.5",
+       "teks": "Menjumlah lajur-lajur diskaun.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan Buku Catatan Pertama.",
+      "Menerangkan tujuan penyediaan Buku Catatan Pertama",
+      "Melakar format Buku Catatan Pertama dan menerangkan aturan merekod urus niaga",
+      "Mengenal pasti dan memadankan urus niaga bagi setiap Buku Catatan Pertama.",
+      "Merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber dalam Buku Catatan Pertama termasuk menulis keterangan ringkas dalam Jurnal Am secara manual. Menutup Jurnal Khas, menjumlah lajur-lajur diskaun dan mengimbangkan lajur Tunai dan Bank dalam Buku Tunai dan memjumlah lajur analisis, mengimbang Buku Tunai Runcit serta merekod rekupmen",
+      "Menghasilkan Buku Catatan Pertama dengan merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber menggunakan aplikasi TMK."
+     ]
+    },
+    {
+     "kod": "4.5",
+     "teks": "Buku tunai runcit",
+     "sp": [
+      {
+       "kod": "4.5.1",
+       "teks": "Menerangkan tujuan penyediaan Buku Tunai Runcit.",
+       "bbm": "buku tunai runcit"
+      },
+      {
+       "kod": "4.5.2",
+       "teks": "Menjelaskan sistem panjar.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "4.5.3",
+       "teks": "Melakar dan menerangkan format Buku Tunai Runcit termasuk lajur folio.",
+       "bbm": "buku tunai runcit"
+      },
+      {
+       "kod": "4.5.4",
+       "teks": "Merekod perbelanjaan runcit berdasarkan pernyataan urus niaga secara manual atau menggunakan aplikasi TMK.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "4.5.5",
+       "teks": "Menjumlah lajur analisis, mengimbang Buku Tunai Runcit dan merekod rekupmen.",
+       "bbm": "buku tunai runcit"
+      },
+      {
+       "kod": "4.5.6",
+       "teks": "Menganalisis dokumen sumber dan mengklasifkasikannya untuk menentukan perbelanjaan runcit berasaskan sistem panjar.",
+       "bbm": "kajian kes ringkas"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan Buku Catatan Pertama.",
+      "Menerangkan tujuan penyediaan Buku Catatan Pertama",
+      "Melakar format Buku Catatan Pertama dan menerangkan aturan merekod urus niaga",
+      "Mengenal pasti dan memadankan urus niaga bagi setiap Buku Catatan Pertama.",
+      "Merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber dalam Buku Catatan Pertama termasuk menulis keterangan ringkas dalam Jurnal Am secara manual. Menutup Jurnal Khas, menjumlah lajur-lajur diskaun dan mengimbangkan lajur Tunai dan Bank dalam Buku Tunai dan memjumlah lajur analisis, mengimbang Buku Tunai Runcit serta merekod rekupmen",
+      "Menghasilkan Buku Catatan Pertama dengan merekod urus niaga berdasarkan penyataan urus niaga dan dokumen sumber menggunakan aplikasi TMK."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "LEJAR",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Lejar",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menerangkan tujuan penyediaan lejar.",
+       "bbm": "templat akaun T"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menerangkan fungsi setiap lejar: (i) Lejar Am (ii) Lejar Khas (Subsidiari).",
+       "bbm": "templat akaun T"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menerangkan format lejar dalam bentuk ’T’ dan berlajur.",
+       "bbm": "templat akaun T"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Mengklasifikasi akaun-akaun mengikut kumpulan akaun: (i) Akaun Nyata (ii) Akaun Nominal.",
+       "bbm": "peta minda, nota ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis-jenis lejar, fungsi Lejar Am dan Lejar Khas serta baki normal bagi aset, liabiliti, ekuiti pemilik, hasil dan belanja. Menyenaraikan item-item Akaun Kawalan Belum Terima dan Belum Bayar",
+      "Menjelaskan tujuan penyediaan lejar dan Akaun Kawalan Menerangkan format lejar dalam bentuk ‘T’ dan berlajur, peraturan merekod lejar dan maksud Sistem Catatan Bergu",
+      "Mengelaskan akaun-akaun mengikut kumpulan akaun",
+      "Membezakan antara Lejar Am dan Lejar Khas. Mengenal pasti Buku Catatan Pertama sebagai sumber maklumat kepada penyediaan akaun kawalan dan akaun yang terlibat bagi sesuatu urus niaga.",
+      "Memindahkan catatan Buku Catatan Pertama ke akaun dalam Lejar Am dan Lejar Khas secara manual Merekod penyataan urus niaga mengikut Sistem Catatan Bergu dalam akaun-akaun berkaitan dan mengimbangkannya secara manual Menyediakan akaun-akaun kawalan dan mengimbangkannya secara manual dan memberikan sebab-sebab akaun kawalan boleh berbaki minoriti.",
+      "Menghasilkan Lejar Am dan Lejar Khas dengan memindahkan catatan Buku Catatan Pertama menggunakan aplikasi TMK. Merekod penyataan urus niaga mengikut Sistem Catatan Bergu dalam akaun-akaun berkaitan dan mengimbangkannya dengan menggunakan aplikasi TMK Menyediakan akaun-akaun kawalan dan mengimbangkannya dengan menggunakan aplikasi TMK Merumus dan menerangkan kesan dan akibat sekiranya Sistem Catatan Bergu tidak digunakan dalam merekod urus niaga perniagaan. Merumuskan beserta contoh situasi seorang penghutang juga merupakan seorang pemiutang, hubung kait dengan catatan kontra dan implikasi sekiranya akaun kawalan tidak disediakan"
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Sistem catatan bergu",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menerangkan maksud Sistem Catatan Bergu.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menunjukkan bahagian debit dan kredit pada akaun lejar.",
+       "bbm": "contoh perjanjian kredit"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menerangkan peraturan merekod dengan contoh urus niaga.",
+       "bbm": "salinan akta berkaitan"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Mengenal pasti akaun-akaun yang terlibat bagi sesuatu urus niaga.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Merekod urus niaga berdasarkan penyataan urus niaga.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "5.2.6",
+       "teks": "Mengimbangkan akaun-akaun dalam lejar.",
+       "bbm": "templat akaun T"
+      },
+      {
+       "kod": "5.2.7",
+       "teks": "Menyatakan baki normal bagi aset, liabiliti, ekuiti pemilik, hasil dan belanja.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "5.2.8",
+       "teks": "Memindahkan catatan dari Buku Catatan Pertama ke akaun-akaun dalam lejar am dan lejar khas secara manual atau dengan menggunakan aplikasi TMK.",
+       "bbm": "templat akaun T"
+      },
+      {
+       "kod": "5.2.9",
+       "teks": "Membincangkan kesan dan akibat sekiranya Sistem Catatan Bergu tidak digunakan dalam merekod urus niaga perniagaan.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis-jenis lejar, fungsi Lejar Am dan Lejar Khas serta baki normal bagi aset, liabiliti, ekuiti pemilik, hasil dan belanja. Menyenaraikan item-item Akaun Kawalan Belum Terima dan Belum Bayar",
+      "Menjelaskan tujuan penyediaan lejar dan Akaun Kawalan Menerangkan format lejar dalam bentuk ‘T’ dan berlajur, peraturan merekod lejar dan maksud Sistem Catatan Bergu",
+      "Mengelaskan akaun-akaun mengikut kumpulan akaun",
+      "Membezakan antara Lejar Am dan Lejar Khas. Mengenal pasti Buku Catatan Pertama sebagai sumber maklumat kepada penyediaan akaun kawalan dan akaun yang terlibat bagi sesuatu urus niaga.",
+      "Memindahkan catatan Buku Catatan Pertama ke akaun dalam Lejar Am dan Lejar Khas secara manual Merekod penyataan urus niaga mengikut Sistem Catatan Bergu dalam akaun-akaun berkaitan dan mengimbangkannya secara manual Menyediakan akaun-akaun kawalan dan mengimbangkannya secara manual dan memberikan sebab-sebab akaun kawalan boleh berbaki minoriti.",
+      "Menghasilkan Lejar Am dan Lejar Khas dengan memindahkan catatan Buku Catatan Pertama menggunakan aplikasi TMK. Merekod penyataan urus niaga mengikut Sistem Catatan Bergu dalam akaun-akaun berkaitan dan mengimbangkannya dengan menggunakan aplikasi TMK Menyediakan akaun-akaun kawalan dan mengimbangkannya dengan menggunakan aplikasi TMK Merumus dan menerangkan kesan dan akibat sekiranya Sistem Catatan Bergu tidak digunakan dalam merekod urus niaga perniagaan. Merumuskan beserta contoh situasi seorang penghutang juga merupakan seorang pemiutang, hubung kait dengan catatan kontra dan implikasi sekiranya akaun kawalan tidak disediakan"
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Akaun kawalan",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Menerangkan tujuan penyediaan: (i) Akaun Kawalan Belum Terima (ii) Akaun Kawalan Belum Bayar.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Mengenalpasti Buku Catatan Pertama sebagai sumber maklumat kepada penyediaan Akaun Kawalan.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Menyediakan Akaun Kawalan secara manual atau menggunakan aplikasi TMK berdasarkan: (i) belian kredit dan jualan kredit (ii) penerimaan dan pembayaran (iii) diskaun tunai (iv) pulangan (v) hutang lapuk (vi) cek tak laku dan diskaun dibatalkan (vii) faedah atas akaun lewat bayar (viii) catatan kontra (ix) angkutan (x) baki awal dan baki akhir akaun kawalan yang melibatkan baki normal dan baki minoriti.",
+       "bbm": "contoh perjanjian kredit"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Menerangkan sebab-sebab Akaun Kawalan Belum Terima dan Akaun Kawalan Belum Bayar boleh berbaki minoriti.",
+       "bbm": "templat akaun kawalan"
+      },
+      {
+       "kod": "5.3.5",
+       "teks": "Menerangkan dengan contoh situasi di mana seorang penghutang juga merupakan seorang pemiutang bagi entiti perniagaan dan dihubung kaitkan dengan Catatan Kontra.",
+       "bbm": "gambar ekosistem setempat"
+      },
+      {
+       "kod": "5.3.6",
+       "teks": "Menerangkan implikasi sekiranya Akaun Kawalan tidak disediakan dengan menggunakan contoh berkaitan.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis-jenis lejar, fungsi Lejar Am dan Lejar Khas serta baki normal bagi aset, liabiliti, ekuiti pemilik, hasil dan belanja. Menyenaraikan item-item Akaun Kawalan Belum Terima dan Belum Bayar",
+      "Menjelaskan tujuan penyediaan lejar dan Akaun Kawalan Menerangkan format lejar dalam bentuk ‘T’ dan berlajur, peraturan merekod lejar dan maksud Sistem Catatan Bergu",
+      "Mengelaskan akaun-akaun mengikut kumpulan akaun",
+      "Membezakan antara Lejar Am dan Lejar Khas. Mengenal pasti Buku Catatan Pertama sebagai sumber maklumat kepada penyediaan akaun kawalan dan akaun yang terlibat bagi sesuatu urus niaga.",
+      "Memindahkan catatan Buku Catatan Pertama ke akaun dalam Lejar Am dan Lejar Khas secara manual Merekod penyataan urus niaga mengikut Sistem Catatan Bergu dalam akaun-akaun berkaitan dan mengimbangkannya secara manual Menyediakan akaun-akaun kawalan dan mengimbangkannya secara manual dan memberikan sebab-sebab akaun kawalan boleh berbaki minoriti.",
+      "Menghasilkan Lejar Am dan Lejar Khas dengan memindahkan catatan Buku Catatan Pertama menggunakan aplikasi TMK. Merekod penyataan urus niaga mengikut Sistem Catatan Bergu dalam akaun-akaun berkaitan dan mengimbangkannya dengan menggunakan aplikasi TMK Menyediakan akaun-akaun kawalan dan mengimbangkannya dengan menggunakan aplikasi TMK Merumus dan menerangkan kesan dan akibat sekiranya Sistem Catatan Bergu tidak digunakan dalam merekod urus niaga perniagaan. Merumuskan beserta contoh situasi seorang penghutang juga merupakan seorang pemiutang, hubung kait dengan catatan kontra dan implikasi sekiranya akaun kawalan tidak disediakan"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "IMBANGAN DUGA",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Imbangan duga",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menerangkan fungsi Imbangan Duga.",
+       "bbm": "templat imbangan duga"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menyediakan Imbangan Duga dengan memindahkan baki debit dan baki kredit dari Buku Tunai, Buku Tunai Runcit serta lejar secara manual atau menggunakan aplikasi TMK.",
+       "bbm": "contoh perjanjian kredit"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menyediakan Imbangan Duga mengikut proses Kitaran Perakaunan bermula daripada Dokumen Sumber.",
+       "bbm": "templat imbangan duga"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Membincangkan situasi di mana Imbangan Duga masih boleh seimbang walaupun terdapat kesilapan.",
+       "bbm": "templat imbangan duga"
+      }
+     ],
+     "tp": [
+      "Menyatakan fungsi Imbangan Duga.",
+      "Menerangkan maksud inventori, sistem inventori berkala dan sistem inventori berterusan.",
+      "Menyediakan kad inventori.",
+      "Menentukan dan merekod inventori akhir dalam Jurnal Am dan lejar. Menyatakan hubungan Imbangan Duga dan inventori akhir dalam penyediaan Penyata Kewangan.",
+      "Menyediakan Imbangan Duga dengan memindahkan baki Buku Tunai, Buku Tunai Runcit dan lejar secara manual. Menerangkan keperluan dalam menentukan nilai inventori akhir untuk penyediaan Penyata Pendapatan.",
+      "Menyediakan Imbangan Duga mengikut proses Kitaran Perakaunan bermula daripada Dokumen Sumber menggunakan aplikasi TMK Memberikan contoh situasi kesilapan yang mana Imbangan Duga masih seimbang."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Hubungan antara imbangan duga, inventori akhir dan penyata kewangan",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Menerangkan maksud inventori.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menerangkan maksud sistem inventori berkala dan sistem inventori berterusan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menerangkan keperluan menentukan nilai inventori akhir untuk penyediaan Penyata Pendapatan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menyediakan kad inventori dan mengira inventori akhir.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "6.2.5",
+       "teks": "Menentukan inventori akhir.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "6.2.6",
+       "teks": "Merekod inventori akhir dalam jurnal am dan lejar.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "6.2.7",
+       "teks": "Merumuskan hubungan Imbangan Duga dan inventori akhir (sistem inventori berkala) dalam penyediaan Penyata Pendapatan dan Penyata Kedudukan Kewangan.",
+       "bbm": "templat imbangan duga"
+      }
+     ],
+     "tp": [
+      "Menyatakan fungsi Imbangan Duga.",
+      "Menerangkan maksud inventori, sistem inventori berkala dan sistem inventori berterusan.",
+      "Menyediakan kad inventori.",
+      "Menentukan dan merekod inventori akhir dalam Jurnal Am dan lejar. Menyatakan hubungan Imbangan Duga dan inventori akhir dalam penyediaan Penyata Kewangan.",
+      "Menyediakan Imbangan Duga dengan memindahkan baki Buku Tunai, Buku Tunai Runcit dan lejar secara manual. Menerangkan keperluan dalam menentukan nilai inventori akhir untuk penyediaan Penyata Pendapatan.",
+      "Menyediakan Imbangan Duga mengikut proses Kitaran Perakaunan bermula daripada Dokumen Sumber menggunakan aplikasi TMK Memberikan contoh situasi kesilapan yang mana Imbangan Duga masih seimbang."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "PENYATA KEWANGAN MILIKAN TUNGGAL TANPA PELARASAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Akaun Perdagangan dan Untung Rugi. (bentuk “T” dan format penyata)",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Menerangkan tujuan penyediaan Akaun Perdagangan dan Akaun Untung Rugi.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menyediakan Akaun Perdagangan.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Memindahkan Untung Kasar atau Rugi Kasar ke Akaun Untung Rugi.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "7.1.4",
+       "teks": "Menyediakan Akaun Untung Rugi.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "7.1.5",
+       "teks": "Memindahkan Untung Bersih atau Rugi Bersih ke dalam akaun modal.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "7.1.6",
+       "teks": "Menyediakan Akaun Perdagangan dan Untung Rugi berdasarkan maklumat daripada Imbangan Duga secara manual atau menggunakan aplikasi TMK.",
+       "bbm": "templat imbangan duga"
+      }
+     ],
+     "tp": [
+      "Menyatakan tujuan penyediaan Akaun Perdagangan, Akaun Untung Rugi dan Penyata Kedudukan Kewangan.",
+      "Menerangkan keperluan dan tata cara penutupan akaun hasil dan belanja dengan betul.",
+      "Menutup akaun hasil dan akaun belanja untuk dipindahkan ke Akaun Perdagangan dan Akaun Untung Rugi.",
+      "Menerangkan sebab-sebab akaun nyata tidak ditutup pada akhir tempoh perakaunan. Menutup Akaun Inventori dengan menghubung kaitkan dengan Sistem Catatan Bergu pada akhir tempoh kewangan.",
+      "Menyediakan Penyata Kewangan dalam bentuk ‘T’ dan format penyata secara manual dan Akaun Modal dengan mengambil kira ambilan dan untung bersih atau rugi bersih serta bahagian ekuiti pemilik dengan menunjukkan modal akhir.",
+      "Menghasilkan Penyata Kewangan dalam bentuk ‘T’ dan format penyata dengan menggunakan aplikasi TMK"
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Penyata kedudukan kewangan",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Menerangkan tujuan penyediaan Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "7.2.2",
+       "teks": "Menyediakan Penyata Kedudukan Kewangan dalam bentuk ’T’ dan format penyata berdasarkan maklumat daripada Imbangan Duga.",
+       "bbm": "templat imbangan duga"
+      },
+      {
+       "kod": "7.2.3",
+       "teks": "Menyediakan Akaun Modal dengan mengambil kira ambilan dan untung bersih atau rugi bersih.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "7.2.4",
+       "teks": "Menyediakan bahagian ekuiti pemilik berdasarkan akaun modal yang telah disediakan.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "7.2.5",
+       "teks": "Menyediakan Penyata Kedudukan Kewangan dalam bentuk penyata berdasarkan maklumat daripada Imbangan Duga menggunakan aplikasi TMK.",
+       "bbm": "templat imbangan duga"
+      }
+     ],
+     "tp": [
+      "Menyatakan tujuan penyediaan Akaun Perdagangan, Akaun Untung Rugi dan Penyata Kedudukan Kewangan.",
+      "Menerangkan keperluan dan tata cara penutupan akaun hasil dan belanja dengan betul.",
+      "Menutup akaun hasil dan akaun belanja untuk dipindahkan ke Akaun Perdagangan dan Akaun Untung Rugi.",
+      "Menerangkan sebab-sebab akaun nyata tidak ditutup pada akhir tempoh perakaunan. Menutup Akaun Inventori dengan menghubung kaitkan dengan Sistem Catatan Bergu pada akhir tempoh kewangan.",
+      "Menyediakan Penyata Kewangan dalam bentuk ‘T’ dan format penyata secara manual dan Akaun Modal dengan mengambil kira ambilan dan untung bersih atau rugi bersih serta bahagian ekuiti pemilik dengan menunjukkan modal akhir.",
+      "Menghasilkan Penyata Kewangan dalam bentuk ‘T’ dan format penyata dengan menggunakan aplikasi TMK"
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Penutupan akaun hasil, akaun belanja dan akaun inventori pada akhir tempoh kewangan",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Menerangkan keperluan penutupan akaun hasil dan akaun belanja dalam proses kitaran perakaunan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "7.3.2",
+       "teks": "Menerangkan tatacara menutup akaun yang berkaitan dengan betul.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "7.3.3",
+       "teks": "Menutup akaun hasil dan akaun belanja yang berkaitan untuk memindahkan ke Akaun Perdagangan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "7.3.4",
+       "teks": "Menutup akaun inventori dengan menghubung kaitkan sistem catatan bergu pada akhir tempoh kewangan.",
+       "bbm": "risalah pembiayaan bank"
+      },
+      {
+       "kod": "7.3.5",
+       "teks": "Menutup akaun hasil dan belanja berkaitan untuk memindahkan ke Akaun Untung Rugi.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "7.3.6",
+       "teks": "Menerangkan sebab akaun nyata tidak ditutup pada akhir tempoh kewangan.",
+       "bbm": "risalah pembiayaan bank"
+      }
+     ],
+     "tp": [
+      "Menyatakan tujuan penyediaan Akaun Perdagangan, Akaun Untung Rugi dan Penyata Kedudukan Kewangan.",
+      "Menerangkan keperluan dan tata cara penutupan akaun hasil dan belanja dengan betul.",
+      "Menutup akaun hasil dan akaun belanja untuk dipindahkan ke Akaun Perdagangan dan Akaun Untung Rugi.",
+      "Menerangkan sebab-sebab akaun nyata tidak ditutup pada akhir tempoh perakaunan. Menutup Akaun Inventori dengan menghubung kaitkan dengan Sistem Catatan Bergu pada akhir tempoh kewangan.",
+      "Menyediakan Penyata Kewangan dalam bentuk ‘T’ dan format penyata secara manual dan Akaun Modal dengan mengambil kira ambilan dan untung bersih atau rugi bersih serta bahagian ekuiti pemilik dengan menunjukkan modal akhir.",
+      "Menghasilkan Penyata Kewangan dalam bentuk ‘T’ dan format penyata dengan menggunakan aplikasi TMK"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "PELARASAN PADA TARIKH IMBANGAN DAN PENYEDIAAN PENYATA KEWANGAN MILIKAN TUNGGAL",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Perakaunan asas tunai dan asas akruan serta jenis - jenis pelarasan",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Menerangkan pengertian perakaunan asas tunai dan asas akruan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Menerangkan maksud pelarasan.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menyenaraikan jenis pelarasan pada tarikh imbangan.",
+       "bbm": "kad istilah, peta minda"
+      },
+      {
+       "kod": "8.1.4",
+       "teks": "Menerangkan keperluan mengambil kira pelarasan dalam penyediaan Penyata Kewangan.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengambilkira pelarasan dalam penyediaan Penyata Kewangan.",
+      "Menerangkan maksud pelarasan, item pelarasan dan Imbangan Duga Terselaras Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu, situasi yang memerlukan penambahan atau pengurangan Peruntukan Hutang Ragu, sebab berlakunya Susut nilai dan sebab pelupusan Aset Bukan Semasa",
+      "Melaksanakan pengiraan Peruntukan Hutang Ragu berdasarkan Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu, susut nilai menggunakan ketiga-tiga kaedah dan untung atau rugi atas pelupusan Aset Bukan Semasa.",
+      "Merekod catatan pelarasan dalam Jurnal Am dan memindahkannya ke akaun lejar berkaitan dan mengimbangkannya serta menyediakan Imbangan Duga Terselaras bentuk ’T’ dan format berlajur secara manual.",
+      "Menyediakan Penyata Kewangan dengan pelarasan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras Membincangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya Akaun Belum Terima tidak berbaki, penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dan pelupusan Aset Bukan Semasa dalam Penyata Kewangan.",
+      "Menghasilkan Imbangan Duga Terselaras dan Penyata Kewangan bentuk ’T’ dan format penyata menggunakan aplikasi TMK. Merumuskan implikasi terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan dan Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit."
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Pelarasan akaun nominal",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Menerangkan maksud item pelarasan: (i) Belum Terperoleh (ii) Belum Terima (iii) Prabayar (iv) Belum Bayar.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "8.2.2",
+       "teks": "Menyenaraikan contoh-contoh item pelarasan untuk Akaun Nominal.",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "8.2.3",
+       "teks": "Merekod item pelarasan ke dalam Jurnal Am dan lejar.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "8.2.4",
+       "teks": "Merekod hasil dan belanja yang terselaras ke dalam Akaun Untung Rugi.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "8.2.5",
+       "teks": "Merekod item Belum Terperoleh, Belum Terima, Prabayar dan Belum Bayar ke dalam Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "8.2.6",
+       "teks": "Menerangkan kesan terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengambilkira pelarasan dalam penyediaan Penyata Kewangan.",
+      "Menerangkan maksud pelarasan, item pelarasan dan Imbangan Duga Terselaras Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu, situasi yang memerlukan penambahan atau pengurangan Peruntukan Hutang Ragu, sebab berlakunya Susut nilai dan sebab pelupusan Aset Bukan Semasa",
+      "Melaksanakan pengiraan Peruntukan Hutang Ragu berdasarkan Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu, susut nilai menggunakan ketiga-tiga kaedah dan untung atau rugi atas pelupusan Aset Bukan Semasa.",
+      "Merekod catatan pelarasan dalam Jurnal Am dan memindahkannya ke akaun lejar berkaitan dan mengimbangkannya serta menyediakan Imbangan Duga Terselaras bentuk ’T’ dan format berlajur secara manual.",
+      "Menyediakan Penyata Kewangan dengan pelarasan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras Membincangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya Akaun Belum Terima tidak berbaki, penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dan pelupusan Aset Bukan Semasa dalam Penyata Kewangan.",
+      "Menghasilkan Imbangan Duga Terselaras dan Penyata Kewangan bentuk ’T’ dan format penyata menggunakan aplikasi TMK. Merumuskan implikasi terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan dan Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit."
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Hutang lapuk, hutang lapuk terpulih dan peruntukan hutang ragu",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Menerangkan maksud Hutang Lapuk, Hutang Lapuk Terpulih dan Peruntukan Hutang Ragu.",
+       "bbm": "gambar ekosistem setempat"
+      },
+      {
+       "kod": "8.3.2",
+       "teks": "Menyenaraikan sebab berlakunya Hutang Lapuk dan Hutang Lapuk Terpulih.",
+       "bbm": "gambar ekosistem setempat"
+      },
+      {
+       "kod": "8.3.3",
+       "teks": "Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu.",
+       "bbm": "gambar ekosistem setempat"
+      },
+      {
+       "kod": "8.3.4",
+       "teks": "Menghitung Peruntukan Hutang Ragu berdasarkan nilai Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "8.3.5",
+       "teks": "Merekod Akaun Belum Terima, Hutang Lapuk, Hutang Lapuk Terpulih, Hutang Ragu dan Peruntukan Hutang Ragu, dalam Jurnal Am dan lejar.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "8.3.6",
+       "teks": "Merekod Hutang Ragu, Hutang Lapuk dan Hutang Lapuk Terpulih dalam Akaun Untung Rugi.",
+       "bbm": "gambar ekosistem setempat"
+      },
+      {
+       "kod": "8.3.7",
+       "teks": "Menunjukkan Peruntukan Hutang Ragu dalam Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "8.3.8",
+       "teks": "Menerangkan kesan sekiranya Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "8.3.9",
+       "teks": "Menerangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya tiada baki dalam Akaun Belum Terima.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengambilkira pelarasan dalam penyediaan Penyata Kewangan.",
+      "Menerangkan maksud pelarasan, item pelarasan dan Imbangan Duga Terselaras Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu, situasi yang memerlukan penambahan atau pengurangan Peruntukan Hutang Ragu, sebab berlakunya Susut nilai dan sebab pelupusan Aset Bukan Semasa",
+      "Melaksanakan pengiraan Peruntukan Hutang Ragu berdasarkan Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu, susut nilai menggunakan ketiga-tiga kaedah dan untung atau rugi atas pelupusan Aset Bukan Semasa.",
+      "Merekod catatan pelarasan dalam Jurnal Am dan memindahkannya ke akaun lejar berkaitan dan mengimbangkannya serta menyediakan Imbangan Duga Terselaras bentuk ’T’ dan format berlajur secara manual.",
+      "Menyediakan Penyata Kewangan dengan pelarasan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras Membincangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya Akaun Belum Terima tidak berbaki, penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dan pelupusan Aset Bukan Semasa dalam Penyata Kewangan.",
+      "Menghasilkan Imbangan Duga Terselaras dan Penyata Kewangan bentuk ’T’ dan format penyata menggunakan aplikasi TMK. Merumuskan implikasi terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan dan Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit."
+     ]
+    },
+    {
+     "kod": "8.4",
+     "teks": "Susut nilai dan Susut nilai Terkumpul",
+     "sp": [
+      {
+       "kod": "8.4.1",
+       "teks": "Menyatakan maksud Susut nilai dan Susut nilai Terkumpul.",
+       "bbm": "jadual susut nilai"
+      },
+      {
+       "kod": "8.4.2",
+       "teks": "Menerangkan sebab berlakunya Susut nilai terhadap Aset Bukan Semasa.",
+       "bbm": "jadual susut nilai"
+      },
+      {
+       "kod": "8.4.3",
+       "teks": "Menyenaraikan dan menerangkan kaedah pengiraan Susut nilai.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "8.4.4",
+       "teks": "Menghitung Susut nilai berdasarkan kaedah garis lurus, baki berkurangan dan penilaian semula.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "8.4.5",
+       "teks": "Merekod Susut nilai dan Susut nilai Terkumpul ke Jurnal Am dan lejar.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "8.4.6",
+       "teks": "Merekod Susut nilai dalam Akaun Untung Rugi.",
+       "bbm": "jadual susut nilai"
+      },
+      {
+       "kod": "8.4.7",
+       "teks": "Menunjukkan Susut nilai Terkumpul dalam Penyata Kedudukan Kewangan.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "8.4.8",
+       "teks": "Menyatakan faktor yang perlu dipertimbangkan dalam pemilihan kaedah Susut nilai.",
+       "bbm": "jadual susut nilai"
+      },
+      {
+       "kod": "8.4.9",
+       "teks": "Menerangkan kesan penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dengan menunjukkan contoh berkaitan.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengambilkira pelarasan dalam penyediaan Penyata Kewangan.",
+      "Menerangkan maksud pelarasan, item pelarasan dan Imbangan Duga Terselaras Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu, situasi yang memerlukan penambahan atau pengurangan Peruntukan Hutang Ragu, sebab berlakunya Susut nilai dan sebab pelupusan Aset Bukan Semasa",
+      "Melaksanakan pengiraan Peruntukan Hutang Ragu berdasarkan Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu, susut nilai menggunakan ketiga-tiga kaedah dan untung atau rugi atas pelupusan Aset Bukan Semasa.",
+      "Merekod catatan pelarasan dalam Jurnal Am dan memindahkannya ke akaun lejar berkaitan dan mengimbangkannya serta menyediakan Imbangan Duga Terselaras bentuk ’T’ dan format berlajur secara manual.",
+      "Menyediakan Penyata Kewangan dengan pelarasan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras Membincangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya Akaun Belum Terima tidak berbaki, penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dan pelupusan Aset Bukan Semasa dalam Penyata Kewangan.",
+      "Menghasilkan Imbangan Duga Terselaras dan Penyata Kewangan bentuk ’T’ dan format penyata menggunakan aplikasi TMK. Merumuskan implikasi terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan dan Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit."
+     ]
+    },
+    {
+     "kod": "8.5",
+     "teks": "Pelupusan aset bukan semasa secara tunai",
+     "sp": [
+      {
+       "kod": "8.5.1",
+       "teks": "Menerangkan maksud pelupusan Aset Bukan Semasa.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "8.5.2",
+       "teks": "Menerangkan sebab pelupusan Aset Bukan Semasa.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "8.5.3",
+       "teks": "Menerangkan pelupusan aset melalui penjualan secara tunai.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "8.5.4",
+       "teks": "Menghitung untung atau rugi atas pelupusan Aset Bukan Semasa.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "8.5.5",
+       "teks": "Merekod pelupusan Aset Bukan Semasa dalam Jurnal Am.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "8.5.6",
+       "teks": "Menyediakan Akaun Pelupusan Aset Bukan Semasa.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "8.5.7",
+       "teks": "Merekod untung atau rugi atas pelupusan Aset Bukan Semasa ke Akaun Untung Rugi.",
+       "bbm": "templat, lembaran kerja"
+      },
+      {
+       "kod": "8.5.8",
+       "teks": "Merekod pelupusan Aset Bukan Semasa dalam akaun lejar yang berkaitan.",
+       "bbm": "templat akaun T"
+      },
+      {
+       "kod": "8.5.9",
+       "teks": "Menunjukkan kesan pelupusan Aset Bukan Semasa kepada Penyata Kewangan.",
+       "bbm": "templat penyata kewangan"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengambilkira pelarasan dalam penyediaan Penyata Kewangan.",
+      "Menerangkan maksud pelarasan, item pelarasan dan Imbangan Duga Terselaras Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu, situasi yang memerlukan penambahan atau pengurangan Peruntukan Hutang Ragu, sebab berlakunya Susut nilai dan sebab pelupusan Aset Bukan Semasa",
+      "Melaksanakan pengiraan Peruntukan Hutang Ragu berdasarkan Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu, susut nilai menggunakan ketiga-tiga kaedah dan untung atau rugi atas pelupusan Aset Bukan Semasa.",
+      "Merekod catatan pelarasan dalam Jurnal Am dan memindahkannya ke akaun lejar berkaitan dan mengimbangkannya serta menyediakan Imbangan Duga Terselaras bentuk ’T’ dan format berlajur secara manual.",
+      "Menyediakan Penyata Kewangan dengan pelarasan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras Membincangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya Akaun Belum Terima tidak berbaki, penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dan pelupusan Aset Bukan Semasa dalam Penyata Kewangan.",
+      "Menghasilkan Imbangan Duga Terselaras dan Penyata Kewangan bentuk ’T’ dan format penyata menggunakan aplikasi TMK. Merumuskan implikasi terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan dan Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit."
+     ]
+    },
+    {
+     "kod": "8.6",
+     "teks": "Imbangan duga terselaras",
+     "sp": [
+      {
+       "kod": "8.6.1",
+       "teks": "Menerangkan maksud Imbangan Duga Terselaras.",
+       "bbm": "templat imbangan duga"
+      },
+      {
+       "kod": "8.6.2",
+       "teks": "Menerangkan keperluan menyediakan Imbangan Duga Terselaras.",
+       "bbm": "templat imbangan duga"
+      },
+      {
+       "kod": "8.6.3",
+       "teks": "Menyediakan Imbangan Duga Terselaras.",
+       "bbm": "templat imbangan duga"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengambilkira pelarasan dalam penyediaan Penyata Kewangan.",
+      "Menerangkan maksud pelarasan, item pelarasan dan Imbangan Duga Terselaras Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu, situasi yang memerlukan penambahan atau pengurangan Peruntukan Hutang Ragu, sebab berlakunya Susut nilai dan sebab pelupusan Aset Bukan Semasa",
+      "Melaksanakan pengiraan Peruntukan Hutang Ragu berdasarkan Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu, susut nilai menggunakan ketiga-tiga kaedah dan untung atau rugi atas pelupusan Aset Bukan Semasa.",
+      "Merekod catatan pelarasan dalam Jurnal Am dan memindahkannya ke akaun lejar berkaitan dan mengimbangkannya serta menyediakan Imbangan Duga Terselaras bentuk ’T’ dan format berlajur secara manual.",
+      "Menyediakan Penyata Kewangan dengan pelarasan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras Membincangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya Akaun Belum Terima tidak berbaki, penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dan pelupusan Aset Bukan Semasa dalam Penyata Kewangan.",
+      "Menghasilkan Imbangan Duga Terselaras dan Penyata Kewangan bentuk ’T’ dan format penyata menggunakan aplikasi TMK. Merumuskan implikasi terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan dan Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit."
+     ]
+    },
+    {
+     "kod": "8.7",
+     "teks": "Penyata Kewangan dengan pelarasan",
+     "sp": [
+      {
+       "kod": "8.7.1",
+       "teks": "Menyediakan Penyata Kewangan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras secara manual atau menggunakan aplikasi TMK.",
+       "bbm": "templat imbangan duga"
+      }
+     ],
+     "tp": [
+      "Menyatakan keperluan mengambilkira pelarasan dalam penyediaan Penyata Kewangan.",
+      "Menerangkan maksud pelarasan, item pelarasan dan Imbangan Duga Terselaras Menerangkan keperluan mewujudkan Peruntukan Hutang Ragu, situasi yang memerlukan penambahan atau pengurangan Peruntukan Hutang Ragu, sebab berlakunya Susut nilai dan sebab pelupusan Aset Bukan Semasa",
+      "Melaksanakan pengiraan Peruntukan Hutang Ragu berdasarkan Akaun Belum Terima bersih dalam situasi mewujudkan atau menyelaraskan Peruntukan Hutang Ragu, susut nilai menggunakan ketiga-tiga kaedah dan untung atau rugi atas pelupusan Aset Bukan Semasa.",
+      "Merekod catatan pelarasan dalam Jurnal Am dan memindahkannya ke akaun lejar berkaitan dan mengimbangkannya serta menyediakan Imbangan Duga Terselaras bentuk ’T’ dan format berlajur secara manual.",
+      "Menyediakan Penyata Kewangan dengan pelarasan dalam bentuk ’T’ dan format penyata berdasarkan Imbangan Duga Terselaras Membincangkan kesan ke atas Peruntukan Hutang Ragu sedia ada sekiranya Akaun Belum Terima tidak berbaki, penggunaan kaedah penentuan Susut nilai yang berlainan terhadap Penyata Kewangan dan pelupusan Aset Bukan Semasa dalam Penyata Kewangan.",
+      "Menghasilkan Imbangan Duga Terselaras dan Penyata Kewangan bentuk ’T’ dan format penyata menggunakan aplikasi TMK. Merumuskan implikasi terhadap Penyata Kewangan sekiranya konsep akruan tidak diaplikasikan dan Peruntukan Hutang Ragu tidak diwujudkan walaupun terdapat urus niaga jualan kredit."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "PEMBETULAN KESILAPAN",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Pembetulan kesilapan",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Menerangkan maksud Kesilapan Ketara dan Kesilapan Tidak Ketara.",
+       "bbm": "peta minda, nota ringkas"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Menyenaraikan beberapa contoh Kesilapan Ketara.",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menerangkan kaedah membetulkan Kesilapan Ketara beserta contoh.",
+       "bbm": "kad situasi, kajian kes"
+      },
+      {
+       "kod": "9.1.4",
+       "teks": "Menunjukkan contoh Kesilapan Tidak Ketara dan tata cara membetulkannya dalam Jurnal Am dan lejar selepas Imbangan Duga disediakan: (i) kesilapan ketinggalan satu urus niaga (kesilapan ketinggalan) (ii) kesilapan merekod amaun yang betul ke dalam akaun yang salah (kesilapan komisen) (iii) kesilapan merekod ke dalam jenis akaun yang salah. (kesilapan prinsip) (iv) kesilapan amaun (kesilapan daripada sumber maklumat asal) (v) kesilapan terbalik atau songsang (vi) kesilapan saling mengimbangi.",
+       "bbm": "buku jurnal contoh"
+      },
+      {
+       "kod": "9.1.5",
+       "teks": "Menyediakan Imbangan Duga Terselaras selepas Kesilapan Tidak Ketara dibetulkan.",
+       "bbm": "templat imbangan duga"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan beberapa contoh Kesilapan Ketara.",
+      "Menerangkan maksud Kesilapan Ketara dan Kesilapan Tidak Ketara. Mengesan Kesilapan Ketara dan Kesilapan Tidak Ketara.",
+      "Membetulkan semua Kesilapan Tidak Ketara dan merekod dalam Jurnal Am selepas Imbangan Duga disediakan.",
+      "Menerangkan beserta contoh kaedah membetulkan Kesilapan Ketara. Memindahkan catatan pembetulan dalam Jurnal Am ke lejar berkaitan menggunakan Sistem Catatan Bergu dan menyediakan Imbangan Duga Terselaras selepas Kesilapan Tidak Ketara dibetulkan.",
+      "Mengenalpasti dan menerangkan kesan kepada Penyata Kewangan bagi tahun kewangan semasa terhadap kesilapan pada item yang ditemui. Menyediakan Penyata Kewangan dengan betul selepas mengambil kira pembetulan terhadap akaun-akaun yang berkaitan.",
+      "Merumuskan kesan terhadap untung atau rugi tahun kewangan semasa sekiranya pembetulan kesilapan tidak diambil kira dalam tahun kewangan sebelumnya."
+     ]
+    },
+    {
+     "kod": "9.2",
+     "teks": "Penyata Kewangan selepas pembetulan kesilapan",
+     "sp": [
+      {
+       "kod": "9.2.1",
+       "teks": "Menyatakan kesan kepada Penyata Kewangan bagi tahun kewangan semasa terhadap kesilapan pada item yang ditemui.",
+       "bbm": "templat penyata kewangan"
+      },
+      {
+       "kod": "9.2.2",
+       "teks": "Menyediakan Penyata Kewangan selepas mengambil kira pembetulan terhadap akaun-akaun yang berkaitan.",
+       "bbm": "kalkulator, lembaran kerja"
+      },
+      {
+       "kod": "9.2.3",
+       "teks": "Menerangkan kesan terhadap untung atau rugi bagi tahun kewangan semasa sekiranya pembetulan kesilapan tidak diambil kira dalam tahun kewangan sebelumnya.",
+       "bbm": "kalkulator, lembaran kerja"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan beberapa contoh Kesilapan Ketara.",
+      "Menerangkan maksud Kesilapan Ketara dan Kesilapan Tidak Ketara. Mengesan Kesilapan Ketara dan Kesilapan Tidak Ketara.",
+      "Membetulkan semua Kesilapan Tidak Ketara dan merekod dalam Jurnal Am selepas Imbangan Duga disediakan.",
+      "Menerangkan beserta contoh kaedah membetulkan Kesilapan Ketara. Memindahkan catatan pembetulan dalam Jurnal Am ke lejar berkaitan menggunakan Sistem Catatan Bergu dan menyediakan Imbangan Duga Terselaras selepas Kesilapan Tidak Ketara dibetulkan.",
+      "Mengenalpasti dan menerangkan kesan kepada Penyata Kewangan bagi tahun kewangan semasa terhadap kesilapan pada item yang ditemui. Menyediakan Penyata Kewangan dengan betul selepas mengambil kira pembetulan terhadap akaun-akaun yang berkaitan.",
+      "Merumuskan kesan terhadap untung atau rugi tahun kewangan semasa sekiranya pembetulan kesilapan tidak diambil kira dalam tahun kewangan sebelumnya."
+     ]
+    }
+   ]
+  }
+ ]
+}

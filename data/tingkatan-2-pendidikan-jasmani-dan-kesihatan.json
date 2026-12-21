@@ -1,0 +1,1586 @@
+{
+ "subjek": "PENDIDIKAN JASMANI DAN KESIHATAN",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Pendidikan Jasmani dan Kesihatan - SMK.pdf",
+ "rujukan": "Buku teks Pendidikan Jasmani dan Pendidikan Kesihatan Tingkatan 2",
+ "nilai": "Bertanggungjawab",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Gimnastik asas – hambur dan melombol",
+     "sp": [
+      {
+       "kod": "P1.1.1",
+       "teks": "Menghambur dengan kaki ke atas peti lombol dan membuat putaran serta mendarat.",
+       "bbm": "peti lombol, tilam"
+      },
+      {
+       "kod": "P1.1.2",
+       "teks": "Melakukan kemahiran melombol menggunakan tangan di atas peti lombol.",
+       "bbm": "peti lombol, papan anjal"
+      },
+      {
+       "kod": "P1.1.3",
+       "teks": "Mereka cipta dan mempersembahkan rangkaian pergerakan dalam kumpulan yang melibatkan kemahiran hambur dan melombol.",
+       "bbm": "tilam gimnastik, muzik"
+      },
+      {
+       "kod": "K1.1.1",
+       "teks": "Menjelaskan perkaitan antara daya dan ketinggian lonjakan semasa melakukan hambur.",
+       "bbm": "rajah daya lonjakan"
+      },
+      {
+       "kod": "K1.1.2",
+       "teks": "Menerangkan cara melepasi peti lombol semasa melombol.",
+       "bbm": "video teknik melombol"
+      },
+      {
+       "kod": "K1.1.3",
+       "teks": "Mengenal pasti kemahiran hambur dan melombol yang akan digunakan dalam rangkaian pergerakan.",
+       "bbm": "kad kemahiran gimnastik"
+      },
+      {
+       "kod": "A1.1.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.1.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.1.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.1.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.1.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.1.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.1.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.1.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.1.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.1.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.1.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.1.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.1.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Meniru kemahiran hambur dengan tangan atau kaki, melakukan layangan dan putaran dengan pelbagai bentuk badan.",
+      "Melakukan dan menyatakan cara melombol dan layangan serta melakukan pergerakan tersebut.",
+      "Mengingat semula dan mengaplikasikan daya lonjakan dan ketinggian lonjakan yang digunakan semasa melakukan hambur dan melombol.",
+      "Menyatakan dan mengaplikasikan daya lonjakan dan ketinggian lonjakan semasa melakukan hambur dan melombol serta layangan dan putaran dengan lakuan yang betul.",
+      "Mereka cipta rangkaian pergerakan yang melibatkan layangan dan putaran dalam hambur dan melombol. Melakukan persembahan rangkaian pergerakan yang telah direka cipta. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti fizikal.",
+      "Membuat justifikasi berdasarkan persembahan rangkaian pergerakan yang telah direka cipta serta mencadangkan penambahbaikan rutin pergerakan tersebut. Berkomunikasi dalam pelbagai cara semasa melakukan aktiviti fizikal. Melakukan kemahiran dalam gimnastik sebagai aktiviti untuk meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Pergerakan berirama",
+     "sp": [
+      {
+       "kod": "P1.2.1",
+       "teks": "Mereka cipta dan mempersembahkan rangkaian pergerakan kreatif mengikut muzik yang didengar.",
+       "bbm": "pemain muzik, ruang lapang"
+      },
+      {
+       "kod": "P1.2.2",
+       "teks": "Melakukan langkah dalam tarian inang mengikut muzik yang didengar.",
+       "bbm": "muzik tarian Inang"
+      },
+      {
+       "kod": "P1.2.3",
+       "teks": "Mereka cipta pergerakan tarian menggunakan langkah inang dan mempersembahkan mengikut muzik yang didengar.",
+       "bbm": "video tarian Inang"
+      },
+      {
+       "kod": "K1.2.1",
+       "teks": "Memilih dan menentukan pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang sesuai digunakan dalam rangkaian pergerakan kreatif.",
+       "bbm": "kad konsep pergerakan"
+      },
+      {
+       "kod": "K1.2.2",
+       "teks": "Mengenal pasti pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang digunakan dalam langkah tarian inang.",
+       "bbm": "carta langkah Inang"
+      },
+      {
+       "kod": "K1.2.3",
+       "teks": "Membuat justifikasi pemilihan pergerakan lokomotor, pergerakan bukan lokomotor dan konsep pergerakan yang digunakan dalam mereka cipta pergerakan tarian.",
+       "bbm": "borang penilaian rakan"
+      },
+      {
+       "kod": "A1.2.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.2.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.2.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.2.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.2.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.2.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.2.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.2.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.2.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.2.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.2.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.2.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.2.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Meniru langkah tarian inang yang ditunjukkan mengikut muzik yang didengar.",
+      "Menyenarai pergerakan lokomotor, bukan lokomotor dan konsep pergerakan untuk mereka cipta rangkaian pergerakan kreatif. Menyatakan pergerakan lokomotor, bukan lokomotor dan konsep pergerakan yang digunakan semasa melakukan langkah tarian inang.",
+      "Mereka cipta rangkaian pergerakan kreatif. Mengingat dan mengaplikasikan konsep pergerakan semasa melakukan langkah tarian inang dan konsep pergerakan mengikut muzik yang didengar.",
+      "Melakukan tarian inang dan pergerakan kreatif dengan lakuan yang betul dan seragam mengikut muzik yang didengar.",
+      "Merancang pergerakan tarian dengan mengimprovisasi langkah tarian inang dan pergerakan kreatif mengikut muzik yang didengar dan mempersembahkannya. Berkomunikasi dalam pelbagai cara semasa melakukan aktiviti pergerakan berirama.",
+      "Menilai prestasi persembahan kumpulan sendiri dan kumpulan lain serta mencadangkan penambahbaikan persembahan tersebut. Membentuk kumpulan dan bekerjasama dalam kumpulan semasa melakukan aktiviti fizikal. Mempraktikkan kemahiran pergerakan berirama sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Permainan kategori serangan – bola baling",
+     "sp": [
+      {
+       "kod": "P1.3.1",
+       "teks": "Melakukan pelbagai kemahiran menghantar bola dalam situasi permainan.",
+       "bbm": "bola baling, kon"
+      },
+      {
+       "kod": "P1.3.2",
+       "teks": "Melakukan pelbagai kemahiran menerima bola dalam situasi permainan.",
+       "bbm": "bola baling"
+      },
+      {
+       "kod": "P1.3.3",
+       "teks": "Melakukan kemahiran mengadang dalam situasi permainan.",
+       "bbm": "bola baling, kon"
+      },
+      {
+       "kod": "P1.3.4",
+       "teks": "Melakukan kemahiran mengacah dalam situasi permainan.",
+       "bbm": "bola baling, kon"
+      },
+      {
+       "kod": "P1.3.5",
+       "teks": "Melakukan pelbagai kemahiran menjaring dalam situasi permainan.",
+       "bbm": "bola baling, gol"
+      },
+      {
+       "kod": "K1.3.1",
+       "teks": "Memerihalkan penggunaan daya semasa menghantar bola pada pelbagai jarak dan kelajuan.",
+       "bbm": "rajah penggunaan daya"
+      },
+      {
+       "kod": "K1.3.2",
+       "teks": "Menerangkan faktor yang mempengaruhi kemahiran menangkap bola dengan tepat.",
+       "bbm": "video teknik menangkap"
+      },
+      {
+       "kod": "K1.3.3",
+       "teks": "Menentukan kemahiran mengadang yang sesuai mengikut situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.3.4",
+       "teks": "Menjelaskan tujuan kemahiran mengacah dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.3.5",
+       "teks": "Menentukan kemahiran menjaring yang sesuai digunakan berdasarkan situasi permainan.",
+       "bbm": "video teknik menjaring"
+      },
+      {
+       "kod": "A1.3.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.3.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.3.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.3.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.3.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.3.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.3.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.3.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.3.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.3.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.3.11",
+       "teks": "Menunjukkan kepimpinan yang berkualiti semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.3.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.3.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Melakukan kemahiran menghantar, menangkap, mengadang dan mengacah.",
+      "Melakukan dan menyatakan penggunaan daya semasa menghantar bola pada pelbagai jarak dan kelajuan. Melakukan dan menyatakan faktor yang mempengaruhi kemahiran menangkap bola. Melakukan dan menyatakan tujuan kemahiran mengadang dan mengacah. Melakukan dan menyatakan pelbagai jenis kemahiran menghantar, menangkap dan menjaring bola.",
+      "Mengingat semula dan mengaplikasikan pengetahuan berkaitan penggunaan daya semasa menghantar bola pada pelbagai jarak dan kelajuan. Mengingat semula dan mengaplikasikan pengetahuan berkaitan pelbagai jenis kemahiran menghantar, menangkap dan menjaring dalam situasi permainan. Mengaplikasi kemahiran mengadang dan mengacah dalam situasi permainan.",
+      "Mengaplikasikan pengetahuan berkaitan penggunaan daya semasa menghantar bola pada pelbagai jarak dan kelajuan dengan lakuan yang betul. Mengaplikasikan kemahiran menghantar, menangkap menjaring, mengadang dan mengacah dengan lakuan yang betul dalam situasi permainan.",
+      "Merancang dan mengenal pasti strategi semasa menyerang dan bertahan dengan menggunakan kemahiran bola baling dalam situasi permainan. Berkomunikasi dan bekerjasama merancang strategi dalam melakukan serangan dan bertahan semasa bermain.",
+      "Membuat justifikasi berdasarkan strategi melakukan serangan dan bertahan serta penambahbaikan untuk meningkatkan prestasi dalam kemahiran bola baling dalam situasi permainan. Mengamalkan langkah-langkah keselamatan semasa melakukan aktiviti serta mengamalkan semangat kesukanan dan permainan bersih dalam permainan."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Permainan kategori serangan – ragbi sentuh",
+     "sp": [
+      {
+       "kod": "P1.4.1",
+       "teks": "Melakukan pelbagai kemahiran menghantar bola dalam situasi permainan.",
+       "bbm": "bola ragbi, kon"
+      },
+      {
+       "kod": "P1.4.2",
+       "teks": "Melakukan kemahiran menangkap bola pada pelbagai aras dalam situasi permainan.",
+       "bbm": "bola ragbi"
+      },
+      {
+       "kod": "P1.4.3",
+       "teks": "Melakukan kemahiran berlari dan mengacah semasa membawa dan menghantar bola dalam situasi permainan.",
+       "bbm": "bola ragbi, kon"
+      },
+      {
+       "kod": "P1.4.4",
+       "teks": "Melakukan kemahiran try dalam situasi permainan.",
+       "bbm": "bola ragbi, kon"
+      },
+      {
+       "kod": "K1.4.1",
+       "teks": "Menerangkan lakuan menghantar bola berdasarkan situasi permainan.",
+       "bbm": "video teknik menghantar"
+      },
+      {
+       "kod": "K1.4.2",
+       "teks": "Memerihal lakuan menangkap bola berdasarkan situasi permainan.",
+       "bbm": "kad teknik menangkap"
+      },
+      {
+       "kod": "K1.4.3",
+       "teks": "Menerangkan kesesuaian antara jarak dengan kemahiran berlari dan mengacah dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.4.4",
+       "teks": "Menerangkan cara melakukan kemahiran try.",
+       "bbm": "carta langkah try"
+      },
+      {
+       "kod": "A1.4.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.4.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.4.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.4.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.4.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.4.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.4.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.4.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.4.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.4.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.4.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.4.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.4.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Meniru dan melakukan kemahiran menghantar, menangkap bola, berlari, mengacah dan try. Menyenaraikan bahagian-bahagian badan yang boleh disentuh dalam permainan ragbi sentuh.",
+      "Melakukan kemahiran menghantar, menangkap bola, mengacah dan try dalam situasi permainan. Menyatakan lakuan menghantar, menangkap bola dan try.",
+      "Mengingat dan mengaplikasikan lakuan menghantar, menangkap bola, mengacah dan try dalam situasi permainan. Menyatakan kesesuaian menggunakan kemahiran berlari dan mengacah dengan jarak dalam situasi permainan.",
+      "Mengingat dan mengaplikasikan lakuan menghantar, menangkap bola, mengacah dan try dengan lakuan yang betul dalam situasi permainan. Menerangkan perkaitan antara penggunaan daya semasa menghantar bola dengan jarak dan kelajuan hantaran.",
+      "Merancang dan mengenal pasti strategi semasa menyerang dan bertahan dengan menggunakan kemahiran asas ragbi sentuh dalam situasi permainan. Mengaplikasikan etika dalam sukan semasa bermain ragbi sentuh.",
+      "Membuat justifikasi berdasarkan strategi menyerang dan bertahan serta penambahbaikan untuk meningkatkan prestasi dalam kemahiran ragbi sentuh dalam situasi permainan. Berkomunikasi dan bekerjasama semasa membuat justifikasi terhadap strategi menyerang dan bertahan dalam kumpulan. Bermain ragbi sentuh sebagai amalan gaya hidup sihat untuk meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Permainan kategori jaring – sepak takraw",
+     "sp": [
+      {
+       "kod": "P1.5.1",
+       "teks": "Melakukan kemahiran servis sepak sila dan servis kuda.",
+       "bbm": "bola takraw, jaring"
+      },
+      {
+       "kod": "P1.5.2",
+       "teks": "Melakukan kemahiran menerima servis dengan menggunakan bahagian kaki, paha dan kepala.",
+       "bbm": "bola takraw"
+      },
+      {
+       "kod": "P1.5.3",
+       "teks": "Melakukan kemahiran menyerang yang melibatkan menimang, mengumpan, melibas dan menanduk dalam situasi permainan.",
+       "bbm": "bola takraw, jaring"
+      },
+      {
+       "kod": "P1.5.4",
+       "teks": "Melakukan kemahiran bertahan yang melibatkan kemahiran mengadang, sepak sila, sepak kuda dan menanduk dalam situasi permainan.",
+       "bbm": "bola takraw, jaring"
+      },
+      {
+       "kod": "K1.5.1",
+       "teks": "Membezakan tempat kontak bola pada kaki semasa melakukan servis sepak sila dan servis kuda.",
+       "bbm": "rajah tempat kontak"
+      },
+      {
+       "kod": "K1.5.2",
+       "teks": "Menghuraikan lakuan semasa menerima servis dengan menggunakan bahagian kaki, paha dan kepala.",
+       "bbm": "video teknik menerima"
+      },
+      {
+       "kod": "K1.5.3",
+       "teks": "Menentukan kemahiran menyerang yang sesuai digunakan dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "K1.5.4",
+       "teks": "Membuat justifikasi pemilihan kemahiran bertahan yang sesuai digunakan dalam situasi permainan.",
+       "bbm": "papan taktik"
+      },
+      {
+       "kod": "A1.5.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.5.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.5.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.5.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.5.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.5.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.5.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.5.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.5.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.5.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.5.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.5.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.5.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Meniru dan melakukan kemahiran melakukan servis sepak sila dan servis kuda. Meniru dan melakukan kemahiran menimang dalam permainan sepak takraw.",
+      "Melakukan dan menyatakan tempat kontak bola semasa servis sepak sila dan servis kuda. Melakukan dan menyatakan lakuan serap daya semasa menerima servis dengan menggunakan bahagian kaki, paha dan kepala. Melakukan dan mengenal pasti kemahiran menyerang dan kemahiran bertahan yang sesuai dalam situasi permainan.",
+      "Mengingat semula dan mengaplikasikan tempat kontak bola yang sesuai semasa servis sepak sila dan servis kuda. Mengingat semula dan mengaplikasikan pengetahuan serap daya semasa menerima servis dengan menggunakan bahagian kaki, paha, atau kepala dalam situasi permainan. Mengaplikasikan kemahiran menyerang dan kemahiran bertahan yang sesuai berdasarkan situasi permainan.",
+      "Mengaplikasikan pengetahuan tempat kontak bola yang sesuai semasa servis sepak sila dan servis kuda dengan lakuan yang betul. Mengaplikasikan pengetahuan serap daya semasa menerima servis menggunakan bahagian kaki, paha, atau kepala dengan lakuan yang betul dalam situasi permainan. Mengaplikasikan kemahiran menyerang dan kemahiran bertahan yang sesuai dengan lakuan yang betul berdasarkan situasi permainan.",
+      "Merancang dan mengenal pasti strategi semasa servis, menyerang dan bertahan dalam situasi permainan. Berkomunikasi dalam pelbagai cara dan bekerjasama dalam merancang dan melaksanakan strategi semasa bermain.",
+      "Menilai keberkesanan strategi servis, menyerang dan bertahan yang telah digunakan serta membuat penambahbaikan untuk meningkatkan penguasaan kemahiran dalam situasi permainan. Mengaplikasikan etika dalam sukan semasa bermain sepak takraw. Bermain sepak takraw sebagai amalan gaya hidup sihat untuk meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.6",
+     "teks": "Permainan kategori pukul dan memadang – kriket",
+     "sp": [
+      {
+       "kod": "P1.6.1",
+       "teks": "Melakukan pelbagai kemahiran memukul bola dalam situasi permainan.",
+       "bbm": "pemukul kriket, bola"
+      },
+      {
+       "kod": "P1.6.2",
+       "teks": "Melakukan kemahiran larian dalam situasi permainan.",
+       "bbm": "wiket, kon"
+      },
+      {
+       "kod": "P1.6.3",
+       "teks": "Melakukan pelbagai kemahiran menahan bola dalam situasi permainan.",
+       "bbm": "bola kriket, sarung tangan"
+      },
+      {
+       "kod": "P1.6.4",
+       "teks": "Melakukan kemahiran memadang yang melibatkan membaling dan menangkap bola pada pelbagai aras dan arah dalam situasi permainan.",
+       "bbm": "bola kriket, kon"
+      },
+      {
+       "kod": "P1.6.5",
+       "teks": "Melakukan pelbagai kemahiran boling dalam situasi permainan.",
+       "bbm": "bola kriket, wiket"
+      },
+      {
+       "kod": "P1.6.6",
+       "teks": "Melakukan kemahiran menjaga wiket dalam situasi permainan.",
+       "bbm": "wiket, sarung tangan"
+      },
+      {
+       "kod": "K1.6.1",
+       "teks": "Memerihal tentang pemindahan daya semasa melakukan pelbagai kemahiran memukul bola.",
+       "bbm": "rajah pemindahan daya"
+      },
+      {
+       "kod": "K1.6.2",
+       "teks": "Menjelaskan kepentingan kelajuan semasa berlari antara wiket.",
+       "bbm": "jam randik"
+      },
+      {
+       "kod": "K1.6.3",
+       "teks": "Memerihalkan peranan penyerapan daya semasa melakukan kemahiran menahan.",
+       "bbm": "rajah serapan daya"
+      },
+      {
+       "kod": "K1.6.4",
+       "teks": "Mengenal pasti lakuan yang sesuai semasa membaling dan menangkap bola dalam situasi permainan.",
+       "bbm": "video teknik memadang"
+      },
+      {
+       "kod": "K1.6.5",
+       "teks": "Menjelaskan kepentingaan ketinggian pelepasan bola semasa boling.",
+       "bbm": "rajah sudut pelepasan"
+      },
+      {
+       "kod": "K1.6.6",
+       "teks": "Mengenal pasti posisi yang sesuai semasa menjaga wiket dalam situasi permainan.",
+       "bbm": "rajah posisi penjaga wiket"
+      },
+      {
+       "kod": "A1.6.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.6.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.6.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.6.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.6.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.6.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.6.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.6.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.6.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.6.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.6.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.6.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.6.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Memukul bola, dan menahan bola dalam situasi permainan. Membaling, menangkap bola dan boling dalam situasi permainan. Mengenal pasti lakuan membaling dan menangkap bola yang sesuai dalam situasi permainan.",
+      "Melakukan kemahiran larian antara wiket, menjaga wiket, memukul dan menahan bola dalam permainan kriket. Menerangkan serapan daya semasa melakukan kemahiran menahan bola. Menyatakan posisi yang sesuai menjaga wiket dan kepentingan kelajuan semasa berlari antara wiket.",
+      "Mengaplikasikan konsep pemindahan daya semasa memukul dan menahan bola dalam situasi permainan. Mengaplikasikan ketinggian sudut pelepasan bola semasa boling dalam situasi permainan.",
+      "Mengaplikasikan pengetahuan berkaitan pemindahan daya, ketinggian sudut pelepasan bola, kelajuan larian antara wiket dan serapan daya semasa melakukan kemahiran asas kriket dengan laluan yang betul dalam situasi permainan.",
+      "Merancang strategi untuk memukul bagi mendapatkan larian dan strategi membaling bagi menghalang pemukul mendapatkan larian dalam situasi permainan. Bermain permainan kecil kriket dengan mengaplikasikan strategi yang telah dirancang dengan lakuan yang betul. Mematuhi dan mengamalkan elemen pengurusan dan keselamatan semasa bermain permainan kriket.",
+      "Menilai keberkesanan strategi untuk mendapatkan larian dan menghalang pasukan lawan mendapat larian serta penambahbaikan untuk meningkatkan penguasaan kemahiran kriket dalam situasi permainan. Berkomunikasi dalam pelbagai cara semasa mendapatkan pandangan ahli kumpulan terhadap keberkesanan strategi kumpulan. Bermain kriket sebagai amalan gaya hidup sihat untuk meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.7",
+     "teks": "Olahraga asas",
+     "sp": [
+      {
+       "kod": "P1.7.1",
+       "teks": "Melakukan kemahiran lumba jalan kaki.",
+       "bbm": "kon, jam randik"
+      },
+      {
+       "kod": "P1.7.2",
+       "teks": "Melakukan kemahiran lompat jauh.",
+       "bbm": "pita ukur, petak pasir"
+      },
+      {
+       "kod": "P1.7.3",
+       "teks": "Melakukan kemahiran rejam lembing dengan menggunakan lembing ubahsuai.",
+       "bbm": "lembing ubahsuai"
+      },
+      {
+       "kod": "K1.7.1",
+       "teks": "Menyatakan lakuan yang boleh membatalkan peserta lumba jalan kaki.",
+       "bbm": "video lumba jalan kaki"
+      },
+      {
+       "kod": "K1.7.2",
+       "teks": "Menerangkan kesan rotasi pinggul terhadap panjang langkah (stride length) semasa lumba jalan kaki.",
+       "bbm": "rajah rotasi pinggul"
+      },
+      {
+       "kod": "K1.7.3",
+       "teks": "Menerangkan perkaitan antara kelajuan lari landas dengan jarak lompat jauh.",
+       "bbm": "carta lari landas"
+      },
+      {
+       "kod": "K1.7.4",
+       "teks": "Menerangkan kesan sudut lonjakan terhadap jarak lompat jauh.",
+       "bbm": "rajah sudut lonjakan"
+      },
+      {
+       "kod": "K1.7.5",
+       "teks": "Menerangkan pengekalan imbangan badan semasa layangan dalam lompat jauh.",
+       "bbm": "video fasa layangan"
+      },
+      {
+       "kod": "K1.7.6",
+       "teks": "Menyatakan kesan kelajuan merejam lembing terhadap jarak rejaman.",
+       "bbm": "pita ukur"
+      },
+      {
+       "kod": "K1.7.7",
+       "teks": "Menyatakan kesan sudut pelepasan lembing terhadap rejaman.",
+       "bbm": "rajah sudut pelepasan"
+      },
+      {
+       "kod": "A1.7.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.7.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.7.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.7.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.7.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.7.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.7.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.7.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.7.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.7.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.7.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.7.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.7.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Meniru perlakuan lumba jalan kaki, lompat jauh dan rejam lembing.",
+      "Melakukan dan menyatakan lakuan yang boleh membatalkan peserta lumba jalan kaki. Melakukan dan menerangkan kesan rotasi pinggul terhadap jarak langkah semasa lumba jalan kaki. Melakukan dan menerangkan perkaitan antara kelajuan larian landas dengan jarak lompatan semasa lompat jauh. Melakukan dan menerangkan kesan daya menapak ketika lonjakan terhadap sudut lonjakan semasa lompat jauh. Melakukan dan menyatakan kesan kelajuan dan sudut pelepasan lembing terhadap jarak rejaman.",
+      "Mengenal pasti lakuan yang boleh membatalkan peserta lumba jalan kaki. Mengaplikasikan rotasi pinggul untuk menghasilkan jarak langkah yang lebih panjang semasa lumba jalan kaki. Mengaplikasikan kelajuan larian landas untuk mencapai jarak lompatan yang lebih jauh semasa lompat jauh. Mengaplikasikan daya menapak yang sesuai ketika lonjakan untuk menghasilkan sudut lonjakan optimum semasa lompat jauh. Mengaplikasikan kelajuan dan sudut pelepasan optimum untuk mencapai jarak rejaman yang lebih jauh.",
+      "Menerangkan dan mengaplikasikan rotasi pinggul untuk menghasilkan jarak langkah yang lebih panjang semasa lumba jalan kaki dengan lakuan yang betul. Menerangkan dan mengaplikasikan kelajuan larian landas untuk mencapai jarak lompatan yang lebih jauh semasa lompat jauh dengan lakuan yang betul. Menerangkan dan mengaplikasikan daya menapak yang sesuai ketika lonjakan untuk menghasilkan sudut lonjakan optimum semasa lompat jauh dengan lakuan yang betul. Menerangkan dan mengaplikasikan kelajuan dan sudut pelepasan optimum untuk mencapai jarak rejaman yang lebih jauh dengan lakuan yang betul.",
+      "Merancang kelajuan larian landas untuk meningkatkan jarak lompatan secara tekal semasa lompat jauh. Merancang kelajuan dan sudut pelepasan optimum untuk meningkatkan jarak rejaman secara tekal. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti olahraga asas.",
+      "Membuat penambahbaikan ke atas kelajuan lari landas semasa lompat jauh dan meningkatkan jarak rejaman. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti kemahiran olahraga asas. Melakukan aktiviti kemahiran olahraga asas sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    },
+    {
+     "kod": "1.8",
+     "teks": "Rekreasi dan kesenggangan",
+     "sp": [
+      {
+       "kod": "P1.8.1",
+       "teks": "Membina khemah dengan menggunakan simpulan dan ikatan yang sesuai.",
+       "bbm": "tali, kayu, khemah"
+      },
+      {
+       "kod": "P1.8.2",
+       "teks": "Membina gajet dengan menggunakan simpulan dan ikatan yang sesuai.",
+       "bbm": "tali, buluh, kayu"
+      },
+      {
+       "kod": "P1.8.3",
+       "teks": "Melakukan kemahiran berlari dan mengelak dalam permainan tradisional Jengkek Ligan dan Bola Tuju Kaki.",
+       "bbm": "bola getah, kon"
+      },
+      {
+       "kod": "K1.8.1",
+       "teks": "Menyatakan justifikasi simpulan dan ikatan yang dipilih untuk membina khemah.",
+       "bbm": "carta jenis simpulan"
+      },
+      {
+       "kod": "K1.8.2",
+       "teks": "Menyatakan justifikasi simpulan dan ikatan yang dipilih untuk membina gajet.",
+       "bbm": "carta jenis ikatan"
+      },
+      {
+       "kod": "K1.8.3",
+       "teks": "Mengenal pasti strategi untuk mematikan lawan dan menyelamatkan diri semasa bermain permainan tradisional Jengkek Ligan dan Bola Tuju Kaki.",
+       "bbm": "papan strategi"
+      },
+      {
+       "kod": "A1.8.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A1.8.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A1.8.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A1.8.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A1.8.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A1.8.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A1.8.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A1.8.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A1.8.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A1.8.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A1.8.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A1.8.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A1.8.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Membuat simpulan dan ikatan berdasarkan tunjukcara atau pelbagai media. Mengenal pasti peralatan yang boleh digunakan untuk membuat gajet. Menyatakan peraturan bermain permainan tradisional Jengkek Ligan dan Bola Tuju Kaki.",
+      "Membuat pelbagai simpulan dan ikatan yang sesuai untuk mendirikan khemah gajet. Mengetahui cara bermain permainan tradisional Jengkek Ligan dan Bola Tuju Kaki serta bermain dalam kumpulan kecil.",
+      "Mengaplikasikan pengetahuan berkaitan simpulan dan ikatan untuk mendiri khemah dan gajet. Bermain permainan tradisional Jengkek Ligan dan Bola Tuju Kaki dalam kumpulan kecil dengan mengikut peraturan permainan.",
+      "Mengaplikasikan kemahiran simpulan dan ikatan yang betul untuk membina khemah dan gajet. Mengaplikasikan strategi untuk menang dalam permainan Jengkek Ligan dan Bola Tuju Kaki mengikut peraturan yang dibenarkan.",
+      "Mereka cipta khemah dengan menggunakan bahan yang terdapat di persekitaran atau kitar semula dan menggunakan simpulan dan ikatan yang sesuai. Membina pelbagai gajet yang sesuai untuk perkhemahan. Mereka cipta permainan baharu berdasarkan kemahiran yang terdapat dalam permainan tradisional Jengkek Ligan dan Bola Tuju Kaki. Menunjukkan tanggungjawab kendiri semasa melakukan aktiviti rekreasi dan kesenggangan.",
+      "Membuat refleksi dan penambahbaikan terhadap gajet dan khemah yang telah direka cipta. Membuat refleksi dan penambahbaikan terhadap permainan yang telah direka. Berkomunikasi dalam pelbagai cara semasa melakukan aktiviti rekreasi dan kesenggangan. Menggunakan kemahiran rekreasi dan kesenggangan sebagai aktiviti meningkatkan kecergasan fizikal."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "KECERGASAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Komponen kecergasan fizikal berdasarkan kesihatan",
+     "sp": [
+      {
+       "kod": "P2.1.1",
+       "teks": "Mengira kadar nadi latihan (KNL) diri sendiri berdasarkan kadar nadi rehat (KNR) dan kadar nadi maksimum (KNM) dengan menggunakan rumus Karvonen. [(KNM – KNR) x % intensiti + KNR].",
+       "bbm": "jam randik, kalkulator"
+      },
+      {
+       "kod": "P2.1.2",
+       "teks": "Melakukan aktiviti meningkatkan kapasiti aerobik dalam julat 65% - 85% KNL berdasarkan prinsip FITT (Frequency, Intencity, Type, and Time),.",
+       "bbm": "jam randik, muzik aerobik"
+      },
+      {
+       "kod": "P2.1.3",
+       "teks": "Melakukan senaman Proprioceptive Neuromuscular Facilitation (PNF) untuk meningkatkan kelenturan berdasarkan prinsip FITT.",
+       "bbm": "tikar senaman"
+      },
+      {
+       "kod": "P2.1.4",
+       "teks": "Melakukan senaman meningkatkan daya tahan otot berdasarkan prinsip FITT.",
+       "bbm": "tikar senaman, dumbel"
+      },
+      {
+       "kod": "P2.1.5",
+       "teks": "Mengukur peratus lemak badan menggunakan ukuran lipatan kulit berdasarkan 3 titik cubitan.",
+       "bbm": "kaliper lipatan kulit"
+      },
+      {
+       "kod": "K2.1.1",
+       "teks": "Mengenal pasti peratus intensiti yang sesuai bagi menentukan kadar nadi latihan untuk meningkatkan kapasiti aerobik.",
+       "bbm": "carta rumus Karvonen"
+      },
+      {
+       "kod": "K2.1.2",
+       "teks": "Menerangkan kepentingan kadar nadi latihan semasa melakukan aktiviti meningkatkan kapasiti aerobik.",
+       "bbm": "monitor kadar nadi"
+      },
+      {
+       "kod": "K2.1.3",
+       "teks": "Menjelaskan keperluan kekerapan melakukan senaman untuk meningkatkan kapasiti aerobik.",
+       "bbm": "carta prinsip FITT"
+      },
+      {
+       "kod": "K2.1.4",
+       "teks": "Menjelaskan kepentingan regangan PNF.",
+       "bbm": "carta regangan PNF"
+      },
+      {
+       "kod": "K2.1.5",
+       "teks": "Menerangkan kekerapan, intensiti dan jangka masa dalam regangan PNF.",
+       "bbm": "carta prinsip FITT"
+      },
+      {
+       "kod": "K2.1.6",
+       "teks": "Menyenaraikan senaman meningkatkan daya tahan otot.",
+       "bbm": "carta senaman otot"
+      },
+      {
+       "kod": "K2.1.7",
+       "teks": "Menjelaskan kepentingan daya tahan otot dalam kehidupan seharian.",
+       "bbm": "video daya tahan otot"
+      },
+      {
+       "kod": "K2.1.8",
+       "teks": "Mengenal pasti titik cubitan pada otot trisep, abdominal, dan gastroknemius.",
+       "bbm": "rajah titik cubitan"
+      },
+      {
+       "kod": "K2.1.9",
+       "teks": "Menentukan peratus lemak badan sendiri menggunakan Jadual Peratus Lemak Badan.",
+       "bbm": "Jadual Peratus Lemak Badan"
+      },
+      {
+       "kod": "K2.1.10",
+       "teks": "Membandingkan peratus lemak badan sendiri dengan julat peratus lemak badan yang ideal.",
+       "bbm": "carta julat lemak badan"
+      },
+      {
+       "kod": "A2.1.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A2.1.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A2.1.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A2.1.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A2.1.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A2.1.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A2.1.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A2.1.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A2.1.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A2.1.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A2.1.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A2.1.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A2.1.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Mengira kadar nadi rehat dan kadar nadi maksimum diri sendiri. Melakukan aktiviti yang meningkatkan kapasiti aerobik, kelenturan melalui regangan PNF dan daya tahan otot. Mengenal pasti otot trisep, abdominal dan gastroknemius pada badan sendiri.",
+      "Melakukan senaman meningkatkan kapasiti aerobik dan boleh menyatakan maksud kadar nadi maksimum, kadar nadi rehat dan peratus intensiti dalam rumus Karvonen. Melakukan dan boleh menyatakan kekerapan dan jangka masa yang sesuai untuk senaman PNF. Melakukan senaman untuk meningkatkan daya tahan otot dan menjelaskan kepentingan daya tahan otot dalam kehidupan seharian. Menanda titik cubitan pada otot trisep, abdominal dan gastroknemius untuk mengukur peratus lemak badan.",
+      "Melakukan senaman kapasiti aerobik, regangan PNF dan daya tahan otot berdasarkan prinsip FITT. Menghitung kadar nadi latihan pada intensiti 65% dan 85% berdasarkan rumus Karvonen. Menghitung peratus lemak badan berdasarkan 3 titik cubitan. Mengukur tahap kecergasan fizikal menggunakan ujian SEGAK.",
+      "Melakukan senaman kapasiti aerobik dan mengira kadar nadi latihan diri sendiri dengan menggunakan rumus Karvonen. Melakukan senaman daya tahan otot antara 30 – 60 saat. Membandingkan peratus lemak badan sendiri dengan Jadual Peratus Lemak Badan. Melakukan ujian SEGAK dengan lakuan yang betul mengikut prosedur.",
+      "Merancang senaman kapasiti aerobik, kelenturan dan daya tahan otot berdasarkan prinsip FITT untuk diri sendiri. Membandingkan skor ujian SEGAK bagi diri sendiri dengan keputusan keseluruhan SEGAK untuk mendapatkan status kecergasan. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti kecergasan fizikal.",
+      "Membuat refleksi dan justifikasi berdasarkan aktiviti kecergasan fizikal yang telah dirancang dan membuat penambahbaikan. Merancang dan melakukan tindakan susulan berdasarkan keputusan SEGAK. Mematuhi dan mengamalkan elemen pengurusan dan keselamatan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Pentaksiran kecergasan fizikal",
+     "sp": [
+      {
+       "kod": "P2.2.1",
+       "teks": "Mengukur tahap kecergasan fizikal menggunakan ujian SEGAK mengikut prosedur yang betul.",
+       "bbm": "peralatan ujian SEGAK"
+      },
+      {
+       "kod": "P2.2.2",
+       "teks": "Melakukan senaman yang dapat meningkatkan kecergasan fizikal berdasarkan keputusan ujian SEGAK.",
+       "bbm": "kad senaman"
+      },
+      {
+       "kod": "K2.2.1",
+       "teks": "Menganalisis keputusan ujian SEGAK untuk menentukan tahap kecergasan fizikal kendiri.",
+       "bbm": "kad skor SEGAK"
+      },
+      {
+       "kod": "K2.2.2",
+       "teks": "Mencadangkan tindakan susulan berdasarkan keputusan ujian SEGAK.",
+       "bbm": "borang pelan tindakan"
+      },
+      {
+       "kod": "A2.2.1",
+       "teks": "Mengenal pasti peralatan keselamatan yang boleh mengurangkan risiko kecederaan berdasarkan aktiviti fizikal tertentu.",
+       "bbm": "peralatan keselamatan"
+      },
+      {
+       "kod": "A2.2.2",
+       "teks": "Mengenal pasti aktiviti yang selamat dan berisiko semasa melakukan aktiviti secara individu dan berkumpulan.",
+       "bbm": "kad situasi risiko"
+      },
+      {
+       "kod": "A2.2.3",
+       "teks": "Mengambil bahagian dalam aktiviti secara aktif.",
+       "bbm": "wisel, kon"
+      },
+      {
+       "kod": "A2.2.4",
+       "teks": "Menerima tanggungjawab sebagai ahli kumpulan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad tugasan kumpulan"
+      },
+      {
+       "kod": "A2.2.5",
+       "teks": "Menetapkan matlamat kendiri dalam melakukan aktiviti.",
+       "bbm": "borang matlamat kendiri"
+      },
+      {
+       "kod": "A2.2.6",
+       "teks": "Menunjukkan keyakinan semasa melakukan aktiviti fizikal.",
+       "bbm": "kad refleksi"
+      },
+      {
+       "kod": "A2.2.7",
+       "teks": "Berinteraksi secara positif dalam melakukan aktiviti tanpa mengira perbezaan individu.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "A2.2.8",
+       "teks": "Mempamerkan keseronokan semasa melakukan aktiviti.",
+       "bbm": "muzik latar"
+      },
+      {
+       "kod": "A2.2.9",
+       "teks": "Memberikan penghargaan terhadap pendapat dan kelebihan rakan.",
+       "bbm": "kad penghargaan"
+      },
+      {
+       "kod": "A2.2.10",
+       "teks": "Bekerjasama melaksanakan aktiviti dalam kumpulan.",
+       "bbm": "jaket bib kumpulan"
+      },
+      {
+       "kod": "A2.2.11",
+       "teks": "Menunjukkan kualiti kepimpinan semasa melakukan aktiviti.",
+       "bbm": "kad peranan ketua"
+      },
+      {
+       "kod": "A2.2.12",
+       "teks": "Melakukan aktiviti dengan semangat kesukanan seperti menerima kekalahan secara positif, mempamerkan permainan bersih dan semangat juang.",
+       "bbm": "video semangat kesukanan"
+      },
+      {
+       "kod": "A2.2.13",
+       "teks": "Melakukan aktiviti mengikut peraturan yang ditetapkan dengan beretika.",
+       "bbm": "kad peraturan permainan"
+      }
+     ],
+     "tp": [
+      "Mengira kadar nadi rehat dan kadar nadi maksimum diri sendiri. Melakukan aktiviti yang meningkatkan kapasiti aerobik, kelenturan melalui regangan PNF dan daya tahan otot. Mengenal pasti otot trisep, abdominal dan gastroknemius pada badan sendiri.",
+      "Melakukan senaman meningkatkan kapasiti aerobik dan boleh menyatakan maksud kadar nadi maksimum, kadar nadi rehat dan peratus intensiti dalam rumus Karvonen. Melakukan dan boleh menyatakan kekerapan dan jangka masa yang sesuai untuk senaman PNF. Melakukan senaman untuk meningkatkan daya tahan otot dan menjelaskan kepentingan daya tahan otot dalam kehidupan seharian. Menanda titik cubitan pada otot trisep, abdominal dan gastroknemius untuk mengukur peratus lemak badan.",
+      "Melakukan senaman kapasiti aerobik, regangan PNF dan daya tahan otot berdasarkan prinsip FITT. Menghitung kadar nadi latihan pada intensiti 65% dan 85% berdasarkan rumus Karvonen. Menghitung peratus lemak badan berdasarkan 3 titik cubitan. Mengukur tahap kecergasan fizikal menggunakan ujian SEGAK.",
+      "Melakukan senaman kapasiti aerobik dan mengira kadar nadi latihan diri sendiri dengan menggunakan rumus Karvonen. Melakukan senaman daya tahan otot antara 30 – 60 saat. Membandingkan peratus lemak badan sendiri dengan Jadual Peratus Lemak Badan. Melakukan ujian SEGAK dengan lakuan yang betul mengikut prosedur.",
+      "Merancang senaman kapasiti aerobik, kelenturan dan daya tahan otot berdasarkan prinsip FITT untuk diri sendiri. Membandingkan skor ujian SEGAK bagi diri sendiri dengan keputusan keseluruhan SEGAK untuk mendapatkan status kecergasan. Menunjukkan keyakinan dan tanggungjawab kendiri semasa melakukan aktiviti kecergasan fizikal.",
+      "Membuat refleksi dan justifikasi berdasarkan aktiviti kecergasan fizikal yang telah dirancang dan membuat penambahbaikan. Merancang dan melakukan tindakan susulan berdasarkan keputusan SEGAK. Mematuhi dan mengamalkan elemen pengurusan dan keselamatan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "KESIHATAN DIRI DAN REPRODUKTIF",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Kemahiran membuat keputusan dalam konteks kesihatan diri dan reproduktif (menangani kecelaruan: identiti seksual, orientasi seksual)",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menghuraikan maksud identiti seksual iaitu setiap orang dilahirkan sama ada sebagai lelaki atau perempuan.",
+       "bbm": "kad istilah"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Menghuraikan maksud orientasi seksual iaitu keinginan seksual terhadap berlainan jantina atau sesama jantina atau kedua-duanya sekali.",
+       "bbm": "kad istilah"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menjana idea cara untuk menangani kecelaruan identiti seksual dan orientasi seksual yang bertentangan dengan agama serta budaya dalam masyarakat Malaysia.",
+       "bbm": "kad situasi"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud identiti seksual dan orientasi seksual.",
+      "Menjelaskan jenis orientasi seksual.",
+      "Menjelaskan dengan contoh kecelaruan identiti seksual dan kecelaruan orientasi seksual.",
+      "Membezakan maksud identiti seksual dengan orientasi seksual.",
+      "Merumuskan pandangan agama dan budaya masyarakat Malaysia terhadap kecelaruan identiti seksual dan kecelaruan orientasi seksual.",
+      "Menulis secara kreatif cara untuk menangani kecelaruan identiti seksual dan orientasi seksual yang bertentangan dengan agama serta budaya dalam masyarakat."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kemahiran menangani pengaruh dalaman serta luaran yang mempengaruhi kesihatan diri dan reproduktif (kepentingan menjaga: kehormatan diri)",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menyatakan maksud kehormatan diri.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menganalisis kepentingan menjaga kehormatan diri dengan mengamalkan kebersihan, keselamatan dan kesihatan.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menilai kesan terhadap diri, keluarga dan masyarakat sekiranya tidak menjaga kehormatan diri.",
+       "bbm": "kajian kes ringkas"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud kehormatan diri.",
+      "Menjelaskan kepentingan menjaga kehormatan diri.",
+      "Menjelaskan dengan contoh cara menjaga kehormatan diri dari aspek kebersihan, keselamatan dan kesihatan.",
+      "Menganalisis langkah-langkah yang perlu diambil untuk menjaga kehormatan diri dari aspek kebersihan, keselamatan dan kesihatan.",
+      "Merumuskan kesan sekiranya tidak menjaga kehormatan diri.",
+      "Menghasilkan karya tentang kepentingan menjaga kehormatan diri secara kritis dan kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "PENYALAHGUNAAN BAHAN",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Kemahiran menangani situasi berisiko terhadap penyalahgunaan bahan kepada diri, keluarga dan masyarakat (cara menangani: risiko penyalahgunaan bahan)",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Menghuraikan risiko penyalahgunaan bahan.",
+       "bbm": "poster bahaya dadah"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Mengaplikasikan kemahiran kecekapan psikososial dalam menangani risiko penyalahgunaan bahan.",
+       "bbm": "kad main peranan"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Menilai faedah tidak melibatkan diri dalam penyalahgunaan bahan.",
+       "bbm": "video kesedaran AADK"
+      }
+     ],
+     "tp": [
+      "Memberi contoh risiko penyalahgunaan bahan.",
+      "Menghubungkaitkan risiko penyalahgunaan bahan dalam kehidupan harian.",
+      "Mendemonstrasi kemahiran kecekapan psikososial dalam menangani penyalahgunaan bahan.",
+      "Memilih tindakan yang sesuai untuk tidak melibatkan diri dalam penyalahgunaan bahan.",
+      "Meramalkan risiko penyalahgunaan bahan kepada diri.",
+      "Menjana idea cara mengelakkan diri daripada terlibat dalam penyalahgunaan bahan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "PENGURUSAN MENTAL DAN EMOSI",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Kemahiran mengurus mental dan emosi dalam kehidupan harian (cara mengendali: pengurusan konflik, pengurusan stres)",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menyatakan pelbagai situasi konflik dan situasi stres.",
+       "bbm": "kad situasi"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Mengaplikasikan cara mengurus konflik dan mengurus stres.",
+       "bbm": "teknik pernafasan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menilai kesan konflik dan kesan stres terhadap kesihatan diri dan keluarga.",
+       "bbm": "peta pelbagai alir"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan contoh situasi konflik dan situasi stres.",
+      "Menerangkan kesan konflik dan kesan stres.",
+      "Menjelaskan dengan contoh faedah mengurus konflik dan mengurus stres.",
+      "Menganalisis konflik dan stres yang mempengaruhi kesihatan diri dan keluarga dalam kehidupan harian.",
+      "Meramalkan kesan sekiranya tidak mengurus konflik dan stres dalam kehidupan harian.",
+      "Menjana idea yang boleh menangani konflik dan stres dalam kehidupan harian."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "KEKELUARGAAN",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Peranan diri sendiri dan ahli keluarga serta kepentingan institusi kekeluargaan dalam aspek kesihatan keluarga (kepentingan merapatkan: jurang generasi)",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menyatakan maksud jurang generasi.",
+       "bbm": "kad definisi"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menganalisis jurang generasi dalam keluarga.",
+       "bbm": "kajian kes keluarga"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menilai kepentingan merapatkan jurang generasi dalam keluarga.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "6.1.4",
+       "teks": "Menjana idea cara merapatkan jurang generasi dalam keluarga.",
+       "bbm": "kertas mahjung"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud jurang generasi.",
+      "Membincangkan cara merapatkan jurang generasi dalam keluarga.",
+      "Menjelaskan dengan contoh kepentingan merapatkan jurang generasi.",
+      "Membanding beza jurang generasi dalam keluarga.",
+      "Mengesyorkan cara untuk merapatkan jurang generasi.",
+      "Merancang dan menjalankan projek mini berkaitan cara merapatkan jurang generasi dalam keluarga."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "PERHUBUNGAN",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Kemahiran interpersonal dan komunikasi berkesan dalam kehidupan harian (kepentingan menghargai: nilai dalam perhubungan, batas perhubungan)",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Membincangkan nilai dalam perhubungan dan batas perhubungan yang sihat.",
+       "bbm": "kad nilai"
+      },
+      {
+       "kod": "7.1.2",
+       "teks": "Menganalisis cara menjalin perhubungan dan mengekalkan batas perhubungan yang sihat.",
+       "bbm": "kad main peranan"
+      },
+      {
+       "kod": "7.1.3",
+       "teks": "Menilai kebaikan mengamalkan batas perhubungan yang sihat dalam kehidupan harian.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Memberi contoh nilai dalam perhubungan yang sihat.",
+      "Menerangkan batas perhubungan yang sihat.",
+      "Menjelaskan dengan contoh cara mengekalkan nilai dan batas perhubungan yang sihat.",
+      "Menganalisis cara mengekalkan nilai dan batas perhubungan yang sihat.",
+      "Merumuskan kebaikan mengamalkan nilai dan batas perhubungan yang sihat dalam kehidupan harian.",
+      "Menjana idea cara menjalin perhubungan dan mengekalkan batas perhubungan yang sihat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "PENYAKIT",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Penyakit dan cara mencegah serta mengurangkan faktor risiko penyakit dalam kehidupan harian (penyakit tidak berjangkit: diabetes, hipertensi, penyakit kardiovaskular, penyakit respiratori kronik)",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Membincangkan penyakit tidak berjangkit iaitu diabetes, hipertensi, penyakit kardiovaskular dan penyakit respiratori kronik.",
+       "bbm": "poster penyakit"
+      },
+      {
+       "kod": "8.1.2",
+       "teks": "Mengaplikasikan cara mencegah diabetes, hipertensi, penyakit kardiovaskular dan penyakit respiratori kronik.",
+       "bbm": "risalah KKM"
+      },
+      {
+       "kod": "8.1.3",
+       "teks": "Menilai akibat jika tidak mengamalkan gaya hidup sihat.",
+       "bbm": "kajian kes ringkas"
+      }
+     ],
+     "tp": [
+      "Menjelaskan penyakit tidak berjangkit.",
+      "Memberi contoh risiko penyakit tidak berjangkit.",
+      "Menjelaskan dengan contoh cara mencegah penyakit tidak berjangkit.",
+      "Memilih cara mengurus diri jika menghidap penyakit tidak berjangkit.",
+      "Membuat kesimpulan tentang akibat jika tidak mengamalkan gaya hidup sihat kepada diri sendiri dan keluarga.",
+      "Merancang dan menghasilkan pelan amalan gaya hidup sihat untuk mencegah penyakit tidak berjangkit secara kritis dan kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "9.0",
+   "tajuk": "KESELAMATAN",
+   "sk": [
+    {
+     "kod": "9.1",
+     "teks": "Kemahiran kecekapan psikososial untuk menjaga keselamatan diri (berkata TIDAK kepada: gangguan seksual, penderaan seksual)",
+     "sp": [
+      {
+       "kod": "9.1.1",
+       "teks": "Membincangkan tentang gangguan seksual dan penderaan seksual.",
+       "bbm": "video kesedaran"
+      },
+      {
+       "kod": "9.1.2",
+       "teks": "Mengaplikasikan kemahiran berkata TIDAK kepada gangguan seksual dan penderaan seksual.",
+       "bbm": "kad main peranan"
+      },
+      {
+       "kod": "9.1.3",
+       "teks": "Menjana idea cara menangani gangguan seksual dan penderaan seksual.",
+       "bbm": "kertas mahjung"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud gangguan seksual dan penderaan seksual.",
+      "Menjelaskan contoh gangguan seksual dan penderaan seksual.",
+      "Menunjuk cara kemahiran berkata TIDAK kepada gangguan seksual dan penderaan seksual.",
+      "Menganalisis pelbagai gangguan seksual.",
+      "Membahaskan cara menangani gangguan seksual dan penderaan seksual.",
+      "Menyebarkan maklumat cara mengelak diri daripada gangguan seksual dan penderaan seksual secara kritis dan kreatif."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "10.0",
+   "tajuk": "PEMAKANAN",
+   "sk": [
+    {
+     "kod": "10.1",
+     "teks": "Amalan pemakanan sihat dan selamat (kepentingan menjaga: keselamatan makanan, kualiti makanan)",
+     "sp": [
+      {
+       "kod": "10.1.1",
+       "teks": "Membincangkan tentang keselamatan makanan dan kualiti makanan.",
+       "bbm": "label makanan"
+      },
+      {
+       "kod": "10.1.2",
+       "teks": "Mengaplikasikan cara memilih makanan yang selamat dan berkualiti untuk mengelak keracunan dalam pemakanan harian.",
+       "bbm": "sampel label makanan"
+      },
+      {
+       "kod": "10.1.3",
+       "teks": "Menilai makanan yang diambil berdasarkan keselamatan makanan dan kualiti makanan.",
+       "bbm": "jurnal pemakanan"
+      }
+     ],
+     "tp": [
+      "Menyatakan maksud keselamatan makanan dan kualiti makanan.",
+      "Menerangkan cara mengekalkan keselamatan makanan dan kualiti makanan.",
+      "Menjelaskan dengan contoh cara memilih makanan yang selamat dan berkualiti untuk mengelak keracunan dalam pemakanan harian.",
+      "Menganalisis cara penyimpanan bagi mengekalkan keselamatan makanan dan kualiti makanan.",
+      "Memberi pendapat tentang kepentingan pengambilan makanan berdasarkan keselamatan makanan dan kualiti makanan.",
+      "Merancang dan menjalankan kempen berkaitan keselamatan makanan dan kualiti makanan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "11.0",
+   "tajuk": "PERTOLONGAN CEMAS",
+   "sk": [
+    {
+     "kod": "11.1",
+     "teks": "Pengetahuan asas pertolongan cemas dan kepentingan bertindak dengan bijak mengikut situasi (mengetahui prosedur: T.O.T.A.P.S.)",
+     "sp": [
+      {
+       "kod": "11.1.1",
+       "teks": "Menerangkan prinsip dan prosedur T.O.T.A.P.S.",
+       "bbm": "carta T.O.T.A.P.S."
+      },
+      {
+       "kod": "11.1.2",
+       "teks": "Mengaplikasikan prinsip dan prosedur T.O.T.A.P.S.",
+       "bbm": "kit pertolongan cemas"
+      },
+      {
+       "kod": "11.1.3",
+       "teks": "Menilai tindakan yang diambil semasa melaksanakan prosedur T.O.T.A.P.S.",
+       "bbm": "kad situasi kecemasan"
+      }
+     ],
+     "tp": [
+      "Menyatakan prinsip dan prosedur T.O.T.A.P.S.",
+      "Menjelaskan setiap prinsip dan prosedur T.O.T.A.P.S.",
+      "Menunjuk cara langkah-langkah prosedur T.O.T.A.P.S.",
+      "Menjelaskan melalui contoh situasi kecemasan yang sesuai untuk T.O.T.A.P.S.",
+      "Membuat keputusan tindakan yang diambil semasa melakukan prosedur T.O.T.A.P.S.",
+      "Menyebar luas maklumat tentang situasi kecemasan yang memerlukan prosedur T.O.T.A.P.S. secara kritis dan kreatif."
+     ]
+    }
+   ]
+  }
+ ]
+}

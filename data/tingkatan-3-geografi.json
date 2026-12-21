@@ -1,0 +1,414 @@
+{
+ "subjek": "GEOGRAFI",
+ "label": "TINGKATAN",
+ "tahun": 3,
+ "sumber": "Tingkatan 3 - Geografi - SMK.pdf",
+ "rujukan": "Buku teks Geografi Tingkatan 3",
+ "nilai": "Cinta akan negara",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "KEMAHIRAN GEOGRAFI",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Jadual dan Graf",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menerangkan ciri serta kegunaan jadual dan graf.",
+       "bbm": "contoh jadual dan graf"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menjelaskan dengan contoh graf bar mudah, graf garisan mudah dan graf gabungan.",
+       "bbm": "carta jenis graf"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Membina jadual berdasarkan maklumat yang diperoleh.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Membina graf bar mudah, graf garisan mudah dan graf gabungan berdasarkan jadual.",
+       "bbm": "kertas graf"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Mentafsir jadual, graf bar mudah, graf garisan mudah dan graf gabungan.",
+       "bbm": "graf data cuaca"
+      }
+     ],
+     "tp": [
+      "Menyatakan jadual dan graf.",
+      "Menjelaskan ciri serta kegunaan jadual dan graf.",
+      "Membina jadual dan graf berdasarkan maklumat yang diberi.",
+      "Mentafsir jadual dan graf yang dibina berdasarkan maklumat yang diberi.",
+      "Memilih graf yang sesuai untuk dibina berdasarkan maklumat yang diperoleh.",
+      "Merumuskan pelbagai graf yang telah dihasilkan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Carta Pai",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Menerangkan ciri dan kegunaan carta pai.",
+       "bbm": "contoh carta pai"
+      },
+      {
+       "kod": "1.2.2",
+       "teks": "Membina carta pai berdasarkan jadual.",
+       "bbm": "jangka sudut dan kompas"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mentafsir carta pai.",
+       "bbm": "carta pai data"
+      }
+     ],
+     "tp": [
+      "Menyatakan carta pai.",
+      "Menjelaskan ciri dan kegunaan carta pai.",
+      "Membina carta pai berdasarkan maklumat yang diberi.",
+      "Mentafsir carta pai yang dibina berdasarkan maklumat yang diberi.",
+      "Memilih maklumat dan membina carta pai.",
+      "Merumuskan carta pai yang telah dihasilkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "GEOGRAFI FIZIKAL: TUMBUH-TUMBUHAN SEMULA JADI DAN HIDUPAN LIAR",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Pengaruh Persekitaran Fizikal Terhadap Kepelbagaian Tumbuh-Tumbuhan Semula Jadi dan Hidupan Liar",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti faktor persekitaran fizikal yang mempengaruhi kepelbagaian tumbuh-tumbuhan semula jadi dan hidupan liar.",
+       "bbm": "gambar hutan"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Menghuraikan faktor bentuk muka bumi, saliran, tanih dan iklim yang mempengaruhi kepelbagaian tumbuh-tumbuhan semula jadi dan hidupan liar.",
+       "bbm": "peta bentuk muka bumi"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Menganalisis pengaruh bentuk muka bumi, saliran dan tanih terhadap jenis tumbuh-tumbuhan semula jadi dan hidupan liar.",
+       "bbm": "gambar ekosistem"
+      },
+      {
+       "kod": "2.1.4",
+       "teks": "Menganalisis pengaruh iklim terhadap jenis tumbuh-tumbuhan semula jadi dan hidupan liar.",
+       "bbm": "peta iklim"
+      }
+     ],
+     "tp": [
+      "Menyatakan faktor persekitaran fizikal yang mempengaruhi tumbuh-tumbuhan semula jadi dan hidupan liar.",
+      "Menjelaskan faktor persekitaran fizikal yang mempengaruhi tumbuh-tumbuhan semula jadi dan hidupan liar.",
+      "Menghubung kait tumbuh-tumbuhan semula jadi dan hidupan liar dengan faktor persekitaran fizikal.",
+      "Membandingkan faktor persekitaran fizikal yang mempengaruhi tumbuh-tumbuhan semula jadi dan hidupan liar.",
+      "Membuat justifikasi pengaruh persekitaran fizikal terhadap tumbuh-tumbuhan semula jadi dan hidupan liar.",
+      "Merumuskan pengaruh persekitaran terhadap tumbuh-tumbuhan semula jadi dan hidupan liar dengan idea yang kreatif dan kritis."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Tumbuh-Tumbuhan Semula Jadi di Malaysia",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti jenis dan taburan tumbuh-tumbuhan semula jadi di Malaysia.",
+       "bbm": "peta tumbuh-tumbuhan Malaysia"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Menghuraikan faktor yang mempengaruhi jenis dan taburan tumbuh-tumbuhan semula jadi di Malaysia.",
+       "bbm": "gambar jenis hutan"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Menjelaskan melalui contoh kepentingan tumbuh-tumbuhan semula jadi di Malaysia.",
+       "bbm": "video hutan hujan"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Merumuskan kesan kegiatan manusia terhadap tumbuh-tumbuhan semula jadi di Malaysia.",
+       "bbm": "keratan akhbar"
+      }
+     ],
+     "tp": [
+      "Menyatakan jenis tumbuh-tumbuhan semula jadi di Malaysia.",
+      "Menjelaskan jenis dan taburan tumbuh-tumbuhan semula jadi di Malaysia.",
+      "Menghubung kait faktor yang mempengaruhi jenis dan taburan tumbuh-tumbuhan semula jadi di Malaysia.",
+      "Membandingkan kepentingan tumbuh-tumbuhan semula jadi di Malaysia.",
+      "Membahaskan kegiatan manusia yang mengancam tumbuh-tumbuhan semula jadi di Malaysia.",
+      "Mencadangkan idea yang kreatif, inovatif dan boleh dicontohi tentang potensi tumbuh-tumbuhan semula jadi di Malaysia."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Hidupan Liar di Malaysia",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Mengenal pasti hidupan liar di Malaysia.",
+       "bbm": "gambar hidupan liar"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Menghuraikan kepentingan hidupan liar di Malaysia.",
+       "bbm": "video hidupan liar"
+      },
+      {
+       "kod": "2.3.3",
+       "teks": "Membahaskan kegiatan manusia yang mengancam hidupan liar di Malaysia.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "2.3.4",
+       "teks": "Menjelaskan melalui contoh usaha pemeliharaan dan pemuliharaan hidupan liar di Malaysia.",
+       "bbm": "risalah PERHILITAN"
+      }
+     ],
+     "tp": [
+      "Menyenaraikan hidupan liar di Malaysia.",
+      "Menjelaskan kepentingan hidupan liar di Malaysia.",
+      "Menghubung kait kegiatan manusia dengan contoh hidupan liar yang diancam kepupusan di Malaysia.",
+      "Menghuraikan kegiatan manusia yang mengancam hidupan liar di Malaysia.",
+      "Membahaskan usaha pemeliharaan dan pemuliharaan hidupan liar di Malaysia.",
+      "Menghasilkan idea yang kreatif, inovatif dan boleh dicontohi tentang pemeliharaan dan pemuliharaan hidupan liar di Malaysia."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "GEOGRAFI MANUSIA: SUMBER SEMULA JADI DAN KEGIATAN EKONOMI",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Sumber Semula Jadi di Malaysia",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Menamakan sumber semula jadi di Malaysia.",
+       "bbm": "gambar sumber semula jadi"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Mengenal pasti taburan sumber boleh baharu dan sumber tidak boleh baharu di Malaysia.",
+       "bbm": "peta sumber Malaysia"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Menghuraikan sumber boleh baharu dan sumber tidak boleh baharu di Malaysia.",
+       "bbm": "carta perbandingan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Merumuskan kepentingan sumber semula jadi dalam pembangunan ekonomi di Malaysia.",
+       "bbm": "data ekonomi"
+      }
+     ],
+     "tp": [
+      "Menyatakan sumber semula jadi di Malaysia.",
+      "Menerangkan sumber boleh baharu dan sumber tidak boleh baharu.",
+      "Menjelaskan dengan contoh taburan sumber boleh baharu dan sumber tidak boleh baharu di atas peta Malaysia.",
+      "Menghuraikan kepentingan sumber semula jadi dalam pembangunan ekonomi di Malaysia.",
+      "Membahaskan penggunaan sumber boleh baharu dalam pembangunan ekonomi di Malaysia.",
+      "Mencadangkan potensi sumber semula jadi dalam pembangunan setempat."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Kegiatan Ekonomi di Malaysia",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Menjelaskan jenis kegiatan ekonomi primer, sekunder dan tertier di Malaysia.",
+       "bbm": "gambar kegiatan ekonomi"
+      },
+      {
+       "kod": "3.2.2",
+       "teks": "Menjelaskan dengan contoh taburan kegiatan ekonomi utama di Malaysia.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "3.2.3",
+       "teks": "Menghuraikan faktor yang mempengaruhi kegiatan ekonomi di Malaysia.",
+       "bbm": "peta minda"
+      },
+      {
+       "kod": "3.2.4",
+       "teks": "Membahaskan kepentingan kegiatan ekonomi di Malaysia.",
+       "bbm": "keratan akhbar"
+      }
+     ],
+     "tp": [
+      "Menamakan kegiatan ekonomi di Malaysia.",
+      "Menjelaskan jenis kegiatan ekonomi primer, sekunder dan tertier di Malaysia.",
+      "Menghubung kait kegiatan ekonomi dengan faktor yang mempengaruhinya di Malaysia.",
+      "Menghuraikan kepentingan kegiatan ekonomi di Malaysia.",
+      "Membahaskan faktor yang mempengaruhi kegiatan ekonomi di Malaysia.",
+      "Mencadangkan potensi pembangunan kegiatan ekonomi di kawasan setempat."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "GEOGRAFI KAWASAN: DUNIA",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Tumbuh-Tumbuhan Semula Jadi dan Hidupan Liar di Dunia",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Mengenal pasti tumbuh-tumbuhan semula jadi dan hidupan liar di Gurun Panas, Hutan Monsun Tropika, Hutan Daun Luruh Sederhana dan Hutan Konifer.",
+       "bbm": "peta tumbuhan dunia"
+      },
+      {
+       "kod": "4.1.2",
+       "teks": "Menjelaskan melalui contoh ciri tumbuh-tumbuhan semula jadi dan hidupan liar di Gurun Panas, Hutan Monsun Tropika, Hutan Daun Luruh Sederhana dan Hutan Konifer.",
+       "bbm": "gambar hutan dunia"
+      },
+      {
+       "kod": "4.1.3",
+       "teks": "Merumuskan kepentingan tumbuh-tumbuhan semula jadi dan hidupan liar di Gurun Panas, Hutan Monsun Tropika, Hutan Daun Luruh Sederhana dan Hutan Konifer.",
+       "bbm": "video dokumentari hutan"
+      }
+     ],
+     "tp": [
+      "Menamakan tumbuh-tumbuhan semula jadi dan hidupan liar di dunia.",
+      "Memberi contoh tumbuh-tumbuhan semula jadi dan hidupan liar di Gurun Panas, Hutan Monsun Tropika, Hutan Daun Luruh Sederhana dan Hutan Konifer.",
+      "Mengelaskan ciri tumbuh-tumbuhan semula jadi dan hidupan liar di Gurun Panas, Hutan Monsun Tropika, Hutan Daun Luruh Sederhana dan Hutan Konifer.",
+      "Membandingkan kepelbagaian tumbuh-tumbuhan semula jadi dan hidupan liar di Gurun Panas, Hutan Monsun Tropika, Hutan Daun Luruh Sederhana dan Hutan Konifer.",
+      "Membahaskan kepentingan tumbuh-tumbuhan semula jadi dan hidupan liar di kawasan hutan dunia.",
+      "Menghasilkan karya kreatif tentang kepelbagaian tumbuh-tumbuhan semula jadi dan hidupan liar dunia."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Sumber Semula Jadi Utama dan Kerjasama Ekonomi di Dunia",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Mengenal pasti sumber semula jadi utama di dunia.",
+       "bbm": "peta sumber dunia"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Menjelaskan taburan sumber semula jadi utama di dunia.",
+       "bbm": "atlas dunia"
+      },
+      {
+       "kod": "4.2.3",
+       "teks": "Menghuraikan krisis sumber semula jadi di dunia.",
+       "bbm": "keratan akhbar"
+      },
+      {
+       "kod": "4.2.4",
+       "teks": "Menjelaskan melalui contoh kerjasama ekonomi antarabangsa berkaitan sumber semula jadi.",
+       "bbm": "logo pertubuhan ekonomi"
+      },
+      {
+       "kod": "4.2.5",
+       "teks": "Merumuskan kepentingan kerjasama ekonomi antarabangsa.",
+       "bbm": "peta minda"
+      }
+     ],
+     "tp": [
+      "Menyatakan sumber semula jadi utama di dunia.",
+      "Memberi contoh taburan sumber semula jadi utama di dunia.",
+      "Menjelaskan dengan contoh sumber semula jadi yang menghadapi krisis di dunia.",
+      "Menghuraikan kepentingan kerjasama ekonomi antarabangsa.",
+      "Membahaskan kepentingan kerjasama ekonomi antara negara berkaitan sumber semula jadi.",
+      "Menghasilkan karya yang kreatif dan kritis tentang krisis tenaga atau kerjasama ekonomi antarabangsa."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "ISU DAN PENGURUSAN ALAM SEKITAR",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Sumber Hutan",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menjelaskan sumber hutan.",
+       "bbm": "gambar hasil hutan"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menghuraikan kepentingan pengurusan sumber hutan.",
+       "bbm": "video pengurusan hutan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Menjelaskan melalui contoh usaha pemeliharaan dan pemuliharaan sumber hutan.",
+       "bbm": "risalah taman negara"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Membezakan peranan agensi yang berkaitan dengan pengurusan hutan di Malaysia.",
+       "bbm": "laman web agensi"
+      }
+     ],
+     "tp": [
+      "Menyatakan sumber hutan.",
+      "Menerangkan kepentingan pengurusan sumber hutan.",
+      "Menghubung kait peranan agensi yang berkaitan dengan pengurusan sumber hutan di Malaysia dengan usaha yang dijalankan.",
+      "Menjelaskan melalui contoh peranan agensi yang berkaitan dengan pengurusan hutan di Malaysia.",
+      "Membahaskan usaha pemeliharaan dan pemuliharaan sumber hutan di Malaysia.",
+      "Menghasilkan karya kreatif tentang kawasan taman negara atau hutan simpan atau Geopark atau pusat lindungan hidupan liar."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Kitar Semula",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menerangkan elemen kitar semula (3R- Reduce, Reuse dan Recycle).",
+       "bbm": "tong kitar semula"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menghuraikan kepentingan amalan kitar semula.",
+       "bbm": "poster 3R"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menjelaskan melalui contoh aktiviti kitar semula.",
+       "bbm": "bahan terpakai"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Membandingkan amalan kitar semula di negara lain.",
+       "bbm": "video kitar semula"
+      }
+     ],
+     "tp": [
+      "Menamakan elemen dalam 3R.",
+      "Menjelaskan elemen dalam 3R.",
+      "Menerangkan amalan 3R dalam kehidupan.",
+      "Membandingkan amalan 3R di Malaysia dan negara lain.",
+      "Membahaskan amalan 3R dalam memelihara alam sekitar.",
+      "Menghasilkan alat yang kreatif dan inovatif daripada bahan kitar semula atau mempersembahkan idea tentang kitar semula."
+     ]
+    }
+   ]
+  }
+ ]
+}

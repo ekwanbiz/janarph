@@ -1,0 +1,240 @@
+{
+ "subjek": "KESUSASTERAAN MELAYU KOMUNIKATIF",
+ "label": "TINGKATAN",
+ "tahun": 5,
+ "sumber": "Tingkatan 4-5 - Kesusasteraan Melayu Komunikatif - SMK.pdf",
+ "rujukan": "Buku teks Kesusasteraan Melayu Komunikatif Tingkatan 5",
+ "nilai": "Menghargai",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "APRESIASI SASTERA",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Mengenali pengarang dan memahami jenis, ciri dan fungsi kesusasteraan Melayu",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "Menyatakan biodata pengarang, karya dan sumbangan pengarang dalam bidang kesusasteraan.",
+       "bbm": "biodata pengarang"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Menjelaskan jenis, ciri-ciri dan fungsi puisi tradisional.",
+       "bbm": "teks pantun, syair"
+      },
+      {
+       "kod": "1.1.3",
+       "teks": "Menjelaskan jenis, ciri-ciri dan fungsi puisi moden.",
+       "bbm": "teks sajak"
+      },
+      {
+       "kod": "1.1.4",
+       "teks": "Menjelaskan jenis, ciri-ciri dan fungsi prosa tradisional.",
+       "bbm": "petikan karya klasik"
+      },
+      {
+       "kod": "1.1.5",
+       "teks": "Menjelaskan jenis, ciri-ciri dan fungsi prosa moden.",
+       "bbm": "teks novel, cerpen"
+      },
+      {
+       "kod": "1.1.6",
+       "teks": "Membanding dan membezakan puisi tradisional dengan puisi moden dan prosa tradisional dengan prosa moden.",
+       "bbm": "teks pantun, syair"
+      }
+     ],
+     "tp": [
+      "Mengetahui dan menyatakan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta memberikan pandangan terhadap karya pada tahap sangat terhad.",
+      "Memahami dan menyatakan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta memberikan pandangan terhadap karya pada tahap terhad.",
+      "Memahami dan menerangkan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap memuaskan.",
+      "Memahami dan menghuraikan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap kukuh.",
+      "Memahami dan menganalisis biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap tekal dan terperinci.",
+      "Memahami dan menganalisis pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Mengenali dan memahami elemen sastera",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Mengenali dan memahami puisi tradisonal (pantun, syair, gurindam, seloka): i) Mengkaji bentuk; ii) Membaca, memahami dan menerangkan maksud; iii) Membaca, memahami dan menerangkan tema dan persoalan; iv) Menganalisis gaya bahasa; v) Membincangkan nilai; vi) Menghuraikan pengajaran.",
+       "bbm": "teks pantun, syair"
+      },
+      {
+       "kod": "1.2.3",
+       "teks": "Mengenali dan memahami prosa tradisional (karya klasik): i) Membaca, memahami dan menyatakan sinopsis; ii) Menerangkan tema dan persoalan; iii) Membincangkan watak dan perwatakan; iv) Menyatakan latar masa, tempat dan masyarakat; v) Menerangkan binaan plot; vi) Menghuraikan teknik plot; vii) Membincangkan nilai; viii) Menghuraikan pengajaran.",
+       "bbm": "petikan karya klasik"
+      },
+      {
+       "kod": "1.2.4",
+       "teks": "Mengenali dan memahami prosa moden (novel, cerpen, drama): i) Membaca, memahami dan menyatakan sinopsis; ii) Menerangkan tema dan persoalan (novel dan cerpen); iii) Menerangkan pemikiran dan persoalan (drama); iv) Membincangkan watak dan perwatakan; v) Menyatakan latar masa, tempat dan masyarakat; vi) Menerangkan binaan plot; vii) Menghuraikan teknik plot; viii) Menganalisis gaya bahasa; ix) Menganalisis sudut pandangan; x) Membincangkan nilai; xi) Menghuraikan pengajaran.",
+       "bbm": "teks novel, cerpen"
+      }
+     ],
+     "tp": [
+      "Mengetahui dan menyatakan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta memberikan pandangan terhadap karya pada tahap sangat terhad.",
+      "Memahami dan menyatakan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta memberikan pandangan terhadap karya pada tahap terhad.",
+      "Memahami dan menerangkan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap memuaskan.",
+      "Memahami dan menghuraikan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap kukuh.",
+      "Memahami dan menganalisis biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap tekal dan terperinci.",
+      "Memahami dan menganalisis pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Membuat kritikan sastera",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Menjelaskan maksud kritikan sastera.",
+       "bbm": "borang kritikan"
+      },
+      {
+       "kod": "1.3.2",
+       "teks": "Memberikan pandangan, sanjungan dan saranan terhadap karya yang dibaca.",
+       "bbm": "teks karya sastera"
+      }
+     ],
+     "tp": [
+      "Mengetahui dan menyatakan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta memberikan pandangan terhadap karya pada tahap sangat terhad.",
+      "Memahami dan menyatakan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta memberikan pandangan terhadap karya pada tahap terhad.",
+      "Memahami dan menerangkan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap memuaskan.",
+      "Memahami dan menghuraikan biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap kukuh.",
+      "Memahami dan menganalisis biodata pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap tekal dan terperinci.",
+      "Memahami dan menganalisis pengarang, jenis, ciri-ciri dan fungsi; maksud, tema dan persoalan, watak dan perwatakan, latar masa, masyarakat dan tempat, binaan dan teknik plot, gaya bahasa, sudut pandangan, nilai dan pengajaran serta membuat kritikan terhadap karya pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "PEMBANGUNAN INSAN",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Mengenal pasti dan membincangkan elemen sahsiah dalam karya yang dibaca dan dikaji",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Mengenal pasti dan membincangkan unsur keagamaan yang terdapat dalam karya sebagai ciri-ciri pembentukan sahsiah diri yang mulia.",
+       "bbm": "petikan karya"
+      },
+      {
+       "kod": "2.1.2",
+       "teks": "Mengenal pasti dan membincangkan keperibadian unggul watak yang terdapat dalam karya sebagai ciri-ciri jati diri.",
+       "bbm": "peta watak"
+      },
+      {
+       "kod": "2.1.3",
+       "teks": "Mengenal pasti dan membincangkan pola fikir sesuatu watak yang terdapat dalam karya sebagai ciri-ciri individu yang berfikiran positif.",
+       "bbm": "peta watak"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap sangat terhad.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap terhad.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap memuaskan.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap kukuh.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap tekal dan terperinci.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Mengenal pasti dan membincangkan isu masyarakat dalam karya yang dibaca dan dikaji",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Mengenal pasti dan membincangkan isu masyarakat yang terdapat dalam karya dan kepentingannya terhadap kesejahteraan hidup bermasyarakat.",
+       "bbm": "keratan akhbar, petikan"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Mengenal pasti dan membincangkan citra masyarakat dalam karya dan menghubungkaitkannya dengan pembangunan masyarakat yang harmonis.",
+       "bbm": "keratan akhbar, petikan"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap sangat terhad.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap terhad.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap memuaskan.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap kukuh.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap tekal dan terperinci.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Mengenal pasti dan membincangkan isu kenegaraan dalam karya yang dibaca dan dikaji",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Mengenal pasti dan membincangkan unsur patriotisme dalam karya dan menghubungkaitkannya sebagai asas pembangunan negara bangsa.",
+       "bbm": "petikan karya patriotik"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Mengenal pasti dan membincangkan ciri-ciri kepemimpinan yang terdapat dalam karya dan menghubungkaitkannya dengan pembentukan negara yang mapan.",
+       "bbm": "peta i-Think"
+      }
+     ],
+     "tp": [
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap sangat terhad.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap terhad.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap memuaskan.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap kukuh.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap tekal dan terperinci.",
+      "Mengenal pasti unsur keagamaan, keperibadian unggul, isu dan citra masyarakat, unsur patriotisme dan ciri-ciri kepimpinan dalam karya dan menghubungkaitkannya dengan pembangunan sahsiah diri, masyarakat dan negara pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "PENGKARYAAN",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Menghasilkan karya",
+     "sp": [
+      {
+       "kod": "3.1.2",
+       "teks": "Menghasilkan sekurang-kurangnya satu karya asli yang menepati ciri-ciri penulisan puisi.",
+       "bbm": "templat karya"
+      }
+     ],
+     "tp": [
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap sangat terhad.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap terhad.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap memuaskan.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap kukuh.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap tekal dan terperinci.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Mempersembahkan hasil karya",
+     "sp": [
+      {
+       "kod": "3.2.2",
+       "teks": "Mempersembahkan karya asli dalam pelbagai bentuk atau media.",
+       "bbm": "persembahan multimedia"
+      }
+     ],
+     "tp": [
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap sangat terhad.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap terhad.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap memuaskan.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap kukuh.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap tekal dan terperinci.",
+      "Membuat adaptasi atau mengolah, menghasilkan karya yang menepati ciri-ciri penulisan dan mempersembahkannya dalam pelbagai bentuk yang kreatif pada tahap tekal, terperinci dan menjadi teladan."
+     ]
+    }
+   ]
+  }
+ ]
+}

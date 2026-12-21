@@ -1,0 +1,950 @@
+{
+ "subjek": "MATEMATIK (DLP)",
+ "label": "TAHUN",
+ "tahun": 5,
+ "sumber": "Tahun 5 - Matematik - DLP.pdf",
+ "rujukan": "Textbook Mathematics Year 5",
+ "nilai": "Bekerjasama",
+ "bidang": [
+  {
+   "kod": "1.0",
+   "tajuk": "WHOLE NUMBERS AND BASIC OPERATIONS",
+   "sk": [
+    {
+     "kod": "1.1",
+     "teks": "Number value",
+     "sp": [
+      {
+       "kod": "1.1.1",
+       "teks": "State numbers up to 1 000 000: (i) Read any number in words. (ii) Say any number in numerals. (iii) Write numbers in numerals and words.",
+       "bbm": "kad nombor"
+      },
+      {
+       "kod": "1.1.2",
+       "teks": "Determine the value of numbers up to 1 000 000: (i) State the place value and digit value of any number. (ii) Write any numbers in extended notation based on place value and digit value. (iii) Compare the value of two numbers. (iv) Arrange numbers in ascending and descending order. (v) Complete any number sequence in ascending and descending order.",
+       "bbm": "carta nilai tempat"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.2",
+     "teks": "Prime numbers",
+     "sp": [
+      {
+       "kod": "1.2.1",
+       "teks": "Identify prime numbers within 100.",
+       "bbm": "carta seratus nombor"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.3",
+     "teks": "Estimation",
+     "sp": [
+      {
+       "kod": "1.3.1",
+       "teks": "Estimate quantity based on given reference set and justify the answer.",
+       "bbm": "balang guli"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.4",
+     "teks": "Rounding off numbers",
+     "sp": [
+      {
+       "kod": "1.4.1",
+       "teks": "Round off whole numbers up to the nearest hundred thousand.",
+       "bbm": "garis nombor"
+      },
+      {
+       "kod": "1.4.2",
+       "teks": "Identify numbers that can be represented by a rounded off number up to the nearest hundred thousand.",
+       "bbm": "garis nombor"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.5",
+     "teks": "Number patterns",
+     "sp": [
+      {
+       "kod": "1.5.1",
+       "teks": "Identify patterns in given number series in ascending and descending order by ones up to tens, hundreds, thousands, ten thousands and hundred thousands.",
+       "bbm": "kad pola nombor"
+      },
+      {
+       "kod": "1.5.2",
+       "teks": "Complete various number patterns that are given in ascending and descending order.",
+       "bbm": "kad pola nombor"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.6",
+     "teks": "Basic operations",
+     "sp": [
+      {
+       "kod": "1.6.1",
+       "teks": "Solve addition number sentences up to five numbers involving numbers up to six digits with sum within 1 000 000.",
+       "bbm": "abakus 4:1"
+      },
+      {
+       "kod": "1.6.2",
+       "teks": "Solve subtraction number sentences up to three numbers within 1 000 000.",
+       "bbm": "batang aiskrim"
+      },
+      {
+       "kod": "1.6.3",
+       "teks": "Solve multiplication number sentences of any number up to six digits with a number up to two digits, 100 and 1000 with product up to 1 000 000.",
+       "bbm": "kad fakta darab"
+      },
+      {
+       "kod": "1.6.4",
+       "teks": "Solve division number sentences of any number within 1 000 000 with a number up to two digits, 100 and 1000.",
+       "bbm": "biji guli"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.7",
+     "teks": "Mixed operations",
+     "sp": [
+      {
+       "kod": "1.7.1",
+       "teks": "Calculate mixed operations within 1 000 000 with and without brackets: (i) Addition and multiplication, (ii) Subtraction and multiplication, (iii) Addition and division, (iv) Subtraction and division.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.8",
+     "teks": "Using unknown",
+     "sp": [
+      {
+       "kod": "1.8.1",
+       "teks": "Determine the value of an unknown in multiplication number sentences involving one multiplication operation with the product up to 1 000 000.",
+       "bbm": "kad ayat matematik"
+      },
+      {
+       "kod": "1.8.2",
+       "teks": "Determine the value of an unknown in division number sentences involving any number with a number up to two digits, 100 and 1000 within 1 000 000.",
+       "bbm": "kad ayat matematik"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "1.9",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "1.9.1",
+       "teks": "Solve problems involving whole numbers up to 1 000 000 in daily situations.",
+       "bbm": "kad masalah harian"
+      },
+      {
+       "kod": "1.9.2",
+       "teks": "Solve daily problems involving basic operations and mixed operations within 1 000 000.",
+       "bbm": "kad masalah harian"
+      },
+      {
+       "kod": "1.9.3",
+       "teks": "Solve multiplication and division problems in daily situations involving one unknown.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving basic operations and mixed operations with and without brackets.",
+      "Identify prime numbers. Explain procedure of basic operations and mixed operations with and without brackets.",
+      "Determine number values including estimation, round off and completion of number patterns up to 1 000 000. Justify the answer and solve number sentences involving basic operations and mixed operations with and without brackets.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000.",
+      "Solve daily routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 using various strategies.",
+      "Solve daily non-routine problems involving whole numbers, basic operations and mixed operations with and without brackets up to 1 000 000 creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "2.0",
+   "tajuk": "FRACTIONS, DECIMALS AND PERCENTAGES",
+   "sk": [
+    {
+     "kod": "2.1",
+     "teks": "Fractions",
+     "sp": [
+      {
+       "kod": "2.1.1",
+       "teks": "Multiply fractions of two numbers involving whole numbers, proper fractions and mixed numbers.",
+       "bbm": "kad pecahan"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving fractions, decimals and percentages.",
+      "⚫ Convert fractions and mixed numbers to percentages. ⚫ Round off decimals.",
+      "⚫ Multiply fractions involving whole numbers, proper fractions and mixed numbers. ⚫ Justify the answer in solving basic operations and mixed operations number sentences involving decimals. ⚫ Calculate quantity of a percentage and vice versa.",
+      "Solve daily routine problems involving fractions, decimals and percentages.",
+      "Solve daily routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve daily non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "2.2",
+     "teks": "Decimals",
+     "sp": [
+      {
+       "kod": "2.2.1",
+       "teks": "Round off decimals up to three decimal places.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.2",
+       "teks": "Solve mixed operations number sentence involving addition and subtraction of decimals up to three decimal places.",
+       "bbm": "kad operasi bergabung"
+      },
+      {
+       "kod": "2.2.3",
+       "teks": "Multiply decimals up to three decimal places with numbers up to two digits, 100 and 1000.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.2.4",
+       "teks": "Divide decimals with numbers up to two digits, 100, 1000, with quotient up to three decimal places.",
+       "bbm": "petak seratus"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving fractions, decimals and percentages.",
+      "⚫ Convert fractions and mixed numbers to percentages. ⚫ Round off decimals.",
+      "⚫ Multiply fractions involving whole numbers, proper fractions and mixed numbers. ⚫ Justify the answer in solving basic operations and mixed operations number sentences involving decimals. ⚫ Calculate quantity of a percentage and vice versa.",
+      "Solve daily routine problems involving fractions, decimals and percentages.",
+      "Solve daily routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve daily non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "2.3",
+     "teks": "Percentages",
+     "sp": [
+      {
+       "kod": "2.3.1",
+       "teks": "Convert mixed numbers to percentages and vice versa.",
+       "bbm": "petak seratus"
+      },
+      {
+       "kod": "2.3.2",
+       "teks": "Calculate quantity of percentage up to more than 100% and vice versa.",
+       "bbm": "petak seratus"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving fractions, decimals and percentages.",
+      "⚫ Convert fractions and mixed numbers to percentages. ⚫ Round off decimals.",
+      "⚫ Multiply fractions involving whole numbers, proper fractions and mixed numbers. ⚫ Justify the answer in solving basic operations and mixed operations number sentences involving decimals. ⚫ Calculate quantity of a percentage and vice versa.",
+      "Solve daily routine problems involving fractions, decimals and percentages.",
+      "Solve daily routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve daily non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "2.4",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "2.4.1",
+       "teks": "Solve daily problems involving fractions, decimals and percentages.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Read number sentences involving fractions, decimals and percentages.",
+      "⚫ Convert fractions and mixed numbers to percentages. ⚫ Round off decimals.",
+      "⚫ Multiply fractions involving whole numbers, proper fractions and mixed numbers. ⚫ Justify the answer in solving basic operations and mixed operations number sentences involving decimals. ⚫ Calculate quantity of a percentage and vice versa.",
+      "Solve daily routine problems involving fractions, decimals and percentages.",
+      "Solve daily routine problems involving fractions, decimals and percentages using various strategies.",
+      "Solve daily non-routine problems involving fractions, decimals and percentages creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "3.0",
+   "tajuk": "MONEY",
+   "sk": [
+    {
+     "kod": "3.1",
+     "teks": "Basic operations involving money",
+     "sp": [
+      {
+       "kod": "3.1.1",
+       "teks": "Solve addition number sentences up to three values of money with sum within RM1 000 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.2",
+       "teks": "Solve subtraction number sentences up to two values of money from one value of money within RM1 000 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.3",
+       "teks": "Solve multiplication number sentences involving value of money up to two digits, 100, 1000 and product within RM1 000 000.",
+       "bbm": "wang mainan"
+      },
+      {
+       "kod": "3.1.4",
+       "teks": "Solve division number sentences involving value of money within RM1 000 000 divided by up to two-digit numbers, 100 and 1000.",
+       "bbm": "wang mainan"
+      }
+     ],
+     "tp": [
+      "State the meaning of savings and investment.",
+      "Explain simple interest and compound interest in savings.",
+      "Justify the answer and solve basic operations and mixed operations number sentences involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.2",
+     "teks": "Mixed operations involving money",
+     "sp": [
+      {
+       "kod": "3.2.1",
+       "teks": "Solve mixed operations number sentences involving money within RM1 000 000, with and without brackets: (i) Addition and multiplication, (ii) Subtraction and multiplication, (iii) Addition and division, (iv) Subtraction and division.",
+       "bbm": "kad operasi bergabung"
+      }
+     ],
+     "tp": [
+      "State the meaning of savings and investment.",
+      "Explain simple interest and compound interest in savings.",
+      "Justify the answer and solve basic operations and mixed operations number sentences involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.3",
+     "teks": "Savings and investment",
+     "sp": [
+      {
+       "kod": "3.3.1",
+       "teks": "Explain meaning of savings and investment.",
+       "bbm": "kad situasi kewangan"
+      },
+      {
+       "kod": "3.3.2",
+       "teks": "Explain meaning of simple interest and compound interest in savings.",
+       "bbm": "risalah harga dan resit"
+      }
+     ],
+     "tp": [
+      "State the meaning of savings and investment.",
+      "Explain simple interest and compound interest in savings.",
+      "Justify the answer and solve basic operations and mixed operations number sentences involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.4",
+     "teks": "Credit and debt management",
+     "sp": [
+      {
+       "kod": "3.4.1",
+       "teks": "Explain meaning of credit and debt.",
+       "bbm": "kad situasi kewangan"
+      },
+      {
+       "kod": "3.4.2",
+       "teks": "Explain price difference in buying goods using credit and cash.",
+       "bbm": "kad situasi kewangan"
+      }
+     ],
+     "tp": [
+      "State the meaning of savings and investment.",
+      "Explain simple interest and compound interest in savings.",
+      "Justify the answer and solve basic operations and mixed operations number sentences involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "3.5",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "3.5.1",
+       "teks": "Solve problems involving money within RM1 000 000 in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State the meaning of savings and investment.",
+      "Explain simple interest and compound interest in savings.",
+      "Justify the answer and solve basic operations and mixed operations number sentences involving money.",
+      "Solve daily routine problems involving money.",
+      "Solve daily routine problems involving money using various strategies.",
+      "Solve daily non-routine problems involving money creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "4.0",
+   "tajuk": "TIME",
+   "sk": [
+    {
+     "kod": "4.1",
+     "teks": "Duration",
+     "sp": [
+      {
+       "kod": "4.1.1",
+       "teks": "Determine duration involving: (i) Days and hours (ii) Months and days (iii) Years, months and days.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State duration involving units of time.",
+      "Convert time units to fractions and decimals.",
+      "Justify the answer and solve addition and subtraction number sentences involving time in fractions and decimals.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.2",
+     "teks": "Relationship involving units of time",
+     "sp": [
+      {
+       "kod": "4.2.1",
+       "teks": "Convert time units involving fractions: (i) hours to minutes (ii) days to hours (iii) years to months (iv) decades to years (v) centuries to decades (vi) centuries to years.",
+       "bbm": "model muka jam"
+      },
+      {
+       "kod": "4.2.2",
+       "teks": "Convert time units involving decimals: (i) hours to minutes (ii) days to hours (iii) years to months (iv) decades to years (v) centuries to decades (vi) centuries to years.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State duration involving units of time.",
+      "Convert time units to fractions and decimals.",
+      "Justify the answer and solve addition and subtraction number sentences involving time in fractions and decimals.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.3",
+     "teks": "Basic operations involving time",
+     "sp": [
+      {
+       "kod": "4.3.1",
+       "teks": "Solve addition and subtraction number sentences of time involving fractions: (i) hours and minutes (ii) days and hours (iii) years and months (iv) decades and years (v) centuries and decades (vi) centuries and years with and without conversion of unit.",
+       "bbm": "model muka jam"
+      },
+      {
+       "kod": "4.3.2",
+       "teks": "Solve addition and subtraction number sentences of time involving decimals: (i) hours and minutes (ii) days and hours (iii) years and months (iv) decades and years (v) centuries and decades (vi) centuries and years with and without conversion of unit.",
+       "bbm": "model muka jam"
+      }
+     ],
+     "tp": [
+      "State duration involving units of time.",
+      "Convert time units to fractions and decimals.",
+      "Justify the answer and solve addition and subtraction number sentences involving time in fractions and decimals.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "4.4",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "4.4.1",
+       "teks": "Solve problems involving time in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State duration involving units of time.",
+      "Convert time units to fractions and decimals.",
+      "Justify the answer and solve addition and subtraction number sentences involving time in fractions and decimals.",
+      "Solve daily routine problems involving time.",
+      "Solve daily routine problems involving time using various strategies.",
+      "Solve daily non-routine problems involving time creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "5.0",
+   "tajuk": "MEASUREMENT",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Length",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Convert units of length involving; (i) millimetre and centimetre, (ii) centimetre and metre, (iii) metre dan kilometre, in decimals up to three decimals places.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Convert units of length involving; (i) millimetre and centimetre, (ii) centimetre and metre, (iii) metre dan kilometre, in fractions.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Add up to three measurements of length involving decimals and fractions with and without unit conversion.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Subtract up to three measurements of length involving decimals and fractions with and without unit conversion.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.5",
+       "teks": "Multiply measurements of length involving decimals and fractions with numbers up to two digits, 100 and 1000 with and without unit conversion.",
+       "bbm": "pembaris meter"
+      },
+      {
+       "kod": "5.1.6",
+       "teks": "Divide measurements of length involving decimals and fractions with numbers up to two digits, 100 and 1000 with and without unit conversion.",
+       "bbm": "pembaris meter"
+      }
+     ],
+     "tp": [
+      "Convert units of measurement to fractions and decimals.",
+      "Explain steps in solving fractions and decimals number sentences involving measurement.",
+      "Justify the answer and solve fractions and decimals number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Mass",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Convert units of mass involving gram and kilogram in fractions and decimals.",
+       "bbm": "alat penimbang"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Add up to three units of mass in fractions and decimals with and without unit conversion.",
+       "bbm": "alat penimbang"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Subtract up to three units of mass in fractions and decimals with and without unit conversion.",
+       "bbm": "alat penimbang"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Multiply units of mass in decimals and fractions with numbers up to two digits, 100 and 1000 with and without unit conversion up to three decimal places.",
+       "bbm": "alat penimbang"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Divide units of mass in decimals and fractions with numbers up to two digits, 100 and 1000 with and without unit conversion.",
+       "bbm": "alat penimbang"
+      }
+     ],
+     "tp": [
+      "Convert units of measurement to fractions and decimals.",
+      "Explain steps in solving fractions and decimals number sentences involving measurement.",
+      "Justify the answer and solve fractions and decimals number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "5.3",
+     "teks": "Volume of liquid",
+     "sp": [
+      {
+       "kod": "5.3.1",
+       "teks": "Convert units of volume involving millilitre and litre in fractions and decimals.",
+       "bbm": "bikar penyukat"
+      },
+      {
+       "kod": "5.3.2",
+       "teks": "Add up to three volumes of liquid in fractions and decimals with and without unit conversion.",
+       "bbm": "bikar penyukat"
+      },
+      {
+       "kod": "5.3.3",
+       "teks": "Subtract up to three volumes of liquid in fractions and decimals with and without unit conversion.",
+       "bbm": "bikar penyukat"
+      },
+      {
+       "kod": "5.3.4",
+       "teks": "Multiply volume of liquid in decimals and fractions with numbers up to two digits, 100 and 1000 with and without unit conversion.",
+       "bbm": "bikar penyukat"
+      },
+      {
+       "kod": "5.3.5",
+       "teks": "Divide volume of liquid in decimals and fractions with numbers up to two digits, 100 and 1000 with and without unit conversion.",
+       "bbm": "bikar penyukat"
+      }
+     ],
+     "tp": [
+      "Convert units of measurement to fractions and decimals.",
+      "Explain steps in solving fractions and decimals number sentences involving measurement.",
+      "Justify the answer and solve fractions and decimals number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "5.4",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "5.4.1",
+       "teks": "Solve problems involving measurement in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Convert units of measurement to fractions and decimals.",
+      "Explain steps in solving fractions and decimals number sentences involving measurement.",
+      "Justify the answer and solve fractions and decimals number sentences involving measurement.",
+      "Solve daily routine problems involving measurement.",
+      "Solve daily routine problems involving measurement using various strategies.",
+      "Solve daily non-routine problems involving measurement creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "SPACE",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Regular polygons",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "State characteristics of regular polygons with reference to sides, corners, symmetrical axes, angles and diagonals.",
+       "bbm": "protraktor dan kepingan bentuk"
+      }
+     ],
+     "tp": [
+      "Name shapes found in combination of two shapes.",
+      "Explain steps in measuring the angles in a regular polygons.",
+      "Measure angles of regular polygons. Calculate perimeter of combination of two regular polygons. Calculate area of combination of two shapes involving quadrilaterals and triangles. Calculate volume of combination of two shapes involving cubes and cuboids.",
+      "Solve routine problems involving space.",
+      "Solve routine problems involving space using various strategies.",
+      "Solve non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Angles",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Measure angles of regular polygons up to eight sides.",
+       "bbm": "protraktor dan kepingan bentuk"
+      }
+     ],
+     "tp": [
+      "Name shapes found in combination of two shapes.",
+      "Explain steps in measuring the angles in a regular polygons.",
+      "Measure angles of regular polygons. Calculate perimeter of combination of two regular polygons. Calculate area of combination of two shapes involving quadrilaterals and triangles. Calculate volume of combination of two shapes involving cubes and cuboids.",
+      "Solve routine problems involving space.",
+      "Solve routine problems involving space using various strategies.",
+      "Solve non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Perimeter and area",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Determine perimeter of two combined regular polygons up to eight sides including right-angled triangles, equilateral triangles and squares.",
+       "bbm": "kertas grid sentimeter"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Determine area of two combined shapes involving squares, rectangles, equilateral triangles, isosceles triangles and right-angled triangles.",
+       "bbm": "kertas grid sentimeter"
+      }
+     ],
+     "tp": [
+      "Name shapes found in combination of two shapes.",
+      "Explain steps in measuring the angles in a regular polygons.",
+      "Measure angles of regular polygons. Calculate perimeter of combination of two regular polygons. Calculate area of combination of two shapes involving quadrilaterals and triangles. Calculate volume of combination of two shapes involving cubes and cuboids.",
+      "Solve routine problems involving space.",
+      "Solve routine problems involving space using various strategies.",
+      "Solve non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Volume of solids",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Determine volume of two combined shapes involving cubes and cuboids.",
+       "bbm": "kubus unit"
+      }
+     ],
+     "tp": [
+      "Name shapes found in combination of two shapes.",
+      "Explain steps in measuring the angles in a regular polygons.",
+      "Measure angles of regular polygons. Calculate perimeter of combination of two regular polygons. Calculate area of combination of two shapes involving quadrilaterals and triangles. Calculate volume of combination of two shapes involving cubes and cuboids.",
+      "Solve routine problems involving space.",
+      "Solve routine problems involving space using various strategies.",
+      "Solve non-routine problems involving space creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "6.5",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "6.5.1",
+       "teks": "Solve problems involving space.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "Name shapes found in combination of two shapes.",
+      "Explain steps in measuring the angles in a regular polygons.",
+      "Measure angles of regular polygons. Calculate perimeter of combination of two regular polygons. Calculate area of combination of two shapes involving quadrilaterals and triangles. Calculate volume of combination of two shapes involving cubes and cuboids.",
+      "Solve routine problems involving space.",
+      "Solve routine problems involving space using various strategies.",
+      "Solve non-routine problems involving space creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "7.0",
+   "tajuk": "COORDINATES, RATIO AND PROPORTION",
+   "sk": [
+    {
+     "kod": "7.1",
+     "teks": "Coordinates in first quadrant",
+     "sp": [
+      {
+       "kod": "7.1.1",
+       "teks": "Determine horizontal distance and vertical distance between two coordinates.",
+       "bbm": "grid koordinat"
+      }
+     ],
+     "tp": [
+      "⚫ State position of x-axis and y-axis in first quadrant. ⚫ Say the given ratio.",
+      "Explain steps in determining horizontal and vertical distance between two points. Represent ratio of two quantities.",
+      "Justify the answer for solutions involving horizontal and vertical distance between two points. Justify the answer for ratio representations of two quantities.",
+      "Solve routine problems involving coordinates, ratio and proportion.",
+      "Solve routine problems involving coordinates, ratio and proportion using various strategies.",
+      "Solve non-routine problems involving coordinates, ratio and proportion creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "7.2",
+     "teks": "Ratio",
+     "sp": [
+      {
+       "kod": "7.2.1",
+       "teks": "Represent ratio of two quantities in the form of a : b involving: (i) Parts to parts (ii) Parts to whole (iii) Whole to parts.",
+       "bbm": "kad nisbah"
+      }
+     ],
+     "tp": [
+      "⚫ State position of x-axis and y-axis in first quadrant. ⚫ Say the given ratio.",
+      "Explain steps in determining horizontal and vertical distance between two points. Represent ratio of two quantities.",
+      "Justify the answer for solutions involving horizontal and vertical distance between two points. Justify the answer for ratio representations of two quantities.",
+      "Solve routine problems involving coordinates, ratio and proportion.",
+      "Solve routine problems involving coordinates, ratio and proportion using various strategies.",
+      "Solve non-routine problems involving coordinates, ratio and proportion creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "7.3",
+     "teks": "Proportion",
+     "sp": [
+      {
+       "kod": "7.3.1",
+       "teks": "Determine an unknown value using proportion.",
+       "bbm": "kad nisbah"
+      }
+     ],
+     "tp": [
+      "⚫ State position of x-axis and y-axis in first quadrant. ⚫ Say the given ratio.",
+      "Explain steps in determining horizontal and vertical distance between two points. Represent ratio of two quantities.",
+      "Justify the answer for solutions involving horizontal and vertical distance between two points. Justify the answer for ratio representations of two quantities.",
+      "Solve routine problems involving coordinates, ratio and proportion.",
+      "Solve routine problems involving coordinates, ratio and proportion using various strategies.",
+      "Solve non-routine problems involving coordinates, ratio and proportion creatively and innovatively."
+     ]
+    },
+    {
+     "kod": "7.4",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "7.4.1",
+       "teks": "Solve problems involving coordinates, ratio and proportions in daily situations.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "⚫ State position of x-axis and y-axis in first quadrant. ⚫ Say the given ratio.",
+      "Explain steps in determining horizontal and vertical distance between two points. Represent ratio of two quantities.",
+      "Justify the answer for solutions involving horizontal and vertical distance between two points. Justify the answer for ratio representations of two quantities.",
+      "Solve routine problems involving coordinates, ratio and proportion.",
+      "Solve routine problems involving coordinates, ratio and proportion using various strategies.",
+      "Solve non-routine problems involving coordinates, ratio and proportion creatively and innovatively."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "8.0",
+   "tajuk": "DATA HANDLING",
+   "sk": [
+    {
+     "kod": "8.1",
+     "teks": "Pie chart",
+     "sp": [
+      {
+       "kod": "8.1.1",
+       "teks": "Interpret pie chart.",
+       "bbm": "carta pai"
+      }
+     ],
+     "tp": [
+      "State meaning of mode, median, mean and range.",
+      "Explain necessary steps to interpret data.",
+      "Justify the answer for problem solving involving data interpretation.",
+      "Solve daily routine problems involving data handling.",
+      "Solve daily routine problems involving data handling using various strategies.",
+      "Solve daily non-routine problems involving data handling creatively and innovatively"
+     ]
+    },
+    {
+     "kod": "8.2",
+     "teks": "Mode, median, mean and range",
+     "sp": [
+      {
+       "kod": "8.2.1",
+       "teks": "Recognise and determine mode, median, mean and range from ungrouped data.",
+       "bbm": "jadual data"
+      }
+     ],
+     "tp": [
+      "State meaning of mode, median, mean and range.",
+      "Explain necessary steps to interpret data.",
+      "Justify the answer for problem solving involving data interpretation.",
+      "Solve daily routine problems involving data handling.",
+      "Solve daily routine problems involving data handling using various strategies.",
+      "Solve daily non-routine problems involving data handling creatively and innovatively"
+     ]
+    },
+    {
+     "kod": "8.3",
+     "teks": "Problem solving",
+     "sp": [
+      {
+       "kod": "8.3.1",
+       "teks": "Solve problems involving data handling in daily situation.",
+       "bbm": "kad masalah harian"
+      }
+     ],
+     "tp": [
+      "State meaning of mode, median, mean and range.",
+      "Explain necessary steps to interpret data.",
+      "Justify the answer for problem solving involving data interpretation.",
+      "Solve daily routine problems involving data handling.",
+      "Solve daily routine problems involving data handling using various strategies.",
+      "Solve daily non-routine problems involving data handling creatively and innovatively"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "subjek": "SEJARAH",
+ "label": "TINGKATAN",
+ "tahun": 2,
+ "sumber": "Tingkatan 2 - Sejarah - SMK.pdf",
+ "rujukan": "Buku teks Sejarah Tingkatan 2",
+ "nilai": "Patriotisme",
+ "bidang": [
+  {
+   "kod": "5.0",
+   "tajuk": "KERAJAAN ALAM MELAYU",
+   "sk": [
+    {
+     "kod": "5.1",
+     "teks": "Kerajaan Alam Melayu",
+     "sp": [
+      {
+       "kod": "5.1.1",
+       "teks": "Menjelaskan konsep Alam Melayu.",
+       "bbm": "peta Alam Melayu"
+      },
+      {
+       "kod": "5.1.2",
+       "teks": "Menerangkan kewujudan kerajaan Alam Melayu.",
+       "bbm": "garis masa kerajaan"
+      },
+      {
+       "kod": "5.1.3",
+       "teks": "Memerihal kerajaan-kerajaan Alam Melayu yang masyhur.",
+       "bbm": "peta lokasi kerajaan"
+      },
+      {
+       "kod": "5.1.4",
+       "teks": "Menghubungkait kerajaan Alam Melayu dengan kerajaan di luar Alam Melayu yang sezaman.",
+       "bbm": "peta dunia sezaman"
+      },
+      {
+       "kod": "K5.1.5",
+       "teks": "Menghuraikan kepentingan kedudukan strategik yang menyumbang kepada kemajuan sesebuah kerajaan.",
+       "bbm": "peta laluan perdagangan"
+      },
+      {
+       "kod": "K5.1.6",
+       "teks": "Menerangkan kepentingan kebijaksanaan pemimpin untuk kemajuan negara.",
+       "bbm": "kad tokoh pemimpin"
+      },
+      {
+       "kod": "K5.1.7",
+       "teks": "Menghubungkait kepentingan menghargai kegemilangan kerajaan Alam Melayu dengan pembentukan jati diri.",
+       "bbm": "gambar artifak kerajaan"
+      },
+      {
+       "kod": "K5.1.8",
+       "teks": "Merumuskan kebanggaan terhadap kelangsungan warisan kerajaan Alam Melayu.",
+       "bbm": "peta minda warisan"
+      }
+     ],
+     "tp": [
+      "Mengetahui sejarah kerajaan Alam Melayu.",
+      "Mempamerkan kefahaman tentang sejarah kerajaan Alam Melayu.",
+      "Menggunakan pengetahuan sejarah tentang kerajaan Alam Melayu dalam pelbagai situasi.",
+      "Menganalisis maklumat berkaitan sejarah kerajaan Alam Melayu.",
+      "Membuat penilaian tentang sejarah kerajaan Alam Melayu.",
+      "Melahirkan idea yang berasas tentang sejarah kerajaan Alam Melayu."
+     ]
+    },
+    {
+     "kod": "5.2",
+     "teks": "Warisan kerajaan Alam Melayu",
+     "sp": [
+      {
+       "kod": "5.2.1",
+       "teks": "Menerangkan sistem pemerintahan kerajaan Alam Melayu.",
+       "bbm": "carta sistem pemerintahan"
+      },
+      {
+       "kod": "5.2.2",
+       "teks": "Menghuraikan kegiatan ekonomi masyarakat kerajaan Alam Melayu.",
+       "bbm": "peta kegiatan ekonomi"
+      },
+      {
+       "kod": "5.2.3",
+       "teks": "Menjelaskan sosiobudaya masyarakat kerajaan Alam Melayu.",
+       "bbm": "gambar sosiobudaya masyarakat"
+      },
+      {
+       "kod": "5.2.4",
+       "teks": "Menerangkan agama dan kepercayaan masyarakat kerajaan Alam Melayu.",
+       "bbm": "gambar candi dan artifak"
+      },
+      {
+       "kod": "5.2.5",
+       "teks": "Menghuraikan keunikan warisan kerajaan Alam Melayu.",
+       "bbm": "gambar warisan kerajaan"
+      },
+      {
+       "kod": "K5.2.6",
+       "teks": "Menilai kepentingan kebijaksanaan pemimpin dalam mentadbir negara.",
+       "bbm": "kad situasi kepimpinan"
+      },
+      {
+       "kod": "K5.2.7",
+       "teks": "Menghuraikan kepentingan menghargai warisan kerajaan Alam Melayu.",
+       "bbm": "video warisan budaya"
+      },
+      {
+       "kod": "K5.2.8",
+       "teks": "Menerangkan iktibar yang diperoleh dari kegemilangan kerajaan Alam Melayu.",
+       "bbm": "petikan sumber sejarah"
+      },
+      {
+       "kod": "K5.2.9",
+       "teks": "Merumuskan kepentingan kehidupan berorganisasi dalam membentuk kemakmuran negara.",
+       "bbm": "carta organisasi"
+      }
+     ],
+     "tp": [
+      "Mengetahui warisan kerajaan Alam Melayu.",
+      "Mempamerkan kefahaman tentang warisan kerajaan Alam Melayu.",
+      "Menggunakan pengetahuan sejarah tentang warisan kerajaan Alam Melayu dalam pelbagai situasi.",
+      "Menganalisis maklumat berkaitan warisan kerajaan Alam Melayu.",
+      "Membuat penilaian tentang warisan kerajaan Alam Melayu.",
+      "Melahirkan idea yang rasional tentang warisan kerajaan Alam Melayu."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "6.0",
+   "tajuk": "KESULTANAN MELAYU MELAKA SEBAGAI ASAS KERAJAAN MASA KINI",
+   "sk": [
+    {
+     "kod": "6.1",
+     "teks": "Kesultanan Melayu Melaka",
+     "sp": [
+      {
+       "kod": "6.1.1",
+       "teks": "Menceritakan pengasasan Kesultanan Melayu Melaka.",
+       "bbm": "petikan Sulalatus Salatin"
+      },
+      {
+       "kod": "6.1.2",
+       "teks": "Menghuraikan kegemilangan Kesultanan Melayu Melaka.",
+       "bbm": "peta empayar Melaka"
+      },
+      {
+       "kod": "6.1.3",
+       "teks": "Menerangkan berakhirnya pemerintahan Kesultanan Melayu Melaka yang berpusat di Melaka.",
+       "bbm": "garis masa kejatuhan Melaka"
+      },
+      {
+       "kod": "K6.1.4",
+       "teks": "Menilai kepentingan sifat kepemimpinan dalam pembinaan negara.",
+       "bbm": "kad tokoh pemimpin"
+      },
+      {
+       "kod": "K6.1.5",
+       "teks": "Menghuraikan kepentingan menghargai alam sekitar untuk kesejahteraan kehidupan.",
+       "bbm": "gambar alam sekitar"
+      },
+      {
+       "kod": "K6.1.6",
+       "teks": "Menjelaskan perpaduan sebagai asas keharmonian masyarakat.",
+       "bbm": "kad situasi perpaduan"
+      },
+      {
+       "kod": "K6.1.7",
+       "teks": "Merumuskan iktibar yang diperoleh daripada sejarah Kesultanan Melayu Melaka.",
+       "bbm": "peta pemikiran iktibar"
+      }
+     ],
+     "tp": [
+      "Mengetahui sejarah Kesultanan Melayu Melaka.",
+      "Mempamerkan kefahaman tentang sejarah Kesultanan Melayu Melaka.",
+      "Menggunakan pengetahuan sejarah tentang Kesultanan Melayu Melaka pada masa kini.",
+      "Menganalisis maklumat berkaitan sejarah Kesultanan Melayu Melaka.",
+      "Membuat penilaian terhadap sejarah Kesultanan Melayu Melaka.",
+      "Melahirkan idea yang berasas tentang sejarah Kesultanan Melayu Melaka."
+     ]
+    },
+    {
+     "kod": "6.2",
+     "teks": "Kesultanan Johor Riau dan kerajaan-kerajaan Melayu",
+     "sp": [
+      {
+       "kod": "6.2.1",
+       "teks": "Memerihal pengasasan Kesultanan Johor Riau.",
+       "bbm": "peta Johor Riau"
+      },
+      {
+       "kod": "6.2.2",
+       "teks": "Menghuraikan kegemilangan Kesultanan Johor Riau.",
+       "bbm": "garis masa Johor Riau"
+      },
+      {
+       "kod": "6.2.3",
+       "teks": "Menerangkan kelangsungan Kesultanan Melayu Melaka di Pahang, Perak, Selangor dan Terengganu.",
+       "bbm": "peta negeri-negeri Melayu"
+      },
+      {
+       "kod": "6.2.4",
+       "teks": "Menghuraikan warisan Kesultanan Melayu Melaka terhadap Pahang, Perak, Selangor dan Terengganu hingga kini.",
+       "bbm": "jadual warisan negeri"
+      },
+      {
+       "kod": "K6.2.5",
+       "teks": "Menilai kepentingan kelangsungan warisan pentadbiran negara.",
+       "bbm": "carta pentadbiran negeri"
+      },
+      {
+       "kod": "K6.2.6",
+       "teks": "Menjelaskan tanggungjawab pemimpin dan rakyat dalam sebuah negara.",
+       "bbm": "kad peranan pemimpin"
+      },
+      {
+       "kod": "K6.2.7",
+       "teks": "Menghuraikan kepentingan sumbangan warisan Kesultanan Melayu.",
+       "bbm": "gambar alat kebesaran"
+      },
+      {
+       "kod": "K6.2.8",
+       "teks": "Merumuskan iktibar yang diperoleh daripada sejarah Kesultanan Melayu.",
+       "bbm": "peta pemikiran iktibar"
+      }
+     ],
+     "tp": [
+      "Mengetahui sejarah Kesultanan Johor Riau dan kerajaan-kerajaan Melayu.",
+      "Mempamerkan kefahaman tentang sejarah Kesultanan Johor Riau dan kerajaan-kerajaan Melayu.",
+      "Menggunakan pengetahuan sejarah tentang Kesultanan Johor Riau dan kerajaan-kerajaan Melayu dalam pelbagai situasi.",
+      "Menganalisis maklumat berkaitan sejarah Kesultanan Johor Riau dan kerajaan-kerajaan Melayu.",
+      "Membuat penilaian terhadap sejarah Kesultanan Johor Riau dan kerajaan-kerajaan Melayu.",
+      "Melahirkan idea yang berasas tentang sejarah Kesultanan Johor Riau dan kerajaan-kerajaan Melayu."
+     ]
+    },
+    {
+     "kod": "6.3",
+     "teks": "Kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis",
+     "sp": [
+      {
+       "kod": "6.3.1",
+       "teks": "Memerihalkan pengasasan kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis.",
+       "bbm": "peta negeri utara"
+      },
+      {
+       "kod": "6.3.2",
+       "teks": "Menerangkan hubungan kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis dengan negeri-negeri Melayu yang lain.",
+       "bbm": "carta hubungan negeri"
+      },
+      {
+       "kod": "6.3.3",
+       "teks": "Menjelaskan warisan kerajaan Kedah, Kelantan dan Perlis hingga kini.",
+       "bbm": "gambar warisan negeri"
+      },
+      {
+       "kod": "6.3.4",
+       "teks": "Menghuraikan keunikan adat dan pemerintahan Negeri Sembilan.",
+       "bbm": "carta Adat Perpatih"
+      },
+      {
+       "kod": "K6.3.5",
+       "teks": "Menerangkan kepentingan menghargai pengasasan kerajaan-kerajaan Melayu.",
+       "bbm": "garis masa pengasasan"
+      },
+      {
+       "kod": "K6.3.6",
+       "teks": "Menghuraikan kepentingan menghargai warisan negeri Melayu.",
+       "bbm": "gambar warisan negeri"
+      },
+      {
+       "kod": "K6.3.7",
+       "teks": "Merumuskan iktibar yang diperoleh daripada kelangsungan negeri Melayu.",
+       "bbm": "peta pemikiran iktibar"
+      },
+      {
+       "kod": "K6.3.8",
+       "teks": "Menilai kepentingan menjaga hubungan baik dengan negara lain.",
+       "bbm": "keratan akhbar hubungan luar"
+      }
+     ],
+     "tp": [
+      "Mengetahui sejarah kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis.",
+      "Mempamerkan kefahaman tentang sejarah kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis.",
+      "Menggunakan pengetahuan sejarah tentang kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis dalam pelbagai situasi.",
+      "Menganalisis maklumat berkaitan sejarah kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis.",
+      "Membuat penilaian terhadap sejarah kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis.",
+      "Melahirkan idea yang berasas tentang sejarah kerajaan Kedah, Kelantan, Negeri Sembilan dan Perlis."
+     ]
+    },
+    {
+     "kod": "6.4",
+     "teks": "Sarawak dan Sabah",
+     "sp": [
+      {
+       "kod": "6.4.1",
+       "teks": "Menjelaskan sejarah Sarawak dan Sabah sebagai sebahagian daripada kerajaan Alam Melayu.",
+       "bbm": "peta Sarawak dan Sabah"
+      },
+      {
+       "kod": "6.4.2",
+       "teks": "Menerangkan pemerintahan tempatan di Sarawak dan Sabah.",
+       "bbm": "carta pemerintahan tempatan"
+      },
+      {
+       "kod": "6.4.3",
+       "teks": "Menghuraikan kegiatan masyarakat Sarawak dan Sabah.",
+       "bbm": "gambar kegiatan masyarakat"
+      },
+      {
+       "kod": "6.4.4",
+       "teks": "Menghuraikan keunikan yang terdapat di Sarawak dan Sabah.",
+       "bbm": "video budaya Borneo"
+      },
+      {
+       "kod": "K6.4.5",
+       "teks": "Merumuskan kepentingan memanfaatkan alam sekitar secara bijaksana.",
+       "bbm": "gambar hutan Borneo"
+      },
+      {
+       "kod": "K6.4.6",
+       "teks": "Menghuraikan kepentingan permuafakatan dalam kalangan masyarakat.",
+       "bbm": "kad situasi permuafakatan"
+      },
+      {
+       "kod": "K6.4.7",
+       "teks": "Menerangkan kepentingan sikap bijaksana untuk meneruskan kelangsungan hidup.",
+       "bbm": "kajian kes ringkas"
+      },
+      {
+       "kod": "K6.4.8",
+       "teks": "Menilai kepentingan semangat kekitaan dalam sebuah negara.",
+       "bbm": "video perayaan masyarakat"
+      }
+     ],
+     "tp": [
+      "Mengetahui latar belakang bagi Sarawak dan Sabah.",
+      "Mempamerkan kefahaman tentang latar belakang Sarawak dan Sabah.",
+      "Menggunakan pengetahuan sejarah tentang latar belakang Sarawak dan Sabah dalam pelbagai situasi.",
+      "Menganalisis maklumat berkaitan latar belakang Sarawak dan Sabah.",
+      "Membuat penilaian terhadap latar belakang Sarawak dan Sabah.",
+      "Melahirkan idea yang rasional tentang latar belakang Sarawak dan Sabah."
+     ]
+    }
+   ]
+  }
+ ]
+}
