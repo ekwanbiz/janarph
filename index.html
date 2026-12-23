@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JanaRPH</title>
-<meta name="claude:search" content="JanaRPH, app untuk jana Rancangan Pengajaran Harian ikut DSKP untuk guru Malaysia. Guru isi borang dalam blok biru dan biru arang, dan RPH hitam putih terus dikemas kini di sebelah. Boleh jana satu RPH atau seminggu, simpan, dan muat turun Word atau PDF. Latar putih, tajuk tebal, ilustrasi buku bertindih dan helaian RPH.">
+<meta name="claude:search" content="JanaRPH, app untuk jana Rancangan Pengajaran Harian ikut DSKP untuk guru Malaysia. Guru isi borang dalam blok biru dan biru arang, dan RPH hitam putih terus dikemas kini di sebelah. Boleh jana satu RPH atau seminggu, simpan, dan muat turun Word atau PDF. Latar putih, tajuk tebal, ilustrasi helaian RPH.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%231F2A44'/%3E%3Crect x='72' y='80' width='368' height='368' rx='48' fill='%23F8FAFC'/%3E%3Cpath d='M72 128a48 48 0 0 1 48-48h272a48 48 0 0 1 48 48v40H72z' fill='%233B82F6'/%3E%3Cpath d='M160 308l64 64 128-128' fill='none' stroke='%231F2A44' stroke-width='56' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script defer src="https://ekwanbiz.github.io/analyticx/t.js" data-app="janarph"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -133,6 +133,16 @@ label.cb input{width:20px;height:20px;min-height:0;padding:0;accent-color:var(--
 .kertas .sub{margin:4px 0 18px;font-weight:700}
 .kotak{margin-top:12px}
 .kotak h3{padding:6px 10px;border:1px solid #000;border-bottom:0}
+/* baris tajuk AKTIVITI: butang hanya di skrin, tidak masuk Word/PDF */
+.kepala{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;padding:5px 6px;border:1px solid #000;border-bottom:0}
+.kepala h3{grid-column:2;grid-row:1;padding:0;border:0}
+.kepala button{min-height:40px;padding:4px 12px;border:1px solid #2563EB;border-radius:10px;font-size:13px;font-weight:700;line-height:1.3}
+.pak{grid-column:3;grid-row:1;justify-self:end;display:inline-flex;align-items:center;gap:7px;background:#2563EB;color:#fff}
+.pak:hover{background:#1D4FD7}
+.pak svg{flex:none;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.biasa{grid-column:1;grid-row:1;justify-self:start;background:#fff;color:#1F2A44;border-color:#DDE3EC!important}
+.biasa:hover{border-color:#1F2A44!important}
+@media(max-width:1180px){.kepala{display:flex;flex-wrap:wrap;justify-content:center}.kepala h3{flex:1 0 100%}}
 .kotak table{width:100%;border-collapse:collapse;table-layout:fixed}
 .kotak td{border:1px solid #000;padding:7px 10px;vertical-align:top;overflow-wrap:break-word}
 .kotak td:first-child{width:32%;font-weight:700}
@@ -213,6 +223,10 @@ dialog form{margin-top:18px;text-align:right}
 /* tema biru: tajuk Inter, latar putih, kotak isian biru lembut */
 h1,h2,h3,.brand,.mn,.belum b{font-weight:800;letter-spacing:-.02em}
 .brand b{font-weight:800!important}
+.hero{grid-template-columns:minmax(0,1fr) 250px;align-items:center}
+.tengah{text-align:left}.tanda{justify-content:flex-start}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr) 170px}.tengah{grid-column:auto;order:0}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr) 104px;gap:12px}}
 .hero h1{font-size:clamp(29px,3.7vw,47px);letter-spacing:-.035em;font-weight:800}
 .blok h2{font-size:19px}
 .btn.k{color:#fff}
@@ -285,9 +299,6 @@ summary>svg{stroke-width:1.8}
  </section>
  <div id="vJana" role="tabpanel" aria-labelledby="tabJana">
   <section class="hero">
-   <svg viewBox="0 0 250 170" aria-hidden="true">
-    <g style="filter:drop-shadow(0 8px 12px #1f2a4433)"><rect x="34" y="130" width="176" height="30" rx="5" fill="#1F2A44" /><rect x="47" y="130" width="3.5" height="30" rx="0" fill="#3B82F6" /><rect x="193.5" y="130" width="3.5" height="30" rx="0" fill="#3B82F6" /><rect x="54" y="130" width="1.5" height="30" rx="0" fill="#3B82F6" /><rect x="188.5" y="130" width="1.5" height="30" rx="0" fill="#3B82F6" /><path d="M198 108H58a6 8.5 0 0 0 0 17H198z" fill="#F3F7FF"/><path d="M57 112.25H198" stroke="#B9C6DB" stroke-width="1"/><path d="M57 116.5H198" stroke="#B9C6DB" stroke-width="1"/><path d="M57 120.75H198" stroke="#B9C6DB" stroke-width="1"/><path d="M202 103H55a9 13.5 0 0 0 0 27H202v-5H58a6 8.5 0 0 1 0 -17H202z" fill="#3B82F6"/><path d="M168 121v23l5-5 5 5v-23z" fill="#93C5FD"/><rect x="30" y="73" width="168" height="30" rx="5" fill="#2563EB" /><rect x="43" y="73" width="3.5" height="30" rx="0" fill="#93C5FD" /><rect x="181.5" y="73" width="3.5" height="30" rx="0" fill="#93C5FD" /><rect x="50" y="73" width="1.5" height="30" rx="0" fill="#93C5FD" /><rect x="176.5" y="73" width="1.5" height="30" rx="0" fill="#93C5FD" /><rect x="52" y="45" width="138" height="28" rx="5" fill="#BFDBFE" /><rect x="65" y="45" width="3.5" height="28" rx="0" fill="#2563EB" /><rect x="173.5" y="45" width="3.5" height="28" rx="0" fill="#2563EB" /><rect x="72" y="45" width="1.5" height="28" rx="0" fill="#2563EB" /><rect x="168.5" y="45" width="1.5" height="28" rx="0" fill="#2563EB" /><g><path d="M180 25H74a6 7.5 0 0 0 0 15H180z" fill="#F3F7FF"/><path d="M73 28.75H180" stroke="#B9C6DB" stroke-width="1"/><path d="M73 32.5H180" stroke="#B9C6DB" stroke-width="1"/><path d="M73 36.25H180" stroke="#B9C6DB" stroke-width="1"/><path d="M184 20H71a9 12.5 0 0 0 0 25H184v-5H74a6 7.5 0 0 1 0 -15H184z" fill="#1F2A44"/></g></g>
-   </svg>
    <div class="tengah">
     <h1>Isi borang, RPH terus siap depan mata</h1>
     <ul class="tanda"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 5 5L20 6"/></svg>Ikut DSKP Tahun 1 hingga Tingkatan 5</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 5 5L20 6"/></svg>Word dan PDF</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 5 5L20 6"/></svg>Percuma untuk guru</li></ul>
@@ -408,6 +419,73 @@ const save=(k,v)=>{try{localStorage.setItem("janarph-"+k,JSON.stringify(v))}catc
 const HARI7=["Ahad","Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu"];
 const BLN=["Januari","Februari","Mac","April","Mei","Jun","Julai","Ogos","September","Oktober","November","Disember"];
 const FMT0={kr:"auto",st:"Koperatif, berpusatkan murid",it:"i-Think Peta Alir",kd:"Pemerhatian lisan dan hasil kerja",ind:"Guru menunjukkan {BBM} dan bertanya soalan tentang {tajuk}. Murid menjawab secara lisan.",lk:"Guru menerangkan cara {SP} menggunakan {BBM}. Murid mengikut langkah guru.\nMurid berlatih dalam kumpulan kecil. Guru membimbing kumpulan yang lemah.\nMurid menyiapkan latihan buku teks secara individu.",pen:"Murid merumuskan pelajaran dengan bimbingan guru. Guru menerapkan nilai {nilai}."};
+/* AKTIVITI PAK21: 5 teknik; setiap langkah ada 1-2 versi ayat. AKT={t:teknik,v:versi}; null = format biasa */
+const PAK=[
+ {n:"Think-Pair-Share",b:"",lk:[
+  ["Guru mengemukakan satu soalan tentang {tajuk}. Murid berfikir sendiri dan mencatat jawapan dalam masa 1 minit (Think).","Guru memaparkan satu situasi berkaitan {tajuk}. Murid berfikir sendiri dan menulis jawapan awal di kertas kecil (Think)."],
+  ["Murid berbincang dengan rakan sebelah, membandingkan jawapan dan menambah baik catatan (Pair)."],
+  ["Beberapa pasangan berkongsi jawapan dengan kelas (Share). Guru membetulkan kesilapan dan menunjukkan cara {SP} menggunakan {BBM}.","Guru memilih pasangan secara rawak untuk berkongsi jawapan (Share). Guru menunjukkan cara {SP} menggunakan {BBM}."],
+  ["Murid menyiapkan latihan secara individu. Guru membimbing murid yang memerlukan bantuan."]]},
+ {n:"Rally Coach",b:"kad soalan",lk:[
+  ["Guru menunjukkan cara {SP} menggunakan {BBM}. Murid membuat satu contoh bersama-sama guru."],
+  ["Murid duduk berpasangan secara Rally Coach. Murid A menjawab soalan pertama sambil menerangkan caranya, murid B menyemak dan membimbing.","Setiap pasangan menerima satu set kad soalan untuk Rally Coach. Murid A menjawab, murid B menyemak dan memberi petunjuk."],
+  ["Pasangan bertukar peranan bagi soalan seterusnya hingga semua soalan selesai. Guru bergerak dari meja ke meja untuk membimbing."],
+  ["Guru membincangkan soalan yang sukar. Murid menyiapkan latihan secara individu."]]},
+ {n:"Round Table",b:"kertas A4",lk:[
+  ["Guru menerangkan cara {SP} menggunakan {BBM}. Murid duduk dalam kumpulan empat orang."],
+  ["Setiap kumpulan menerima sehelai kertas untuk Round Table. Setiap murid menulis satu jawapan tentang {tajuk}, kemudian menghantar kertas kepada rakan di sebelah.","Guru memberi satu soalan tentang {tajuk}. Kertas Round Table bergerak mengikut arah jam dan setiap murid menambah satu jawapan yang berbeza."],
+  ["Kumpulan menyemak semua jawapan dan menyusunnya dalam {ithink}."],
+  ["Wakil kumpulan membentangkan hasil. Guru dan murid lain memberi maklum balas."]]},
+ {n:"Gallery Walk",b:"kertas mahjung, nota lekat",lk:[
+  ["Guru menerangkan cara {SP} menggunakan {BBM}. Setiap kumpulan empat orang menerima satu tugasan."],
+  ["Murid menyiapkan tugasan tentang {tajuk} dalam bentuk {ithink} di atas kertas mahjung."],
+  ["Hasil kerja ditampal di dinding untuk Gallery Walk. Murid bergerak dari satu hasil ke hasil lain dan menulis komen pada nota lekat.","Murid menjalankan Gallery Walk. Seorang ahli menerangkan hasil kumpulannya, ahli lain melawat hasil kumpulan lain dan meninggalkan komen pada nota lekat."],
+  ["Murid kembali kepada kumpulan asal, membaca komen dan menambah baik hasil kerja."]]},
+ {n:"Kuiz berkumpulan",b:"soalan kuiz, papan markah",lk:[
+  ["Guru mengulang secara ringkas cara {SP} menggunakan {BBM}. Murid duduk dalam kumpulan empat orang."],
+  ["Murid menjawab kuiz berkumpulan tentang {tajuk}. Ahli berbincang sebelum menulis jawapan dan setiap jawapan betul diberi satu mata.","Kumpulan bergilir-gilir memilih kad soalan kuiz tentang {tajuk}. Ahli berbincang sebelum menjawab dan guru mencatat mata di papan markah."],
+  ["Guru membincangkan soalan yang banyak dijawab salah. Murid membetulkan jawapan masing-masing."],
+  ["Murid menjawab latihan pengukuhan secara individu. Kumpulan dengan mata tertinggi diberi penghargaan."]]}];
+/* PADANAN KATA KERJA: jenis SP menentukan teknik mana yang boleh keluar (nombor = kedudukan dalam PAK).
+   la = Melayu, Inggeris, Iban (kata kerja di depan); ar = Jawi dan Arab (di depan); zh = Cina (kata pertama ditemui); ta = Tamil (kata kerja di hujung) */
+const JENIS=[
+ {p:[1,2,4], // mengira, menyelesaikan
+  la:/^(mengira|menghitung|membilang|menyelesai|menambah|menolak|mendarab|membahagi|menjumlah|menentu|mengukur|menyukat|menimbang|menukar|membundar|menganggar|mempermudah|membuktikan|menerbitkan|mengimbangkan|mewakil|solve|calculate|compute|determine|add|subtract|multiply|divide|round|estimate|convert|measure|count|simplify|prove|derive|verify|represent|find|membuat pengiraan|nentuka)/,
+  ar:/^(مننتوكن)/,zh:/解答|解决|计算|测量|估算|换算|确定|加法|减法|乘法|除法|加减|乘除|运算|连加|连减|称物|数出/,
+  ta:/^(சேர்ப்பர்|கழிப்பர்|பெருக்குவர்|வகுப்பர்|கணக்கிடுவர்|அளப்பர்|மாற்றுவர்|எண்ணுவர்|தீர்வு)/},
+ {p:[0,2,4], // menyatakan, membaca, mengenal pasti
+  la:/^(menyata|mengenal|mengetahui|memahami|menyenarai|menama|menyebut|membaca|mendengar|mengecam|mendefinisi|mentakrif|melafaz|mengeja|memadan|mengesan|mencari|menjawab|menghafaz|memberi(kan)? (contoh|maksud|definisi)|state|identify|recogni[sz]e|name|list|read|define|understand|spell|say|know|recall|label|guess|give (an |some )?examples?|macha|ngelala|mending)/,
+  ar:/^(مڽاتا|مڽتاكن|ممباچ|مڠنل|مڽنارايكن|مڽبوت|مڠحفظ|مڠحڤظ|قراءة|نطق|الاستماع|تلقي|تحديد|الإجابة|إظهار الفهم)/,zh:/阅读|朗读|诵读|背诵|认识|辨识|辨认|确认|列出|说出|读出|举例|举出|聆听|听懂|听读|听辨|掌握|理解|找出|学会/,
+  ta:/^(கூறுவர்|வாசிப்பர்|பட்டியலிடுவர்|அடையாளங்|குறிப்பிடுவர்|ஒலிப்பர்|பெயரிடுவர்|அறிவர்|மொழிவர்|கண்டறிவர்|கருத்துணர்|அடையாளம்|புரிந்து|பதிலளிப்பர்)/},
+ {p:[0,3,1], // menerangkan, bertutur
+  la:/^(menerang|menjelas|menghurai|memerihal|memperihal|bercerita|menceritakan|bertutur|berkomunikasi|berbicara|berinteraksi|membincang|berbincang|menyampai|membentang|mengekspres|melahirkan|menzahirkan|mengulas|bersoal|menyoal|membahas|berbahas|mencirikan|mengemuka|mencadang|mengesyor|mengusul|berunding|memberi(kan)? (pendapat|sebab|alasan|justifikasi|penerangan|respons|komen|maklum balas|ulasan|cadangan)|explain|describe|elaborate|express|communicate|discuss|narrate|ask|convey|respond|debate|introduce|agree|characteri[sz]e|membuat ulasan|give (reasons?|opinions?)|suggest|nerang|bejaku|berandau)/,
+  ar:/^(منرڠ|منجلس|مڠهوراي|ممڤراينچي|ممڤرينچي|منچادڠ|التعبير|وصف|طرح|عرض|إلقاء|الاستجابة|التحدث|شرح)/,zh:/讲述|表达|说明|解释|叙述|简述|描述|分享|沟通|交流|介绍|复述|解说|讲解|阐明|见解|对话|讨论|议论|意见|概述|提出|提问/,
+  ta:/^(விளக்குவர்|விவரிப்பர்|வெளிப்படுத்துவர்|பேசுவர்|கருத்துரைப்பர்|விவாதம்|வருணனை)/},
+ {p:[3,0,2], // membanding, menganalisis
+  la:/^(membanding|membeza|menganalisis|mengelas|mengklasifikasi|mengkategori|mengasing|menghubung|mengait|mencerakin|menilai|mewajar|menjustifikasi|merumus|mentafsir|menginterpretasi|meramal|menaakul|mengkaji|menyiasat|mendeduksi|mensintesis|mentaksir|mengitlak|membuat (kesimpulan|inferens|rumusan|ramalan|perbandingan|keputusan|analisis|pengitlakan|justifikasi|perkaitan)|compare|differentiate|distinguish|analy[sz]e|classify|relate|correlate|interrelate|justify|evaluate|interpret|predict|summari[sz]e|conclude|deduce|reason|investigate|examine|generali[sz]e|synthesi[sz]e|connect|make (an? |and justify )?(conclusions?|inferences?|predictions?|generali[sz]ations?|decisions?)|provide reasoning)/,
+  ar:/^(منيلاي|مروموس|مڠاناليسيس|ممبنديڠ|مڠهوبوڠ|تحليل|تقييم|مقارنة|تصنيف)/,zh:/比较|分析|分类|推论|推断|推测|预测|总结|结论|概括|归纳|联系|评价|研究|诠释|解读/,
+  ta:/^(ஒப்பிடுவர்|வகைப்படுத்துவர்|தொடர்புப?்?படுத்துவர்|ஊகிப்பர்|அனுமானிப்பர்|பொதுமைப்படுத்துவர்|காரணக்கூறுவர்|பகுத்தறிவர்|பகுத்தாய்வர்|வேற்றுமை|மதிப்பிடுவர்|ஆராய்வர்|ஆய்வர்|நியாயப்|கணிப்பர்|முடிவெடு)/},
+ {p:[3,2,1], // mencipta, menghasilkan, menulis
+  la:/^(mencipta|menghasil|membina|menulis|melukis|melakar|mereka( |bentuk|cipta)|menjana|membangun|membentuk|merancang|mengedit|menyunting|mendraf|menyusun|mengarang|menggubah|melengkap|menyalin|membuat (lakaran|reka|model|kraf)|create|write|design|draw|sketch|construct|build|produce|generate|develop|plan|compose|form|formulate|organi[sz]e|arrange|punctuate|nulis|ngaga|ngasilka|nusun|nempa)/,
+  ar:/^(منوليس|منجانا|ممبينا|مرنچڠ|كتابة|إنتاج|تكوين)/,zh:/创造|创作|书写|习写|抄写|写|绘制|画出|设计|制作|编|排列/,
+  ta:/^(எழுதுவர்|அமைப்பர்|உருவாக்குவர்|வரைவர்|தொகுப்பர்|தயாரிப்பர்|படைப்பர்|வரிசைப்படுத்துவர்)/}];
+function jenisSP(teks){ // indeks JENIS, atau -1 jika kata kerja tiada dalam senarai
+ let t=teks.trim().toLowerCase();const cari=(k,s)=>JENIS.findIndex(g=>g[k].test(s));
+ if(/[\u4e00-\u9fff]/.test(t)){ // "以绘图、书写或口述" ialah cara, bukan kata kerja utama
+  t=t.replace(/^以绘图.*?口[述头]，?/,"");let r=-1,min=1e9;JENIS.forEach((g,i)=>{const n=t.search(g.zh);if(n>=0&&n<min){min=n;r=i}});return r}
+ if(/[\u0b80-\u0bff]/.test(t)){for(const w of t.split(/[\s,.;:]+/)){const i=cari("ta",w);if(i>=0)return i}return -1}
+ if(/[\u0600-\u06ff]/.test(t))return cari("ar",t.replace(/ک/g,"ك").replace(/^القدرة على /,""));
+ for(let n=0;n<4;n++){const i=cari("la",t);if(i>=0)return i;
+  const s=t.match(/^[^\s,\/]+(?:\s*[,\/]\s*(?:dan |and )?|\s+(?:dan|and|serta|sereta|lalu)\s+)/);if(!s)break;t=t.slice(s[0].length)}
+ return -1}
+const pakUntuk=teks=>{const j=jenisSP(teks||"");return j<0?PAK.map((x,i)=>i):JENIS[j].p};
+let AKT=null,DEK=[];
+const aktSah=a=>a&&PAK[a.t]?{t:a.t,v:a.v?1:0,s:String(a.s||"")}:null;
+/* kocok macam kad dalam teknik yang sesuai dengan SP; lain = teknik hari lain dalam minggu yang sama, dielak jika boleh */
+function aktBaru(sp,kini,lain=[]){
+ const kira=i=>lain.filter(x=>x===i).length,calon=pakUntuk(sp&&sp.teks).filter(i=>!kini||i!==kini.t),min=Math.min(...calon.map(kira)),boleh=i=>calon.includes(i)&&kira(i)===min;
+ if(!DEK.some(boleh)){const b=calon.filter(i=>!DEK.includes(i));for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}DEK.push(...b)}
+ return {t:DEK.splice(DEK.findIndex(boleh),1)[0],v:Math.random()<.5?0:1,s:sp?sp.kod:""}}
 let FMT={...FMT0};const FK={};
 const allSP=s=>DSKP[s].bidang.flatMap(b=>b.sk.flatMap(k=>k.sp.map(p=>({...p,b,k}))));
 const pick=a=>a[Math.floor(Math.random()*a.length)];
@@ -523,6 +601,17 @@ function induksi(ps,s,p,o){
   return `Guru menyoal murid tentang pembelajaran lepas, iaitu ${op(lepas).replace(/^./,c=>c.toLowerCase())}. Murid menjawab secara lisan dan guru mengaitkannya dengan pelajaran hari ini.`}
  const A=allSP(s),k=Math.max(0,A.findIndex(q=>q.kod===x.kod)),hs=[...s].reduce((a,c)=>a+c.charCodeAt(0),0);
  return fill(IND6[(k+hs)%IND6.length],p,o)}
+/* PENUTUP: ayat rumusan bergilir ikut SP dan tarikh (7 ayat supaya 5 hari berturut-turut tidak sama); nilai ikut Elemen */
+const RUM=["Murid merumuskan pelajaran dengan bimbingan guru.",
+ "Murid menjawab tiga soalan pantas tentang {tajuk} sebelum kelas tamat.",
+ "Murid menyatakan satu perkara yang dipelajari hari ini.",
+ "Murid menunjukkan tahap kefahaman menggunakan kad lampu isyarat.",
+ "Murid menulis satu perkara yang difahami pada nota lekat dan menampalnya di Parking Lot.",
+ "Murid membuat refleksi 3-2-1: tiga perkara dipelajari, dua perkara menarik dan satu soalan.",
+ "Murid melengkapkan peta minda ringkas tentang {tajuk} bersama-sama guru."];
+function rumusan(x,A,s){
+ const k=x?Math.max(0,A.findIndex(q=>q.kod===x.kod)):0,hs=[...s].reduce((a,c)=>a+c.charCodeAt(0),0),h=Date.parse($("tarikh").value)/864e5||0;
+ return RUM[(k+hs+h)%RUM.length]}
 function modelBebas(){
  const val=i=>$(i).value.trim(),T=t=>[{t}],G=t=>[{t:t||"(diisi guru)",g:1}],V=v=>v?T(v):G(),j=$("bJenis").value;
  const B=[["MAKLUMAT KELAS",[["NAMA GURU",V(val("guru"))],["SUBJEK",V(val("bSubj").toUpperCase())],["KELAS",V(val("kelas"))],["MINGGU",V(val("minggu"))],["HARI / TARIKH",V(tarikh())],["MASA",V(val("masa"))],["KEHADIRAN",G("____ / ____")]]],
@@ -536,7 +625,7 @@ function model(){
  const low=t=>t.replace(/\.$/,"").replace(/^./,c=>c.toLowerCase());
  const p={teks:dan(ps.map(x=>low(x.teks))),k:{teks:dan(uniq(ps.map(x=>x.k.teks.toLowerCase())))},bbm:uniq(ps.map(x=>x.bbm)).join(", ")};
  const EL=elemen(ps,s),o={n:4,it:EL.it.replace(/^i-Think /,"")};
- const ind=induksi(ps,s,p,o),lk=FMT.lk.split("\n").filter(x=>x.trim()).map(x=>fill(x,p,o)),pen=fill(FMT.pen,p,o);
+ const ind=induksi(ps,s,p,o),PK21=AKT&&PAK[AKT.t],lk=(PK21?PK21.lk.map(a=>a[AKT.v%a.length]):FMT.lk.split("\n").filter(x=>x.trim())).map(x=>fill(x,p,o)),pen=fill(rumusan(ps[0],A,s),p,o)+` Guru menerapkan nilai ${EL.ni.toLowerCase()}.`;
  const val=i=>$(i).value.trim(),on=i=>$(i).checked;
  const T=t=>[{t}],G=t=>[{t:t||"(diisi guru)",g:1}],V=v=>v?T(v):G(),num=a=>a.map((t,i)=>({t:(i+1)+". "+t})),titik=a=>a.map(t=>({t:"• "+t}));
  const sks=uniq(ps.map(x=>x.k.kod)).map(c=>ps.find(x=>x.k.kod===c).k);
@@ -547,9 +636,9 @@ function model(){
  const akt=[["AKTIVITI PDPC",[{b:"Set induksi: ",t:ind},...lk.map((x,n)=>({b:`Langkah ${n+1}: `,t:x})),{b:"Penutup: ",t:pen}]]];
  if(on("onT"))akt.push(["PEMBELAJARAN TERBEZA",[{t:`Rendah: dibimbing guru dengan ${p.bbm}.`},{t:"Sederhana: latihan berpasangan."},{t:"Tinggi: membina soalan sendiri untuk rakan."}]]);
  B.push(["AKTIVITI",akt]);
- if(on("onE"))B.push(["ELEMEN",[["STRATEGI",T(EL.st)],["BBM",T(p.bbm+", lembaran kerja")],["ALAT BERFIKIR",T(EL.it)],["NILAI",T(EL.ni)]]]);
+ if(on("onE"))B.push(["ELEMEN",[["STRATEGI",T(PK21?STRAT[0]:EL.st)],["BBM",T(p.bbm+(PK21&&PK21.b?", "+PK21.b:"")+", lembaran kerja")],["ALAT BERFIKIR",T(EL.it)],["NILAI",T(EL.ni)]]]);
  if(on("onF"))B.push(["PENTAKSIRAN",[["KAEDAH",T(FMT.kd)],...sks.map(sk=>["PBD "+sk.kod+" · sasaran TP3",num(sk.tp.slice(0,3))])]]);
- B.push(["REFLEKSI",[["REFLEKSI",G("____ / ____ murid mencapai objektif.")],["INTERVENSI",G()]]]);
+ B.push(["REFLEKSI",[["REFLEKSI",G(`____ / ____ murid berjaya mencapai objektif pembelajaran SP ${ps.map(x=>x.kod).join(", ")}.`)],["INTERVENSI",G()]]]);
  if(on("onP"))B.push(["PENGESAHAN",[["DISEMAK OLEH",[{t:"",h:3}]],["TANDATANGAN",[{t:"",h:2}],"TARIKH",[{t:"",h:2}]]]]);
  return {sub:`${D.subjek} · ${D.label} ${D.tahun}`,nama:DSKP[s].subjek,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
 }
@@ -567,6 +656,7 @@ const PK=Object.assign({tarikh:"",on:[1,1,1,1,1],sp:["","","","",""],masa:["",""
 if(!Array.isArray(PK.masa)||PK.masa.length!==5)PK.masa=["","","","",""];
 if(!Array.isArray(PK.extra)||PK.extra.length!==5)PK.extra=[[],[],[],[],[]];
 if(!Array.isArray(PK.on)||PK.on.length!==5)PK.on=[1,1,1,1,1];if(!Array.isArray(PK.sp)||PK.sp.length!==5)PK.sp=["","","","",""];
+PK.akt=Array.from({length:5},(x,d)=>aktSah(Array.isArray(PK.akt)&&PK.akt[d]));
 const HARI5A=["Isnin","Selasa","Rabu","Khamis","Jumaat"],HARI5B=["Ahad","Isnin","Selasa","Rabu","Khamis"];const hari5=()=>PK.ahad?HARI5B:HARI5A;
 function isninDari(v){if(!/^\d{4}-\d\d-\d\d$/.test(v||""))return null;const [y,m,d]=v.split("-").map(Number),t=new Date(y,m-1,d),g=t.getDay();t.setDate(t.getDate()-(PK.ahad?g:(g===0?-1:g-1)));return t}
 const iso=t=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;
@@ -585,13 +675,15 @@ function pukalPilihan(){
 function pukalSenarai(){
  const t0=isninDari($("pTarikh").value),sp=pukalSP(),out=[];
  if(!t0)return {out,tiada:"Isi tarikh minggu."};
- sp.forEach((x,d)=>{if(x)out.push({tarikh:iso(new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+d)),sp:x[0]||null,sps:x,masa:PK.masa[d]||$("masa").value})});
+ sp.forEach((x,d)=>{if(x)out.push({d,akt:PK.akt[d]&&PK.akt[d].s===(x[0]?x[0].kod:"")?PK.akt[d]:null,tarikh:iso(new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+d)),sp:x[0]||null,sps:x,masa:PK.masa[d]||$("masa").value})});
  return {out,tiada:out.length?"":"Tanda sekurang-kurangnya satu hari."}}
-function modelUntuk(sp,tkh,ms,sps){const o=[SPS,$("tarikh").value,$("bab").value,$("masa").value];SPS=(sps||[sp]).filter(Boolean).map(p=>p.kod);$("tarikh").value=tkh;if(sp)$("bab").value=sp.b.kod;$("masa").value=ms;try{return model()}finally{[SPS,$("tarikh").value,$("bab").value,$("masa").value]=o}}
+function modelUntuk(sp,tkh,ms,sps,akt){const o=[AKT,SPS,$("tarikh").value,$("bab").value,$("masa").value];AKT=akt||null;SPS=(sps||[sp]).filter(Boolean).map(p=>p.kod);$("tarikh").value=tkh;if(sp)$("bab").value=sp.b.kod;$("masa").value=ms;try{return model()}finally{[AKT,SPS,$("tarikh").value,$("bab").value,$("masa").value]=o}}
+const kepala=(h,x)=>{const d=x&&x.d;if(h!=="AKTIVITI")return `<h3>${esc(h)}</h3>`;const a=x?x.akt:AKT,k=d==null?"":d;
+ return `<div class="kepala"><h3>AKTIVITI</h3>${a?`<button type="button" class="biasa" data-biasa="${k}">Format biasa</button>`:""}<button type="button" class="pak" data-pak="${k}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></svg>Jana Aktiviti PAK21</button></div>`};
 function htmlKertas(m,edit){
  const sel=(bi,j,c,a,sp)=>{const k=bi+"-"+j+"-"+c;return `<td${sp?` colspan="${sp}"`:""}${edit?` contenteditable="true" spellcheck="false" data-k="${k}"${ED[k]!=null?' class="ubah"':""}`:""}>${para(a)}</td>`};
  const para=a=>a.map(x=>x.h?`<p class="lk" style="height:${x.h*1.5}em"></p>`:`<p class="lk">${x.b?`<b>${esc(x.b)}</b>`:""}${x.g?`<span class="kosong">${esc(x.t)}</span>`:esc(x.t)}</p>`).join("");
- return `<h2>RANCANGAN PENGAJARAN HARIAN</h2><div class="sub">${esc(m.sub)}</div>`+m.boxes.map(([h,rows],bi)=>`<div class="kotak"><h3>${esc(h)}</h3><table>${rows.some(r=>r.length===4)?'<colgroup><col style="width:17%"><col style="width:33%"><col style="width:17%"><col style="width:33%"></colgroup>':""}${rows.map((r,j)=>r.length===4?`<tr class="dua"><td>${esc(r[0]).replace(/\n/g,"<br>")}</td>${sel(bi,j,1,r[1])}<td>${esc(r[2]).replace(/\n/g,"<br>")}</td>${sel(bi,j,3,r[3])}</tr>`:`<tr><td>${esc(r[0]).replace(/\n/g,"<br>")}</td>${sel(bi,j,1,r[1],3)}</tr>`).join("")}</table></div>`).join("");
+ return `<h2>RANCANGAN PENGAJARAN HARIAN</h2><div class="sub">${esc(m.sub)}</div>`+m.boxes.map(([h,rows],bi)=>`<div class="kotak">${kepala(h,m._x)}<table>${rows.some(r=>r.length===4)?'<colgroup><col style="width:17%"><col style="width:33%"><col style="width:17%"><col style="width:33%"></colgroup>':""}${rows.map((r,j)=>r.length===4?`<tr class="dua"><td>${esc(r[0]).replace(/\n/g,"<br>")}</td>${sel(bi,j,1,r[1])}<td>${esc(r[2]).replace(/\n/g,"<br>")}</td>${sel(bi,j,3,r[3])}</tr>`:`<tr><td>${esc(r[0]).replace(/\n/g,"<br>")}</td>${sel(bi,j,1,r[1],3)}</tr>`).join("")}</table></div>`).join("");
 }
 function setMod(m){MOD=m;save("mod",m);document.querySelectorAll(".mod button").forEach(b=>b.setAttribute("aria-checked",b.dataset.mod===m));
  const p=m==="pukal";$("wSP").hidden=p||bebas();$("wTarikh").hidden=p;$("wMasa").hidden=p;$("wPukal").hidden=!p;$("edNota").hidden=p;$("kertas").hidden=p;$("kertasPukal").hidden=!p;$("ringkas").hidden=!p;
@@ -618,7 +710,7 @@ function draw0(){
  $("edNota").hidden=MOD==="pukal";
  if(!ada()){M=null;MS=[];$("kertas").innerHTML=$("kertasPukal").innerHTML='<p class="kosong" style="text-align:center;padding:40px 0">Belum ada data DSKP untuk peringkat ini.</p>';$("ringkas").innerHTML="";return}
  if(MOD==="pukal"){
-  const r=pukalSenarai();MS=r.out.map(x=>({...modelUntuk(x.sp,x.tarikh,x.masa,x.sps),_x:x}));M=MS[0]||null;
+  const r=pukalSenarai();MS=r.out.map(x=>({...modelUntuk(x.sp,x.tarikh,x.masa,x.sps,x.akt),_x:x}));M=MS[0]||null;
   const fm=v=>{const [y,m,d]=v.split("-").map(Number);return HARI7[new Date(y,m-1,d).getDay()]+", "+d+" "+BLN[m-1]};
   $("ringkas").innerHTML=r.out.length?"":`<p class="amaran">${esc(r.tiada)}</p>`;
   $("kertasPukal").innerHTML=MS.map(m=>`<div class="kertas">${htmlKertas(m,false)}</div>`).join("");return}
@@ -687,8 +779,9 @@ async function muat(jenis,btn){
  catch(e){toast("Gagal menyediakan fail. Semak sambungan internet dan cuba lagi.")}
  finally{btn.disabled=false;btn.innerHTML=old}
 }
-function saveForm(){const o={sps:SPS};F.forEach(i=>o[i]=$(i).value);CB.forEach(i=>o[i]=$(i).checked);save("borang",o)}
+function saveForm(){const o={sps:SPS};F.forEach(i=>o[i]=$(i).value);CB.forEach(i=>o[i]=$(i).checked);o.akt=AKT;save("borang",o)}
 function isiBorang(V){
+ AKT=aktSah(V.akt);
  CB.forEach(i=>{if(typeof V[i]==="boolean")$(i).checked=V[i]});
  $("tahap").value=V.tahap||"TAHUN-1";drawSubj();
  if(V.subj&&[...$("subj").options].some(o=>o.value===V.subj))$("subj").value=V.subj;
@@ -705,19 +798,35 @@ $("f").addEventListener("input",e=>{
  if(["tahap","subj","bab"].includes(t.id)){SPS=[];drawSP()}
  if(t.dataset.i!=null)SPS[+t.dataset.i]=t.value;
  if(FK[t.id]){FMT[FK[t.id]]=t.value;save("format",FMT)}
- if(["tahap","subj","bab"].includes(t.id)||t.dataset.i!=null)edReset();
+ if(["tahap","subj","bab"].includes(t.id)||t.dataset.i!=null){edReset();AKT=null}
  if(t.closest("#pMinggu"))return;
- if(["tahap","subj","bab"].includes(t.id)){PK.sp=["","","","",""];PK.extra=[[],[],[],[],[]];save("pukal",PK)}
+ if(["tahap","subj","bab"].includes(t.id)){PK.sp=["","","","",""];PK.extra=[[],[],[],[],[]];PK.akt=[null,null,null,null,null];save("pukal",PK)}
  if(t.id==="pJenis"){PK.ahad=t.value==="1";pkSimpan()}
  if(t.id==="pTarikh")pkSimpan();
  if(MOD==="pukal"&&(["tahap","subj","bab","pTarikh","pJenis"].includes(t.id)))pukalPilihan();
  saveForm();draw();
 });
-$("spList").addEventListener("click",e=>{const x=e.target.dataset.x;if(x==null)return;SPS.splice(+x,1);drawSP();edReset();saveForm();draw()});
+$("spList").addEventListener("click",e=>{const x=e.target.dataset.x;if(x==null)return;if(+x===0)AKT=null;SPS.splice(+x,1);drawSP();edReset();saveForm();draw()});
 $("spTambah").addEventListener("click",()=>{const A=babSP($("subj").value),last=SPS[SPS.length-1],nx=A[A.indexOf(last)+1]||A.find(c=>!SPS.includes(c))||A[0];SPS.push(nx);drawSP();edReset();saveForm();draw();const s=$("spList").querySelectorAll("select");s[s.length-1].focus()});
 $("kertas").addEventListener("input",e=>{const td=e.target.closest("[data-k]");if(!td)return;ED[td.dataset.k]=td.innerText;td.classList.add("ubah");edSimpan();M=edPakai(model())});
 $("kertas").addEventListener("focusin",e=>{const td=e.target.closest("[data-k]");if(td&&td.innerText.trim()==="(diisi guru)")td.innerHTML='<p class="lk"><br></p>'});
 $("edBuang").addEventListener("click",()=>{edReset();draw();toast("Semua suntingan dibuang.")});
+$("pratonton").addEventListener("click",e=>{
+ const b=e.target.closest("[data-pak],[data-biasa]");if(!b)return;
+ const jana=b.dataset.pak!=null,v=jana?b.dataset.pak:b.dataset.biasa,d=v===""?null:+v;
+ if(d===null){ // teks aktiviti yang guru ubah sendiri tidak diganti tanpa tekan kali kedua
+  const k=M.boxes.findIndex(x=>x[0]==="AKTIVITI")+"-0-1";
+  if(ED[k]!=null&&!b.dataset.pasti){b.dataset.pasti="1";b.lastChild.textContent="Tekan lagi untuk ganti teks yang diubah";return}
+  delete ED[k];edSimpan();
+  AKT=jana?aktBaru(allSP($("subj").value).find(x=>x.kod===SPS[0]),AKT):null;saveForm();draw();
+ }else{
+  const x=MS.find(m=>m._x.d===d)._x;
+  PK.akt[d]=jana?aktBaru(x.sp,x.akt,MS.filter(m=>m._x.d!==d&&m._x.akt).map(m=>m._x.akt.t)):null;save("pukal",PK);draw();
+ }
+ const p=$("pratonton").querySelector(`[data-pak="${v}"]`);p.focus({preventScroll:true});
+ if(d!==null)p.closest(".kotak").querySelector("[colspan]").classList.add("kilat");
+ const a=d===null?AKT:PK.akt[d];toast(a?"Aktiviti PAK21: "+PAK[a.t].n:"Aktiviti kembali ke format biasa.");
+});
 /* ---------- RPH SAYA ---------- */
 let SAYA=load("simpanan",[]),CUR=load("semasa",null);
 const now=()=>new Date();
@@ -725,11 +834,11 @@ function tajukRph(o){if(o.tahap==="BEBAS-0")return [o.bJenis||"Bebas",o.bSubj,o.
 function waktuRph(o){const ok=/^\d{4}-\d\d-\d\d$/.test(o.tarikh||"");let t="Tiada tarikh";if(ok){const [y,m,d]=o.tarikh.split("-").map(Number);t=HARI7[new Date(y,m-1,d).getDay()]+", "+d+" "+BLN[m-1]+" "+y}return `<p class="waktu"><span class="cip${ok?"":" kosong"}">${esc(t)}</span>${o.masa?`<span class="cip">${esc(o.masa)}</span>`:""}</p>`}
 function infoRph(o){const t=/^\d{4}-\d\d-\d\d$/.test(o.tarikh||"")?(()=>{const [y,m,d]=o.tarikh.split("-").map(Number);return HARI7[new Date(y,m-1,d).getDay()]+", "+d+" "+BLN[m-1]+" "+y})():"Tiada tarikh";return o.tahap==="BEBAS-0"?t+" · RPH bebas":t+" · SP "+(o.sps||[]).join(", ")}
 function bilSaya(){$("bilSaya").textContent=SAYA.length||"";$("btnBaru").hidden=!CUR||MOD==="pukal"}
-function borangKini(){const o={sps:[...SPS]};F.forEach(i=>o[i]=$(i).value);CB.forEach(i=>o[i]=$(i).checked);return o}
+function borangKini(){const o={sps:[...SPS]};F.forEach(i=>o[i]=$(i).value);CB.forEach(i=>o[i]=$(i).checked);o.akt=AKT;return o}
 function simpanPukal(){
  if(!MS.length){toast("Tiada RPH untuk disimpan.");return}
  const b=borangKini(),t=Date.now();
- MS.slice().reverse().forEach((m,i)=>SAYA.unshift({id:String(t+i),masa:now().toISOString(),borang:{...b,bab:m._x.sp?m._x.sp.b.kod:b.bab,tarikh:m._x.tarikh,masa:m._x.masa,sps:m._x.sps.map(p=>p.kod)},ed:{}}));
+ MS.slice().reverse().forEach((m,i)=>SAYA.unshift({id:String(t+i),masa:now().toISOString(),borang:{...b,bab:m._x.sp?m._x.sp.b.kod:b.bab,tarikh:m._x.tarikh,masa:m._x.masa,sps:m._x.sps.map(p=>p.kod),akt:m._x.akt},ed:{}}));
  save("simpanan",SAYA);bilSaya();toast(MS.length+" RPH disimpan dalam Simpanan.");
 }
 function simpanRph(){if(MOD==="pukal")return simpanPukal();
@@ -777,7 +886,7 @@ $("tabSaya").addEventListener("click",()=>tab("saya"));
 $("btnSimpan").addEventListener("click",simpanRph);
 $("btnJana").addEventListener("click",()=>{if(MOD==="pukal")JANA=true;else JANA1=true;draw();if(!ada()){toast("Belum ada data DSKP untuk peringkat ini.");return}
  const t=$(MOD==="pukal"?"kertasPukal":"kertas");if(innerWidth<900)t.scrollIntoView({behavior:"smooth",block:"start"});toast(MOD==="pukal"?MS.length+" RPH dijana.":"RPH dijana.")});
-$("btnBaru").addEventListener("click",()=>{CUR=null;save("semasa",null);edReset();draw();bilSaya();toast("RPH baharu. Simpan untuk tambah ke senarai.")});
+$("btnBaru").addEventListener("click",()=>{CUR=null;save("semasa",null);edReset();AKT=null;saveForm();draw();bilSaya();toast("RPH baharu. Simpan untuk tambah ke senarai.")});
 bilSaya();
 document.querySelectorAll(".mod button").forEach(b=>b.addEventListener("click",()=>setMod(b.dataset.mod)));
 function pkSimpan(){const t=isninDari($("pTarikh").value);if(t)$("pTarikh").value=iso(t);PK.tarikh=$("pTarikh").value;save("pukal",PK)}
