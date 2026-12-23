@@ -95,7 +95,7 @@ legend.lbl{padding:12px 0 0;margin:0 0 5px}
 .cari{position:relative}
 .cari input{padding-right:38px}
 .cari>svg{position:absolute;right:12px;top:13px;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;pointer-events:none}
-#subjList{position:absolute;inset:calc(100% + 4px) 0 auto;z-index:30;max-height:250px;overflow:auto;margin:0;padding:4px;list-style:none;background:#fff;border:1px solid var(--ink);border-radius:10px}
+#subjList{position:absolute;inset:calc(100% + 4px) 0 auto;z-index:30;max-height:250px;overflow:auto;margin:0;padding:4px;list-style:none;background:#fff;color:var(--ink);border:1px solid var(--ink);border-radius:10px}
 #subjList li{padding:9px 12px;border-radius:7px;cursor:pointer;font-size:15px}
 #subjList li[aria-selected=true],#subjList li:hover{background:#EEF3FB}
 #subjList li.tiada{color:var(--mu);cursor:default;background:none}
@@ -661,13 +661,21 @@ async function buatPdf(ms){
  await lib("https://cdn.jsdelivr.net/npm/jspdf-autotable@5.0.9/dist/jspdf.plugin.autotable.min.js");
  const doc=new window.jspdf.jsPDF({unit:"mm",format:"a4"});
  doc.addFileToVFS("Inter-R.ttf",INTER_R);doc.addFont("Inter-R.ttf","Inter","normal");doc.addFileToVFS("Inter-B.ttf",INTER_B);doc.addFont("Inter-B.ttf","Inter","bold");
+ /* Inter tiada huruf Cina, Tamil, Arab/Jawi dan sesetengah simbol. Baris begitu dilukis dengan font pelayar, kemudian diletak sebagai gambar. */
+ const PT=25.4/72,SK=4,kv=document.createElement("canvas").getContext("2d"),gbr={},fon=`${10*SK}px Inter,"Noto Sans","Segoe UI",sans-serif`,meta=doc.getFont("Inter","normal").metadata;
+ const asing=t=>[...t].some(c=>c.codePointAt(0)>32&&!meta.characterToGlyph(c.codePointAt(0)));
+ const pecah=(t,mm)=>{kv.font=fon;const had=mm/PT*SK,o=[];let b="";for(const k of t.match(/[\u2e80-\u9fff\uff00-\uffef]|[^\s\u2e80-\u9fff\uff00-\uffef]+\s*|\s+/g)||[]){if(b&&kv.measureText((b+k).trimEnd()).width>had){o.push(b.trimEnd());b=k}else b+=k}return b.trim()?[...o,b.trimEnd()]:o};
+ const lukis=t=>{kv.font=fon;const w=Math.ceil(kv.measureText(t).width)+4,h=15*SK;kv.canvas.width=w;kv.canvas.height=h;kv.font=fon;kv.textBaseline="alphabetic";kv.fillText(t,2,11*SK);return {u:kv.canvas.toDataURL("image/png"),w:w/SK*PT,h:h/SK*PT}};
+ const baris=(t,mm)=>asing(t)?pecah(t,mm).map(l=>{const id="\u00a7"+Object.keys(gbr).length+"\u00a7";gbr[id]=lukis(l);return id}).join("\n"):t;
  ms.forEach((M,mi)=>{if(mi)doc.addPage();
  doc.setFont("Inter","bold");doc.setFontSize(10);doc.text("RANCANGAN PENGAJARAN HARIAN",105,16,{align:"center"});
  doc.setFontSize(10);doc.text(M.sub.replace("·","-"),105,22,{align:"center"});
  const body=[];
- M.boxes.forEach(([h,rs])=>{body.push([{content:h,colSpan:5,styles:{fontStyle:"bold",halign:"center"}}]);const L=(l,c)=>({content:l,colSpan:c,styles:{fontStyle:"bold"}}),I=(a,c)=>({content:a.map(x=>x.h?"\n".repeat(x.h-1)+" ":(x.b||"")+x.t).join("\n"),colSpan:c,styles:x0(a)});const d=rs.some(r=>r.length===4);rs.forEach(r=>body.push(r.length===4?[L(r[0],1),I(r[1],2),L(r[2],1),I(r[3],1)]:d?[L(r[0],1),I(r[1],4)]:[L(r[0],2),I(r[1],3)]))});
+ M.boxes.forEach(([h,rs])=>{body.push([{content:h,colSpan:5,styles:{fontStyle:"bold",halign:"center"}}]);const L=(l,c)=>({content:l,colSpan:c,styles:{fontStyle:"bold"}}),I=(a,c,mm)=>({content:a.map(x=>x.h?"\n".repeat(x.h-1)+" ":baris((x.b||"")+x.t,mm)).join("\n"),colSpan:c,styles:x0(a)});const d=rs.some(r=>r.length===4);rs.forEach(r=>body.push(r.length===4?[L(r[0],1),I(r[1],2,57),L(r[2],1),I(r[3],1,57)]:d?[L(r[0],1),I(r[1],4,148)]:[L(r[0],2),I(r[1],3,126)]))});
  function x0(a){return a.every(x=>x.g)?{textColor:110}:{}}
- doc.autoTable({startY:27,body,theme:"grid",margin:{left:14,right:14},styles:{font:"Inter",fontSize:10,textColor:0,lineColor:0,lineWidth:0.2,cellPadding:1.8,valign:"top"},columnStyles:{0:{cellWidth:30},1:{cellWidth:22},2:{cellWidth:39},3:{cellWidth:30},4:{cellWidth:61}}});
+ doc.autoTable({startY:27,body,theme:"grid",margin:{left:14,right:14},styles:{font:"Inter",fontSize:10,textColor:0,lineColor:0,lineWidth:0.2,cellPadding:1.8,valign:"top"},columnStyles:{0:{cellWidth:30},1:{cellWidth:22},2:{cellWidth:39},3:{cellWidth:30},4:{cellWidth:61}},
+  willDrawCell:({cell:c})=>{c.gb=[];c.text=c.text.map((t,i)=>gbr[t]?(c.gb.push([i,gbr[t]]),""):t)},
+  didDrawCell:({cell:c})=>c.gb.forEach(([i,g])=>doc.addImage(g.u,"PNG",c.x+1.8-2/SK*PT,c.y+1.8+i*11.5*PT-2.3*PT,g.w,g.h))});
  });
  return doc.output("blob");
 }
