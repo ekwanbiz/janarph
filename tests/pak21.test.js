@@ -3,9 +3,10 @@ const test = require('node:test'), assert = require('node:assert');
 const { fs, path, akar, mula, tamat, buka, pilihMatematikT1, SAIZ } = require('./bantu.js');
 test.before(mula); test.after(tamat);
 
-const NAMA = ['Think-Pair-Share', 'Rally Coach', 'Round Table', 'Gallery Walk', 'Kuiz berkumpulan'];
-const kod = fs.readFileSync(path.join(akar, 'index.html'), 'utf8').match(/const JENIS=\[[\s\S]*?const pakUntuk=.*\n/)[0];
-const pakUntuk = new Function('PAK', kod + 'return pakUntuk')(NAMA);
+const NAMA = ['Think-Pair-Share', 'Rally Coach', 'Round Table', 'Gallery Walk', 'Kuiz berkumpulan',
+  'Latihan berstesen', 'Rakan pembimbing', 'Permainan kecil', 'Cabaran kumpulan', 'Persembahan kumpulan', 'Cuba dan Bincang', 'Simulasi'];
+const kod = fs.readFileSync(path.join(akar, 'index.html'), 'utf8').match(/const JENIS=\[[\s\S]*?function pakSP[\s\S]*?\n(?=let AKT)/)[0];
+const { pakUntuk, pakSP } = new Function('DSKP', kod + 'return {pakUntuk,pakSP}')({ pjk: { subjek: 'PENDIDIKAN JASMANI DAN KESIHATAN' }, lain: { subjek: 'SAINS' } });
 const AKT = '.kotak:has(.kepala) td[colspan]';
 const aktiviti = p => p.locator('#kertas ' + AKT).first().innerText();
 const toast = p => p.locator('#toast').innerText();
@@ -30,14 +31,47 @@ test('semua subjek: aktiviti ikut kata kerja, nilai Penutup sama dengan Elemen',
       for (const s of [...$('subj').options]) { tukar($('subj'), s.value); const dapat = new Set();
         for (let i = 0; i < 5; i++) { document.querySelector('#kertas [data-pak]').click(); dapat.add($('toast').textContent.replace('Aktiviti PAK21: ', '')); }
         const nilai = [...document.querySelectorAll('#kertas tr')].find(r => r.cells[0].textContent === 'NILAI').cells[1].textContent.toLowerCase();
-        o.push({ s: s.value, sp: DSKP[s.value].bidang[0].sk[0].sp[0].teks, dapat: [...dapat], nilai, teks: $('kertas').innerText }); } }
+        o.push({ s: s.value, subjek: DSKP[s.value].subjek, sk: DSKP[s.value].bidang[0].sk[0].teks, kod: DSKP[s.value].bidang[0].sk[0].sp[0].kod, sp: DSKP[s.value].bidang[0].sk[0].sp[0].teks, dapat: [...dapat], nilai, teks: $('kertas').innerText }); } }
     return o;
   });
   assert.ok(hasil.length > 200);
   for (const h of hasil) {
-    assert.deepEqual(h.dapat.map(n => NAMA.indexOf(n)).sort(), [...pakUntuk(h.sp)].sort(), h.s);
+    assert.deepEqual(h.dapat.map(n => NAMA.indexOf(n)).sort(), [...pakSP({ kod: h.kod, teks: h.sp, k: { teks: h.sk } }, /JASMANI/.test(h.subjek) ? 'pjk' : 'lain')].sort(), h.s);
     assert.ok(h.teks.includes(`Guru menerapkan nilai ${h.nilai}.`), h.s + ' nilai');
     assert.doesNotMatch(h.teks, /undefined|\{[A-Za-z]+\}/, h.s);
+  }
+  assert.deepEqual(p.ralat, []);
+});
+
+test('PJK: padang ikut kemahiran, kesihatan ikut kata kerja atau Simulasi; subjek lain tidak berubah', () => {
+  for (const [kod, teks, sk, jangka] of [
+    ['P1.1.6', 'Melakukan guling depan berterusan.', 'Gimnastik asas', [9, 5, 6]], ['P1.3.1', 'Menghantar bola.', 'Permainan kategori serangan – hoki', [7, 5, 6]],
+    ['P1.9.3', 'Melakukan kuak rangkak.', 'Akuatik asas', [6, 5]], ['P1.6.1', 'Berlari pecut.', 'Olahraga asas: asas berlari', [5, 8, 6]],
+    ['K1.1.3', 'Menyatakan lakuan hambur tangan.', 'Gimnastik asas', [10, 6, 5]], ['A1.1.10', 'Menerima kemenangan dan kekalahan.', 'Gimnastik asas', [10, 6, 5]],
+    ['4.1.3', 'Mengaplikasikan cara mengelakkan diri daripada alkohol.', 'x', [11, 0, 3]], ['4.1.1', 'Menyatakan maksud alkohol.', 'x', [0, 2, 4]]
+  ]) assert.deepEqual(pakSP({ kod, teks, k: { teks: sk } }, 'pjk'), jangka, kod);
+  assert.deepEqual(pakSP({ kod: 'P1', teks: 'Melakukan eksperimen.', k: { teks: 'x' } }, 'lain'), [0, 1, 2, 3, 4]);
+});
+
+test('PJK: semua SP padang dapat aktiviti padang, tiada bahan bilik darjah', async () => {
+  const p = await buka(SAIZ.komputer);
+  const hasil = await p.evaluate(() => {
+    const $ = i => document.getElementById(i), tukar = (e, v) => { e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }, o = [];
+    for (const t of [...$('tahap').options].filter(t => t.value !== 'BEBAS-0')) { tukar($('tahap'), t.value);
+      const s = [...$('subj').options].find(s => /JASMANI/.test(DSKP[s.value].subjek)); if (!s) continue; tukar($('subj'), s.value);
+      for (const b of DSKP[s.value].bidang) { tukar($('bab'), b.kod);
+        for (const k of b.sk) for (const kod of new Set(['P', 'K', 'A', ''].map(h => (k.sp.find(x => x.kod.replace(/[\d.]+$/, '') === h) || {}).kod).filter(Boolean))) {
+          tukar(document.querySelector('#spList select'), kod);
+          for (let i = 0; i < 3; i++) { document.querySelector('#kertas [data-pak]').click();
+            const td = document.querySelector('#kertas .kotak:has(.kepala) td[colspan]').innerText, bbm = [...document.querySelectorAll('#kertas tr')].find(r => r.cells[0].textContent === 'BBM').cells[1].textContent.split(', ');
+            o.push({ id: s.value + ' ' + kod, padang: /^[PKA]/.test(kod), langkah: td.slice(td.indexOf('Langkah 1')), bbm }); } } } }
+    return o;
+  });
+  assert.ok(hasil.length > 700, String(hasil.length));
+  for (const h of hasil) {
+    if (h.padang) { assert.match(h.langkah, /memanaskan badan[\s\S]*menyejukkan badan/, h.id); assert.doesNotMatch(h.langkah, /nota lekat|mahjung|peta minda|buku teks|lampu isyarat|di dinding/i, h.id); }
+    else assert.doesNotMatch(h.langkah, /menyejukkan badan bersama/, h.id);
+    assert.doesNotMatch(h.langkah, /undefined|\{[A-Za-z]+\}/, h.id); assert.equal(new Set(h.bbm).size, h.bbm.length, h.id + h.bbm);
   }
   assert.deepEqual(p.ralat, []);
 });
