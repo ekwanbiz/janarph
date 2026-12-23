@@ -185,7 +185,8 @@ dialog h2{font-size:26px;margin-bottom:14px}
 dialog ol{display:grid;gap:10px;margin:0 0 14px;padding-left:1.3em}
 dialog p{margin:0 0 14px}
 dialog form{margin-top:18px;text-align:right}
-.qr{display:grid;place-items:center;width:220px;height:220px;margin:0 auto;padding:16px;border:2px dashed var(--mu);border-radius:12px;text-align:center;font-size:14px;color:var(--mu)}
+.qr{display:block;width:270px;height:270px;margin:0 auto;border:1px solid var(--bd);border-radius:12px}
+dialog .qrn{margin:12px 0 0;text-align:center;font-size:14px;color:var(--mu)}
 .toast{visibility:hidden;position:fixed;left:50%;bottom:24px;z-index:40;max-width:90vw;padding:12px 18px;border-radius:10px;background:var(--kuning);border:1px solid var(--ink);font-weight:700;transform:translate(-50%,100px);transition:transform .2s}
 .toast.on{visibility:visible;transform:translate(-50%)}
 .milik{margin-top:56px;background:var(--ink);color:#fff;border-radius:52px 0 0 0}
@@ -279,7 +280,8 @@ summary>svg{stroke-width:1.8}
 <dialog id="sum" aria-labelledby="sumT">
  <h2 id="sumT">Sokong JanaRPH</h2>
  <p>JanaRPH percuma untuk semua guru. Sumbangan anda membantu menampung kos pembangunan dan penambahan data DSKP.</p>
- <div class="qr" id="sumQR">Kod QR akan diletak di sini</div>
+ <img class="qr" id="sumQR" width="270" height="270" alt="Kod QR DuitNow untuk sumbangan JanaRPH" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAhwAAAIcAQMAAACHMOU/AAAABlBMVEXtLmb///9vv647AAADf0lEQVR4nO2dQa7bMAxEh0X30g1y/9tJJ2AXFCnKdhfFT1wHGiMwHMd4sBbEUENKEcWPj/7r5wyAEEIIIYQQQgghhBBCCCHkIxCJo0JE5s0KqUD3C8AeiIff/iaEEPIlEKiqqqJoXMz7DdoQvwLL13nRnjMcQgj5D5DQEW1AUamQl5rKaBuiE5GVROf9b0IIId8A+X2+JQC6jCApzRI47QJASvvYmxBCyHdBLmJHewWAXgFoFwUEUFOciKn3vwkhhHwXZMZODgoFUFS6oCh6hclNryhq0rNG0HOGQwght0P6cM4An+bUMbuRl8LstZeeH37/mxBCyHdAhu4sOtJl5GZdbJoTF+qfD7wJIYR8FwTZmtaGfDbDbXm6uDXtv9KjJmRXiOtOF+1ViqJXScqifpbSJGY9gAAyw+o5wyGEkNsg7hVE4cYixe0C9Bpf50UX7VWn5/ac4RBCyN2QKHRqG8XQKI/Cpzwioqq5SMqeHEI2hvh8J46S5j4+uxl3rEvHHi7sySFkc0iKHQ+Z4QOswWJ3skswvjJ2CNkUcvSopaj4GYshMOY7doe1UUK2h6x91El0TGKyviAZ1/SoCdkeMj1qa7wxxRmFUT+LOWxmYo+HFa5NTxoOIYTcBpketVjnQJfROx25Wa/RAjraDPygR03IxpCRs42ULJa5lWmvIQyEeLK4h8CcjZB9Icc+6lH3dImxm5Iqp4icrVfqDiEbQ1I/W9KaMA2mvrTZe3BYpk3dIWRLiGdiLVVzSrqjS530GErM2QjZF5JEJJVBD3EUwbLEFGOHkK0hSwIGpPKNuwc5o8t2AaZmPWc4hBByG2TpyTkFxdLVdkjnqDuE7A1ZPWrP1oDjxCfrzrhu1B1CdoZMiclLRJd+6dwOmpI3+myE7A1Z1lzj3Ee9TnZwlc4xdgjZEnLqK8DSQpAFKHcaZN+AsUPI5pAIH9tgSkRg/QOwxdfeyWYC1LmnLiGbQ67WjfpF9t8O+RsA6g4he0Ou/gchR00y2XKFdPzK2CFkX8jsBRXAlvBEOyi6aCzYGTtNjaUKQN6b+jnDIYSQ2yCrz7Zu6wEko8DPizbRZyOEkHzE7lJFpS6FntxlPbai+uibEELIcyEX851ldyl41GBZjxD2NXWHkF0hf/XZcrycC6Zcg0DI9pDL/6L6x6M/ZziEEEIIIYQQQgghhBBCCCFx/AH9oveqWWuz6QAAAABJRU5ErkJggg==">
+ <p class="qrn">Imbas dengan app bank atau e-dompet yang menyokong DuitNow QR.</p>
  <form method="dialog"><button class="btn k">Tutup</button></form>
 </dialog>
 <dialog id="cara" aria-labelledby="caraT">
@@ -602,6 +604,8 @@ function opDua(t){
  const h=v.length>1?v.slice(0,-1).join(", ")+" dan "+v[v.length-1]:v[0];
  return [h.charAt(0).toUpperCase()+h.slice(1),rest.replace(/\buntuk mengenal pasti\b/g,"untuk menyatakan")]}
 function op(t){return opDua(t).join("")}
+/* ayat objektif: SP Cina, Tamil dan Arab ikut teks asal, tanpa ekor Bahasa Melayu (wan, 24 Dis 2026). Jawi tidak termasuk. */
+const objektif=(t,subjek)=>/[\u4e00-\u9fff\u0b80-\u0bff]/.test(t)||/ARAB/.test(subjek)&&/[\u0600-\u06ff]/.test(t)?t:op(t)+" dengan betul.";
 const BIL=["kosong","satu","dua","tiga","empat","lima","enam","tujuh","lapan","sembilan","sepuluh"];
 /* variasi pembuka ayat kriteria, ikut kedudukan poin */
 function ukur(a,b,i){const W=n=>BIL[n]||n,f=[()=>`Sekurang-kurangnya ${a} daripada ${b}`,()=>{const w=W(a);return w.charAt(0).toUpperCase()+w.slice(1)+" daripada "+W(b)},()=>`Minimum ${a} daripada ${b}`,()=>`Sebanyak ${a} daripada ${b}`];return f[i%f.length]()}
@@ -683,7 +687,7 @@ function model(){
  const B=[];
  B.push(["MAKLUMAT KELAS",[["NAMA GURU",V(val("guru"))],["SUBJEK",T(D.subjek)],["KELAS",T(val("kelas")||D.label+" "+D.tahun)],["MINGGU",V(val("minggu"))],["HARI / TARIKH",V(tarikh())],["MASA",V(val("masa"))],["KEHADIRAN",G("____ / ____")]]]);
  B.push(["KANDUNGAN DSKP",[["BAB",uniq(ps.map(x=>"Bab "+x.b.kod.replace(/\.0$/,"")+" : "+x.b.tajuk)).map(t=>({t}))],["STANDARD KANDUNGAN",sks.map(x=>({t:x.kod+" "+x.teks}))],["STANDARD PEMBELAJARAN",ps.map(x=>({t:x.kod+" "+x.teks}))]]]);
- B.push(["OBJEKTIF",[["OBJEKTIF PEMBELAJARAN",[{t:"Pada akhir PdP, murid-murid dapat:"},...num(ps.map(x=>op(x.teks)+" dengan betul."))]],["KRITERIA KEJAYAAN",[{t:"Murid berjaya jika dapat:"},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" soalan lembaran kerja dijawab dengan betul."]:[])])]]]]);
+ B.push(["OBJEKTIF",[["OBJEKTIF PEMBELAJARAN",[{t:"Pada akhir PdP, murid-murid dapat:"},...num(ps.map(x=>objektif(x.teks,D.subjek)))]],["KRITERIA KEJAYAAN",[{t:"Murid berjaya jika dapat:"},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" soalan lembaran kerja dijawab dengan betul."]:[])])]]]]);
  const akt=[["AKTIVITI PDPC",[{b:"Set induksi: ",t:ind},...lk.map((x,n)=>({b:`Langkah ${n+1}: `,t:x})),{b:"Penutup: ",t:pen}]]];
  if(on("onT"))akt.push(["PEMBELAJARAN TERBEZA",[{t:`Rendah: dibimbing guru dengan ${p.bbm}.`},{t:"Sederhana: latihan berpasangan."},{t:"Tinggi: membina soalan sendiri untuk rakan."}]]);
  B.push(["AKTIVITI",akt]);
