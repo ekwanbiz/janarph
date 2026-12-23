@@ -61,6 +61,10 @@ for (const [nama, saiz] of Object.entries(SAIZ)) test(nama + ': setiap butang be
   await p.locator('#kertas td[data-k]').last().fill('Refleksi cikgu'); assert.ok((await kertas()).includes('Refleksi cikgu'));
   await p.click('#edBuang'); assert.ok(!(await kertas()).includes('Refleksi cikgu')); await toast('dibuang');
 
+  // Aktiviti PAK21 dan kembali ke format biasa
+  await p.click('#kertas [data-pak]'); await toast('Aktiviti PAK21: '); assert.ok((await kertas()).includes('Langkah 4')); await tinjau('Aktiviti PAK21');
+  await p.click('#kertas [data-biasa]'); await toast('format biasa'); assert.ok(!(await kertas()).includes('Langkah 4'));
+
   // Muat turun, simpan, RPH baharu
   assert.match(await turun(p.locator('#dlBtn'), p.locator('#dlDocx'), 'PK'), /\.docx$/);
   assert.match(await turun(p.locator('#dlBtn'), p.locator('#dlPdf'), '%PDF'), /\.pdf$/);
