@@ -28,7 +28,12 @@ for (const [nama, saiz] of Object.entries(SAIZ)) test(nama + ': setiap butang be
   // Bar atas
   for (const [btn, dlg] of [['#caraBtn', '#cara'], ['#sumBtn', '#sum']]) {
     await p.click(btn); assert.ok(await p.locator(dlg).isVisible()); await tinjau(dlg);
-    await p.click(dlg + ' button'); assert.ok(!await p.locator(dlg).isVisible());
+    if (dlg === '#sum') {
+      const [d] = await Promise.all([p.waitForEvent('download'), p.click('#sumSimpan')]);
+      assert.equal(d.suggestedFilename(), 'QR-Sumbangan-JanaRPH.png'); await toast('dimuat turun'); await tinjau('QR disimpan');
+      assert.ok(await p.evaluate(() => { const r = document.getElementById('toast').getBoundingClientRect(); return document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)?.id === 'toast'; }), 'mesej terlindung oleh kotak Sumbangan');
+    }
+    await p.click(dlg + ' form button'); assert.ok(!await p.locator(dlg).isVisible());
   }
   await p.click('#tabSaya'); assert.ok((await p.locator('#senarai').innerText()).includes('Belum ada RPH')); await tinjau('Simpanan kosong');
   await p.click('#tabJana');
