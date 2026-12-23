@@ -1,42 +1,20 @@
-// Aliran utama guru, pada komputer dan telefon. Tiada rangkaian: perpustakaan Word/PDF diambil dari node_modules.
-const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), path = require('path');
-const { chromium } = require('playwright');
-const akar = path.join(__dirname, '..'), app = 'file://' + path.join(akar, 'index.html');
-let pelayar;
-test.before(async () => { pelayar = await chromium.launch(); });
-test.after(() => pelayar.close());
+// Aliran utama guru, pada komputer dan telefon.
+const test = require('node:test'), assert = require('node:assert');
+const { fs, path, mula, tamat, buka, pilihMatematikT1, kabur, SAIZ } = require('./bantu.js');
+test.before(mula); test.after(tamat);
 
-async function buka(saiz, simpanan) {
-  const c = await pelayar.newContext({ viewport: saiz, acceptDownloads: true, serviceWorkers: 'block' });
-  if (simpanan) await c.addInitScript(s => { if (!localStorage.length) for (const k in s) localStorage.setItem(k, s[k]); }, simpanan);
-  const p = await c.newPage();
-  p.ralat = []; p.on('pageerror', e => p.ralat.push(e.message));
-  await p.clock.setFixedTime(new Date('2026-12-23T10:00:00'));
-  await p.route(/^https:/, r => {
-    const m = r.request().url().match(/cdn\.jsdelivr\.net\/npm\/(.+?)@[\d.]+\/(.+)/);
-    return m ? r.fulfill({ path: path.join(akar, 'node_modules', m[1], m[2]), contentType: 'text/javascript' }) : r.abort();
-  });
-  await p.goto(app);
-  await p.waitForSelector('#kertas .kotak, #kertasPukal', { state: 'attached' });
-  return p;
-}
-async function pilihMatematikT1(p) {
-  await p.selectOption('#tahap', 'TINGKATAN-1');
-  await p.click('#subjCari'); await p.fill('#subjCari', 'mate'); await p.keyboard.press('Enter');
-}
-
-for (const [nama, saiz] of [['komputer', { width: 1366, height: 768 }], ['telefon', { width: 375, height: 812 }]]) {
+for (const [nama, saiz] of Object.entries(SAIZ)) {
   test(nama + ': isi borang, simpan, muat semula, buka, muat turun', async () => {
     const p = await buka(saiz);
     await pilihMatematikT1(p);
     await p.fill('#kelas', '1 Amanah'); await p.fill('#guru', 'Cikgu Contoh'); await p.click('#spTambah');
     const teks = await p.locator('#kertas').innerText();
     for (const x of ['MATEMATIK', '1 Amanah', 'Cikgu Contoh', '1.1.1', '1.1.2']) assert.ok(teks.includes(x), x);
-    for (const [btg, ext, mula] of [['#dlDocx', '.docx', 'PK'], ['#dlPdf', '.pdf', '%PDF']]) {
+    for (const [btg, ext, awal] of [['#dlDocx', '.docx', 'PK'], ['#dlPdf', '.pdf', '%PDF']]) {
       await p.click('#dlBtn');
       const [d] = await Promise.all([p.waitForEvent('download'), p.click(btg)]);
       assert.ok(d.suggestedFilename().endsWith(ext));
-      assert.equal(fs.readFileSync(await d.path()).subarray(0, mula.length).toString(), mula);
+      assert.equal(fs.readFileSync(await d.path()).subarray(0, awal.length).toString(), awal);
     }
     await p.click('#btnSimpan'); await p.reload(); await p.waitForSelector('#kertas .kotak');
     await p.click('#tabSaya'); assert.equal(await p.locator('.rph').count(), 1);
@@ -61,4 +39,20 @@ test('RPH yang disimpan dalam app versi lama masih ada, termasuk suntingan guru'
   const teks = await p.locator('#kertas').innerText();
   for (const x of ['Aktiviti suntingan guru.', 'Cikgu Contoh', '1 Amanah', '1.1.2']) assert.ok(teks.includes(x), x);
   assert.deepEqual(p.ralat, []); await p.context().close();
+});
+
+// Pepijat 23 Dis 2026: senarai Subjek mewarisi tulisan putih blok biru, jadi tulisan putih atas latar putih.
+test('semua tulisan dalam borang dan senarai boleh dibaca (kontras WCAG AA)', async () => {
+  const p = await buka({ width: 1366, height: 768 });
+  const semak = async di => assert.deepEqual(await kabur(p), [], di);
+  await p.selectOption('#tahap', 'TINGKATAN-1'); await semak('satu RPH');
+  await p.click('#subjCari'); await p.waitForSelector('#subjList li'); await semak('senarai subjek');
+  await p.fill('#subjCari', 'mate'); await semak('carian subjek');
+  await p.fill('#subjCari', 'zzzz'); await semak('tiada subjek sepadan');
+  await p.keyboard.press('Escape');
+  await p.click('#dlBtn'); await semak('menu muat turun'); await p.keyboard.press('Escape');
+  await p.click('[data-mod=pukal]'); await semak('seminggu');
+  await p.click('#subjCari'); await semak('senarai subjek dalam seminggu'); await p.keyboard.press('Escape');
+  await p.selectOption('#tahap', 'BEBAS-0'); await semak('bebas');
+  await p.context().close();
 });
