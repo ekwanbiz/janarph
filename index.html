@@ -150,6 +150,7 @@ label.cb input{width:20px;height:20px;min-height:0;padding:0;accent-color:var(--
 .kotak tr.dua td:nth-child(odd){font-weight:700}
 .kotak .lk{margin:2px 0}
 .kosong{color:#666}
+@media print{.petunjuk{visibility:hidden}}
 .kertas [contenteditable]{outline:none;cursor:text}
 .kertas [contenteditable]:hover{background:#F3F6FC}
 .kertas [contenteditable]:focus{background:#fff;box-shadow:inset 0 0 0 2px var(--jingga)}
@@ -682,7 +683,7 @@ const kepala=(h,x)=>{const d=x&&x.d;if(h!=="AKTIVITI")return `<h3>${esc(h)}</h3>
  return `<div class="kepala"><h3>AKTIVITI</h3>${a?`<button type="button" class="biasa" data-biasa="${k}">Format biasa</button>`:""}<button type="button" class="pak" data-pak="${k}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></svg>Jana Aktiviti PAK21</button></div>`};
 function htmlKertas(m,edit){
  const sel=(bi,j,c,a,sp)=>{const k=bi+"-"+j+"-"+c;return `<td${sp?` colspan="${sp}"`:""}${edit?` contenteditable="true" spellcheck="false" data-k="${k}"${ED[k]!=null?' class="ubah"':""}`:""}>${para(a)}</td>`};
- const para=a=>a.map(x=>x.h?`<p class="lk" style="height:${x.h*1.5}em"></p>`:`<p class="lk">${x.b?`<b>${esc(x.b)}</b>`:""}${x.g?`<span class="kosong">${esc(x.t)}</span>`:esc(x.t)}</p>`).join("");
+ const para=a=>a.map(x=>x.h?`<p class="lk" style="height:${x.h*1.5}em"></p>`:`<p class="lk">${x.b?`<b>${esc(x.b)}</b>`:""}${x.g?`<span class="kosong${x.t===DIISI?" petunjuk":""}">${esc(x.t)}</span>`:esc(x.t)}</p>`).join("");
  return `<h2>RANCANGAN PENGAJARAN HARIAN</h2><div class="sub">${esc(m.sub)}</div>`+m.boxes.map(([h,rows],bi)=>`<div class="kotak">${kepala(h,m._x)}<table>${rows.some(r=>r.length===4)?'<colgroup><col style="width:17%"><col style="width:33%"><col style="width:17%"><col style="width:33%"></colgroup>':""}${rows.map((r,j)=>r.length===4?`<tr class="dua"><td>${esc(r[0]).replace(/\n/g,"<br>")}</td>${sel(bi,j,1,r[1])}<td>${esc(r[2]).replace(/\n/g,"<br>")}</td>${sel(bi,j,3,r[3])}</tr>`:`<tr><td>${esc(r[0]).replace(/\n/g,"<br>")}</td>${sel(bi,j,1,r[1],3)}</tr>`).join("")}</table></div>`).join("");
 }
 function setMod(m){MOD=m;save("mod",m);document.querySelectorAll(".mod button").forEach(b=>b.setAttribute("aria-checked",b.dataset.mod===m));
@@ -731,7 +732,10 @@ async function simpan(blob,name){
  }
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);toast("Fail "+name+" dimuat turun.");
 }
+/* "(diisi guru)" petunjuk di skrin sahaja: ruang itu kosong dalam Word dan PDF */
+const DIISI="(diisi guru)",kosongkan=ms=>ms.map(m=>({...m,boxes:m.boxes.map(([h,rs])=>[h,rs.map(r=>r.map(c=>Array.isArray(c)?c.map(x=>x.t===DIISI?{t:""}:x):c))])}));
 async function buatDocx(ms){
+ ms=kosongkan(ms);
  await lib("https://cdn.jsdelivr.net/npm/docx@9.7.1/dist/index.iife.js");
  const X=window.docx,F="Inter",sz=20;
  const run=(t,o={})=>new X.TextRun({text:t,font:F,size:sz,...o});
@@ -750,6 +754,7 @@ async function buatDocx(ms){
  return X.Packer.toBlob(doc);
 }
 async function buatPdf(ms){
+ ms=kosongkan(ms);
  await lib("https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js");
  await lib("https://cdn.jsdelivr.net/npm/jspdf-autotable@5.0.9/dist/jspdf.plugin.autotable.min.js");
  const doc=new window.jspdf.jsPDF({unit:"mm",format:"a4"});
