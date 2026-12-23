@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JanaRPH</title>
-<meta name="claude:search" content="JanaRPH, app untuk jana Rancangan Pengajaran Harian ikut DSKP untuk guru Malaysia. Guru isi borang dalam blok biru dan biru arang, dan RPH hitam putih terus dikemas kini di sebelah. Boleh jana satu RPH atau seminggu, simpan, dan muat turun Word atau PDF. Latar putih, tajuk tebal, ilustrasi buku bertindih dan helaian RPH.">
+<meta name="claude:search" content="JanaRPH, app untuk jana Rancangan Pengajaran Harian ikut DSKP untuk guru Malaysia. Guru isi borang dalam blok biru dan biru arang, dan RPH hitam putih terus dikemas kini di sebelah. Boleh jana satu RPH atau seminggu, simpan, dan muat turun Word atau PDF. Latar putih, tajuk tebal, ilustrasi helaian RPH.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%231F2A44'/%3E%3Crect x='72' y='80' width='368' height='368' rx='48' fill='%23F8FAFC'/%3E%3Cpath d='M72 128a48 48 0 0 1 48-48h272a48 48 0 0 1 48 48v40H72z' fill='%233B82F6'/%3E%3Cpath d='M160 308l64 64 128-128' fill='none' stroke='%231F2A44' stroke-width='56' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script defer src="https://ekwanbiz.github.io/analyticx/t.js" data-app="janarph"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -223,6 +223,10 @@ dialog form{margin-top:18px;text-align:right}
 /* tema biru: tajuk Inter, latar putih, kotak isian biru lembut */
 h1,h2,h3,.brand,.mn,.belum b{font-weight:800;letter-spacing:-.02em}
 .brand b{font-weight:800!important}
+.hero{grid-template-columns:minmax(0,1fr) 250px;align-items:center}
+.tengah{text-align:left}.tanda{justify-content:flex-start}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr) 170px}.tengah{grid-column:auto;order:0}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr) 104px;gap:12px}}
 .hero h1{font-size:clamp(29px,3.7vw,47px);letter-spacing:-.035em;font-weight:800}
 .blok h2{font-size:19px}
 .btn.k{color:#fff}
@@ -295,9 +299,6 @@ summary>svg{stroke-width:1.8}
  </section>
  <div id="vJana" role="tabpanel" aria-labelledby="tabJana">
   <section class="hero">
-   <svg viewBox="0 0 250 170" aria-hidden="true">
-    <g style="filter:drop-shadow(0 8px 12px #1f2a4433)"><rect x="34" y="130" width="176" height="30" rx="5" fill="#1F2A44" /><rect x="47" y="130" width="3.5" height="30" rx="0" fill="#3B82F6" /><rect x="193.5" y="130" width="3.5" height="30" rx="0" fill="#3B82F6" /><rect x="54" y="130" width="1.5" height="30" rx="0" fill="#3B82F6" /><rect x="188.5" y="130" width="1.5" height="30" rx="0" fill="#3B82F6" /><path d="M198 108H58a6 8.5 0 0 0 0 17H198z" fill="#F3F7FF"/><path d="M57 112.25H198" stroke="#B9C6DB" stroke-width="1"/><path d="M57 116.5H198" stroke="#B9C6DB" stroke-width="1"/><path d="M57 120.75H198" stroke="#B9C6DB" stroke-width="1"/><path d="M202 103H55a9 13.5 0 0 0 0 27H202v-5H58a6 8.5 0 0 1 0 -17H202z" fill="#3B82F6"/><path d="M168 121v23l5-5 5 5v-23z" fill="#93C5FD"/><rect x="30" y="73" width="168" height="30" rx="5" fill="#2563EB" /><rect x="43" y="73" width="3.5" height="30" rx="0" fill="#93C5FD" /><rect x="181.5" y="73" width="3.5" height="30" rx="0" fill="#93C5FD" /><rect x="50" y="73" width="1.5" height="30" rx="0" fill="#93C5FD" /><rect x="176.5" y="73" width="1.5" height="30" rx="0" fill="#93C5FD" /><rect x="52" y="45" width="138" height="28" rx="5" fill="#BFDBFE" /><rect x="65" y="45" width="3.5" height="28" rx="0" fill="#2563EB" /><rect x="173.5" y="45" width="3.5" height="28" rx="0" fill="#2563EB" /><rect x="72" y="45" width="1.5" height="28" rx="0" fill="#2563EB" /><rect x="168.5" y="45" width="1.5" height="28" rx="0" fill="#2563EB" /><g><path d="M180 25H74a6 7.5 0 0 0 0 15H180z" fill="#F3F7FF"/><path d="M73 28.75H180" stroke="#B9C6DB" stroke-width="1"/><path d="M73 32.5H180" stroke="#B9C6DB" stroke-width="1"/><path d="M73 36.25H180" stroke="#B9C6DB" stroke-width="1"/><path d="M184 20H71a9 12.5 0 0 0 0 25H184v-5H74a6 7.5 0 0 1 0 -15H184z" fill="#1F2A44"/></g></g>
-   </svg>
    <div class="tengah">
     <h1>Isi borang, RPH terus siap depan mata</h1>
     <ul class="tanda"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 5 5L20 6"/></svg>Ikut DSKP Tahun 1 hingga Tingkatan 5</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 5 5L20 6"/></svg>Word dan PDF</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 5 5L20 6"/></svg>Percuma untuk guru</li></ul>
