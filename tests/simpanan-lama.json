@@ -1,0 +1,8 @@
+{
+ "janarph-borang": "{\"sps\":[\"1.1.1\"],\"tahap\":\"TINGKATAN-1\",\"subj\":\"t1-matematik\",\"bab\":\"1.0\",\"kelas\":\"1 Amanah\",\"masa\":\"7.30 - 8.30\",\"tarikh\":\"2027-02-15\",\"minggu\":\"\",\"guru\":\"\",\"bJenis\":\"Cuti umum\",\"bSubj\":\"\",\"bCat\":\"\",\"onT\":false,\"onE\":false,\"onF\":true,\"onP\":true,\"akt\":null}",
+ "janarph-edit": "{\"sig\":\"t1-matematik|1.1.1\",\"ed\":{\"5-1-1\":\"Intervensi lama saya\",\"2-0-1\":\"Objektif lama saya\"}}",
+ "janarph-semasa": "\"1798020000000\"",
+ "janarph-mod": "\"satu\"",
+ "janarph-pukal": "{\"tarikh\":\"\",\"on\":[1,1,1,1,1],\"sp\":[\"\",\"\",\"\",\"\",\"\"],\"masa\":[\"\",\"\",\"\",\"\",\"\"],\"extra\":[[],[],[],[],[]],\"akt\":[null,null,null,null,null]}",
+ "janarph-simpanan": "[{\"id\":\"1798020000000\",\"masa\":\"2026-12-23T10:00:00.000Z\",\"borang\":{\"sps\":[\"1.1.1\"],\"tahap\":\"TINGKATAN-1\",\"subj\":\"t1-matematik\",\"bab\":\"1.0\",\"kelas\":\"1 Amanah\",\"masa\":\"7.30 - 8.30\",\"tarikh\":\"2027-02-15\",\"minggu\":\"\",\"guru\":\"\",\"bJenis\":\"Cuti umum\",\"bSubj\":\"\",\"bCat\":\"\",\"onT\":false,\"onE\":false,\"onF\":true,\"onP\":true,\"akt\":null},\"ed\":{\"5-1-1\":\"Intervensi lama saya\",\"2-0-1\":\"Objektif lama saya\"}}]"
+}
