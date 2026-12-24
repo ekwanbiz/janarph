@@ -33,10 +33,10 @@ test('Simpan QR pada iPhone: buka helaian kongsi dengan gambar QR yang sama', as
   await p.evaluate(() => {
     Object.defineProperty(navigator, 'userAgent', { get: () => 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)' });
     navigator.canShare = () => true;
-    navigator.share = async d => { window.kongsi = { nama: d.files[0].name, jenis: d.files[0].type, isi: [...new Uint8Array(await d.files[0].arrayBuffer())], aktif: navigator.userActivation.isActive }; };
+    navigator.share = async d => { window.qrDihantar = { nama: d.files[0].name, jenis: d.files[0].type, isi: [...new Uint8Array(await d.files[0].arrayBuffer())], aktif: navigator.userActivation.isActive }; };
   });
-  await p.click('#sumBtn'); await p.click('#sumSimpan'); await p.waitForFunction(() => window.kongsi);
-  const { k, asal } = await p.evaluate(() => ({ k: window.kongsi, asal: document.getElementById('sumQR').src.split(',')[1] }));
+  await p.click('#sumBtn'); await p.click('#sumSimpan'); await p.waitForFunction(() => window.qrDihantar);
+  const { k, asal } = await p.evaluate(() => ({ k: window.qrDihantar, asal: document.getElementById('sumQR').src.split(',')[1] }));
   assert.deepEqual([k.nama, k.jenis, k.aktif], ['QR-Sumbangan-JanaRPH.png', 'image/png', true]);
   assert.equal(Buffer.from(k.isi).toString('base64'), asal);
   assert.deepEqual(p.ralat, []); await p.context().close();
