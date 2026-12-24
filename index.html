@@ -718,8 +718,8 @@ function opDua(t){
  const h=v.length>1?v.slice(0,-1).join(", ")+" dan "+v[v.length-1]:v[0];
  return [h.charAt(0).toUpperCase()+h.slice(1),rest.replace(/\buntuk mengenal pasti\b/g,"untuk menyatakan")]}
 function op(t){return opDua(t).join("")}
-/* ayat objektif: SP Cina, Tamil dan Arab ikut teks asal, tanpa ekor Bahasa Melayu (wan, 24 Dis 2026). Jawi tidak termasuk. */
-const objektif=(t,subjek)=>/[\u4e00-\u9fff\u0b80-\u0bff]/.test(t)||/ARAB/.test(subjek)&&/[\u0600-\u06ff]/.test(t)?t:op(t)+" dengan betul.";
+/* ayat objektif: SP yang bukan tulisan Rumi (Cina, Tamil, Arab, Jawi) ikut teks asal, tanpa ekor Rumi "dengan betul" (24 Dis 2026) */
+const objektif=t=>/[\u4e00-\u9fff\u0b80-\u0bff\u0600-\u06ff]/.test(t)?t:op(t)+" dengan betul.";
 const BIL=["kosong","satu","dua","tiga","empat","lima","enam","tujuh","lapan","sembilan","sepuluh"];
 /* variasi pembuka ayat kriteria, ikut kedudukan poin */
 function ukur(a,b,i){const W=n=>BIL[n]||n,f=[()=>`Sekurang-kurangnya ${a} daripada ${b}`,()=>{const w=W(a);return w.charAt(0).toUpperCase()+w.slice(1)+" daripada "+W(b)},()=>`Minimum ${a} daripada ${b}`,()=>`Sebanyak ${a} daripada ${b}`];return f[i%f.length]()}
@@ -801,7 +801,7 @@ function model(){
  const B=[];
  B.push(["MAKLUMAT KELAS",[["NAMA GURU",V(val("guru"))],["SUBJEK",T(D.subjek)],["KELAS",T(val("kelas")||D.label+" "+D.tahun)],["MINGGU",V(val("minggu"))],["HARI / TARIKH",V(tarikh())],["MASA",V(val("masa"))],["KEHADIRAN",G("____ / ____")]]]);
  B.push(["KANDUNGAN DSKP",[["BAB",uniq(ps.map(x=>"Bab "+x.b.kod.replace(/\.0$/,"")+" : "+x.b.tajuk)).map(t=>({t}))],["STANDARD KANDUNGAN",sks.map(x=>({t:x.kod+" "+x.teks}))],["STANDARD PEMBELAJARAN",ps.map(x=>({t:x.kod+" "+x.teks}))]]]);
- B.push(["OBJEKTIF",[["OBJEKTIF PEMBELAJARAN",[{t:"Pada akhir PdP, murid-murid dapat:"},...num(ps.map(x=>objektif(x.teks,D.subjek)))]],["KRITERIA KEJAYAAN",[{t:"Murid berjaya jika dapat:"},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" soalan lembaran kerja dijawab dengan betul."]:[])])]]]]);
+ B.push(["OBJEKTIF",[["OBJEKTIF PEMBELAJARAN",[{t:"Pada akhir PdP, murid-murid dapat:"},...num(ps.map(x=>objektif(x.teks)))]],["KRITERIA KEJAYAAN",[{t:"Murid berjaya jika dapat:"},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" soalan lembaran kerja dijawab dengan betul."]:[])])]]]]);
  const akt=[["AKTIVITI PDPC",[{b:"Set induksi: ",t:ind},...lk.map((x,n)=>({b:`Langkah ${n+1}: `,t:x})),{b:"Penutup: ",t:pen}]]];
  if(on("onT"))akt.push(["PEMBELAJARAN TERBEZA",[{t:`Rendah: dibimbing guru dengan ${p.bbm}.`},{t:"Sederhana: latihan berpasangan."},{t:"Tinggi: membina soalan sendiri untuk rakan."}]]);
  B.push(["AKTIVITI",akt]);
