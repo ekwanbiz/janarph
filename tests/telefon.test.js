@@ -3,21 +3,6 @@ const test = require('node:test'), assert = require('node:assert');
 const { mula, tamat, buka, SAIZ } = require('./bantu.js');
 test.before(mula); test.after(tamat);
 
-test('pilihan PDF/Word dalam Kongsi tidak mengubah suis Satu RPH / Seminggu', async () => {
-  const p = await buka(SAIZ.telefon);
-  const dipilih = () => p.$$eval('[data-mod]', b => b.filter(x => x.getAttribute('aria-checked') === 'true').map(x => x.dataset.mod));
-  for (const m of ['satu', 'pukal']) {
-    await p.click(`[data-mod=${m}]`); if (m === 'pukal') await p.click('#btnJana');
-    await p.click('#btnKongsi');
-    for (const j of ['docx', 'pdf']) {
-      await p.click(`[data-kj=${j}]`); assert.deepEqual(await dipilih(), [m]);
-      assert.equal(await p.getAttribute(`[data-kj=${j}]`, 'aria-checked'), 'true');
-    }
-    await p.keyboard.press('Escape');
-  }
-  assert.deepEqual(p.ralat, []); await p.context().close();
-});
-
 test('gambar RPH di atas cukup besar dan bertepi pada telefon, tanpa melimpah', async () => {
   for (const width of [320, 375, 393, 430]) {
     const p = await buka({ width, height: 852 });
@@ -42,7 +27,5 @@ test('kotak tarikh: peraturan iPhone terpakai dan tidak bertindih dengan kotak s
   const ukur = id => p.$eval(id, e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return { kiri: r.left, kanan: r.right, tinggi: r.height, rupa: s.appearance, min: s.minWidth }; });
   const t = await ukur('#tarikh'), m = await ukur('#minggu');
   assert.ok(t.kanan < m.kiri, 'bertindih'); assert.equal(t.tinggi, m.tinggi); assert.deepEqual([t.rupa, t.min], ['none', '0px']);
-  await p.click('[data-mod=pukal]'); const u = await ukur('#pTarikh'), j = await ukur('#pJenis');
-  assert.equal(u.kanan, j.kanan); assert.equal(u.tinggi, j.tinggi); assert.equal(u.rupa, 'none');
   await p.context().close();
 });

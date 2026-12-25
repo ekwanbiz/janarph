@@ -12,5 +12,4 @@ App web untuk guru menjana Rancangan Pengajaran Harian (RPH) berdasarkan DSKP.
 - `logo/` — logo, ikon dan favicon JanaRPH; `kongsi-1.jpg` ialah gambar bila link dikongsi (guna nama fail baharu bila ditukar, sebab WhatsApp menyimpan gambar lama)
 
 ## Cara guna
-Format sekolah (layout, nama, logo, susunan bahagian) ditetapkan sekali dan digunakan untuk semua RPH.
-Buka `index.html` dalam pelayar. RPH disimpan dalam pelayar (localStorage) dan boleh dimuat turun sebagai Word atau PDF.
+Buka `index.html` dalam pelayar. RPH boleh dimuat turun sebagai Word atau PDF, atau dikongsi ke WhatsApp dan Telegram. Pelayar mengingati borang terakhir sahaja.

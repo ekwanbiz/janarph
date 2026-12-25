@@ -17,7 +17,7 @@ async function buka(saiz, simpanan) {
     return m ? r.fulfill({ path: path.join(akar, 'node_modules', m[1], m[2]), contentType: 'text/javascript' }) : r.abort();
   });
   await p.goto(app);
-  await p.waitForSelector('#kertas .kotak, #kertasPukal', { state: 'attached' });
+  await p.waitForSelector('#kertas .kotak');
   return p;
 }
 async function pilihMatematikT1(p) {
