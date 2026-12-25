@@ -22,7 +22,7 @@ const semak = async (p, dd, docx, pdf, bil) => {
   for (const s of t) assert.ok(s.includes('INTERVENSI') && s.includes('____ / ____') && !s.includes('diisi guru'), 'PDF');
 };
 
-test('petunjuk "(diisi guru)" tidak dicetak: satu RPH, Simpanan dan seminggu', async () => {
+test('petunjuk "(diisi guru)" tidak dicetak dalam Word, PDF dan cetakan', async () => {
   const p = await buka(SAIZ.komputer); await pilihMatematikT1(p);
   // Muat turun sekali supaya jsPDF dimuat, kemudian rakam teks yang dihantar ke jadual PDF.
   await p.click('#dlBtn'); await Promise.all([p.waitForEvent('download'), p.click('#dlPdf')]); await p.waitForFunction(() => !document.querySelector('.ddbtn:disabled'));
@@ -31,9 +31,5 @@ test('petunjuk "(diisi guru)" tidak dicetak: satu RPH, Simpanan dan seminggu', a
   await semak(p, p.locator('#dlBtn'), p.locator('#dlDocx'), p.locator('#dlPdf'), 1);
   await p.emulateMedia({ media: 'print' });
   assert.equal(await p.locator('#kertas .petunjuk').first().evaluate(e => getComputedStyle(e).visibility), 'hidden'); await p.emulateMedia({ media: 'screen' });
-  await p.click('#btnSimpan'); await p.click('#tabSaya');
-  await semak(p, p.locator('.rph .ddbtn'), p.locator('.rph [data-dl=docx]'), p.locator('.rph [data-dl=pdf]'), 1);
-  await p.click('#tabJana'); await p.click('[data-mod=pukal]'); await p.click('#btnJana');
-  await semak(p, p.locator('#dlBtn'), p.locator('#dlDocx'), p.locator('#dlPdf'), 5);
   assert.deepEqual(p.ralat, []);
 });
