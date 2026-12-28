@@ -15,7 +15,7 @@ test('objektif SP Cina, Tamil dan Arab ikut SP asal; bahasa lain kekal berakhir 
   for (const [t, s] of [['TINGKATAN-1', 't1-bahasa-cina'], ['TINGKATAN-1', 't1-bahasa-tamil'], ['TINGKATAN-1', 't1-bahasa-arab'], ['TAHUN-2', 'y2-matematik-sjkc'], ['TAHUN-2', 'y2-matematik-sjkt']]) {
     const { sp, teks } = await objektif(t, s); assert.equal(teks, '1. ' + sp, s);
   }
-  for (const s of ['t1-matematik', 't1-pendidikan-islam']) assert.match((await objektif('TINGKATAN-1', s)).teks, / dengan betul\.$/, s);
+  for (const s of ['t1-matematik', 't1-sejarah']) assert.match((await objektif('TINGKATAN-1', s)).teks, / dengan betul\.$/, s);
   assert.deepEqual(p.ralat, []); await p.context().close();
 });
 
