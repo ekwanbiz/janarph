@@ -13,7 +13,7 @@ test('semua subjek: Pentaksiran di hujung Elemen, tiada PBD atau sasaran TP', as
     return o;
   });
   assert.ok(h.length > 200);
-  for (const x of h) { assert.equal(x.bil, 6, x.s); assert.match(x.akhir, /^(PENTAKSIRAN|ASSESSMENT)\s+\S/, x.s); assert.doesNotMatch(x.teks, /PBD|sasaran TP|target PL/, x.s); }
+  for (const x of h) { assert.equal(x.bil, 6, x.s); assert.match(x.akhir, /^(PENTAKSIRAN|ASSESSMENT|评估|ڤنتقسيرن)\s+\S/, x.s); assert.doesNotMatch(x.teks, /PBD|sasaran TP|target PL|ساسرن تاهڤ/, x.s); }
   assert.deepEqual(p.ralat, []); await p.context().close();
 });
 
