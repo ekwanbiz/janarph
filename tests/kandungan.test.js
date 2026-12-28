@@ -6,6 +6,7 @@ test.before(mula); test.after(tamat);
 test('semua subjek: nilai Penutup sama dengan Elemen', async () => {
   const p = await buka(SAIZ.komputer);
   const hasil = await p.evaluate(() => {
+    for (const k in DSKP) if (/BAHASA CINA|\(SJKC\)/.test(DSKP[k].subjek)) delete DSKP[k]; // diuji dalam bahasa-cina.test.js
     const $ = i => document.getElementById(i), tukar = (e, v) => { e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }, o = [];
     for (const t of [...$('tahap').options].filter(t => t.value !== 'BEBAS-0')) { tukar($('tahap'), t.value);
       for (const s of [...$('subj').options]) { tukar($('subj'), s.value);

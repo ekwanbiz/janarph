@@ -521,6 +521,68 @@ BHS.en={
   "Pupils show their level of understanding using traffic light cards.","Pupils write one thing they understood on a sticky note and post it on the Parking Lot.",
   "Pupils do a 3-2-1 reflection: three things they learned, two interesting things and one question.","Pupils complete a simple mind map about {tajuk} together with the teacher."]
 };
+/* BAHASA CINA (termasuk Komunikasi) dan subjek SJKC: seluruh RPH bertulisan Cina ringkas (wan, 28 Dis 2026).
+   Ayat perlu disemak guru Bahasa Cina. SP dan TP ikut teks asal DSKP. */
+const SUBJEK_ZH=/BAHASA CINA|\(SJKC\)/;
+/* BBM Matematik dan Sains SJKC dalam data masih Bahasa Melayu */
+const BBM_ZH=Object.fromEntries(`kad nombor=数字卡|kad pola nombor=数列卡|carta nilai tempat=位值表|carta seratus nombor=百数表|balang guli=装弹珠的罐子|garis nombor=数线|kad masalah harian=日常应用题卡|abakus 4:1=4:1 算盘|batang aiskrim=冰棒棍|kad fakta darab=乘法口诀卡|biji guli=弹珠|kad operasi bergabung=混合运算卡|kad ayat matematik=算式卡|kad pecahan=分数卡|petak seratus=百格图|wang mainan=玩具钞票和硬币|contoh mata wang ASEAN=东盟国家货币样本|contoh mata wang asing=外国货币样本|tabung simpanan=储蓄箱|jadual waktu kelas=上课时间表|model muka jam=钟面模型|kalendar Masihi=公历年历|pembaris meter=米尺|alat penimbang=秤|bikar penyukat=量杯|model bentuk 3D=立体图形模型|kepingan bentuk 2D=平面图形片|model pepejal prisma=棱柱模型|kepingan poligon=多边形片|cermin dan kertas lipat=镜子和折纸|grid koordinat=坐标方格|jadual data=数据表|carta palang=条形图|carta pai=圆饼图|carta piktograf=象形图|contoh kad dan cek=银行卡和支票样本|protraktor dan kepingan bentuk=量角器和图形片|pembaris dan sesiku=直尺和三角尺|kertas grid sentimeter=厘米方格纸|kubus unit=单位立方体|kubus 1cm=1 cm 立方体|kad nisbah=比例卡|kad situasi kewangan=理财情境卡|risalah harga dan resit=价格传单和收据|peta zon masa dunia=世界时区图|jangka lukis dan kertas=圆规和纸|dadu dan syiling=骰子和硬币|kad unit kelajuan=速率单位卡
+kanta pembesar=放大镜|kanta=放大镜|objek maujud=实物|kad gambar haiwan=动物图卡|pembaris=尺|pita pengukur=卷尺|pita ukur=卷尺|lembaran kerja=作业纸|carta=挂图|radas dan bahan sains=科学仪器和材料|spesimen=标本|sarung tangan=手套|kertas lukisan=图画纸|pensel=铅笔|pensel warna=彩色铅笔|pen penanda=马克笔|berus=刷子|sabun=肥皂|kain lap=抹布|kotak simpanan radas=仪器收纳箱|carta peraturan bilik sains=科学室规则挂图|gambar bayi dan keluarga=婴儿与家人的图片|gambar diri=个人照片|penimbang=秤|gambar keluarga=家庭照片|cermin=镜子|komputer=电脑|video pembiakan haiwan=动物繁殖视频|gambar haiwan bertelur=卵生动物图片|gambar haiwan beranak=胎生动物图片|carta kitar hidup haiwan=动物生命周期挂图|kad padanan anak dan induk=动物亲子配对卡|gambar kegunaan tumbuhan=植物用途图片|biji kacang hijau=绿豆|kapas=棉花|biji benih=种子|jadual rekod=记录表|kad gambar peringkat tumbesaran=成长阶段图卡|anak pokok=树苗|anak benih=幼苗|pasu=花盆|pokok pasu=盆栽|air=水|lampu suluh=手电筒|lilin=蜡烛|gambar=图片|kotak hitam=黑盒子|kotak=盒子|objek=物体|objek legap=不透明物体|plastik=塑料|kertas surih=描图纸|kad bentuk=图形卡|sel kering=干电池|mentol=灯泡|suis=开关|beberapa suis=多个开关|komponen litar elektrik=电路元件|wayar=电线|litar elektrik ringkas=简单电路|litar=电路|litar lengkap=完整电路|carta simbol litar=电路符号挂图|paku=铁钉|paku besi=铁钉|paku berkarat=生锈的铁钉|pemadam=橡皮擦|syiling=硬币|objek konduktor dan penebat=导体和绝缘体物品|magnet=磁铁|penapis=过滤器|campuran bahan=混合物|ayak=筛子|bikar=烧杯|bikar air=一烧杯水|garam=盐|pasir=沙|gula=糖|air panas=热水|pengacau=搅拌棒|gambar sumber air semula jadi=天然水源图片|dulang=托盘|bekas=容器|bekas air=水容器|bekas simpanan=收纳盒|video sungai dan air terjun=河流与瀑布视频|carta kitar air=水循环挂图|belon=气球|beg plastik=塑料袋|carta komposisi udara=空气成分挂图|kipas kertas=纸扇|kipas=风扇|kincir angin=风车|video kapal layar=帆船视频|kertas=纸|straw=吸管|penyedut minuman=吸管|set binaan=积木套装|manual bergambar=图解说明书|komponen set binaan=积木套装组件
+silinder penyukat=量筒|gambar situasi=情境图片|model gigi=牙齿模型|carta keratan rentas gigi=牙齿剖面图|model gigi susu dan kekal=乳齿和恒齿模型|berus gigi=牙刷|ubat gigi=牙膏|kad gambar makanan=食物图卡|carta kelas makanan=食物类别挂图|carta piramid makanan=食物金字塔挂图|gambar kesan pemakanan=饮食影响图片|carta sistem pencernaan=消化系统挂图|model sistem pencernaan=消化系统模型|gambar herbivor=草食动物图片|karnivor=肉食动物图片|omnivor=杂食动物图片|gambar tengkorak dan gigi haiwan=动物头骨和牙齿图片|spesimen tumbuhan=植物标本|keratan batang=茎的切段|gambar tumbuhan dan haiwan=动植物图片|tanah=泥土|kertas petak=方格纸|kertas petak 1cm x 1cm=1 cm × 1 cm 方格纸|daun=叶子|kotak lohong=空心盒子|batu=石头|besen air=水盆|objek pelbagai=各种物体|telur=鸡蛋|kertas litmus=石蕊试纸|cuka=醋|limau=酸柑|kunyit=黄姜|kubis ungu=紫包菜|model Sistem Suria=太阳系模型|carta Sistem Suria=太阳系挂图|carta suhu planet=行星温度表|model orbit planet=行星轨道模型|carta tempoh peredaran planet=行星公转周期表|gambar takal=滑轮图片|model takal tetap=定滑轮模型|takal=滑轮|tali=绳子|gambar aplikasi takal=滑轮应用图片|gelendong=线轴|kayu=木头|kad gambar=图卡|carta pengelasan=分类图表|neraca=天平|neraca spring=弹簧秤|termometer=温度计|graf=图表|kertas mahjung=大白纸|kad urutan peristiwa=事件顺序卡|lembaran kerja situasi=情境作业纸|jadual pemboleh ubah=变量表|kad pernyataan hipotesis=假设陈述卡|radas eksperimen=实验仪器|templat laporan=报告模板
+model torso=人体躯干模型|carta peparu=肺部挂图|video proses pernafasan=呼吸过程视频|air kapur=石灰水|model peparu belon=气球肺部模型|jam randik=秒表|kad definisi=定义卡|carta organ perkumuhan=排泄器官挂图|carta organ deria=感官挂图|kad situasi rangsangan=刺激情境卡|gambar tabiat harian=日常习惯图片|carta pengelasan haiwan=动物分类图表|gambar katak dan ikan=青蛙和鱼的图片|carta vertebrata=脊椎动物挂图|invertebrata=无脊椎动物挂图|carta kelas vertebrata=脊椎动物类别图表|video gerak balas tumbuhan=植物反应视频|pokok semalu=含羞草|carta fotosintesis=光合作用挂图|video hasil fotosintesis=光合作用产物视频|gambar rantai makanan=食物链图片|carta rantai makanan=食物链挂图|kadbod berlubang=有孔的纸板|kadbod=纸板|kaca=玻璃|kertas minyak=油纸|skrin=屏幕|cermin satah=平面镜|periskop=潜望镜|cermin sisi=后视镜|video pembiasan cahaya=光的折射视频|gelas air=一杯水|gelas=玻璃杯|prisma=三棱镜|semburan air=喷雾器|tala bunyi=音叉|gendang=鼓|loceng=铃|ruang kelas=教室|video gema=回声视频|rakaman pelbagai bunyi=各种声音的录音|penyumbat telinga=耳塞|span=海绵|kad definisi tenaga=能量定义卡|video sumber tenaga=能源视频|kad gambar bentuk tenaga=能量形式图卡|radio=收音机|carta perubahan tenaga=能量转换图|gambar sumber tenaga=能源图片|poster jimat tenaga=节约能源海报|objek kayu=木制品|logam=金属|kotak pengelasan objek=物品分类盒|pelbagai bahan=各种材料|bahan kitar semula=可回收材料|gam=胶水|objek harian=日常用品|bola=球|globe=地球仪|objek kecil=小物体|model Matahari dan Bumi=太阳和地球模型|pemberat=砝码|satah condong=斜面|skru=螺丝|beban=重物|gunting=剪刀|basikal mainan=玩具脚踏车
+model rangka manusia=人体骨骼模型|model rangka=骨骼模型|carta tulang=骨骼挂图|carta sendi=关节挂图|model jantung=心脏模型|carta peredaran darah=血液循环挂图|video sistem peredaran darah=血液循环系统视频|carta sistem tubuh manusia=人体系统挂图|gambar gaya hidup sihat=健康生活方式图片|gambar haiwan=动物图片|video haiwan melindungi diri=动物自我保护视频|gambar haiwan cuaca melampau=极端气候动物图片|gambar telur haiwan=动物的卵图片|video penjagaan anak haiwan=动物照顾幼儿视频|model haiwan imaginasi=想象动物模型|gambar ciri khas haiwan=动物特征图片|kad gambar hidupan=生物图卡|carta aliran tenaga=能量流动图|carta siratan makanan=食物网挂图|kad gambar habitat=栖息地图卡|benang=线|lembaran kerja siratan makanan=食物网作业纸|gambar tumbuhan berduri=有刺植物图片|kaktus=仙人掌|gambar pokok gugur=落叶树图片|sampel biji benih dan buah=种子和果实样本|sampel biji benih=种子样本|kad gambar biji benih=种子图卡|gambar janakuasa=发电机图片|bil elektrik=电费单|peralatan elektrik=电器|keratan akhbar kemalangan elektrik=触电事故剪报|poster keselamatan elektrik=用电安全海报|ais=冰块|pemanas=加热器|bola dan gelang logam=金属球和金属环|gambar landasan kereta api=火车轨道图片|objek besi dan bukan besi=铁制品和非铁制品|tabung uji=试管|cat=油漆|minyak=油|gris=润滑脂|gambar struktur berkarat=生锈建筑结构图片|sampel pepejal=固体样本|cecair=液体样本|gas=气体样本|kotak pengelasan bahan=材料分类盒|blok kayu=木块|blok=积木|bongkah kayu=木块|bongkah=积木|cerek=水壶|penunu=本生灯|model Bumi dan Bulan=地球和月球模型|kalendar fasa Bulan=月相日历|carta buruj=星座图|kad corak=图案卡|gambar buruj=星座图片|kompas=指南针|alat harian di sekolah=学校日常工具|pembuka tin=开罐器|alat mesin ringkas=简单机械工具|gambar alat=工具图片
+carta organ pembiakan=生殖器官挂图|video persenyawaan manusia=人类受精过程视频|carta sistem saraf=神经系统挂图|model otak=脑部模型|carta saraf periferi=周围神经系统挂图|kad situasi=情境卡|poster kesihatan saraf=神经系统保健海报|mikroskop=显微镜|slaid mikroorganisma=微生物玻片|carta jenis mikroorganisma=微生物种类挂图|yis=酵母|botol=瓶子|botol plastik=塑料瓶|roti=面包|roti berkulat=发霉的面包|gambar tapai=酒酿（tapai）图片|yogurt=酸奶|video interaksi haiwan=动物互动视频|gambar persaingan haiwan=动物竞争图片|kad gambar simbiosis=共生关系图卡|gambar paku-pakis=蕨类植物图片|tali api=附生植物图片|gambar haiwan pupus=绝种动物图片|gambar spesies terancam=濒危物种图片|keratan akhbar pembalakan=伐木剪报|poster pemuliharaan=保育海报|troli=手推车|plastisin=橡皮泥|gambar kasut=鞋子图片|tayar=轮胎|papan=木板|kertas pasir=砂纸|kain=布|minyak pelincir=润滑油|roda=轮子|picagari=注射器|gambar gunung=高山图片|barometer=气压计|kereta mainan=玩具车|pita=胶带|lembaran kerja rumus kelajuan=速率公式作业纸|sampel makanan rosak=变坏的食物样本|sampel makanan awet=腌制食品样本|carta kaedah pengawetan=食物保存方法挂图|balang=罐子|buah=水果|pelbagai makanan awet=各种加工保存食品|label makanan dalam tin=罐头食品标签|video industri makanan=食品工业视频|sampel bahan buangan=废弃物样本|sampel=样本|tong kitar semula=回收桶|carta pengurusan sisa=废物管理挂图|model gerhana=日食和月食模型|video gerhana=日食和月食视频|gambar galaksi=星系图片|video galaksi Bima Sakti=银河系视频|perisian simulasi angkasa=太空模拟软件|gambar bangunan=建筑物图片|jambatan=桥梁图片|gambar binaan lestari=可持续建筑图片|gambar alat teknologi=科技工具图片|garis masa teknologi=科技发展时间线|keratan akhbar teknologi=科技剪报`.split(/[|\n]/).map(x=>x.split("=")));
+const HAN_NO="零一二三四五六七八九十";
+/* ayat pendek bagi SP: pecahan (i), (ii) dan ekor sikap ("做到…", "态度…") digugurkan. SP penuh kekal dalam kotak DSKP dan objektif. */
+const ringkasZh=t=>{const [a,b]=t.replace(/\s*[(（]i[)）].*$/s,"").split("。").map(x=>x.trim());
+ const p=(b&&a.length<12&&!/^(做到|养成|培养)/.test(b)?a+"，"+b:a).replace(/[，,；]\s*(并|且|以)?(做到|态度|养成|培养)[^”]*$/,"");
+ return p.replace(/[，,]?\s*(涉及|包括|即)?\s*[：:；;，,.]*\s*$/,"")||t};
+BHS.zh={
+ tajuk:"每日教学计划",diisi:"（由教师填写）",koma:"、",dan:"，以及",jarak:"",
+ tarikh:()=>{const m=$("tarikh").value.match(/^(\d{4})-(\d\d)-(\d\d)$/);return m?`${m[1]}年${+m[2]}月${+m[3]}日（星期${"日一二三四五六"[new Date(m[1],m[2]-1,m[3]).getDay()]}）`:""},
+ subjek:D=>D.subjek.replace("BAHASA CINA KOMUNIKASI","华文（沟通）").replace("BAHASA CINA","华文").replace("PENDIDIKAN MORAL","道德教育").replace("MATEMATIK","数学").replace("SAINS","科学").replace(" (SJKC)","（华小）"),
+ tahap:D=>D.label==="TAHUN"?HAN_NO[D.tahun]+"年级":"中"+HAN_NO[D.tahun],bab:"单元",
+ bbm:t=>BBM_ZH[t]||t,topik:t=>{const [a,b]=t.split(/[，。；]/).map(x=>x.trim());return `“${/^(通过|围绕|针对)/.test(a)&&a.length<8&&b?a+"，"+b:a}”`},bersih:ringkasZh,
+ h:{kelas:"班级资料",guru:"教师姓名",subjek:"科目",kls:"班级",minggu:"周次",tarikh:"日期 / 星期",masa:"时间",hadir:"出席人数",
+  dskp:"课程与评价标准（DSKP）",bab:"单元",sk:"内容标准",sp:"学习标准",obj:"目标",op:"学习目标",kk:"成功标准",
+  akt:"教学活动",pdpc:"教学步骤",beza:"差异化教学",elemen:"教学元素",strategi:"教学策略",bbm:"教具",it:"思维工具",nilai:"价值观",
+  pent:"评估",ref:"教学反思",refl:"反思",inter:"跟进辅导"},
+ opMula:"在课堂结束时，学生能够：",kkMula:"学生若能做到以下各项，即达到目标：",
+ induksi:"导入：",langkah:n=>`步骤${HAN_NO[n]}：`,penutup:"总结：",kepala:/^(导入|步骤[一二三四五六七八九十\d]+|总结)[：:]\s*/,
+ lk:["教师使用{BBM}讲解并示范学习重点：{SP}。学生跟着教师的示范练习。","学生分成小组练习。教师从旁指导能力较弱的小组。","学生独立完成课本练习。"],
+ terapNilai:n=>`教师借此灌输“${n}”的价值观。`,
+ beza:b=>[`基础：在教师的指导下，使用${b}完成练习。`,"中等：与同伴两人一组练习。","进阶：自行设计题目，让同学作答。"],
+ lembaran:"、作业纸",kaedah:"口头观察与作业检查",
+ refleksi:k=>`____ / ____ 名学生达到学习标准 ${k.replace(/, /g,"、")} 的学习目标。`,
+ lepas:x=>`教师提问，带领学生复习上一堂课的内容：${x}。学生口头回答，教师再把答案与今天的课题联系起来。`,
+ /* objektif ikut SP asal sepenuhnya, seperti keputusan wan 24 Dis 2026 */
+ objektif:t=>/[。！？；）)]$/.test(t.trim())?t.trim():t.trim()+"。",
+ bil:[..."零一两三四五六七八九十"],
+ ukur:[(a,b)=>`${b} 项中至少 ${a} 项`,(a,b,W)=>`${W(b)}项当中，有${W(a)}项`,(a,b)=>`${b} 项中最少有 ${a} 项`,(a,b)=>`${b} 项当中有 ${a} 项`],
+ kriteria:(u,k,sp)=>`${u}${k||"正确完成"}：${sp}。`,kkLembaran:"作业纸题目作答正确。",
+ kk:[["作答正确",["列出","举出","举例","辨识","辨认","识别","认识","认读","确认","说出","找出","数出","理解","标明","分辨","听辨"]],
+  ["解答正确",["解答","计算","换算","估算","测量","确定","完成","分类","顺序","解决","使用"]],
+  ["读得准确",["读出","朗读","诵读","背诵","听读"]],["理解正确",["听懂","聆听","阅读"]],
+  ["书写正确",["书写","习写","抄写","写出","编写","填写","记录"]],
+  ["说明准确",["说明","解释","解说","讲述","叙述","描述","阐明","概述","简述","概括","总结","推论","推断","预测","比较","分析","评价","诠释","复述","表达","分享","介绍","建议","解读"]]],
+ opm:{},opx:[],vrb:/^(?!)/,sep:/^(?!)/, /* vrb ditetapkan di bawah; SP Cina tidak ditukar kata kerjanya */
+ opBaki:(v,r)=>[v,r],
+ strat:["合作学习，以学生为中心","探究式学习，以学生为中心","情境化学习，以学生为中心","建构式学习，以学生为中心","精熟学习，以学生为中心"],
+ nilai:["合作","互相尊重","负责任","勤劳","感恩","自立","诚实","仁爱","礼貌","包容"],
+ petaLalai:"流程图",
+ peta:[["双气泡图",["比较","分辨","分析"]],["树状图",["分类"]],["桥型图",["联系","诠释","解读","换算"]],["复流程图",["预测","推论","推断","总结","概括","评价"]],
+  ["括号图",["创造","绘制","画出","编写"]],["气泡图",["说明","解释","解说","描述","讲述","叙述","表达","阐明","概述","简述","介绍","分享"]],
+  ["圆圈图",["列出","举出","举例","说出","认识","认读","辨识","辨认","识别","确认","找出","听懂","聆听","听辨","阅读","理解"]]],
+ ind:["教师展示{BBM}，并针对{tajuk}提出几个引导问题。学生口头发表看法，教师把答案写在白板上。",
+  "教师把{tajuk}与学生在家里和学校的日常生活联系起来。学生分享自己的经验，教师再介绍今天的课题。",
+  "教师进行与{tajuk}有关的猜谜游戏。猜对的学生向同学解释答案。",
+  "教师播放与{tajuk}有关的图片或短片。学生说出观察到的内容，教师再引入今天的课题。",
+  "教师使用{BBM}进行简短的示范。学生先猜一猜结果，教师再揭晓答案。",
+  "教师让学生观察{BBM}。学生说出自己对{tajuk}的认识，教师把要点列出来。"],
+ rum:["学生在教师的引导下总结今天所学的内容。","下课前，学生快速回答三道与{tajuk}有关的问题。","学生说出今天学到的一件事。",
+  "学生用红、黄、绿灯卡表示自己的理解程度。","学生把一个已理解的重点写在便利贴上，贴在“停车场”（Parking Lot）。",
+  "学生进行 3-2-1 反思：学到的三件事、有趣的两件事和一个问题。","学生与教师一起完成有关{tajuk}的简单思维导图。"]
+};
+BHS.zh.vrb=new RegExp("^("+[...new Set([...BHS.zh.kk,...BHS.zh.peta].flatMap(k=>k[1]))].join("|")+")");
 /* kata kerja depan SP Inggeris = semua kata kerja yang dikenali di atas */
 BHS.en.vrb=new RegExp("^("+[...new Set([...BHS.en.kk.flatMap(k=>k[1]),"carry out","find out","sound out","reproduce","engage","address","enjoy","appreciate","begin","indicate","check","extract","communicate","explore","generate","formulate","innovate","negate","ignore","copy","develop","draft","maintain","present","sort","disagree"])].sort((a,b)=>b.length-a.length).join("|")+")(?![\\w-])","i");
 BHS.en.sep=/^(,\s*(?:and\s+)?|\s+(?:and|or)\s+)/;
@@ -543,8 +605,8 @@ function drawSubj(){
  $("subj").disabled=!ks.length;$("spTambah").hidden=!ks.length;
  if(typeof syncCari==="function")syncCari();
 }
-const uniq=a=>[...new Set(a)];
-const dan=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+L.dan+a[a.length-1];
+const uniq=a=>[...new Set(a)],koma=()=>L.koma||", ";
+const dan=a=>a.length<2?a.join(""):a.slice(0,-1).join(koma())+L.dan+a[a.length-1];
 const babNow=s=>DSKP[s].bidang.find(b=>b.kod===$("bab").value)||DSKP[s].bidang[0];
 const opts=s=>babNow(s).sk.map(k=>`<optgroup label="${esc(k.kod+" "+k.teks)}">${k.sp.map(p=>`<option value="${esc(p.kod)}">${esc(p.kod+" "+p.teks)}</option>`).join("")}</optgroup>`).join("");
 const babSP=s=>babNow(s).sk.flatMap(k=>k.sp).map(p=>p.kod);
@@ -558,7 +620,7 @@ function drawSP(){
  $("spList").querySelectorAll("select").forEach((el,i)=>el.value=SPS[i]);
 }
 const fill=(t,p)=>t.replace(/\{SP\}/g,()=>p.teks).replace(/\{tajuk\}/g,()=>p.tajuk).replace(/\{BBM\}/g,()=>p.bbm);
-function tarikh(){const v=$("tarikh").value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return "";const [y,m,d]=v.split("-").map(Number);const t=new Date(y,m-1,d);return L.hari[t.getDay()]+", "+d+" "+L.bulan[m-1]+" "+y}
+function tarikh(){const v=$("tarikh").value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return "";const [y,m,d]=v.split("-").map(Number);const t=new Date(y,m-1,d);return L.hari[t.getDay()]+koma()+d+" "+L.bulan[m-1]+" "+y}
 let M=null;
 const RAT=[[2,4],[3,5],[3,4]];
 function opPecah(t){ // pisah kumpulan kata kerja depan: "Mendengar, memahami dan menyampaikan ..."
@@ -606,19 +668,19 @@ function modelBebas(){
 function model(){
  if(bebas())return modelBebas();
  const s=$("subj").value,D=DSKP[s],A=allSP(s),ps=uniq(SPS).map(c=>A.find(x=>x.kod===c)).filter(Boolean);
- L=BHS[bahasaRPH(D)];const H=L.h;
+ L=BHS[SUBJEK_ZH.test(D.subjek)?"zh":bahasaRPH(D)];const H=L.h;
  const low=t=>kecil(L.bersih(t).replace(/\.+$/,""));
- const p={teks:dan(ps.map(x=>low(x.teks))),tajuk:dan(uniq(ps.map(x=>L.topik(x.k.teks)))),bbm:uniq(ps.map(x=>L.bbm(x.bbm))).join(", ")};
+ const p={teks:dan(ps.map(x=>low(x.teks))),tajuk:dan(uniq(ps.map(x=>L.topik(x.k.teks)))),bbm:uniq(ps.map(x=>x.bbm.split(", ").map(L.bbm).join(koma()))).join(koma())};
  const EL=elemen(ps,s),pen=fill(rumusan(ps[0],A,s),p)+L.terapNilai(EL.ni);
  const val=i=>$(i).value.trim();
  const T=t=>[{t}],G=t=>[{t:t||L.diisi,g:1}],V=v=>v?T(v):G(),num=a=>a.map((t,i)=>({t:(i+1)+". "+t}));
  const sks=uniq(ps.map(x=>x.k.kod)).map(c=>ps.find(x=>x.k.kod===c).k);
  const B=[];
- B.push([H.kelas,[[H.guru,V(val("guru"))],[H.subjek,T(L.subjek(D))],[H.kls,T(val("kelas")||L.tahap(D))],[H.minggu,V(val("minggu"))],[H.tarikh,V(tarikh())],[H.masa,V(val("masa"))],[H.hadir,G("____ / ____")]]]);
+ B.push([H.kelas,[[H.guru,V(val("guru"))],[H.subjek,T(L.subjek(D))],[H.kls,T(val("kelas")||L.tahap(D))],[H.minggu,V(val("minggu"))],[H.tarikh,V((L.tarikh||tarikh)())],[H.masa,V(val("masa"))],[H.hadir,G("____ / ____")]]]);
  B.push([H.dskp,[[H.bab,uniq(ps.map(x=>L.bab+" "+x.b.kod.replace(/\.0$/,"")+" : "+x.b.tajuk)).map(t=>({t}))],[H.sk,sks.map(x=>({t:x.kod+" "+x.teks}))],[H.sp,ps.map(x=>({t:x.kod+" "+x.teks}))]]]);
- B.push([H.obj,[[H.op,[{t:L.opMula},...num(ps.map(x=>L.objektif(x.teks,D.subjek)))]],[H.kk,[{t:L.kkMula},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" "+L.kkLembaran]:[])])]]]]);
+ B.push([H.obj,[[H.op,[{t:L.opMula},...num(ps.map(x=>L.objektif(x.teks,D.subjek)))]],[H.kk,[{t:L.kkMula},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+(L.jarak??" ")+L.kkLembaran]:[])])]]]]);
  B.push([H.akt,[[H.pdpc,[{b:L.induksi,t:induksi(ps[0],s,p)},...L.lk.map((x,n)=>({b:L.langkah(n+1),t:fill(x,p)})),{b:L.penutup,t:pen}]],[H.beza,L.beza(p.bbm).map(t=>({t}))]]]);
- B.push([H.elemen,[[H.strategi,T(EL.st)],[H.bbm,T(uniq((p.bbm+L.lembaran).split(", ")).join(", "))],[H.it,T(EL.it)],[H.nilai,T(EL.ni)],[H.pent,T(L.kaedah)]]]); /* tahap penguasaan (PBD) tidak dipaparkan lagi (wan, 28 Dis 2026) */
+ B.push([H.elemen,[[H.strategi,T(EL.st)],[H.bbm,T(uniq((p.bbm+L.lembaran).split(koma())).join(koma()))],[H.it,T(EL.it)],[H.nilai,T(EL.ni)],[H.pent,T(L.kaedah)]]]); /* tahap penguasaan (PBD) tidak dipaparkan lagi (wan, 28 Dis 2026) */
  B.push([H.ref,[[H.refl,G(L.refleksi(ps.map(x=>x.kod).join(", ")))],[H.inter,G()]]]);
  return {tajuk:L.tajuk,sub:`${L.subjek(D)} · ${L.tahap(D)}`,nama:DSKP[s].subjek,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
 }
@@ -632,7 +694,7 @@ function edReset(){ED={};edSimpan()}
 /* pratonton: kemas kini jalur ringkasan dan serlahkan sel yang berubah */
 let LALU=null;
 function draw(){
- draw0();
+ draw0();if(L===BHS.zh)$("kertas").lang="zh-Hans";else if($("kertas").lang==="zh-Hans")$("kertas").lang="ms"; /* bentuk huruf Cina ringkas */
  const b=bebas(),t=$("tarikh").value.split("-").map(Number),D=DSKP[$("subj").value],sp=uniq(SPS);
  $("jTahap").textContent=b?"RPH bebas":$("tahap").selectedOptions[0].textContent;
  $("jSubj").textContent=b?$("bJenis").value:D?$("subj").selectedOptions[0].textContent:"Tiada subjek";
@@ -702,13 +764,17 @@ async function buatPdf(m){
   if(asing(t)){const i=lukis(t,true),k=Math.min(1,182/i.w),w=i.w*k;doc.addImage(i.u,"PNG",105-w/2,y-11*PT*k,w,i.h*k);return}
   doc.setFontSize(10);const w=doc.getTextWidth(t);if(w>182)doc.setFontSize(1820/w);doc.text(t,105,y,{align:"center"})};
  tajuk(m.tajuk,16);tajuk(m.sub.replace("·","-"),22);
- const teks=(a,mm)=>a.map(x=>baris((x.b||"")+x.t,mm)).join("\n");
+ /* tulisan Cina: baris tidak boleh bermula dengan tanda baca seperti ，。） */
+ const pecahHan=(t,mm)=>{const o=[];while(t){let q=pecah(t,mm)[0];if(!q)break;const asal=q;
+  while(q.length>1&&/^\s*[，。、；：！？）”’》]/.test(t.slice(q.length)))q=q.slice(0,-1);
+  if(q.length<2)q=asal;o.push(q);t=t.slice(q.length).trimStart()}return o};
+ const teks=(a,mm)=>a.map(x=>{const t=(x.b||"")+x.t;return /[\u4e00-\u9fff]/.test(t)&&asing(t)?pecahHan(t,mm).map(q=>baris(q,mm+1)).join("\n"):baris(t,mm)}).join("\n");
  const body=m.boxes.flatMap(([h,rs])=>[[{content:baris(h,178,true),colSpan:MM.length,styles:{fontStyle:"bold",halign:"center"}}],
   ...rs.map(r=>selGrid(r,rs,MM).map(c=>({content:c.isi?teks(c.s,c.w-2*pad-.4):baris(c.s,c.w-2*pad-.4,true),colSpan:c.span,styles:c.isi?(c.s.every(x=>x.g)?{textColor:110}:{}):{fontStyle:"bold"}})))]);
  doc.autoTable({theme:"grid",rowPageBreak:"avoid",startY:27,margin:{left:14,right:14},body,columnStyles:Object.fromEntries(MM.map((w,i)=>[i,{cellWidth:w}])),
   styles:{font:"Inter",fontSize:10,textColor:0,lineColor:0,lineWidth:.2,cellPadding:pad,valign:"top"},
   willDrawCell:({cell:c})=>{c.gb=[];c.text=c.text.map((t,i)=>gbr[t]?(c.gb.push([i,gbr[t]]),""):t)},
-  didDrawCell:({cell:c})=>c.gb.forEach(([i,q])=>doc.addImage(q.u,"PNG",c.x+c.padding("left")-2/SK*PT,c.y+c.padding("top")+(i*11.5-2.3)*PT,q.w,q.h))});
+  didDrawCell:({cell:c})=>c.gb.forEach(([i,q])=>doc.addImage(q.u,"PNG",c.styles.halign==="center"?c.x+(c.width-q.w)/2:c.x+c.padding("left")-2/SK*PT,c.y+c.padding("top")+(i*11.5-2.3)*PT,q.w,q.h,undefined,"FAST"))});
  return doc.output("blob")}
 async function muat(jenis,btn){
  if(!M){toast("Pilih subjek yang ada data dahulu.");return}
