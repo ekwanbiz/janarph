@@ -389,7 +389,7 @@ BHS.ms={
  h:{kelas:"MAKLUMAT KELAS",guru:"NAMA GURU",subjek:"SUBJEK",kls:"KELAS",minggu:"MINGGU",tarikh:"HARI / TARIKH",masa:"MASA",hadir:"KEHADIRAN",
   dskp:"KANDUNGAN DSKP",bab:"BAB",sk:"STANDARD KANDUNGAN",sp:"STANDARD PEMBELAJARAN",obj:"OBJEKTIF",op:"OBJEKTIF PEMBELAJARAN",kk:"KRITERIA KEJAYAAN",
   akt:"AKTIVITI",pdpc:"AKTIVITI PDPC",beza:"PEMBELAJARAN TERBEZA",elemen:"ELEMEN",strategi:"STRATEGI",bbm:"BBM",it:"ALAT BERFIKIR",nilai:"NILAI",
-  pent:"PENTAKSIRAN",kaedah:"KAEDAH",pbd:k=>"PBD "+k+" · sasaran TP3",ref:"REFLEKSI",refl:"REFLEKSI",inter:"INTERVENSI"},
+  pent:"PENTAKSIRAN",ref:"REFLEKSI",refl:"REFLEKSI",inter:"INTERVENSI"},
  opMula:"Pada akhir PdP, murid-murid dapat:",kkMula:"Murid berjaya jika dapat:",
  induksi:"Set induksi: ",langkah:n=>`Langkah ${n}: `,penutup:"Penutup: ",kepala:/^(Set induksi|Langkah \d+|Penutup):\s*/,
  lk:["Guru menerangkan cara {SP} menggunakan {BBM}. Murid mengikut langkah guru.","Murid berlatih dalam kumpulan kecil. Guru membimbing kumpulan yang lemah.","Murid menyiapkan latihan buku teks secara individu."],
@@ -474,7 +474,7 @@ BHS.en={
  h:{kelas:"CLASS INFORMATION",guru:"TEACHER'S NAME",subjek:"SUBJECT",kls:"CLASS",minggu:"WEEK",tarikh:"DAY / DATE",masa:"TIME",hadir:"ATTENDANCE",
   dskp:"DSKP CONTENT",bab:"CHAPTER",sk:"CONTENT STANDARD",sp:"LEARNING STANDARD",obj:"OBJECTIVES",op:"LEARNING OBJECTIVES",kk:"SUCCESS CRITERIA",
   akt:"ACTIVITIES",pdpc:"LESSON ACTIVITIES",beza:"DIFFERENTIATED LEARNING",elemen:"ELEMENTS",strategi:"STRATEGY",bbm:"TEACHING AIDS",it:"THINKING TOOL",nilai:"MORAL VALUE",
-  pent:"ASSESSMENT",kaedah:"METHOD",pbd:k=>"ASSESSMENT "+k+" · target PL3",ref:"REFLECTION",refl:"REFLECTION",inter:"INTERVENTION"},
+  pent:"ASSESSMENT",ref:"REFLECTION",refl:"REFLECTION",inter:"INTERVENTION"},
  opMula:"By the end of the lesson, pupils will be able to:",kkMula:"Pupils are successful if:",
  induksi:"Set induction: ",langkah:n=>`Step ${n}: `,penutup:"Closure: ",kepala:/^(Set induction|Step \d+|Closure):\s*/,
  lk:["Using the {BBM}, the teacher models how to {SP}. Pupils follow the teacher's example.","Pupils practise in small groups. The teacher guides the groups that need more support.","Pupils complete the textbook exercise individually."],
@@ -618,8 +618,7 @@ function model(){
  B.push([H.dskp,[[H.bab,uniq(ps.map(x=>L.bab+" "+x.b.kod.replace(/\.0$/,"")+" : "+x.b.tajuk)).map(t=>({t}))],[H.sk,sks.map(x=>({t:x.kod+" "+x.teks}))],[H.sp,ps.map(x=>({t:x.kod+" "+x.teks}))]]]);
  B.push([H.obj,[[H.op,[{t:L.opMula},...num(ps.map(x=>L.objektif(x.teks,D.subjek)))]],[H.kk,[{t:L.kkMula},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" "+L.kkLembaran]:[])])]]]]);
  B.push([H.akt,[[H.pdpc,[{b:L.induksi,t:induksi(ps[0],s,p)},...L.lk.map((x,n)=>({b:L.langkah(n+1),t:fill(x,p)})),{b:L.penutup,t:pen}]],[H.beza,L.beza(p.bbm).map(t=>({t}))]]]);
- B.push([H.elemen,[[H.strategi,T(EL.st)],[H.bbm,T(uniq((p.bbm+L.lembaran).split(", ")).join(", "))],[H.it,T(EL.it)],[H.nilai,T(EL.ni)]]]);
- B.push([H.pent,[[H.kaedah,T(L.kaedah)],...sks.map(sk=>[H.pbd(sk.kod),num(sk.tp.slice(0,3))])]]);
+ B.push([H.elemen,[[H.strategi,T(EL.st)],[H.bbm,T(uniq((p.bbm+L.lembaran).split(", ")).join(", "))],[H.it,T(EL.it)],[H.nilai,T(EL.ni)],[H.pent,T(L.kaedah)]]]); /* tahap penguasaan (PBD) tidak dipaparkan lagi (wan, 28 Dis 2026) */
  B.push([H.ref,[[H.refl,G(L.refleksi(ps.map(x=>x.kod).join(", ")))],[H.inter,G()]]]);
  return {tajuk:L.tajuk,sub:`${L.subjek(D)} · ${L.tahap(D)}`,nama:DSKP[s].subjek,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
 }
@@ -628,7 +627,7 @@ const edSig=()=>bebas()?"BEBAS":[$("subj").value,...uniq(SPS)].join("|");
 let ED={};
 function edDari(txt){return txt.split("\n").map(x=>x.trim()).filter(Boolean).map(l=>{const m=l.match(L.kepala);return m?{b:m[0].trim()+" ",t:l.slice(m[0].length)}:{t:l}})}
 function edPakai(m){for(const k in ED){const [i,j,c]=k.split("-").map(Number),r=m.boxes[i]&&m.boxes[i][1][j];if(r&&r[c]){r[c]=edDari(ED[k]);if(!r[c].length)r[c]=[{t:""}]}}return m}
-function edSimpan(){save("edit",{sig:edSig(),ed:ED});$("edBuang").hidden=!Object.keys(ED).length}
+function edSimpan(){save("edit",{v:2,sig:edSig(),ed:ED});$("edBuang").hidden=!Object.keys(ED).length}
 function edReset(){ED={};edSimpan()}
 /* pratonton: kemas kini jalur ringkasan dan serlahkan sel yang berubah */
 let LALU=null;
@@ -804,7 +803,9 @@ $("kApps").addEventListener("click",async e=>{
  const hp=matchMedia("(pointer:coarse)").matches,u={wa:hp?"https://wa.me/?text="+encodeURIComponent(f.name):"https://web.whatsapp.com/",tele:"https://web.telegram.org/"}[app];
  $("kLangkah").innerHTML=`Fail <b>${esc(f.name)}</b> sudah dimuat turun. <a href="${u}" target="_blank" rel="noopener">Buka ${IKON[app][0]}</a> dan lampirkan fail itu.`;$("kLangkah").hidden=false});
 $("btnKongsi").addEventListener("click",kBuka);
-{const o=load("edit")||{};ED=o.sig===edSig()?o.ed||{}:{}}
+{const o=load("edit")||{};ED=o.sig===edSig()?o.ed||{}:{};
+ /* v1: PENTAKSIRAN kotak 5, REFLEKSI kotak 6. Kini PENTAKSIRAN baris akhir ELEMEN dan REFLEKSI kotak 5. */
+ if(!o.v)ED=Object.fromEntries(Object.entries(ED).flatMap(([k,t])=>k==="5-0-1"?[["4-4-1",t]]:k[0]==="5"?[]:[[k.replace(/^6-/,"5-"),t]]))}
 edSimpan();draw();
 }
 </script>

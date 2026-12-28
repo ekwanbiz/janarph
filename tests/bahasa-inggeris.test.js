@@ -18,8 +18,8 @@ test('semua SP subjek Inggeris: tiada ayat templat Bahasa Melayu', async () => {
     for (const s of Object.keys(DSKP).filter(k => /\(DLP\)|INGGERIS|^ADDITIONAL/.test(DSKP[k].subjek))) {
       const D = DSKP[s]; $('tahap').value = D.label + '-' + D.tahun; drawSubj(); $('subj').value = s; drawBab();
       for (const b of D.bidang) { $('bab').value = b.kod; SPS = b.sk.flatMap(k => k.sp.map(x => x.kod)).slice(0, 2); const m = model();
-        // teks DSKP sendiri (bab, SK, SP, TP) dibuang dahulu: hanya ayat templat yang disemak
-        const dskp = new Set([...m.boxes[1][1].flatMap(r => r[1].map(x => x.t)), ...m.boxes[5][1].slice(1).flatMap(r => r[1].map(x => x.t))]);
+        // teks DSKP sendiri (bab, SK, SP) dibuang dahulu: hanya ayat templat yang disemak
+        const dskp = new Set([...m.boxes[1][1].flatMap(r => r[1].map(x => x.t))]);
         o.push({ s, tajuk: m.tajuk, teks: JSON.stringify(m.boxes.map(([h, rs]) => [h, rs.map(r => r.map(c => Array.isArray(c) ? c.filter(x => !dskp.has(x.t)) : c))])) }); }
     }
     return o;
