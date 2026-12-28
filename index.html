@@ -125,9 +125,14 @@ legend.lbl{padding:12px 0 0;margin:0 0 5px}
 /* kertas RPH: hitam putih */
 .ednota{margin:0 0 10px;font-size:14px;color:var(--mu)}
 .edbuang{border:0;background:none;padding:0;margin-left:4px;font-weight:700;color:var(--ink);text-decoration:underline}
+@font-face{font-family:"Noto Naskh Arabic";font-weight:400;font-display:swap;src:url(font/noto-naskh-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Noto Naskh Arabic";font-weight:700;font-display:swap;src:url(font/noto-naskh-arabic-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
 .kertas{background:#fff;color:#000;padding:clamp(16px,3.6vw,44px);font-size:14px;line-height:1.55;box-shadow:0 1px 2px #1f2a4426,0 18px 40px -24px #1f2a4480}
 .kertas h2,.kertas .sub,.kotak h3{font:800 14px/1.55 "Inter",Arial,sans-serif;text-align:center}
 .kertas .sub{margin:4px 0 18px;font-weight:700}
+.kertas[dir=rtl]{font-family:Inter,"Noto Naskh Arabic",Arial,sans-serif;font-size:16px;line-height:1.8}
+.kertas[dir=rtl] :is(h2,h3,.sub){font-family:inherit;font-size:16px}
+.kertas[dir=rtl] .lk{text-align:right}
 .kotak{margin-top:12px}
 .kotak h3{padding:6px 10px;border:1px solid #000;border-bottom:0}
 .kotak table{width:100%;border-collapse:collapse;table-layout:fixed}
@@ -524,7 +529,68 @@ BHS.en={
 /* kata kerja depan SP Inggeris = semua kata kerja yang dikenali di atas */
 BHS.en.vrb=new RegExp("^("+[...new Set([...BHS.en.kk.flatMap(k=>k[1]),"carry out","find out","sound out","reproduce","engage","address","enjoy","appreciate","begin","indicate","check","extract","communicate","explore","generate","formulate","innovate","negate","ignore","copy","develop","draft","maintain","present","sort","disagree"])].sort((a,b)=>b.length-a.length).join("|")+")(?![\\w-])","i");
 BHS.en.sep=/^(,\s*(?:and\s+)?|\s+(?:and|or)\s+)/;
-const bahasaRPH=D=>D&&/\(DLP\)|INGGERIS|^ADDITIONAL/.test(D.subjek)?"en":"ms";
+/* PENDIDIKAN ISLAM, PQS dan PSI: SP dalam DSKP bertulisan Jawi, jadi seluruh RPH Jawi dan disusun kanan ke kiri (wan, 28 Dis 2026).
+   Ejaan ikut DSKP di mana ada; perlu disemak guru Pendidikan Islam. */
+const JAWI=/[\u0600-\u06ff\u0750-\u077f]/;
+/* BBM dalam data ditulis Rumi: ditukar perkataan demi perkataan */
+const BBM_JW=Object.fromEntries("25:25 adab:ادب air:اءير akhirat:اخيرة akhlak:اخلاق akidah:عقيدة al-quran:القرءان alat:الت alir:الير allah:الله amalan:عملن arab:عرب artikel:ارتيكل asmaul:أسماء asnaf:أصناف audio:اوديو aurat:عورة ayat:اية bacaan:باچاءن balutan:بالوتن baris:باريس batas:باتس berbaris:برباريس berjemaah:برجماعة bersambung:برسامبوڠ bertanda:برتندا biodata:بيوداتا buku:بوكو carta:چرتا cerita:چريتا contoh:چونتوه dalil:دليل debu:دبو demonstrasi:ديمونستراسي doa:دعاء fiqh:فقه gambar:ݢمبر garis:ݢاريس hadis:حديث hafazan:حفظن halal:حلال haram:حرام hari:هاري harian:هارين hijaiyah:هجائية hukum:حكوم husna:الحسنى huruf:حروف ibadah:عبادة iman:ايمان islam:إسلام istinjak:استنجاء jadual:جدوال jamak:جمع jawi:جاوي jenazah:جنازه jenis:جنيس jumaat:جمعة kad:كد kaedah:قاعده kafan:كافن kain:كاءين kajian:كاجين kalendar:كلندر kalimah:كلمة kalkulator:كلكولاتور kapan:كافن kata:كات keluarga:كلوارݢ kemungkaran:كموڠكرن kepada:كڤد kertas:كرتس kes:كيس khat:خط khutbah:خطبة kisah:قصه kitab:كتاب komunikasi:كومونيكاسي konsep:كونسيڤ latihan:لاتيهن lembaran:لمبرن mad:مد mahjung:مهجوڠ mahmudah/mazmumah:محمودة/مذمومة makan:ماكن makhraj:مخرج makkah:مكة maksud:مقصود malaikat:ملائكة mandi:مندي masa:ماس masjid:مسجد minda:ميندا mushaf:مصحف musafir:مسافر nabi:نبي najis:نجيس nama:نام padanan:ڤادنن pancaindera:ڤنچاءيندرا pendek:ڤينديق penemuan:ڤنموان pengajaran:ڤڠاجرن pengurusan:ڤڠوروسن perbandingan:ڤربنديڠن perbincangan:ڤربينچڠن peristiwa:ڤريستيوا perkataan:ڤركاتاءن peta:ڤتا puasa:ڤواسا qasar:قصر qiamullail:قيام_الليل rakaat:ركعة ramadan:رمضان rangkai:رڠكاي raya:راي rasul:رسول ringkas:ريڠكس rukun:ركن rumi-jawi:رومي-جاوي saf:صف sahabat:صحابة sains:ساءينس salam:سلام salasilah:سلسيله samawi:سماوي sapaan:ساڤاءن sebab:سبب sedekah:صدقه selawat:صلوات semenanjung:سمننجوڠ sifat:صيفت sirah:سيرة situasi:سيتواسي solat:صلاة suku:سوكو sukun:سكون sunat:سنة syaddah:شدة syarat:شرط tajwid:تجويد taklifi:تكليفي tamadun:تمدون tanah:تانه tanda:تندا tatacara:تاتاچارا tayamum:تيمم teks:تيكس teladan:تلادن terjemahan:ترجمهن tokoh:توكوه tulisan:توليسن turun:تورون usul:أصول video:ۏيديو wajib:واجب wuduk:وضوء zakat:زكاة zikir:ذكير".split(" ").map(x=>{const i=x.indexOf(":");return [x.slice(0,i),x.slice(i+1).replace("_"," ")]}));
+const VRB_JW="مڽاتاكن منجلسكن منرڠكن ممباچ مڠهورايكن منيلاي منچادڠكن مروموسكن مروموس مڠعملكن مڠعمل مڠاناليسيس مڠانالسيس مڠأناليسيس مڠڤليكاسيكن مڠڤليكاسي مڠعڤليكاسي مڠحفظ مڠحڤظ ملقساناكن ملقسناكن ملقسانكن منوليس مڠنلڤستي مڠنل ممبوقتيكن منجاءوهي منونايكن منجانا منجاديكن مڽنارايكن منجاݢ مننتوكن ممبينا ملازيمي ملازيمكن ممڤردڠركن ممڤرينچيكن ممڤراينچيكن ممبنديڠ ممبيذاكن مڠحياتي منچينتاءي مڠيلقكن منيڠݢلكن مڠهوبوڠكاءيتكن مڽبوت مرنچڠ منچونتوهي ممليهارا مڽنتوني منطاعتي ممبوداياكن مڽمڤورناكن ميقيني مياقيني ملاكوكن مڠاݢوڠي مڠحرمتي مڠحرماتي مماتوهي منانمكن منابوڠ ممنفعتكن مموڤوق مڠهرݢاءي ممباڠون ممڤرباءيقي ممولياكن مڠعمارهكن ممبري مڽايڠي منلادني مڠموكاكن مڠمبيل مڠوروس مڠهيندري ممهمي ممڤلاجري".split(" ");
+/* DSKP bercampur dua bentuk kaf dan ga: disamakan supaya kata kerja dikenali */
+const samaJw=t=>t.replace(/ک/g,"ك").replace(/ڬ/g,"ݢ");
+/* SP berbentuk "tajuk: (i) ... (ii) ..." atau diikuti matan hadis: kepala sahaja digunakan dalam ayat aktiviti */
+const kepalaJw=t=>{const h=t.replace(/[:.]?\s*(?:\(i\)|\bi\.)\s.*$/s,"").replace(/\.\s*عن\s.*$/s,"").trim();return /\s/.test(h)||!VRB_JW.includes(h)?h:t};
+BHS.jw={
+ rtl:1,koma:"، ",tajuk:"رنچاڠن ڤڠاجرن هارين",diisi:"(دايسي ݢورو)",dan:" دان ",
+ hari:["أحد","إثنين","ثلاث","رابو","خميس","جمعة","سبتو"],
+ bulan:["جانواري","فيبواري","مچ","اڤريل","مي","جون","جولاي","اوݢوس","سيڤتيمبر","اوكتوبر","نوۏيمبر","ديسيمبر"],
+ subjek:D=>({"PENDIDIKAN ISLAM":"ڤنديديقن إسلام","PENDIDIKAN AL-QURAN DAN AL-SUNNAH":"ڤنديديقن القرءان دان السنة","PENDIDIKAN SYARIAH ISLAMIAH":"ڤنديديقن شريعة إسلامية"})[D.subjek]||D.subjek,
+ tahap:D=>(D.label==="TAHUN"?"تاهون ":"تيڠكتن ")+D.tahun,bab:"باب",
+ bbm:t=>t.split(" ").map(w=>BBM_JW[w.toLowerCase()]||w).join(" "),topik:t=>samaJw(t).replace(/\.$/,""),bersih:t=>kepalaJw(samaJw(t)),
+ h:{kelas:"معلومت كلس",guru:"نام ݢورو",subjek:"سوبجيك",kls:"كلس",minggu:"ميڠݢو",tarikh:"هاري / تاريخ",masa:"ماس",hadir:"كحاضرن",
+  dskp:"كندوڠن DSKP",bab:"باب",sk:"ستندرد كندوڠن",sp:"ستندرد ڤمبلاجرن",obj:"اوبجيكتيف",op:"اوبجيكتيف ڤمبلاجرن",kk:"كريتيريا كجاياءن",
+  akt:"اكتيۏيتي",pdpc:"اكتيۏيتي ڤڠاجرن دان ڤمبلاجرن",beza:"ڤمبلاجرن تربيذا",elemen:"ايليمن",strategi:"ستراتيݢي",bbm:"باهن بنتو مڠاجر",it:"الت برفيكير",nilai:"نيلاي",
+  pent:"ڤنتقسيرن",kaedah:"قاعده",pbd:k=>"ڤنتقسيرن "+k+" · ساسرن تاهڤ ڤڠواساءن 3",ref:"ريفليكسي",refl:"ريفليكسي",inter:"اينترۏينسي"},
+ opMula:"ڤد اخير ڤڠاجرن دان ڤمبلاجرن، موريد-موريد داڤت:",kkMula:"موريد برجاي جك داڤت:",
+ induksi:"سيت ايندوكسي: ",langkah:n=>`لڠكه ${n}: `,penutup:"ڤنوتوڤ: ",kepala:/^(سيت ايندوكسي|لڠكه \d+|ڤنوتوڤ):\s*/,
+ lk:["ݢورو ممبري ڤنرڠن تنتڠ {SP} مڠݢوناكن {BBM}. موريد مڠيكوت چونتوه ݢورو.","موريد برلاتيه دالم كومڤولن كچيل. ݢورو ممبيمبيڠ كومڤولن يڠ لمه.","موريد مڽياڤكن لاتيهن بوكو تيكس سچارا اينديۏيدو."],
+ terapNilai:n=>` ݢورو منرڤكن نيلاي ${n}.`,
+ beza:b=>[`رنده: دبيمبيڠ ݢورو دڠن ${b}.`,"سدرهان: لاتيهن برڤاسڠن.","تيڠݢي: ممبينا سوءالن سنديري اونتوق راكن."],
+ lembaran:"، لمبرن كرجا",kaedah:"ڤمرهاتين ليسن دان حاصيل كرجا",
+ refleksi:k=>`____ / ____ موريد برجاي منچاڤاي اوبجيكتيف ڤمبلاجرن باݢي ستندرد ڤمبلاجرن ${k}.`,
+ lepas:x=>`ݢورو مڽوءال موريد تنتڠ ڤلاجرن لڤس، اياءيت ${x}. موريد منجواب سچارا ليسن دان ݢورو مڠاءيتكنڽ دڠن ڤلاجرن هاري اين.`,
+ /* pecahan (i), (ii) yang bermula dengan kata kerja sudah lengkap sebagai objektif: tajuk di depannya digugurkan */
+ objektif:t=>{t=samaJw(t).replace(/\.$/,"");const i=t.indexOf("(i) ");
+  if(i>0&&VRB_JW.includes(t.slice(i+4).split(/\s/)[0]))return t.slice(i)+".";
+  const h=kepalaJw(t),o=op(h),ekor=t.slice(h.length);
+  return o+(ekor||!opPecah(h)[0].length||/بتول|برادب|برتجويد|ترتيل|لنچر|تڤت|\(i\)/.test(h)?ekor:" دڠن بتول")+"."},
+ bil:["كوسوڠ","ساتو","دوا","تيݢ","امڤت","ليم","انم","توجوه","لاڤن","سمبيلن","سڤولوه"],
+ ukur:[(a,b)=>`سكورڠ-كورڠڽ ${a} درڤد ${b}`,(a,b,W)=>W(a)+" درڤد "+W(b),(a,b)=>`مينيموم ${a} درڤد ${b}`,(a,b)=>`سباڽق ${a} درڤد ${b}`],
+ kriteria:(u,k,sp)=>`${u} ${k||"سوءالن دجواب دڠن بتول"} باݢي ${sp}.`,kkLembaran:"سوءالن لمبرن كرجا دجواب دڠن بتول.",
+ kk:[["باچاءن دسمڤورناكن دڠن بتول",["ممباچ","مڠحفظ","مڠحڤظ","ممڤردڠركن"]],
+  ["ايسي ڤنتيڠ دترڠكن دڠن تڤت",["منجلسكن","منرڠكن","مڠهورايكن","ممبنديڠ","ممبيذاكن","مڠاناليسيس","مڠانالسيس","مڠأناليسيس","منيلاي","مروموسكن","مروموس","ممبوقتيكن","ممڤرينچيكن","ممڤراينچيكن","مڠهوبوڠكاءيتكن"]],
+  ["ايتم دجواب دڠن بتول",["مڽاتاكن","مڽبوت","مڠنل","مڽنارايكن","مناماكن"]],
+  ["ايتم دتوليس دڠن بتول",["منوليس","ممبينا"]],
+  ["لڠكه توݢسن دلقساناكن دڠن بتول",["ملقساناكن","ملقسناكن","ملاكوكن","مڠڤليكاسي","مڠڤليكاسيكن","مڠعڤليكاسي","منونايكن"]]],
+ opm:{"مڽاتاكن":"منوليس","منجلسكن":"منرڠكن","منرڠكن":"مڠهورايكن","مڠهورايكن":"منجلسكن","ملقساناكن":"ملاكوكن","ملقسناكن":"ملاكوكن","مڠنل":"مناماكن","مروموسكن":"ممبوات روموسن تنتڠ","مروموس":"ممبوات روموسن تنتڠ","منيلاي":"ممبري جوستيفيكاسي تنتڠ","مڠڤليكاسي":"مڠݢوناكن","مڠڤليكاسيكن":"مڠݢوناكن","مڠعڤليكاسي":"مڠݢوناكن"},
+ opx:["مڠحياتي","ممهمي","مڠهرݢاءي","ميقيني","مياقيني"],
+ vrb:new RegExp("^("+[...VRB_JW].sort((a,b)=>b.length-a.length).join("|")+")(?=[\\s،:.]|$)"),sep:/^(،\s*|\s+(?:دان|سرتا)\s+)/,
+ opBaki:(v,r)=>[v,r],
+ strat:["ڤمبلاجرن كوڤراتيف","ڤمبلاجرن اينكوءيري","ڤمبلاجرن كونتيكستوال","ڤمبلاجرن كونستروكتيۏيسمي","ڤمبلاجرن ماستري"].map(t=>t+"، برڤوستكن موريد"),
+ nilai:["كرجاسام","حرمت-مڠحرمتي","برتڠݢوڠجواب","راجين","برشكور","برديكاري","جوجور","كاسيه سايڠ","بربودي باهاس","توليرنسي"],
+ petaLalai:"ڤتا الير",
+ peta:[["ڤتا بوءيه برݢندا",["ممبنديڠ","ممبيذاكن","مڠاناليسيس","مڠانالسيس","مڠأناليسيس"]],["ڤتا تيتي",["مڠهوبوڠكاءيتكن"]],["ڤتا ڤلباݢاي الير",["مروموسكن","مروموس","منيلاي"]],["ڤتا داكڤ",["ممبينا"]],
+  ["ڤتا بوءيه",["منرڠكن","مڠهورايكن","منجلسكن"]],["ڤتا بولتن",["مڽاتاكن","مڽبوت","مڠنل","مڽنارايكن","ممباچ"]]],
+ ind:["ݢورو منونجوقكن {BBM} دان برتاڽ ببراڤ سوءالن تنتڠ {tajuk}. موريد ممبري ڤنداڤت سچارا ليسن دان ݢورو منچاتت جواڤن دڤاڤن توليس.",
+  "ݢورو مڠاءيتكن {tajuk} دڠن سيتواسي هارين موريد درومه دان دسكوله. موريد بركوڠسي ڤڠالمن سنديري، كمودين ݢورو ممڤركنلكن تاجوق ڤلاجرن.",
+  "ݢورو منجالنكن كويز ليسن ريڠكس بركاءيتن {tajuk}. موريد يڠ منجواب دڠن بتول منرڠكن جواڤن كڤد راكن.",
+  "ݢورو منايڠكن ݢمبر اتاو ۏيديو ڤينديق بركاءيتن {tajuk}. موريد مڽاتاكن اڤ يڠ دڤرهاتيكن دان ݢورو مڠاءيتكنڽ دڠن ڤلاجرن هاري اين.",
+  "ݢورو ممبوات ديمونستراسي ريڠكس مڠݢوناكن {BBM}. موريد ممرهاتيكن دان مڽاتاكن اڤ يڠ اكن دڤلاجري هاري اين.",
+  "ݢورو ممينتا موريد ممرهاتيكن {BBM}. موريد مڽبوت ڤركارا يڠ مريك تاهو تنتڠ {tajuk} دان ݢورو مڽنارايكنڽ."],
+ rum:["موريد مروموسكن ڤلاجرن دڠن بيمبيڠن ݢورو.","موريد منجواب تيݢ سوءالن ڤنتس تنتڠ {tajuk} سبلوم كلس تامت.","موريد مڽاتاكن ساتو ڤركارا يڠ دڤلاجري هاري اين.",
+  "موريد منونجوقكن تاهڤ كفهمن مڠݢوناكن كد لمڤو إشارت.","موريد منوليس ساتو ڤركارا يڠ دفهمي ڤد نوتا لكت دان منمڤلڽ دڤاڤن كلس.",
+  "موريد ممبوات ريفليكسي 3-2-1: تيݢ ڤركارا دڤلاجري، دوا ڤركارا منارق دان ساتو سوءالن.","موريد ملڠكڤكن ڤتا ميندا ريڠكس تنتڠ {tajuk} برسام-سام ݢورو."]
+};
+const bahasaRPH=D=>!D?"ms":/\(DLP\)|INGGERIS|^ADDITIONAL/.test(D.subjek)?"en":/^PENDIDIKAN (ISLAM|AL-QURAN|SYARIAH)/.test(D.subjek)?"jw":"ms";
 let L=BHS.ms; /* pek bagi RPH yang sedang dibina; ditetapkan oleh model() */
 const isDiisi=t=>Object.values(BHS).some(b=>b.diisi===t);
 const F=["tahap","subj","bab","kelas","masa","tarikh","minggu","guru","bJenis","bSubj","bCat"];
@@ -543,8 +609,8 @@ function drawSubj(){
  $("subj").disabled=!ks.length;$("spTambah").hidden=!ks.length;
  if(typeof syncCari==="function")syncCari();
 }
-const uniq=a=>[...new Set(a)];
-const dan=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+L.dan+a[a.length-1];
+const uniq=a=>[...new Set(a)],koma=()=>L.koma||", ";
+const dan=a=>a.length<2?a.join(""):a.slice(0,-1).join(koma())+L.dan+a[a.length-1];
 const babNow=s=>DSKP[s].bidang.find(b=>b.kod===$("bab").value)||DSKP[s].bidang[0];
 const opts=s=>babNow(s).sk.map(k=>`<optgroup label="${esc(k.kod+" "+k.teks)}">${k.sp.map(p=>`<option value="${esc(p.kod)}">${esc(p.kod+" "+p.teks)}</option>`).join("")}</optgroup>`).join("");
 const babSP=s=>babNow(s).sk.flatMap(k=>k.sp).map(p=>p.kod);
@@ -558,7 +624,7 @@ function drawSP(){
  $("spList").querySelectorAll("select").forEach((el,i)=>el.value=SPS[i]);
 }
 const fill=(t,p)=>t.replace(/\{SP\}/g,()=>p.teks).replace(/\{tajuk\}/g,()=>p.tajuk).replace(/\{BBM\}/g,()=>p.bbm);
-function tarikh(){const v=$("tarikh").value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return "";const [y,m,d]=v.split("-").map(Number);const t=new Date(y,m-1,d);return L.hari[t.getDay()]+", "+d+" "+L.bulan[m-1]+" "+y}
+function tarikh(){const v=$("tarikh").value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return "";const [y,m,d]=v.split("-").map(Number);const t=new Date(y,m-1,d);return L.hari[t.getDay()]+koma()+d+" "+L.bulan[m-1]+" "+y}
 let M=null;
 const RAT=[[2,4],[3,5],[3,4]];
 function opPecah(t){ // pisah kumpulan kata kerja depan: "Mendengar, memahami dan menyampaikan ..."
@@ -608,7 +674,7 @@ function model(){
  const s=$("subj").value,D=DSKP[s],A=allSP(s),ps=uniq(SPS).map(c=>A.find(x=>x.kod===c)).filter(Boolean);
  L=BHS[bahasaRPH(D)];const H=L.h;
  const low=t=>kecil(L.bersih(t).replace(/\.+$/,""));
- const p={teks:dan(ps.map(x=>low(x.teks))),tajuk:dan(uniq(ps.map(x=>L.topik(x.k.teks)))),bbm:uniq(ps.map(x=>L.bbm(x.bbm))).join(", ")};
+ const p={teks:dan(ps.map(x=>low(x.teks))),tajuk:dan(uniq(ps.map(x=>L.topik(x.k.teks)))),bbm:uniq(ps.map(x=>x.bbm.split(", ").map(L.bbm).join(koma()))).join(koma())};
  const EL=elemen(ps,s),pen=fill(rumusan(ps[0],A,s),p)+L.terapNilai(EL.ni);
  const val=i=>$(i).value.trim();
  const T=t=>[{t}],G=t=>[{t:t||L.diisi,g:1}],V=v=>v?T(v):G(),num=a=>a.map((t,i)=>({t:(i+1)+". "+t}));
@@ -618,10 +684,10 @@ function model(){
  B.push([H.dskp,[[H.bab,uniq(ps.map(x=>L.bab+" "+x.b.kod.replace(/\.0$/,"")+" : "+x.b.tajuk)).map(t=>({t}))],[H.sk,sks.map(x=>({t:x.kod+" "+x.teks}))],[H.sp,ps.map(x=>({t:x.kod+" "+x.teks}))]]]);
  B.push([H.obj,[[H.op,[{t:L.opMula},...num(ps.map(x=>L.objektif(x.teks,D.subjek)))]],[H.kk,[{t:L.kkMula},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" "+L.kkLembaran]:[])])]]]]);
  B.push([H.akt,[[H.pdpc,[{b:L.induksi,t:induksi(ps[0],s,p)},...L.lk.map((x,n)=>({b:L.langkah(n+1),t:fill(x,p)})),{b:L.penutup,t:pen}]],[H.beza,L.beza(p.bbm).map(t=>({t}))]]]);
- B.push([H.elemen,[[H.strategi,T(EL.st)],[H.bbm,T(uniq((p.bbm+L.lembaran).split(", ")).join(", "))],[H.it,T(EL.it)],[H.nilai,T(EL.ni)]]]);
+ B.push([H.elemen,[[H.strategi,T(EL.st)],[H.bbm,T(uniq((p.bbm+L.lembaran).split(koma())).join(koma()))],[H.it,T(EL.it)],[H.nilai,T(EL.ni)]]]);
  B.push([H.pent,[[H.kaedah,T(L.kaedah)],...sks.map(sk=>[H.pbd(sk.kod),num(sk.tp.slice(0,3))])]]);
- B.push([H.ref,[[H.refl,G(L.refleksi(ps.map(x=>x.kod).join(", ")))],[H.inter,G()]]]);
- return {tajuk:L.tajuk,sub:`${L.subjek(D)} · ${L.tahap(D)}`,nama:DSKP[s].subjek,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
+ B.push([H.ref,[[H.refl,G(L.refleksi(ps.map(x=>x.kod).join(koma())))],[H.inter,G()]]]);
+ return {tajuk:L.tajuk,rtl:!!L.rtl,sub:`${L.subjek(D)} · ${L.tahap(D)}`,nama:DSKP[s].subjek,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
 }
 /* SUNTINGAN TERUS: kunci "kotak-baris-sel"; reset bila subjek/bab/SP bertukar */
 const edSig=()=>bebas()?"BEBAS":[$("subj").value,...uniq(SPS)].join("|");
@@ -647,7 +713,7 @@ function draw0(){
  if(typeof syncCari==="function")syncCari();
  ["dlBtn","btnKongsi"].forEach(i=>$(i).disabled=!ada());
  if(!ada()){M=null;$("kertas").innerHTML='<p class="kosong" style="text-align:center;padding:40px 0">Belum ada data DSKP untuk peringkat ini.</p>';return}
- M=edPakai(model());$("kertas").innerHTML=htmlKertas(M);
+ M=edPakai(model());$("kertas").dir=M.rtl?"rtl":"ltr";$("kertas").lang=M.rtl?"ms-Arab":"ms";$("kertas").innerHTML=htmlKertas(M);
 }
 /* ---------- MUAT TURUN ---------- */
 const libs={};
@@ -666,7 +732,9 @@ async function simpan(blob,name){
 /* petunjuk "(diisi guru)" di skrin sahaja: ruang itu kosong dalam Word dan PDF */
 const kosongkan=m=>({...m,boxes:m.boxes.map(([h,rs])=>[h,rs.map(r=>r.map(c=>Array.isArray(c)?c.map(x=>isDiisi(x.t)?{t:""}:x):c))])});
 /* --- skrin --- */
-const para=a=>a.map(x=>`<p class="lk">${x.b?`<b>${esc(x.b)}</b>`:""}${x.g?`<span class="kosong${isDiisi(x.t)?" petunjuk":""}">${esc(x.t)}</span>`:esc(x.t)}</p>`).join("");
+/* nilai Rumi atau nombor (kelas, masa) dalam RPH Jawi dibaca kiri ke kanan */
+const arah=t=>JAWI.test(t)?"rtl":"ltr";
+const para=a=>a.map(x=>`<p class="lk"${L.rtl?` dir="${arah(x.b||x.t)}"`:""}>${x.b?`<b>${esc(x.b)}</b>`:""}${x.g?`<span class="kosong${isDiisi(x.t)?" petunjuk":""}">${esc(x.t)}</span>`:esc(x.t)}</p>`).join("");
 const atr=k=>` contenteditable="true" spellcheck="false" data-k="${k}"${ED[k]!=null?' class="ubah"':""}`;
 /* k = kunci suntingan "kotak-baris-sel" */
 const htmlKertas=m=>`<h2>${esc(m.tajuk)}</h2><div class="sub">${esc(m.sub)}</div>`+m.boxes.map(([h,rs],i)=>`<div class="kotak"><h3>${esc(h)}</h3><table>${rs.some(r=>r.length>2)?`<colgroup>${[17,33,17,33].map(w=>`<col style="width:${w}%">`).join("")}</colgroup>`:""}${rs.map((r,j)=>r.length>2?`<tr class="dua">${[0,2].map(c=>`<td>${esc(r[c])}</td><td${atr(`${i}-${j}-${c+1}`)}>${para(r[c+1])}</td>`).join("")}</tr>`:`<tr><td>${esc(r[0])}</td><td colspan="3"${atr(`${i}-${j}-1`)}>${para(r[1])}</td></tr>`).join("")}</table></div>`).join("");
@@ -677,39 +745,41 @@ async function buatDocx(m){
  m=kosongkan(m);
  await lib("https://cdn.jsdelivr.net/npm/docx@9.7.1/dist/index.iife.js");
  const X=window.docx,F="Inter",P=X.Paragraph,C=X.AlignmentType.CENTER;
- const run=(t,o={})=>new X.TextRun({text:t,font:F,size:20,...o}),W=n=>({size:n,type:X.WidthType.DXA});
+ const jw=m.rtl,run=(t,o={})=>new X.TextRun({text:t,font:jw?{ascii:F,hAnsi:F,cs:"Times New Roman"}:F,size:20,...(jw&&JAWI.test(t)?{rightToLeft:true,sizeComplexScript:26}:{}),...o}),W=n=>({size:n,type:X.WidthType.DXA});
  const cell=(ch,o={})=>new X.TableCell({children:ch,margins:{top:60,bottom:60,left:100,right:100},...o});
- const isi=a=>a.map(x=>new P({spacing:{after:40},children:[...(x.b?[run(x.b,{bold:true})]:[]),run(x.t,x.g?{color:"777777"}:{})]}));
+ const bidi=t=>!jw?{}:JAWI.test(t)?{bidirectional:true}:{alignment:X.AlignmentType.RIGHT};
+ const isi=a=>a.map(x=>new P({spacing:{after:40},...bidi(x.b||x.t),children:[...(x.b?[run(x.b,{bold:true})]:[]),run(x.t,x.g?{color:"777777"}:{})]}));
  const rows=m.boxes.flatMap(([h,rs])=>[
-  new X.TableRow({cantSplit:true,children:[cell([new P({keepNext:true,alignment:C,children:[run(h,{bold:true})]})],{columnSpan:DX.length,width:W(10100)})]}),
-  ...rs.map(r=>new X.TableRow({children:selGrid(r,rs,DX).map(c=>cell(c.isi?isi(c.s):[new P({children:[run(c.s,{bold:true})]})],{width:W(c.w),columnSpan:c.span}))}))]);
+  new X.TableRow({cantSplit:true,children:[cell([new P({keepNext:true,bidirectional:jw,alignment:C,children:[run(h,{bold:true})]})],{columnSpan:DX.length,width:W(10100)})]}),
+  ...rs.map(r=>new X.TableRow({children:selGrid(r,rs,DX).map(c=>cell(c.isi?isi(c.s):[new P({...bidi(c.s),children:[run(c.s,{bold:true})]})],{width:W(c.w),columnSpan:c.span}))}))]);
  const doc=new X.Document({fonts:[{name:"Inter",data:b64u8(INTER_R)}],sections:[{properties:{page:{margin:{top:900,bottom:900,left:900,right:900,header:500}}},children:[
-  new P({alignment:C,children:[run(m.tajuk,{bold:true})]}),new P({alignment:C,spacing:{after:200},children:[run(m.sub,{bold:true})]}),
-  new X.Table({width:W(10100),columnWidths:DX,layout:X.TableLayoutType.FIXED,rows})]}]});
+  new P({bidirectional:jw,alignment:C,children:[run(m.tajuk,{bold:true})]}),new P({bidirectional:jw,alignment:C,spacing:{after:200},children:[run(m.sub,{bold:true})]}),
+  new X.Table({visuallyRightToLeft:jw,width:W(10100),columnWidths:DX,layout:X.TableLayoutType.FIXED,rows})]}]});
  return X.Packer.toBlob(doc)}
 async function buatPdf(m){
  m=kosongkan(m);
  await lib("https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js");
  await lib("https://cdn.jsdelivr.net/npm/jspdf-autotable@5.0.9/dist/jspdf.plugin.autotable.min.js");
- const doc=new window.jspdf.jsPDF({unit:"mm",format:"a4"}),pad=1.8;
+ const doc=new window.jspdf.jsPDF({unit:"mm",format:"a4"}),pad=1.8,jw=m.rtl,TB=jw?17:11.5; /* tinggi baris (pt): huruf Jawi lebih tinggi */
+ if(jw){doc.setLineHeightFactor(TB/10);await Promise.all([400,700].map(w=>document.fonts.load(w+' 12px "Noto Naskh Arabic"',"ڤ")))}
  doc.addFileToVFS("Inter-R.ttf",INTER_R);doc.addFont("Inter-R.ttf","Inter","normal");doc.addFileToVFS("Inter-B.ttf",INTER_B);doc.addFont("Inter-B.ttf","Inter","bold");
  /* Inter tiada huruf Cina, Tamil, Arab/Jawi dan sesetengah simbol. Baris begitu dilukis dengan font pelayar, kemudian diletak sebagai gambar. */
- const PT=25.4/72,SK=4,kv=document.createElement("canvas").getContext("2d"),gbr={},fon=b=>`${b?"700 ":""}${10*SK}px Inter,"Noto Sans","Segoe UI",sans-serif`,meta=doc.getFont("Inter","normal").metadata;
+ const PT=25.4/72,SK=4,kv=document.createElement("canvas").getContext("2d"),gbr={},fon=b=>`${b?"700 ":""}${(jw?12:10)*SK}px Inter,${jw?'"Noto Naskh Arabic",':""}"Noto Sans","Segoe UI",sans-serif`,meta=doc.getFont("Inter","normal").metadata;
  const asing=t=>[...t].some(c=>c.codePointAt(0)>32&&!meta.characterToGlyph(c.codePointAt(0)));
  const pecah=(t,mm,b)=>{kv.font=fon(b);const had=mm/PT*SK,o=[];let q="";for(const k of t.match(/[\u2e80-\u9fff\uff00-\uffef]|[^\s\u2e80-\u9fff\uff00-\uffef]+\s*|\s+/g)||[]){if(q&&kv.measureText((q+k).trimEnd()).width>had){o.push(q.trimEnd());q=k}else q+=k}return q.trim()?[...o,q.trimEnd()]:o};
- const lukis=(t,b)=>{kv.font=fon(b);const w=Math.ceil(kv.measureText(t).width)+4,h=15*SK;kv.canvas.width=w;kv.canvas.height=h;kv.font=fon(b);kv.fillStyle="#000";kv.textBaseline="alphabetic";kv.fillText(t,2,11*SK);return {u:kv.canvas.toDataURL("image/png"),w:w/SK*PT,h:h/SK*PT}};
+ const lukis=(t,b)=>{kv.font=fon(b);const w=Math.ceil(kv.measureText(t).width)+4,h=(jw?21:15)*SK;kv.canvas.width=w;kv.canvas.height=h;kv.font=fon(b);kv.direction=jw?arah(t):"ltr";kv.textAlign="left";kv.fillStyle="#000";kv.textBaseline="alphabetic";kv.fillText((jw&&JAWI.test(t)?"\u061c":"")+t,2,(jw?14:11)*SK);return {u:kv.canvas.toDataURL("image/png"),w:w/SK*PT,h:h/SK*PT}};
  const baris=(t,mm,b)=>asing(t)?pecah(t,mm,b).map(q=>{const id="\u00a7"+Object.keys(gbr).length+"\u00a7";gbr[id]=lukis(q,b);return id}).join("\n"):t;
  const tajuk=(t,y)=>{doc.setFont("Inter","bold");doc.setTextColor(0);
-  if(asing(t)){const i=lukis(t,true),k=Math.min(1,182/i.w),w=i.w*k;doc.addImage(i.u,"PNG",105-w/2,y-11*PT*k,w,i.h*k);return}
+  if(asing(t)){const i=lukis(t,true),k=Math.min(1,182/i.w),w=i.w*k;doc.addImage(i.u,"PNG",105-w/2,y-(jw?14:11)*PT*k,w,i.h*k);return}
   doc.setFontSize(10);const w=doc.getTextWidth(t);if(w>182)doc.setFontSize(1820/w);doc.text(t,105,y,{align:"center"})};
  tajuk(m.tajuk,16);tajuk(m.sub.replace("·","-"),22);
  const teks=(a,mm)=>a.map(x=>baris((x.b||"")+x.t,mm)).join("\n");
  const body=m.boxes.flatMap(([h,rs])=>[[{content:baris(h,178,true),colSpan:MM.length,styles:{fontStyle:"bold",halign:"center"}}],
-  ...rs.map(r=>selGrid(r,rs,MM).map(c=>({content:c.isi?teks(c.s,c.w-2*pad-.4):baris(c.s,c.w-2*pad-.4,true),colSpan:c.span,styles:c.isi?(c.s.every(x=>x.g)?{textColor:110}:{}):{fontStyle:"bold"}})))]);
- doc.autoTable({theme:"grid",rowPageBreak:"avoid",startY:27,margin:{left:14,right:14},body,columnStyles:Object.fromEntries(MM.map((w,i)=>[i,{cellWidth:w}])),
-  styles:{font:"Inter",fontSize:10,textColor:0,lineColor:0,lineWidth:.2,cellPadding:pad,valign:"top"},
+  ...rs.map(r=>(jw?a=>a.reverse():a=>a)(selGrid(r,rs,MM)).map(c=>({content:c.isi?teks(c.s,c.w-2*pad-.4):baris(c.s,c.w-2*pad-.4,true),colSpan:c.span,styles:c.isi?(c.s.every(x=>x.g)?{textColor:110}:{}):{fontStyle:"bold"}})))]);
+ doc.autoTable({theme:"grid",rowPageBreak:"avoid",startY:27,margin:{left:14,right:14},body,columnStyles:Object.fromEntries((jw?[...MM].reverse():MM).map((w,i)=>[i,{cellWidth:w}])),
+  styles:{font:"Inter",fontSize:10,textColor:0,lineColor:0,lineWidth:.2,cellPadding:pad,valign:"top",halign:jw?"right":"left"},
   willDrawCell:({cell:c})=>{c.gb=[];c.text=c.text.map((t,i)=>gbr[t]?(c.gb.push([i,gbr[t]]),""):t)},
-  didDrawCell:({cell:c})=>c.gb.forEach(([i,q])=>doc.addImage(q.u,"PNG",c.x+c.padding("left")-2/SK*PT,c.y+c.padding("top")+(i*11.5-2.3)*PT,q.w,q.h))});
+  didDrawCell:({cell:c})=>c.gb.forEach(([i,q])=>doc.addImage(q.u,"PNG",jw?(c.styles.halign==="center"?c.x+(c.width-q.w)/2:c.x+c.width-c.padding("right")-q.w+2/SK*PT):c.x+c.padding("left")-2/SK*PT,c.y+c.padding("top")+(i*TB-(jw?1.5:2.3))*PT,q.w,q.h))});
  return doc.output("blob")}
 async function muat(jenis,btn){
  if(!M){toast("Pilih subjek yang ada data dahulu.");return}

@@ -9,12 +9,12 @@ test('semua subjek: nilai Penutup sama dengan Elemen', async () => {
     const $ = i => document.getElementById(i), tukar = (e, v) => { e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }, o = [];
     for (const t of [...$('tahap').options].filter(t => t.value !== 'BEBAS-0')) { tukar($('tahap'), t.value);
       for (const s of [...$('subj').options]) { tukar($('subj'), s.value);
-        const nilai = [...document.querySelectorAll('#kertas tr')].find(r => ['NILAI', 'MORAL VALUE'].includes(r.cells[0].textContent)).cells[1].textContent.toLowerCase();
+        const nilai = [...document.querySelectorAll('#kertas tr')].find(r => ['NILAI', 'MORAL VALUE', 'نيلاي'].includes(r.cells[0].textContent)).cells[1].textContent.toLowerCase();
         o.push({ s: s.value, nilai, teks: $('kertas').innerText }); } }
     return o;
   });
   assert.ok(hasil.length > 200);
-  for (const h of hasil) { assert.ok(h.teks.includes(`Guru menerapkan nilai ${h.nilai}.`) || h.teks.includes(`The teacher instils the value of ${h.nilai}.`), h.s); assert.doesNotMatch(h.teks, /undefined|\{[A-Za-z]+\}/, h.s); }
+  for (const h of hasil) { assert.ok(h.teks.includes(`Guru menerapkan nilai ${h.nilai}.`) || h.teks.includes(`The teacher instils the value of ${h.nilai}.`) || h.teks.includes(`ݢورو منرڤكن نيلاي ${h.nilai}.`), h.s); assert.doesNotMatch(h.teks, /undefined|\{[A-Za-z]+\}/, h.s); }
   assert.deepEqual(p.ralat, []);
 });
 
