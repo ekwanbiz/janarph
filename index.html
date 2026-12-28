@@ -375,12 +375,158 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const load=(k,d)=>{try{const v=localStorage.getItem("janarph-"+k);return v?JSON.parse(v):d}catch(e){return d}};
 const save=(k,v)=>{try{localStorage.setItem("janarph-"+k,JSON.stringify(v))}catch(e){}};
-const HARI7=["Ahad","Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu"];
-const BLN=["Januari","Februari","Mac","April","Mei","Jun","Julai","Ogos","September","Oktober","November","Disember"];
-const FMT0={kr:"auto",st:"Koperatif, berpusatkan murid",it:"i-Think Peta Alir",kd:"Pemerhatian lisan dan hasil kerja",ind:"Guru menunjukkan {BBM} dan bertanya soalan tentang {tajuk}. Murid menjawab secara lisan.",lk:"Guru menerangkan cara {SP} menggunakan {BBM}. Murid mengikut langkah guru.\nMurid berlatih dalam kumpulan kecil. Guru membimbing kumpulan yang lemah.\nMurid menyiapkan latihan buku teks secara individu.",pen:"Murid merumuskan pelajaran dengan bimbingan guru. Guru menerapkan nilai {nilai}."};
-let FMT={...FMT0};const FK={};
 const allSP=s=>DSKP[s].bidang.flatMap(b=>b.sk.flatMap(k=>k.sp.map(p=>({...p,b,k}))));
 const pick=a=>a[Math.floor(Math.random()*a.length)];
+/* PEK BAHASA: semua ayat templat RPH. Subjek memilih peknya sendiri (bahasaRPH); borang app kekal Bahasa Melayu.
+   Tambah bahasa: satu lagi pek dengan medan yang sama. */
+const HARI7=["Ahad","Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu"];
+const BLN=["Januari","Februari","Mac","April","Mei","Jun","Julai","Ogos","September","Oktober","November","Disember"];
+const besar=t=>t.replace(/^./,c=>c.toUpperCase()),kecil=t=>t.replace(/^./,c=>c.toLowerCase());
+const BHS={};
+BHS.ms={
+ tajuk:"RANCANGAN PENGAJARAN HARIAN",diisi:"(diisi guru)",hari:HARI7,bulan:BLN,dan:" dan ",
+ subjek:D=>D.subjek,tahap:D=>D.label+" "+D.tahun,bab:"Bab",bbm:t=>t,topik:t=>t.toLowerCase(),bersih:t=>t,
+ h:{kelas:"MAKLUMAT KELAS",guru:"NAMA GURU",subjek:"SUBJEK",kls:"KELAS",minggu:"MINGGU",tarikh:"HARI / TARIKH",masa:"MASA",hadir:"KEHADIRAN",
+  dskp:"KANDUNGAN DSKP",bab:"BAB",sk:"STANDARD KANDUNGAN",sp:"STANDARD PEMBELAJARAN",obj:"OBJEKTIF",op:"OBJEKTIF PEMBELAJARAN",kk:"KRITERIA KEJAYAAN",
+  akt:"AKTIVITI",pdpc:"AKTIVITI PDPC",beza:"PEMBELAJARAN TERBEZA",elemen:"ELEMEN",strategi:"STRATEGI",bbm:"BBM",it:"ALAT BERFIKIR",nilai:"NILAI",
+  pent:"PENTAKSIRAN",kaedah:"KAEDAH",pbd:k=>"PBD "+k+" · sasaran TP3",ref:"REFLEKSI",refl:"REFLEKSI",inter:"INTERVENSI"},
+ opMula:"Pada akhir PdP, murid-murid dapat:",kkMula:"Murid berjaya jika dapat:",
+ induksi:"Set induksi: ",langkah:n=>`Langkah ${n}: `,penutup:"Penutup: ",kepala:/^(Set induksi|Langkah \d+|Penutup):\s*/,
+ lk:["Guru menerangkan cara {SP} menggunakan {BBM}. Murid mengikut langkah guru.","Murid berlatih dalam kumpulan kecil. Guru membimbing kumpulan yang lemah.","Murid menyiapkan latihan buku teks secara individu."],
+ terapNilai:n=>` Guru menerapkan nilai ${n.toLowerCase()}.`,
+ beza:b=>[`Rendah: dibimbing guru dengan ${b}.`,"Sederhana: latihan berpasangan.","Tinggi: membina soalan sendiri untuk rakan."],
+ lembaran:", lembaran kerja",kaedah:"Pemerhatian lisan dan hasil kerja",
+ refleksi:k=>`____ / ____ murid berjaya mencapai objektif pembelajaran SP ${k}.`,
+ lepas:x=>`Guru menyoal murid tentang pembelajaran lepas, iaitu ${x}. Murid menjawab secara lisan dan guru mengaitkannya dengan pelajaran hari ini.`,
+ /* ayat objektif: SP Cina, Tamil dan Arab ikut teks asal, tanpa ekor Bahasa Melayu (wan, 24 Dis 2026). Jawi tidak termasuk. */
+ objektif:(t,subjek)=>/[\u4e00-\u9fff\u0b80-\u0bff]/.test(t)||/ARAB/.test(subjek)&&/[\u0600-\u06ff]/.test(t)?t:op(t)+" dengan betul.",
+ bil:["kosong","satu","dua","tiga","empat","lima","enam","tujuh","lapan","sembilan","sepuluh"],
+ ukur:[(a,b)=>`Sekurang-kurangnya ${a} daripada ${b}`,(a,b,W)=>besar(W(a))+" daripada "+W(b),(a,b)=>`Minimum ${a} daripada ${b}`,(a,b)=>`Sebanyak ${a} daripada ${b}`],
+ kriteria:(u,k,sp)=>`${u} ${k||"soalan dijawab dengan betul"} bagi ${sp}.`,kkLembaran:"soalan lembaran kerja dijawab dengan betul.",
+ kk:[["item dijawab dengan betul",["menamakan","menyebut","menyatakan","mengenal","menyenaraikan","mengecam","memadankan","memahami"]],
+ ["soalan diselesaikan dengan betul",["menyelesaikan","menambah","menolak","mendarab","membahagi","mengira","menentukan","menganggar","mengukur","menukar","membundarkan","menyusun","mengelaskan"]],
+ ["soalan kefahaman dijawab dengan betul",["membaca"]],
+ ["maklumat penting dinyatakan semula dengan tepat",["mendengar"]],
+ ["item ditulis dengan betul",["menulis","membina","menghasilkan","mencipta","melukis","melabel","merekod"]],
+ ["isi penting diterangkan dengan tepat",["menerangkan","menjelaskan","menghuraikan","membanding","membandingkan","membezakan","mengaitkan","menganalisis","menilai","mewajarkan","merumuskan","meramalkan","mentafsir"]],
+ ["langkah tugasan dilaksanakan dengan betul",["menggunakan","mengaplikasikan","melakukan","mempraktikkan","menjalankan","mendemonstrasikan","bertutur","menyampaikan","mendeklamasikan","melakonkan","menyanyikan","membuat"]]],
+ /* OP: kata kerja depan SP ditukar ikut senarai ini; selebihnya ikut SP */
+ opm:{"mengenal pasti":"menyatakan","mengenal":"menyatakan","mengenali":"menamakan","mengetahui":"menyatakan","memahami":"menerangkan",
+ "menerangkan":"menghuraikan","menghuraikan":"menjelaskan","menjelaskan":"menerangkan","memerihalkan":"menerangkan","mentafsir":"menerangkan maksud",
+ "mengaplikasikan":"menggunakan","menganalisis":"membanding beza","membandingkan":"membanding beza","membanding":"membanding beza","membezakan":"membanding beza",
+ "menilai":"memberi justifikasi tentang","mewajarkan":"memberi justifikasi tentang","merumuskan":"membuat rumusan tentang","mengulas":"memberi ulasan tentang","membincangkan":"menghuraikan",
+ "meramal":"membuat ramalan tentang","meramalkan":"membuat ramalan tentang","menaakul":"memberi alasan tentang","menyiasat":"menjalankan penyiasatan tentang","memerhati":"merekod pemerhatian tentang",
+ "mencipta":"menghasilkan","menghasilkan":"membina","membina":"menghasilkan","mereka bentuk":"menghasilkan reka bentuk","merancang":"menyediakan rancangan",
+ "menamakan":"menyebut","menyebut":"menyatakan","menyatakan":"menulis","menyenaraikan":"menulis","mengecam":"menamakan",
+ "menentukan":"mencari","mengira":"menghitung","mengelaskan":"mengasingkan","mengkategorikan":"mengasingkan","menyusun":"mengatur",
+ "menyampaikan":"melaporkan","berkomunikasi":"menyampaikan","membentang":"membentangkan","mempersembahkan":"membentangkan",
+ "menghayati":"menyatakan pengajaran daripada","menghargai":"menyatakan kepentingan","mengamalkan":"menunjukkan","mempamerkan":"menunjukkan","mendemonstrasikan":"menunjukkan cara",
+ "melaksanakan":"melakukan","melakukan":"melaksanakan","mempraktikkan":"melakukan","mengaitkan":"menghubungkaitkan","mengumpul":"mengumpulkan"},
+ /* kata kerja yang dibuang jika bergabung dengan kata kerja lain (tak boleh diperhati) */
+ opx:["memahami","mengetahui","menghayati","menghargai"],
+ vrb:/^(mengenal pasti|mereka bentuk|(?:me|be|ber)[a-z]+)/i,sep:/^(,\s*|\s+dan\s+)/,
+ opBaki:(v,r)=>[v,r.replace(/\buntuk mengenal pasti\b/g,"untuk menyatakan")],
+ strat:["Pembelajaran koperatif, berpusatkan murid","Pembelajaran inkuiri, berpusatkan murid","Pembelajaran kontekstual, berpusatkan murid","Pembelajaran konstruktivisme, berpusatkan murid","Pembelajaran masteri, berpusatkan murid"],
+ nilai:["Kerjasama","Hormat-menghormati","Bertanggungjawab","Rajin","Bersyukur","Berdikari","Jujur","Kasih sayang","Berhemah tinggi","Toleransi"],
+ petaLalai:"Peta Alir",
+ peta:[["Peta Buih Berganda",["membanding","membandingkan","membezakan","menganalisis","membanding beza"]],
+ ["Peta Pokok",["mengelaskan","mengkategorikan","mengasingkan","mengumpulkan"]],
+ ["Peta Titi",["mengaitkan","menghubungkaitkan","mentafsir"]],
+ ["Peta Pelbagai Alir",["meramal","meramalkan","merumuskan","menilai","mewajarkan","menaakul"]],
+ ["Peta Dakap",["membina","menghasilkan","mencipta","mereka bentuk","melabel"]],
+ ["Peta Buih",["menerangkan","menghuraikan","memerihalkan","menjelaskan","membincangkan"]],
+ ["Peta Bulatan",["menamakan","menyatakan","menyebut","menyenaraikan","mengenal","mengenal pasti","mengecam","mendengar","membaca"]],
+ ["Peta Alir",["menyusun","mengatur","menyelesaikan","menambah","menolak","mendarab","membahagi","mengira","menentukan","mengukur","menulis","menggunakan","mengaplikasikan","melakukan"]]],
+ /* SET INDUKSI: SP pertama subtopik (SK) = induksi umum, 6 jenis bergilir ikut SP; SP sambungan = guru menyoal pembelajaran lepas */
+ ind:[
+ "Guru menunjukkan {BBM} dan bertanya beberapa soalan cetusan tentang {tajuk}. Murid memberi pendapat secara lisan dan guru mencatat jawapan di papan tulis.",
+ "Guru mengaitkan {tajuk} dengan situasi harian murid di rumah dan di sekolah. Murid berkongsi pengalaman sendiri, kemudian guru memperkenalkan tajuk pelajaran.",
+ "Guru menjalankan permainan teka-teki ringkas berkaitan {tajuk}. Murid yang meneka dengan betul menerangkan jawapan kepada rakan.",
+ "Guru menayangkan gambar atau video pendek berkaitan {tajuk}. Murid menyatakan apa yang diperhatikan dan guru mengaitkannya dengan pelajaran hari ini.",
+ "Guru membuat demonstrasi ringkas menggunakan {BBM}. Murid meramal hasilnya sebelum guru menunjukkan jawapan sebenar.",
+ "Guru meminta murid melihat dan memegang {BBM}. Murid menyebut perkara yang mereka tahu tentang {tajuk} dan guru menyenaraikannya."],
+ /* PENUTUP: ayat rumusan bergilir ikut SP dan tarikh (7 ayat supaya 5 hari berturut-turut tidak sama) */
+ rum:["Murid merumuskan pelajaran dengan bimbingan guru.",
+ "Murid menjawab tiga soalan pantas tentang {tajuk} sebelum kelas tamat.",
+ "Murid menyatakan satu perkara yang dipelajari hari ini.",
+ "Murid menunjukkan tahap kefahaman menggunakan kad lampu isyarat.",
+ "Murid menulis satu perkara yang difahami pada nota lekat dan menampalnya di Parking Lot.",
+ "Murid membuat refleksi 3-2-1: tiga perkara dipelajari, dua perkara menarik dan satu soalan.",
+ "Murid melengkapkan peta minda ringkas tentang {tajuk} bersama-sama guru."]
+};
+/* BI, Kesusasteraan Inggeris, Additional Science dan semua subjek DLP */
+const NAMA_EN={"BAHASA INGGERIS":"ENGLISH LANGUAGE","KESUSASTERAAN INGGERIS":"LITERATURE IN ENGLISH","MATEMATIK TAMBAHAN":"ADDITIONAL MATHEMATICS","MATEMATIK":"MATHEMATICS","SAINS":"SCIENCE","BIOLOGI":"BIOLOGY","FIZIK":"PHYSICS","KIMIA":"CHEMISTRY"};
+/* BBM Matematik (DLP) Tahun 3-6 dalam data masih Bahasa Melayu */
+const BBM_EN={"kad nombor":"number cards","kad pola nombor":"number pattern cards","carta nilai tempat":"place value chart","carta seratus nombor":"hundred chart","balang guli":"jar of marbles","garis nombor":"number line","kad masalah harian":"daily problem cards","abakus 4:1":"4:1 abacus","batang aiskrim":"ice cream sticks","kad fakta darab":"multiplication fact cards","biji guli":"marbles","kad operasi bergabung":"mixed operation cards","kad ayat matematik":"number sentence cards","kad pecahan":"fraction cards","petak seratus":"hundred grid","wang mainan":"play money","contoh mata wang ASEAN":"samples of ASEAN currencies","contoh mata wang asing":"samples of foreign currencies","tabung simpanan":"savings box","jadual waktu kelas":"class timetable","model muka jam":"clock face model","kalendar Masihi":"calendar","pembaris meter":"metre ruler","alat penimbang":"weighing scale","bikar penyukat":"measuring beaker","model pepejal prisma":"prism models","kepingan poligon":"polygon tiles","cermin dan kertas lipat":"mirror and folding paper","grid koordinat":"coordinate grid","jadual data":"data table","carta pai":"pie chart","contoh kad dan cek":"sample cards and cheques","protraktor dan kepingan bentuk":"protractor and shape tiles","pembaris dan sesiku":"ruler and set square","kertas grid sentimeter":"centimetre grid paper","kubus unit":"unit cubes","kad nisbah":"ratio cards","carta piktograf":"pictograph chart","kad situasi kewangan":"financial situation cards","risalah harga dan resit":"price leaflets and receipts","peta zon masa dunia":"world time zone map","jangka lukis dan kertas":"compasses and paper","dadu dan syiling":"dice and coins"};
+/* SP yang tidak bermula dengan kata kerja dasar, dan ejaan silap dalam DSKP: dibetulkan dalam ayat templat sahaja */
+const BERSIH_EN=[[/^[a-z ]+ skills?: ?/i,""],[/^Describes\b/,"Describe"],[/^Explains\b/,"Explain"],[/^Justifies\b/,"Justify"],[/^Defining\b/,"Define"],[/^Generating\b/,"Generate"],[/^Reasoning and making\b/,"Reason and make"],[/^Subtraction of\b/,"Subtract"],[/^Break down of\b/,"Break down"],[/^Interprete\b/,"Interpret"],[/^Comunicate\b/,"Communicate"],[/\. 1$|\.+$/,""]];
+/* tajuk SK ditulis Title Case dalam DSKP: huruf besar dikekalkan hanya bagi nama khas */
+const NAMA_KHAS=/^(Solar|System|Earth|Moon|Sun|Milky|Way|Avogadro|Archimedes|Pascal|Bernoulli|Mendel|Newton|Hooke|Snell|Ohm|Boyle|Charles|Faraday|Lenz|Fleming|Kepler|Doppler|Rhesus|Down|Periodic|Table|Elements|Group|Period|Venn|Malaysia|Celsius|Kelvin)$/;
+const gerund=v=>/^(plan|begin|get|set|run|plot|control)$/.test(v)?v+v.slice(-1)+"ing":/[^e]e$/.test(v)?v.slice(0,-1)+"ing":v+"ing";
+BHS.en={
+ tajuk:"DAILY LESSON PLAN",diisi:"(teacher to fill in)",dan:" and ",
+ hari:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+ bulan:["January","February","March","April","May","June","July","August","September","October","November","December"],
+ subjek:D=>D.subjek.replace(/^[^(]+?(?= \(|$)/,n=>NAMA_EN[n]||n),tahap:D=>(D.label==="TAHUN"?"YEAR ":"FORM ")+D.tahun,bab:"Chapter",
+ bbm:t=>BBM_EN[t]||t,bersih:t=>BERSIH_EN.reduce((a,[x,y])=>a.replace(x,y),t),
+ /* SK bahasa bermula dengan kata kerja: "about describing ..." */
+ topik:t=>{t=t.replace(/\.$/,"");const [v,r]=opPecah(t);return v.length?dan(v.map(gerund))+r:t.replace(/\b[A-Z][a-z]+\b/g,w=>NAMA_KHAS.test(w)?w:w.toLowerCase())},
+ h:{kelas:"CLASS INFORMATION",guru:"TEACHER'S NAME",subjek:"SUBJECT",kls:"CLASS",minggu:"WEEK",tarikh:"DAY / DATE",masa:"TIME",hadir:"ATTENDANCE",
+  dskp:"DSKP CONTENT",bab:"CHAPTER",sk:"CONTENT STANDARD",sp:"LEARNING STANDARD",obj:"OBJECTIVES",op:"LEARNING OBJECTIVES",kk:"SUCCESS CRITERIA",
+  akt:"ACTIVITIES",pdpc:"LESSON ACTIVITIES",beza:"DIFFERENTIATED LEARNING",elemen:"ELEMENTS",strategi:"STRATEGY",bbm:"TEACHING AIDS",it:"THINKING TOOL",nilai:"MORAL VALUE",
+  pent:"ASSESSMENT",kaedah:"METHOD",pbd:k=>"ASSESSMENT "+k+" · target PL3",ref:"REFLECTION",refl:"REFLECTION",inter:"INTERVENTION"},
+ opMula:"By the end of the lesson, pupils will be able to:",kkMula:"Pupils are successful if:",
+ induksi:"Set induction: ",langkah:n=>`Step ${n}: `,penutup:"Closure: ",kepala:/^(Set induction|Step \d+|Closure):\s*/,
+ lk:["Using the {BBM}, the teacher models how to {SP}. Pupils follow the teacher's example.","Pupils practise in small groups. The teacher guides the groups that need more support.","Pupils complete the textbook exercise individually."],
+ terapNilai:n=>` The teacher instils the value of ${n.toLowerCase()}.`,
+ beza:b=>[`Low: guided by the teacher using the ${b}.`,"Intermediate: practise in pairs.","High: create their own questions for their friends."],
+ lembaran:", worksheet",kaedah:"Observation of oral responses and pupils' work",
+ refleksi:k=>`____ / ____ pupils achieved the learning objectives for LS ${k}.`,
+ lepas:x=>`The teacher asks pupils about the previous lesson, in which they learned to ${x}. Pupils respond orally and the teacher links it to today's lesson.`,
+ objektif:t=>op(t)+".",
+ bil:["zero","one","two","three","four","five","six","seven","eight","nine","ten"],
+ ukur:[(a,b)=>`At least ${a} out of ${b}`,(a,b,W)=>besar(W(a))+" out of "+W(b),(a,b)=>`A minimum of ${a} out of ${b}`,(a,b,W)=>`At least ${W(a)} out of ${W(b)}`],
+ kriteria:(u,k,sp)=>`${u} ${k||"questions are answered correctly"} when pupils ${sp}.`,kkLembaran:"worksheet questions are answered correctly.",
+ kk:[["items are answered correctly",["name","state","list","identify","recognise","recognize","match","label","define","recall","know","guess","choose","count","say","blend","segment","classify","arrange","sequence","separate"]],
+  ["questions are solved correctly",["solve","add","subtract","multiply","divide","calculate","determine","find","convert","round","estimate","measure","simplify","expand","factorise","derive","prove","verify","complete","represent","express","form","change","rewrite","partition"]],
+  ["comprehension questions are answered correctly",["read","understand","reread","interpret","infer","deduce"]],
+  ["items are written or drawn correctly",["write","spell","punctuate","draw","sketch","construct","plot","record","build","produce","create","compose","design","organise","paraphrase"]],
+  ["spoken responses are clear and correct",["ask","talk","give","introduce","narrate","convey","agree","keep","tell","communicate","respond","initiate","confirm"]],
+  ["key points are explained accurately",["explain","describe","elaborate","discuss","justify","compare","contrast","differentiate","distinguish","relate","correlate","connect","analyse","examine","evaluate","assess","conclude","generalise","summarise","summarize","outline","predict","reason","conceptualise","conceptualize","synthesise","characterise","characterize","debate","suggest","provide","interrelate"]],
+  ["task steps are carried out correctly",["use","apply","carry out","conduct","perform","experiment","investigate","demonstrate","make","plan","observe","explore","prepare","test","handle","clean","store","adhere","study","control","manage","assemble","disassemble","collect","calibrate","dissect"]]],
+ opm:{"understand":"show understanding of","know":"state","recognise":"identify","recognize":"identify","conduct":"carry out","find out":"find out"},
+ /* tukaran yang hanya selamat bila SP ada satu kata kerja dan diikuti kata nama */
+ opm1:{"explain":"describe","determine":"find","justify":"give reasons for","interpret":"explain the meaning of","analyse":"examine","investigate":"carry out an investigation on","conceptualise":"explain the concept of","conceptualize":"explain the concept of","predict":"make predictions about","summarise":"give a summary of","summarize":"give a summary of"},
+ opx:["understand","know","appreciate"],
+ opBaki:(v,r,asal)=>{
+  if(asal.length>1)return [v.map(x=>x==="show understanding of"?"understand":x),r];
+  if(asal[0]==="understand")return [v,r.replace(/^ (independently|with (?:little or no |some |a lot of )?support),? (.*)$/s," $2 $1")];
+  if(asal[0]==="communicate"&&/^ about /.test(r))return [["talk"],r];
+  if(asal[0]==="observe"&&!r)return [["make and record observations"],r];
+  const w=BHS.en.opm1[asal[0]];
+  return [w&&/^ (?!(?:that|whether|if|how|why|what|when|where|which|with|by|and|or|on|in|about|through|briefly|between|independently)\b|\()/.test(r)?[w]:v,r]},
+ strat:["Cooperative learning, pupil-centred","Inquiry-based learning, pupil-centred","Contextual learning, pupil-centred","Constructivist learning, pupil-centred","Mastery learning, pupil-centred"],
+ nilai:["Cooperation","Respect","Responsibility","Diligence","Gratitude","Independence","Honesty","Compassion","Courtesy","Tolerance"],
+ petaLalai:"Flow Map",
+ peta:[["Double Bubble Map",["compare","contrast","differentiate","distinguish","analyse"]],["Tree Map",["classify","separate","organise","collect"]],["Bridge Map",["relate","correlate","connect","interrelate","interpret"]],
+  ["Multi-Flow Map",["predict","conclude","evaluate","justify","reason","assess","infer","deduce","investigate"]],["Brace Map",["construct","build","produce","create","design","label","compose"]],
+  ["Bubble Map",["describe","explain","elaborate","discuss","characterise","characterize","summarise"]],["Circle Map",["name","state","list","identify","recognise","define","read","understand","ask","guess","recall"]]],
+ ind:["The teacher presents the {BBM} and asks a few warm-up questions about {tajuk}. Pupils share their ideas orally and the teacher writes them on the board.",
+  "The teacher links {tajuk} to everyday situations at home and at school. Pupils share their own experiences, then the teacher introduces the lesson.",
+  "The teacher runs a short guessing game related to {tajuk}. Pupils who guess correctly explain their answers to their friends.",
+  "The teacher shows pictures or a short video related to {tajuk}. Pupils say what they notice and the teacher links it to today's lesson.",
+  "The teacher gives a short demonstration using the {BBM}. Pupils predict the outcome before the teacher reveals the answer.",
+  "The teacher lets pupils explore the {BBM}. Pupils say what they already know about {tajuk} and the teacher lists their ideas."],
+ rum:["Pupils summarise the lesson with the teacher's guidance.","Pupils answer three quick questions about {tajuk} before the class ends.","Pupils state one thing they learned today.",
+  "Pupils show their level of understanding using traffic light cards.","Pupils write one thing they understood on a sticky note and post it on the Parking Lot.",
+  "Pupils do a 3-2-1 reflection: three things they learned, two interesting things and one question.","Pupils complete a simple mind map about {tajuk} together with the teacher."]
+};
+/* kata kerja depan SP Inggeris = semua kata kerja yang dikenali di atas */
+BHS.en.vrb=new RegExp("^("+[...new Set([...BHS.en.kk.flatMap(k=>k[1]),"carry out","find out","sound out","reproduce","engage","address","enjoy","appreciate","begin","indicate","check","extract","communicate","explore","generate","formulate","innovate","negate","ignore","copy","develop","draft","maintain","present","sort","disagree"])].sort((a,b)=>b.length-a.length).join("|")+")(?![\\w-])","i");
+BHS.en.sep=/^(,\s*(?:and\s+)?|\s+(?:and|or)\s+)/;
+const bahasaRPH=D=>D&&/\(DLP\)|INGGERIS|^ADDITIONAL/.test(D.subjek)?"en":"ms";
+let L=BHS.ms; /* pek bagi RPH yang sedang dibina; ditetapkan oleh model() */
+const isDiisi=t=>Object.values(BHS).some(b=>b.diisi===t);
 const F=["tahap","subj","bab","kelas","masa","tarikh","minggu","guru","bJenis","bSubj","bCat"];
 const V=load("borang",{});
 let SPS=[];
@@ -398,7 +544,7 @@ function drawSubj(){
  if(typeof syncCari==="function")syncCari();
 }
 const uniq=a=>[...new Set(a)];
-const dan=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" dan "+a[a.length-1];
+const dan=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+L.dan+a[a.length-1];
 const babNow=s=>DSKP[s].bidang.find(b=>b.kod===$("bab").value)||DSKP[s].bidang[0];
 const opts=s=>babNow(s).sk.map(k=>`<optgroup label="${esc(k.kod+" "+k.teks)}">${k.sp.map(p=>`<option value="${esc(p.kod)}">${esc(p.kod+" "+p.teks)}</option>`).join("")}</optgroup>`).join("");
 const babSP=s=>babNow(s).sk.flatMap(k=>k.sp).map(p=>p.kod);
@@ -411,134 +557,76 @@ function drawSP(){
  $("spList").innerHTML=SPS.map((c,i)=>`<div class="sprow"><select data-i="${i}" aria-label="Standard pembelajaran ${i+1}">${opts(s)}</select><button type="button" data-x="${i}" aria-label="Buang SP ${i+1}" ${SPS.length<2?"hidden":""}>✕</button></div>`).join("");
  $("spList").querySelectorAll("select").forEach((el,i)=>el.value=SPS[i]);
 }
-function fill(t,p,o){const D=DSKP[$("subj").value];return t.replace(/\{SP\}/g,p.teks.replace(/\.$/,"").replace(/^./,c=>c.toLowerCase())).replace(/\{tajuk\}/g,p.k.teks.toLowerCase()).replace(/\{BBM\}/g,p.bbm).replace(/\{nilai\}/g,D.nilai.toLowerCase()).replace(/\{n\}/g,o.n).replace(/\{ithink\}/g,o.it)}
-function tarikh(){const v=$("tarikh").value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return "";const [y,m,d]=v.split("-").map(Number);const t=new Date(y,m-1,d);return HARI7[t.getDay()]+", "+d+" "+BLN[m-1]+" "+y}
+const fill=(t,p)=>t.replace(/\{SP\}/g,()=>p.teks).replace(/\{tajuk\}/g,()=>p.tajuk).replace(/\{BBM\}/g,()=>p.bbm);
+function tarikh(){const v=$("tarikh").value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return "";const [y,m,d]=v.split("-").map(Number);const t=new Date(y,m-1,d);return L.hari[t.getDay()]+", "+d+" "+L.bulan[m-1]+" "+y}
 let M=null;
-const KK=[["item dijawab dengan betul",["menamakan","menyebut","menyatakan","mengenal","menyenaraikan","mengecam","memadankan","memahami"]],
- ["soalan diselesaikan dengan betul",["menyelesaikan","menambah","menolak","mendarab","membahagi","mengira","menentukan","menganggar","mengukur","menukar","membundarkan","menyusun","mengelaskan"]],
- ["soalan kefahaman dijawab dengan betul",["membaca"]],
- ["maklumat penting dinyatakan semula dengan tepat",["mendengar"]],
- ["item ditulis dengan betul",["menulis","membina","menghasilkan","mencipta","melukis","melabel","merekod"]],
- ["isi penting diterangkan dengan tepat",["menerangkan","menjelaskan","menghuraikan","membanding","membandingkan","membezakan","mengaitkan","menganalisis","menilai","mewajarkan","merumuskan","meramalkan","mentafsir"]],
- ["langkah tugasan dilaksanakan dengan betul",["menggunakan","mengaplikasikan","melakukan","mempraktikkan","menjalankan","mendemonstrasikan","bertutur","menyampaikan","mendeklamasikan","melakonkan","menyanyikan","membuat"]]];
 const RAT=[[2,4],[3,5],[3,4]];
-/* OP: tukar kata kerja depan SP yang tak boleh diperhati; selebihnya ikut SP */
-/* OP: kata kerja depan SP ditukar ikut senarai ini; selebihnya ikut SP */
-const OPM={"mengenal pasti":"menyatakan","mengenal":"menyatakan","mengenali":"menamakan","mengetahui":"menyatakan","memahami":"menerangkan",
- "menerangkan":"menghuraikan","menghuraikan":"menjelaskan","menjelaskan":"menerangkan","memerihalkan":"menerangkan","mentafsir":"menerangkan maksud",
- "mengaplikasikan":"menggunakan","menganalisis":"membanding beza","membandingkan":"membanding beza","membanding":"membanding beza","membezakan":"membanding beza",
- "menilai":"memberi justifikasi tentang","mewajarkan":"memberi justifikasi tentang","merumuskan":"membuat rumusan tentang","mengulas":"memberi ulasan tentang","membincangkan":"menghuraikan",
- "meramal":"membuat ramalan tentang","meramalkan":"membuat ramalan tentang","menaakul":"memberi alasan tentang","menyiasat":"menjalankan penyiasatan tentang","memerhati":"merekod pemerhatian tentang",
- "mencipta":"menghasilkan","menghasilkan":"membina","membina":"menghasilkan","mereka bentuk":"menghasilkan reka bentuk","merancang":"menyediakan rancangan",
- "menamakan":"menyebut","menyebut":"menyatakan","menyatakan":"menulis","menyenaraikan":"menulis","mengecam":"menamakan",
- "menentukan":"mencari","mengira":"menghitung","mengelaskan":"mengasingkan","mengkategorikan":"mengasingkan","menyusun":"mengatur",
- "menyampaikan":"melaporkan","berkomunikasi":"menyampaikan","membentang":"membentangkan","mempersembahkan":"membentangkan",
- "menghayati":"menyatakan pengajaran daripada","menghargai":"menyatakan kepentingan","mengamalkan":"menunjukkan","mempamerkan":"menunjukkan","mendemonstrasikan":"menunjukkan cara",
- "melaksanakan":"melakukan","melakukan":"melaksanakan","mempraktikkan":"melakukan","mengaitkan":"menghubungkaitkan","mengumpul":"mengumpulkan"};
-/* kata kerja yang dibuang jika bergabung dengan kata kerja lain (tak boleh diperhati) */
-const OPX=["memahami","mengetahui","menghayati","menghargai"];
-const VRB=/^(mengenal pasti|mereka bentuk|(?:me|be|ber)[a-z]+)/i;
 function opPecah(t){ // pisah kumpulan kata kerja depan: "Mendengar, memahami dan menyampaikan ..."
- const v=[];let r=t;
+ const v=[];let r=L.bersih(t);const VRB=L.vrb;
  for(;;){const m=r.match(VRB);if(!m)break;v.push(m[1].toLowerCase());r=r.slice(m[1].length);
-  const sep=r.match(/^(,\s*|\s+dan\s+)/);if(!sep||!VRB.test(r.slice(sep[1].length)))break;r=r.slice(sep[1].length)}
+  const sep=r.match(L.sep);if(!sep||!VRB.test(r.slice(sep[1].length)))break;r=r.slice(sep[1].length)}
  return [v,r]}
-function opDua(t){
- t=t.replace(/\.$/,"");const [v0,rest]=opPecah(t);if(!v0.length)return ["",t];
- let v=v0.length>1?v0.filter(x=>!OPX.includes(x)):v0;if(!v.length)v=v0;
- v=v.map(x=>OPM[x]||x);
- const h=v.length>1?v.slice(0,-1).join(", ")+" dan "+v[v.length-1]:v[0];
- return [h.charAt(0).toUpperCase()+h.slice(1),rest.replace(/\buntuk mengenal pasti\b/g,"untuk menyatakan")]}
-function op(t){return opDua(t).join("")}
-/* ayat objektif: SP Cina, Tamil dan Arab ikut teks asal, tanpa ekor Bahasa Melayu (wan, 24 Dis 2026). Jawi tidak termasuk. */
-const objektif=(t,subjek)=>/[\u4e00-\u9fff\u0b80-\u0bff]/.test(t)||/ARAB/.test(subjek)&&/[\u0600-\u06ff]/.test(t)?t:op(t)+" dengan betul.";
-const BIL=["kosong","satu","dua","tiga","empat","lima","enam","tujuh","lapan","sembilan","sepuluh"];
+const tapis=v=>{const w=v.length>1?v.filter(x=>!L.opx.includes(x)):v;return w.length?w:v}; /* buang kata kerja yang tak boleh diperhati */
+function op(t){
+ const [v0,rest]=opPecah(t.replace(/\.$/,""));if(!v0.length)return rest;
+ const w=tapis(v0),[v,r]=L.opBaki(uniq(w.map(x=>L.opm[x]||x)),rest,w);
+ return besar(L===BHS.en&&/^(,| and )/.test(r)?v.join(", "):dan(v))+r} /* baki masih menyambung senarai: elak "and" berganda */
 /* variasi pembuka ayat kriteria, ikut kedudukan poin */
-function ukur(a,b,i){const W=n=>BIL[n]||n,f=[()=>`Sekurang-kurangnya ${a} daripada ${b}`,()=>{const w=W(a);return w.charAt(0).toUpperCase()+w.slice(1)+" daripada "+W(b)},()=>`Minimum ${a} daripada ${b}`,()=>`Sebanyak ${a} daripada ${b}`];return f[i%f.length]()}
+const ukur=(a,b,i)=>L.ukur[i%L.ukur.length](a,b,n=>L.bil[n]||n);
 function kriteria(x,s,i=0){
- const h=[...(s+x.kod)].reduce((a,c)=>a+c.charCodeAt(0),0);
- const [a,b]=FMT.kr&&FMT.kr!=="auto"?FMT.kr.split("/").map(Number):RAT[h%RAT.length];
- const sp=op(x.teks);
+ const h=[...(s+x.kod)].reduce((a,c)=>a+c.charCodeAt(0),0),[a,b]=RAT[h%RAT.length],sp=op(x.teks);
  if(x.kriteria)return x.kriteria.replace(/\{a\}/g,a).replace(/\{b\}/g,b);
- const [v0]=opPecah(x.teks),vs=(v0.length>1?v0.filter(z=>!OPX.includes(z)):v0).concat(sp.split(" ")[0].toLowerCase()),k=vs.map(z=>KK.find(g=>g[1].includes(z))).find(Boolean);
- return `${ukur(a,b,i)} ${k?k[0]:"soalan dijawab dengan betul"} bagi ${sp.charAt(0).toLowerCase()+sp.slice(1)}.`;
+ const [v0]=opPecah(x.teks),vs=(v0.length>1?v0.filter(z=>!L.opx.includes(z)):v0).concat(sp.split(" ")[0].toLowerCase()),k=vs.map(z=>L.kk.find(g=>g[1].includes(z))).find(Boolean);
+ return L.kriteria(ukur(a,b,i),k&&k[0],kecil(sp));
 }
 /* baris pendek digabung dua sebaris: [l1,a1,l2,a2] */
 const pasang=rs=>rs.reduce((o,r,i)=>(i%2?o[o.length-1].push(...r):o.push(i===rs.length-1?r:[...r]),o),[]);
 /* ELEMEN ikut SP: strategi & nilai bergilir (tetap bagi SP yang sama), i-Think ikut kata kerja SP */
-const STRAT=["Pembelajaran koperatif, berpusatkan murid","Pembelajaran inkuiri, berpusatkan murid","Pembelajaran kontekstual, berpusatkan murid","Pembelajaran konstruktivisme, berpusatkan murid","Pembelajaran masteri, berpusatkan murid"];
-const NILAI2=["Kerjasama","Hormat-menghormati","Bertanggungjawab","Rajin","Bersyukur","Berdikari","Jujur","Kasih sayang","Berhemah tinggi","Toleransi"];
-const PETA=[["Peta Buih Berganda",["membanding","membandingkan","membezakan","menganalisis","membanding beza"]],
- ["Peta Pokok",["mengelaskan","mengkategorikan","mengasingkan","mengumpulkan"]],
- ["Peta Titi",["mengaitkan","menghubungkaitkan","mentafsir"]],
- ["Peta Pelbagai Alir",["meramal","meramalkan","merumuskan","menilai","mewajarkan","menaakul"]],
- ["Peta Dakap",["membina","menghasilkan","mencipta","mereka bentuk","melabel"]],
- ["Peta Buih",["menerangkan","menghuraikan","memerihalkan","menjelaskan","membincangkan"]],
- ["Peta Bulatan",["menamakan","menyatakan","menyebut","menyenaraikan","mengenal","mengenal pasti","mengecam","mendengar","membaca"]],
- ["Peta Alir",["menyusun","mengatur","menyelesaikan","menambah","menolak","mendarab","membahagi","mengira","menentukan","mengukur","menulis","menggunakan","mengaplikasikan","melakukan"]]];
 function elemen(ps,s){
  const x=ps[0],A=allSP(s),i=x?Math.max(0,A.findIndex(p=>p.kod===x.kod)):0,hs=[...s].reduce((a,c)=>a+c.charCodeAt(0),0);
- const [v0]=x?opPecah(x.teks):[[]],vs=v0.length>1?v0.filter(z=>!OPX.includes(z)):v0,pk=PETA.find(g=>vs.some(v=>g[1].includes(v)));
- return {st:STRAT[(i+hs)%STRAT.length],it:"i-Think "+(pk?pk[0]:"Peta Alir"),ni:(x&&x.nilai)||NILAI2[(i*3+hs)%NILAI2.length]}}
+ const vs=x?tapis(opPecah(x.teks)[0]):[],pk=L.peta.find(g=>vs.some(v=>g[1].includes(v)));
+ return {st:L.strat[(i+hs)%L.strat.length],it:"i-Think "+(pk?pk[0]:L.petaLalai),ni:(x&&x.nilai)||L.nilai[(i*3+hs)%L.nilai.length]}}
 /* SET INDUKSI: SP pertama subtopik (SK) = induksi umum, 6 jenis bergilir ikut SP; SP sambungan = guru menyoal pembelajaran lepas */
-const IND6=[
- "Guru menunjukkan {BBM} dan bertanya beberapa soalan cetusan tentang {tajuk}. Murid memberi pendapat secara lisan dan guru mencatat jawapan di papan tulis.",
- "Guru mengaitkan {tajuk} dengan situasi harian murid di rumah dan di sekolah. Murid berkongsi pengalaman sendiri, kemudian guru memperkenalkan tajuk pelajaran.",
- "Guru menjalankan permainan teka-teki ringkas berkaitan {tajuk}. Murid yang meneka dengan betul menerangkan jawapan kepada rakan.",
- "Guru menayangkan gambar atau video pendek berkaitan {tajuk}. Murid menyatakan apa yang diperhatikan dan guru mengaitkannya dengan pelajaran hari ini.",
- "Guru membuat demonstrasi ringkas menggunakan {BBM}. Murid meramal hasilnya sebelum guru menunjukkan jawapan sebenar.",
- "Guru meminta murid melihat dan memegang {BBM}. Murid menyebut perkara yang mereka tahu tentang {tajuk} dan guru menyenaraikannya."];
-function induksi(ps,s,p,o){
- const x=ps[0];if(!x)return fill(FMT.ind,p,o);
+function induksi(x,s,p){
+ if(!x)return fill(L.ind[0],p);
  const sk=x.k.sp,i=sk.findIndex(q=>q.kod===x.kod);
- if(i>0){const lepas=sk[i-1].teks.replace(/\.$/,"").replace(/^./,c=>c.toLowerCase());
-  return `Guru menyoal murid tentang pembelajaran lepas, iaitu ${op(lepas).replace(/^./,c=>c.toLowerCase())}. Murid menjawab secara lisan dan guru mengaitkannya dengan pelajaran hari ini.`}
+ if(i>0)return L.lepas(kecil(op(kecil(sk[i-1].teks.replace(/\.$/,"")))));
  const A=allSP(s),k=Math.max(0,A.findIndex(q=>q.kod===x.kod)),hs=[...s].reduce((a,c)=>a+c.charCodeAt(0),0);
- return fill(IND6[(k+hs)%IND6.length],p,o)}
-/* PENUTUP: ayat rumusan bergilir ikut SP dan tarikh (7 ayat supaya 5 hari berturut-turut tidak sama); nilai ikut Elemen */
-const RUM=["Murid merumuskan pelajaran dengan bimbingan guru.",
- "Murid menjawab tiga soalan pantas tentang {tajuk} sebelum kelas tamat.",
- "Murid menyatakan satu perkara yang dipelajari hari ini.",
- "Murid menunjukkan tahap kefahaman menggunakan kad lampu isyarat.",
- "Murid menulis satu perkara yang difahami pada nota lekat dan menampalnya di Parking Lot.",
- "Murid membuat refleksi 3-2-1: tiga perkara dipelajari, dua perkara menarik dan satu soalan.",
- "Murid melengkapkan peta minda ringkas tentang {tajuk} bersama-sama guru."];
+ return fill(L.ind[(k+hs)%L.ind.length],p)}
 function rumusan(x,A,s){
  const k=x?Math.max(0,A.findIndex(q=>q.kod===x.kod)):0,hs=[...s].reduce((a,c)=>a+c.charCodeAt(0),0),h=Date.parse($("tarikh").value)/864e5||0;
- return RUM[(k+hs+h)%RUM.length]}
+ return L.rum[(k+hs+h)%L.rum.length]}
 function modelBebas(){
+ L=BHS.ms;
  const val=i=>$(i).value.trim(),T=t=>[{t}],G=t=>[{t:t||"(diisi guru)",g:1}],V=v=>v?T(v):G(),j=$("bJenis").value;
  const B=[["MAKLUMAT KELAS",[["NAMA GURU",V(val("guru"))],["SUBJEK",V(val("bSubj").toUpperCase())],["KELAS",V(val("kelas"))],["MINGGU",V(val("minggu"))],["HARI / TARIKH",V(tarikh())],["MASA",V(val("masa"))],["KEHADIRAN",G("____ / ____")]]],
   ["CATATAN",[["JENIS",T(j)],["CATATAN",val("bCat")?val("bCat").split("\n").filter(x=>x.trim()).map(t=>({t})):G()]]]];
- return {sub:j.toUpperCase()+(val("bSubj")?" · "+val("bSubj").toUpperCase():""),nama:val("bSubj")||j,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
+ return {tajuk:L.tajuk,sub:j.toUpperCase()+(val("bSubj")?" · "+val("bSubj").toUpperCase():""),nama:val("bSubj")||j,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
 }
 function model(){
  if(bebas())return modelBebas();
  const s=$("subj").value,D=DSKP[s],A=allSP(s),ps=uniq(SPS).map(c=>A.find(x=>x.kod===c)).filter(Boolean);
- const low=t=>t.replace(/\.$/,"").replace(/^./,c=>c.toLowerCase());
- const p={teks:dan(ps.map(x=>low(x.teks))),k:{teks:dan(uniq(ps.map(x=>x.k.teks.toLowerCase())))},bbm:uniq(ps.map(x=>x.bbm)).join(", ")};
- const EL=elemen(ps,s),o={n:4,it:EL.it.replace(/^i-Think /,"")};
- const ind=induksi(ps,s,p,o),lk=FMT.lk.split("\n").filter(x=>x.trim()).map(x=>fill(x,p,o)),pen=fill(rumusan(ps[0],A,s),p,o)+` Guru menerapkan nilai ${EL.ni.toLowerCase()}.`;
+ L=BHS[bahasaRPH(D)];const H=L.h;
+ const low=t=>kecil(L.bersih(t).replace(/\.+$/,""));
+ const p={teks:dan(ps.map(x=>low(x.teks))),tajuk:dan(uniq(ps.map(x=>L.topik(x.k.teks)))),bbm:uniq(ps.map(x=>L.bbm(x.bbm))).join(", ")};
+ const EL=elemen(ps,s),pen=fill(rumusan(ps[0],A,s),p)+L.terapNilai(EL.ni);
  const val=i=>$(i).value.trim();
- const T=t=>[{t}],G=t=>[{t:t||"(diisi guru)",g:1}],V=v=>v?T(v):G(),num=a=>a.map((t,i)=>({t:(i+1)+". "+t})),titik=a=>a.map(t=>({t:"• "+t}));
+ const T=t=>[{t}],G=t=>[{t:t||L.diisi,g:1}],V=v=>v?T(v):G(),num=a=>a.map((t,i)=>({t:(i+1)+". "+t}));
  const sks=uniq(ps.map(x=>x.k.kod)).map(c=>ps.find(x=>x.k.kod===c).k);
  const B=[];
- B.push(["MAKLUMAT KELAS",[["NAMA GURU",V(val("guru"))],["SUBJEK",T(D.subjek)],["KELAS",T(val("kelas")||D.label+" "+D.tahun)],["MINGGU",V(val("minggu"))],["HARI / TARIKH",V(tarikh())],["MASA",V(val("masa"))],["KEHADIRAN",G("____ / ____")]]]);
- B.push(["KANDUNGAN DSKP",[["BAB",uniq(ps.map(x=>"Bab "+x.b.kod.replace(/\.0$/,"")+" : "+x.b.tajuk)).map(t=>({t}))],["STANDARD KANDUNGAN",sks.map(x=>({t:x.kod+" "+x.teks}))],["STANDARD PEMBELAJARAN",ps.map(x=>({t:x.kod+" "+x.teks}))]]]);
- B.push(["OBJEKTIF",[["OBJEKTIF PEMBELAJARAN",[{t:"Pada akhir PdP, murid-murid dapat:"},...num(ps.map(x=>objektif(x.teks,D.subjek)))]],["KRITERIA KEJAYAAN",[{t:"Murid berjaya jika dapat:"},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" soalan lembaran kerja dijawab dengan betul."]:[])])]]]]);
- const akt=[["AKTIVITI PDPC",[{b:"Set induksi: ",t:ind},...lk.map((x,n)=>({b:`Langkah ${n+1}: `,t:x})),{b:"Penutup: ",t:pen}]]];
- akt.push(["PEMBELAJARAN TERBEZA",[{t:`Rendah: dibimbing guru dengan ${p.bbm}.`},{t:"Sederhana: latihan berpasangan."},{t:"Tinggi: membina soalan sendiri untuk rakan."}]]);
- B.push(["AKTIVITI",akt]);
- B.push(["ELEMEN",[["STRATEGI",T(EL.st)],["BBM",T(uniq((p.bbm+", lembaran kerja").split(", ")).join(", "))],["ALAT BERFIKIR",T(EL.it)],["NILAI",T(EL.ni)]]]);
- B.push(["PENTAKSIRAN",[["KAEDAH",T(FMT.kd)],...sks.map(sk=>["PBD "+sk.kod+" · sasaran TP3",num(sk.tp.slice(0,3))])]]);
- B.push(["REFLEKSI",[["REFLEKSI",G(`____ / ____ murid berjaya mencapai objektif pembelajaran SP ${ps.map(x=>x.kod).join(", ")}.`)],["INTERVENSI",G()]]]);
- return {sub:`${D.subjek} · ${D.label} ${D.tahun}`,nama:DSKP[s].subjek,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
+ B.push([H.kelas,[[H.guru,V(val("guru"))],[H.subjek,T(L.subjek(D))],[H.kls,T(val("kelas")||L.tahap(D))],[H.minggu,V(val("minggu"))],[H.tarikh,V(tarikh())],[H.masa,V(val("masa"))],[H.hadir,G("____ / ____")]]]);
+ B.push([H.dskp,[[H.bab,uniq(ps.map(x=>L.bab+" "+x.b.kod.replace(/\.0$/,"")+" : "+x.b.tajuk)).map(t=>({t}))],[H.sk,sks.map(x=>({t:x.kod+" "+x.teks}))],[H.sp,ps.map(x=>({t:x.kod+" "+x.teks}))]]]);
+ B.push([H.obj,[[H.op,[{t:L.opMula},...num(ps.map(x=>L.objektif(x.teks,D.subjek)))]],[H.kk,[{t:L.kkMula},...num([...ps.map((x,i)=>kriteria(x,s,i)),...(ps.length<2?[ukur(3,5,1)+" "+L.kkLembaran]:[])])]]]]);
+ B.push([H.akt,[[H.pdpc,[{b:L.induksi,t:induksi(ps[0],s,p)},...L.lk.map((x,n)=>({b:L.langkah(n+1),t:fill(x,p)})),{b:L.penutup,t:pen}]],[H.beza,L.beza(p.bbm).map(t=>({t}))]]]);
+ B.push([H.elemen,[[H.strategi,T(EL.st)],[H.bbm,T(uniq((p.bbm+L.lembaran).split(", ")).join(", "))],[H.it,T(EL.it)],[H.nilai,T(EL.ni)]]]);
+ B.push([H.pent,[[H.kaedah,T(L.kaedah)],...sks.map(sk=>[H.pbd(sk.kod),num(sk.tp.slice(0,3))])]]);
+ B.push([H.ref,[[H.refl,G(L.refleksi(ps.map(x=>x.kod).join(", ")))],[H.inter,G()]]]);
+ return {tajuk:L.tajuk,sub:`${L.subjek(D)} · ${L.tahap(D)}`,nama:DSKP[s].subjek,boxes:B.map((b,i)=>[b[0],i===0?[b[1][0],...pasang(b[1].slice(1))]:b[1]])};
 }
 /* SUNTINGAN TERUS: kunci "kotak-baris-sel"; reset bila subjek/bab/SP bertukar */
 const edSig=()=>bebas()?"BEBAS":[$("subj").value,...uniq(SPS)].join("|");
 let ED={};
-const KEPALA=/^(Set induksi|Langkah \d+|Penutup):\s*/;
-function edDari(txt){return txt.split("\n").map(x=>x.trim()).filter(Boolean).map(l=>{const m=l.match(KEPALA);return m?{b:m[0].trim()+" ",t:l.slice(m[0].length)}:{t:l}})}
+function edDari(txt){return txt.split("\n").map(x=>x.trim()).filter(Boolean).map(l=>{const m=l.match(L.kepala);return m?{b:m[0].trim()+" ",t:l.slice(m[0].length)}:{t:l}})}
 function edPakai(m){for(const k in ED){const [i,j,c]=k.split("-").map(Number),r=m.boxes[i]&&m.boxes[i][1][j];if(r&&r[c]){r[c]=edDari(ED[k]);if(!r[c].length)r[c]=[{t:""}]}}return m}
 function edSimpan(){save("edit",{sig:edSig(),ed:ED});$("edBuang").hidden=!Object.keys(ED).length}
 function edReset(){ED={};edSimpan()}
@@ -575,14 +663,13 @@ async function simpan(blob,name){
  }
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);toast("Fail "+name+" dimuat turun.");return true;
 }
-/* "(diisi guru)" petunjuk di skrin sahaja: ruang itu kosong dalam Word dan PDF */
-const DIISI="(diisi guru)",kosongkan=m=>({...m,boxes:m.boxes.map(([h,rs])=>[h,rs.map(r=>r.map(c=>Array.isArray(c)?c.map(x=>x.t===DIISI?{t:""}:x):c))])});
-const RPHT="RANCANGAN PENGAJARAN HARIAN";
+/* petunjuk "(diisi guru)" di skrin sahaja: ruang itu kosong dalam Word dan PDF */
+const kosongkan=m=>({...m,boxes:m.boxes.map(([h,rs])=>[h,rs.map(r=>r.map(c=>Array.isArray(c)?c.map(x=>isDiisi(x.t)?{t:""}:x):c))])});
 /* --- skrin --- */
-const para=a=>a.map(x=>`<p class="lk">${x.b?`<b>${esc(x.b)}</b>`:""}${x.g?`<span class="kosong${x.t===DIISI?" petunjuk":""}">${esc(x.t)}</span>`:esc(x.t)}</p>`).join("");
+const para=a=>a.map(x=>`<p class="lk">${x.b?`<b>${esc(x.b)}</b>`:""}${x.g?`<span class="kosong${isDiisi(x.t)?" petunjuk":""}">${esc(x.t)}</span>`:esc(x.t)}</p>`).join("");
 const atr=k=>` contenteditable="true" spellcheck="false" data-k="${k}"${ED[k]!=null?' class="ubah"':""}`;
 /* k = kunci suntingan "kotak-baris-sel" */
-const htmlKertas=m=>`<h2>${RPHT}</h2><div class="sub">${esc(m.sub)}</div>`+m.boxes.map(([h,rs],i)=>`<div class="kotak"><h3>${esc(h)}</h3><table>${rs.some(r=>r.length>2)?`<colgroup>${[17,33,17,33].map(w=>`<col style="width:${w}%">`).join("")}</colgroup>`:""}${rs.map((r,j)=>r.length>2?`<tr class="dua">${[0,2].map(c=>`<td>${esc(r[c])}</td><td${atr(`${i}-${j}-${c+1}`)}>${para(r[c+1])}</td>`).join("")}</tr>`:`<tr><td>${esc(r[0])}</td><td colspan="3"${atr(`${i}-${j}-1`)}>${para(r[1])}</td></tr>`).join("")}</table></div>`).join("");
+const htmlKertas=m=>`<h2>${esc(m.tajuk)}</h2><div class="sub">${esc(m.sub)}</div>`+m.boxes.map(([h,rs],i)=>`<div class="kotak"><h3>${esc(h)}</h3><table>${rs.some(r=>r.length>2)?`<colgroup>${[17,33,17,33].map(w=>`<col style="width:${w}%">`).join("")}</colgroup>`:""}${rs.map((r,j)=>r.length>2?`<tr class="dua">${[0,2].map(c=>`<td>${esc(r[c])}</td><td${atr(`${i}-${j}-${c+1}`)}>${para(r[c+1])}</td>`).join("")}</tr>`:`<tr><td>${esc(r[0])}</td><td colspan="3"${atr(`${i}-${j}-1`)}>${para(r[1])}</td></tr>`).join("")}</table></div>`).join("");
 /* ukuran jadual Word (twip) dan PDF (mm); setiap baris dibahagi atas 5 lajur grid */
 const DX=[1700,1300,2050,1700,3350],MM=[30,22,39,30,61];
 const selGrid=(r,rs,g)=>{const sp=r.length>2?[1,2,1,1]:rs.some(y=>y.length>2)?[1,4]:[2,3];let i=0;return r.map((s,n)=>{const w=g.slice(i,i+sp[n]).reduce((a,b)=>a+b,0);i+=sp[n];return {span:sp[n],w,s,isi:n%2===1}})};
@@ -597,7 +684,7 @@ async function buatDocx(m){
   new X.TableRow({cantSplit:true,children:[cell([new P({keepNext:true,alignment:C,children:[run(h,{bold:true})]})],{columnSpan:DX.length,width:W(10100)})]}),
   ...rs.map(r=>new X.TableRow({children:selGrid(r,rs,DX).map(c=>cell(c.isi?isi(c.s):[new P({children:[run(c.s,{bold:true})]})],{width:W(c.w),columnSpan:c.span}))}))]);
  const doc=new X.Document({fonts:[{name:"Inter",data:b64u8(INTER_R)}],sections:[{properties:{page:{margin:{top:900,bottom:900,left:900,right:900,header:500}}},children:[
-  new P({alignment:C,children:[run(RPHT,{bold:true})]}),new P({alignment:C,spacing:{after:200},children:[run(m.sub,{bold:true})]}),
+  new P({alignment:C,children:[run(m.tajuk,{bold:true})]}),new P({alignment:C,spacing:{after:200},children:[run(m.sub,{bold:true})]}),
   new X.Table({width:W(10100),columnWidths:DX,layout:X.TableLayoutType.FIXED,rows})]}]});
  return X.Packer.toBlob(doc)}
 async function buatPdf(m){
@@ -615,7 +702,7 @@ async function buatPdf(m){
  const tajuk=(t,y)=>{doc.setFont("Inter","bold");doc.setTextColor(0);
   if(asing(t)){const i=lukis(t,true),k=Math.min(1,182/i.w),w=i.w*k;doc.addImage(i.u,"PNG",105-w/2,y-11*PT*k,w,i.h*k);return}
   doc.setFontSize(10);const w=doc.getTextWidth(t);if(w>182)doc.setFontSize(1820/w);doc.text(t,105,y,{align:"center"})};
- tajuk(RPHT,16);tajuk(m.sub.replace("·","-"),22);
+ tajuk(m.tajuk,16);tajuk(m.sub.replace("·","-"),22);
  const teks=(a,mm)=>a.map(x=>baris((x.b||"")+x.t,mm)).join("\n");
  const body=m.boxes.flatMap(([h,rs])=>[[{content:baris(h,178,true),colSpan:MM.length,styles:{fontStyle:"bold",halign:"center"}}],
   ...rs.map(r=>selGrid(r,rs,MM).map(c=>({content:c.isi?teks(c.s,c.w-2*pad-.4):baris(c.s,c.w-2*pad-.4,true),colSpan:c.span,styles:c.isi?(c.s.every(x=>x.g)?{textColor:110}:{}):{fontStyle:"bold"}})))]);
@@ -647,14 +734,13 @@ $("f").addEventListener("input",e=>{
  if(t.id==="tahap"||t.id==="subj")drawBab();
  if(["tahap","subj","bab"].includes(t.id)){SPS=[];drawSP()}
  if(t.dataset.i!=null)SPS[+t.dataset.i]=t.value;
- if(FK[t.id]){FMT[FK[t.id]]=t.value;save("format",FMT)}
  if(["tahap","subj","bab"].includes(t.id)||t.dataset.i!=null){edReset()}
  saveForm();draw();
 });
 $("spList").addEventListener("click",e=>{const x=e.target.dataset.x;if(x==null)return;SPS.splice(+x,1);drawSP();edReset();saveForm();draw()});
 $("spTambah").addEventListener("click",()=>{const A=babSP($("subj").value),last=SPS[SPS.length-1],nx=A[A.indexOf(last)+1]||A.find(c=>!SPS.includes(c))||A[0];SPS.push(nx);drawSP();edReset();saveForm();draw();const s=$("spList").querySelectorAll("select");s[s.length-1].focus()});
 $("kertas").addEventListener("input",e=>{const td=e.target.closest("[data-k]");if(!td)return;ED[td.dataset.k]=td.innerText;td.classList.add("ubah");edSimpan();M=edPakai(model())});
-$("kertas").addEventListener("focusin",e=>{const td=e.target.closest("[data-k]");if(td&&td.innerText.trim()==="(diisi guru)")td.innerHTML='<p class="lk"><br></p>'});
+$("kertas").addEventListener("focusin",e=>{const td=e.target.closest("[data-k]");if(td&&isDiisi(td.innerText.trim()))td.innerHTML='<p class="lk"><br></p>'});
 $("edBuang").addEventListener("click",()=>{edReset();draw();toast("Semua suntingan dibuang.")});
 /* menu muat turun */
 function ddTutup(x){document.querySelectorAll(".ddmenu").forEach(m=>{if(m!==x){m.hidden=true;m.previousElementSibling.setAttribute("aria-expanded","false")}})}
