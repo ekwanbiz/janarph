@@ -23,16 +23,16 @@ for (const [nama, saiz] of Object.entries(SAIZ)) {
   });
 }
 
-// Jana pukal, PAK21, Simpanan dan Format sekolah dikeluarkan daripada versi percuma (wan, 25 Dis 2026) untuk versi berbayar.
-test('ciri berbayar tiada; pelayar guru lama masih elok dan RPH tersimpan tidak dipadam', async () => {
+// Jana pukal dan Simpanan dikeluarkan (wan, 25 Dis 2026). PAK21 dan template dimasukkan semula (wan, 1 Jan 2027).
+test('Seminggu dan Simpanan tiada; pelayar guru lama masih elok dan data tersimpan tidak diubah', async () => {
   const lama = JSON.parse(fs.readFileSync(path.join(__dirname, 'data-contoh.json'), 'utf8')), borang = JSON.parse(lama['janarph-borang'] || '{}');
   lama['janarph-mod'] = '"pukal"'; lama['janarph-format-sekolah'] = '{"l":"C","nama":"SK Contoh"}';
   lama['janarph-borang'] = JSON.stringify({ ...borang, akt: { t: 0, v: 0, s: '1.1.1' } });
   const p = await buka({ width: 1366, height: 768 }, lama);
-  await pilihMatematikT1(p); await p.fill('#kelas', '1 Bakti'); await p.reload(); await p.waitForSelector('#kertas .kotak');
+  await pilihMatematikT1(p); await p.fill('#kelas', '1 Bakti'); await p.waitForTimeout(500); /* Chromium menulis localStorage ke cakera selepas seketika */ await p.reload(); await p.waitForSelector('#kertas .kotak');
   const semua = await p.locator('body').innerText();
-  for (const x of ['Seminggu', 'PAK21', 'Simpanan', 'Format sekolah', 'Langkah 4', 'SK Contoh']) assert.ok(!semua.includes(x), x);
-  assert.ok(semua.includes('1 Bakti') && semua.includes('Langkah 3'));
+  for (const x of ['Seminggu', 'Simpanan', 'Langkah 4']) assert.ok(!semua.includes(x), x);
+    assert.ok(semua.includes('1 Bakti') && semua.includes('SK Contoh') && semua.includes('Langkah 3'), semua.slice(-1500));
   for (const k of ['simpanan', 'pukal', 'format-sekolah']) assert.equal(await p.evaluate(k => localStorage['janarph-' + k], k), lama['janarph-' + k], k);
   assert.deepEqual(p.ralat, []); await p.context().close();
 });
