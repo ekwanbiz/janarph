@@ -18,7 +18,7 @@ test('setiap SP dalam 15 subjek Jawi: tiada perkataan templat atau BBM Rumi tert
       for (const b of DSKP[s].bidang) { u($('bab'), b.kod);
         for (const x of b.sk.flatMap(k => k.sp)) { u($('spList').querySelector('select'), x.kod);
           // kotak 3 (aktiviti) dan 4 (elemen, BBM) tidak memetik SP penuh; angka roman SP dibenarkan
-          const t = [3, 4].map(i => $('kertas').querySelectorAll('.kotak')[i].textContent).join(' ').replace(/i-Think/g, '');
+          const t = [3, 4].map(i => [...$('kertas').querySelectorAll('.kotak')[i].querySelectorAll('h3,td')].map(e => e.textContent).join(' ')).join(' ').replace(/i-Think/g, '');
           const m = t.match(/[A-Za-z{}]{4,}/); if (m) rumi.push(s + ' ' + x.kod + ' ' + m[0]);
           if (/^1\. *$|undefined/.test($('kertas').querySelector('[data-k="2-0-1"] p:nth-child(2)').textContent)) kosong.push(s + x.kod); } }
     }

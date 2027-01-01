@@ -52,6 +52,27 @@ for (const [nama, saiz] of Object.entries(SAIZ)) test(nama + ': setiap butang be
     await p.fill('#' + id, v); assert.ok((await kertas()).includes(papar), id);
   }
 
+  // Template RPH, buang bahagian
+  await p.click('#fsBlok summary');
+  for (const l of ['A', 'B', 'C', 'asal']) { await p.click(`#fsPilih [data-l=${l}]`); assert.equal(await p.getAttribute('#kertas', 'data-l'), l); await tinjau('layout ' + l); }
+  await p.fill('#fsNama', 'SK Taman Contoh'); assert.ok((await kertas()).includes('SK Taman Contoh'));
+  await p.setInputFiles('#fsLogo', path.join(akar, 'logo/icon-192.png')); await p.waitForSelector('#kertas .kop img'); await tinjau('logo');
+  await p.click('#fsBuang'); assert.equal(await p.locator('#kertas .kop img').count(), 0);
+  await p.click('#fsSusun'); await p.click('#susun form button'); await p.click('#bahagianBtn');
+  for (const [b, tajuk] of [['pt', 'PEMBELAJARAN TERBEZA'], ['st', 'STRATEGI'], ['kd', 'PENTAKSIRAN'], ['sa', 'PENGESAHAN']]) {
+    const ada = async () => (await p.locator('#kertas h3, #kertas td').allInnerTexts()).includes(tajuk), kotak = `[data-b=${b}] input[type=checkbox]`;
+    const asal = await ada(); await p.click(kotak); assert.equal(await ada(), !asal, tajuk); await p.click(kotak); assert.equal(await ada(), asal, tajuk);
+  }
+  await p.click('[data-b=kk] [data-g="-1"]'); await p.fill('[data-b=op] input[type=text]', 'Hasil pembelajaran'); assert.ok((await kertas()).includes('HASIL PEMBELAJARAN')); await tinjau('susun bahagian');
+  await p.click('#susunAsal'); assert.ok(!(await kertas()).includes('HASIL PEMBELAJARAN')); await p.click('#susun form button');
+
+  // Aktiviti PAK21 dan kembali ke format biasa
+  await p.click('#kertas [data-pak]'); await toast('Aktiviti PAK21: '); assert.ok((await kertas()).includes('Langkah 4')); await tinjau('Aktiviti PAK21');
+  await p.click('#kertas [data-biasa]'); await toast('format biasa'); assert.ok(!(await kertas()).includes('Langkah 4'));
+
+  // Kelas saya
+  await p.locator('#kelas').blur(); await p.click('[data-ks]'); await tinjau('kelas saya'); await p.locator('[data-ksx]').last().click();
+
   // Kongsi RPH
   await p.click('#btnKongsi'); await p.click('[data-kj=docx]'); await p.click('[data-kj=pdf]'); await p.waitForSelector('#kApps button:enabled'); await tinjau('kongsi');
   for (const a of ['wa', 'tele']) { const [d] = await Promise.all([p.waitForEvent('download'), p.click(`[data-app=${a}]`)]); assert.match(d.suggestedFilename(), /^RPH-.*\.pdf$/); await p.waitForSelector('#kLangkah a'); }
