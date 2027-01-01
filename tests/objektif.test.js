@@ -24,7 +24,8 @@ test('Sumbangan: gambar QR dipaparkan penuh, pada komputer dan telefon', async (
     const p = await buka(saiz); await p.click('#sumBtn');
     const q = await p.$eval('#sumQR', e => ({ lebar: e.naturalWidth, papar: e.getBoundingClientRect().width, alt: e.alt }));
     assert.equal(q.lebar, 540); assert.ok(q.papar >= 200); assert.match(q.alt, /DuitNow/);
-    assert.ok((await p.locator('#sum').innerText()).includes('Khairul Ikhwan Bin Idris'), 'nama penerima'); await p.context().close();
+    const teks = await p.locator('#sum').innerText(); assert.ok(teks.includes('Khairul Ikhwan Bin Idris'), 'nama penerima');
+    assert.doesNotMatch(teks, /Imbas dengan app bank|terus membangunkannya/, 'ayat yang wan buang 1 Jan 2027'); await p.context().close();
   }
 });
 
