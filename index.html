@@ -357,7 +357,7 @@ summary>svg{stroke-width:1.8}
   <li><b>Pilih template.</b> Set sekali sahaja: template, nama sekolah, logo dan bahagian yang dibuang. Semua RPH ikut tetapan itu.</li>
   <li><b>Jana aktiviti.</b> Tekan Jana Aktiviti PAK21 dalam RPH untuk dapat aktiviti lain. Tekan lagi untuk tukar.</li>
   <li><b>Semak dan ubah.</b> Klik pada mana-mana teks dalam RPH untuk menaip terus. Suntingan disimpan dalam pelayar ini.</li>
-  <li><b>Muat turun.</b> Pilih Word untuk diubah lagi, atau PDF untuk terus dicetak.</li>
+  <li><b>Muat turun.</b> Pilih Word untuk diubah lagi, atau PDF untuk terus dicetak. Di iPhone, pilih Save to Files (Simpan ke Fail).</li>
   <li><b>Kongsi.</b> Hantar RPH ke WhatsApp atau Telegram.</li>
  </ol>
  <p class="mu small">Semua peringkat (Tahun 1–6, Tingkatan 1–5) ikut DSKP sebenar (SP dan TP rasmi; BBM ialah cadangan).</p>
@@ -368,6 +368,12 @@ summary>svg{stroke-width:1.8}
  <p>Buang tanda pada bahagian yang cikgu tak nak. Nama boleh ditukar terus dalam kotak. Pilihan ini kekal untuk semua RPH.</p>
  <ul class="senaraiB" id="susunL"></ul>
  <div class="kaki"><button type="button" class="btn" id="susunAsal">Kembali kepada asal</button><form method="dialog"><button class="btn k">Siap</button></form></div>
+</dialog>
+<dialog id="failDlg" aria-labelledby="failT">
+ <h2 id="failT">Fail sudah siap</h2>
+ <div id="failAda"><p>Tekan Simpan fail, kemudian pilih <b>Save to Files</b> (Simpan ke Fail).</p><button type="button" class="btn k" id="failSimpan">Simpan fail</button></div>
+ <div id="failLuar" hidden><p>Pelayar dalam aplikasi ini tidak boleh simpan fail. Tekan menu <b>⋯</b> di penjuru skrin, pilih <b>Open in browser</b>, kemudian isi borang dan muat turun di situ.</p><div class="kaki" style="justify-content:flex-start"><a class="btn k" id="failChrome" style="text-decoration:none" hidden>Buka di Chrome</a><button type="button" class="btn" id="failSalin">Salin link</button></div></div>
+ <div class="kaki"><form method="dialog"><button class="btn">Tutup</button></form></div>
 </dialog>
 <dialog id="kongsi" aria-labelledby="kongsiT">
  <h2 id="kongsiT">Kongsi RPH</h2>
@@ -1025,9 +1031,13 @@ function draw0(){
  M=edPakai(model());$("kertas").dir=M.rtl?"rtl":"ltr";$("kertas").lang=M.rtl?"ms-Arab":"ms";$("kertas").dataset.l=FS.l;$("kertas").innerHTML=htmlKertas(M);
 }
 /* ---------- MUAT TURUN ---------- */
-const libs={};
+const libs={},LIB_DOCX="https://cdn.jsdelivr.net/npm/docx@9.7.1/dist/index.iife.js",LIB_PDF="https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js";
 const lib=src=>libs[src]||(libs[src]=new Promise((ok,no)=>{const e=document.createElement("script");e.src=src;e.onload=ok;e.onerror=()=>{delete libs[src];no(new Error("load"))};document.head.appendChild(e)}));
 const fname=ext=>("RPH "+(M?M.nama:"")+" "+($("kelas").value||"")+" "+($("tarikh").value||"")).trim().replace(/[^\w\- ]+/g,"").replace(/\s+/g,"-")+"."+ext;
+/* iPhone: a[download] tidak berfungsi dalam pelayar aplikasi dan hanya membuka pratonton di tempat lain, jadi terus buka menu kongsi (ada "Save to Files").
+   WebView: iOS tiada "Safari/" dalam userAgent, Android ada "; wv)". */
+const ios=()=>/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1;
+const dalamApp=()=>/; wv\)|Instagram|Barcelona|FBA[NV]|musical_ly|Bytedance/.test(navigator.userAgent)||ios()&&!/Safari\//.test(navigator.userAgent);
 async function simpan(blob,name){
  if(window.claude&&window.claude.use){
   const d=await window.claude.use("downloads");
@@ -1036,8 +1046,19 @@ async function simpan(blob,name){
   catch(e){const c=e&&e.code;toast(c==="declined"?"Muat turun dibatalkan.":c==="rate_limited"?"Tunggu sebentar, kemudian cuba lagi.":c==="host_unavailable"?"App ini tidak boleh simpan fail. Buka di pelayar komputer.":"Muat turun gagal. Cuba lagi.")}
   return;
  }
- const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);toast("Fail "+name+" dimuat turun.");return true;
+ const f=new File([blob],name,{type:MIME[name.split(".").pop()]||blob.type});
+ if((ios()||dalamApp())&&bolehKongsi(f)){
+  try{await navigator.share({files:[f]});return true}catch(e){if(e.name!=="AbortError")failBuka(f);return} /* ditolak: biasanya izin tekan tamat sebab fail lambat siap */
+ }
+ if(dalamApp()){failBuka();return}
+ turun(blob,name);return true;
 }
+function turun(blob,name){
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);toast("Fail "+name+" dimuat turun.");
+}
+/* f: fail siap, tunggu satu tekanan. Tiada f: pelayar aplikasi ini tidak boleh simpan fail. */
+let failSiap=null;
+function failBuka(f){failSiap=f||null;$("failT").textContent=f?"Fail sudah siap":"Buka di pelayar telefon";$("failAda").hidden=!f;$("failLuar").hidden=!!f;if(!$("failDlg").open)$("failDlg").showModal()}
 /* petunjuk "(diisi guru)" di skrin sahaja: ruang itu kosong dalam Word dan PDF */
 const kosongkan=m=>({...m,boxes:m.boxes.map(([h,rs])=>[h,rs.map(r=>r.map(c=>Array.isArray(c)?c.map(x=>isDiisi(x.t)?{t:""}:x):c))])});
 /* ---------- TEMPLATE RPH: satu tetapan (FS) untuk semua RPH, skrin, Word dan PDF. Kekal dalam pelayar sehingga guru mengosongkan data pelayar. ---------- */
@@ -1100,7 +1121,7 @@ const selGrid=(x,rs,g,u)=>{const sp=x.s.length>1?g.dua:rs.some(y=>y.s.length>1)?
 const saizLogo=(w,h)=>{const k=Math.min(w/FS.logo.w,h/FS.logo.h);return [FS.logo.w*k,FS.logo.h*k]};
 async function buatDocx(m){
  m=kosongkan(m);
- await lib("https://cdn.jsdelivr.net/npm/docx@9.7.1/dist/index.iife.js");
+ await lib(LIB_DOCX);
  const X=window.docx,F="Inter",P=X.Paragraph,AT=X.AlignmentType,C=AT.CENTER,l=FS.l,g=GR[l],jw=m.rtl,mula=jw?AT.RIGHT:AT.LEFT,hujung=jw?AT.LEFT:AT.RIGHT;
  const run=(t,o={})=>new X.TextRun({text:t,font:jw?{ascii:F,hAnsi:F,cs:"Times New Roman"}:F,size:g.pt*2,...(jw&&JAWI.test(t)?{rightToLeft:true,sizeComplexScript:Math.round(g.pt*2.6)}:{}),...o}),W=n=>({size:n,type:X.WidthType.DXA});
  const tiada={style:X.BorderStyle.NONE,size:0,color:"FFFFFF"},TB={top:tiada,bottom:tiada,left:tiada,right:tiada};
@@ -1131,7 +1152,7 @@ async function buatDocx(m){
  return X.Packer.toBlob(doc)}
 async function buatPdf(m){
  m=kosongkan(m);
- await lib("https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js");
+ await lib(LIB_PDF);
  await lib("https://cdn.jsdelivr.net/npm/jspdf-autotable@5.0.9/dist/jspdf.plugin.autotable.min.js");
  const doc=new window.jspdf.jsPDF({unit:"mm",format:"a4"}),l=FS.l,g=GR[l],S=g.pt/10,pad=g.pad,jw=m.rtl,TB=jw?17:11.5; /* tinggi baris (pt): huruf Jawi lebih tinggi */
  if(jw){doc.setLineHeightFactor(TB/10);await Promise.all([400,700].map(w=>document.fonts.load(w+' 12px "Noto Naskh Arabic"',"ڤ")))}
@@ -1248,15 +1269,13 @@ addEventListener("scroll",()=>{const d=scrollY-y;y=scrollY;lajur.forEach(l=>{con
 $("btnLihat").addEventListener("click",()=>$("pratonton").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"}));
 $("caraBtn").addEventListener("click",()=>$("cara").showModal());
 $("sumBtn").addEventListener("click",()=>$("sum").showModal());
-/* iPhone/iPad: helaian kongsi ada "Save Image" terus ke Photos. Peranti lain: muat turun biasa. */
-$("sumSimpan").addEventListener("click",async()=>{
- const nama="QR-Sumbangan-JanaRPH.png",f=new File([b64u8($("sumQR").src.split(",")[1])],nama,{type:"image/png"});
- const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1;
- if(ios&&!window.claude&&navigator.canShare&&navigator.canShare({files:[f]})){
-  try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}
- }
- await simpan(f,nama);
-});
+$("sumSimpan").addEventListener("click",()=>simpan(new Blob([b64u8($("sumQR").src.split(",")[1])],{type:"image/png"}),"QR-Sumbangan-JanaRPH.png"));
+/* iPhone: ambil perpustakaan semasa menu dibuka, supaya fail siap sebelum izin tekan tamat */
+$("dlBtn").addEventListener("click",()=>{if(ios())[LIB_DOCX,LIB_PDF].forEach(u=>lib(u).catch(()=>{}))});
+$("failSimpan").addEventListener("click",async()=>{const f=failSiap;if(!f)return;
+ try{await navigator.share({files:[f]});$("failDlg").close()}catch(e){if(e.name==="AbortError")return;if(dalamApp())failBuka();else{$("failDlg").close();turun(f,f.name)}}});
+if(/Android/.test(navigator.userAgent)){$("failChrome").href="intent://janarph.ukelas.com/#Intent;scheme=https;package=com.android.chrome;end";$("failChrome").hidden=false}
+$("failSalin").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("https://janarph.ukelas.com");toast("Link disalin.")}catch(e){toast("Taip janarph.ukelas.com di pelayar.")}});
 $("dlDocx").addEventListener("click",e=>muat("docx",e.currentTarget));
 $("dlPdf").addEventListener("click",e=>muat("pdf",e.currentTarget));
 let tt;function toast(m){const t=$("toast"),d=document.querySelector("dialog[open]")||document.body;if(t.parentNode!==d)d.append(t); /* dialog menutup semua yang di luarnya */t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2600)}
