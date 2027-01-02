@@ -78,7 +78,8 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;line-height:1.12}
 
 /* susun atur kerja */
 .grid{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:24px;align-items:start}
-.panel{position:sticky;top:88px;max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#C3CCDA transparent;display:grid;gap:12px;padding:0 6px 4px 0}
+.panel{position:sticky;top:88px;display:grid;gap:12px;padding:0 0 4px}
+#pratonton{position:sticky;top:88px}
 .mod{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--cerah)}
 .mod button{border:0;background:none;min-height:44px;font-size:15px;font-weight:700}
 .mod button[aria-checked=true]{background:var(--ink);color:#fff}
@@ -176,7 +177,7 @@ dialog .qrnama{margin:12px 0 0;text-align:center;font-size:17px;font-weight:700}
 @media(max-width:900px){
  .wrap{padding:0 16px}
  .grid{grid-template-columns:minmax(0,1fr)}
- .panel{position:static;max-height:none;padding:0}
+ .panel,#pratonton{position:static}.panel{padding:0}
  .hero{grid-template-columns:1fr 1fr;gap:18px 16px;padding:18px 0 22px}.tengah{grid-column:1/-1;order:-1}
  .hero>svg{max-width:170px;justify-self:center}
  body{padding-bottom:76px}
@@ -1237,6 +1238,13 @@ $("subjCari").addEventListener("keydown",e=>{const li=[...$("subjList").querySel
  else if(e.key==="Enter"){e.preventDefault();if(li[cariAktif])cariPilih(li[cariAktif].dataset.v)}
  else if(e.key==="Escape"){cariTutup()}});
 $("subjList").addEventListener("mousedown",e=>{const li=e.target.closest("li[data-v]");if(!li)return;e.preventDefault();cariPilih(li.dataset.v)});
+/* satu scroll: lajur yang lebih pendek berhenti di hujungnya sementara lajur panjang terus bergerak.
+   Jika lajur memanjang semasa berhenti (cth. tambah SP), ia tidak melompat; bakinya keluar semasa skrol ke bawah. */
+{const lajur=[document.querySelector(".panel"),$("pratonton")].map(e=>({e,t:88}));let y=scrollY;
+const had=l=>Math.min(88,innerHeight-l.e.offsetHeight-16),letak=(l,t)=>{if(t!==l.t){l.t=t;l.e.style.top=t+"px"}};
+const atur=()=>lajur.forEach(l=>{const h=had(l),henti=Math.abs(l.e.getBoundingClientRect().top-l.t)<2;if(!(henti&&h<l.t))letak(l,h)});
+const ro=new ResizeObserver(atur);lajur.forEach(l=>ro.observe(l.e));addEventListener("resize",atur);
+addEventListener("scroll",()=>{const d=scrollY-y;y=scrollY;lajur.forEach(l=>{const h=had(l);if(l.t>h&&(d>0||l.e.getBoundingClientRect().top>l.t+1))letak(l,l.e.getBoundingClientRect().top>l.t+1?h:Math.max(h,l.t-d))})},{passive:true})}
 $("btnLihat").addEventListener("click",()=>$("pratonton").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"}));
 $("caraBtn").addEventListener("click",()=>$("cara").showModal());
 $("sumBtn").addEventListener("click",()=>$("sum").showModal());
