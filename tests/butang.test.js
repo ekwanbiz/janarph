@@ -36,6 +36,12 @@ for (const [nama, saiz] of Object.entries(SAIZ)) test(nama + ': setiap butang be
     await p.click(dlg + ' form button'); assert.ok(!await p.locator(dlg).isVisible());
   }
 
+  // Kotak simpan fail (telefon)
+  await p.evaluate(() => failBuka(new File(['x'], 'a.pdf'))); await tinjau('fail siap');
+  await Promise.all([p.waitForEvent('download'), p.click('#failSimpan')]); assert.ok(!await p.locator('#failDlg').isVisible());
+  await p.evaluate(() => failBuka()); await tinjau('buka di pelayar'); await p.click('#failSalin'); await p.waitForFunction(() => /disalin|Taip/.test(document.getElementById('toast').textContent));
+  await p.click('#failDlg form button');
+
   // Subjek: klik dengan tetikus, bab, SP
   await p.selectOption('#tahap', 'TINGKATAN-1');
   await p.click('#subjCari'); await tinjau('senarai subjek'); await p.click('#subjList li:has-text("Sejarah")');
